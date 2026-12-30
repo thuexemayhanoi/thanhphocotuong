@@ -101,7 +101,7 @@ class Rig:
         return W
     def _ankle(s, an, r):
         """giữ mũi hoặc gót chạm đất khi bàn chân nghiêng"""
-        piv = V(0, -.15, -an[2]) if r[0] > 0 else V(0, .085, -an[2]); return V(0, 0, an[2]) + (piv - eul(r[0], 0, 0) @ piv) * V(0, 1, 1) if r[0] else V(0, 0, an[2])
+        piv = V(0, -.17, -an[2]) if r[0] > 0 else V(0, .095, -an[2]); return V(0, 0, an[2]) + (piv - eul(r[0], 0, 0) @ piv) * V(0, 1, 1) if r[0] else V(0, 0, an[2])
     def apply(s, W, root=(0, 0, 0), yaw=0.):
         P = s.o.pose.bones; X = {}
         for b in s.order:

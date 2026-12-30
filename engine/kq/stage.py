@@ -5,7 +5,7 @@ from mathutils import Vector
 from . import mat as M
 
 def new():
-    bpy.ops.wm.read_factory_settings(use_empty=True); M.reset(); s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = 24; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.transmission_bounces = 3; c.transparent_max_bounces = 6; c.use_adaptive_sampling = True; c.adaptive_threshold = .06; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 4
+    bpy.ops.wm.read_factory_settings(use_empty=True); M.reset(); s = bpy.context.scene; s.render.engine = 'CYCLES'; c = s.cycles; c.device = 'CPU'; c.samples = 24; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 3; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.transmission_bounces = 3; c.transparent_max_bounces = 6; c.use_adaptive_sampling = True; c.adaptive_threshold = .06; c.caustics_reflective = c.caustics_refractive = False; c.sample_clamp_indirect = 4; c.use_fast_gi = True; c.ao_bounces_render = 1; c.denoising_quality = 'FAST'; c.denoising_prefilter = 'FAST'; c.debug_bvh_type = 'DYNAMIC_BVH'
     s.render.use_persistent_data = True; s.view_settings.view_transform = 'AgX'
     try: s.view_settings.look = 'AgX - High Contrast'
     except TypeError: pass

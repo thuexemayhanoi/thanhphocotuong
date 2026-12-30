@@ -1,0 +1,222 @@
+[
+ {
+  "ma": "GI001",
+  "preset": "Quốc Tuấn",
+  "vai": "Tiểu Tốt",
+  "cao_do": 1.5,
+  "cau": "Lương chưa lĩnh, bụng đã réo. Đời lính Tốt đúng là chỉ có tiến!",
+  "whisper_nghe": "Lương trường lính bụng đã réo, đời lính tốt đúng là chỉ có tiến.",
+  "khop": 0.857,
+  "khop_khong_dau": 0.929,
+  "dat": true
+ },
+ {
+  "ma": "GI002",
+  "preset": "Đoan Trang",
+  "vai": "Mã Tiểu Thư",
+  "cao_do": 0,
+  "cau": "Bạch Phong, phi thẳng! Hôm nay ta không nhường đường cho ai.",
+  "whisper_nghe": "Mạch phong, phí thẳng, hôm nay ta không nhường đường cho ai.",
+  "khop": 0.833,
+  "khop_khong_dau": 0.917,
+  "dat": true
+ },
+ {
+  "ma": "GI003",
+  "preset": "Đức Trí",
+  "vai": "Pháo Đại Ca",
+  "cao_do": -2,
+  "cau": "Ngòi đâu? Không có ngòi thì ta bắn bằng cái gì!",
+  "whisper_nghe": "Ngòi đâu, không có ngòi thì ta bắn bằng cái gì.",
+  "khop": 1.0,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI004",
+  "preset": "Thanh Bình",
+  "vai": "Tướng Đỏ",
+  "cao_do": -2,
+  "cau": "Trẫm có chín chỗ ngủ, mà đêm nào cũng khó ngủ.",
+  "whisper_nghe": "Đấm có trên chỗ ngủ. Mà đêm nào cũng khó ngủ.",
+  "khop": 0.818,
+  "khop_khong_dau": 0.818,
+  "dat": true
+ },
+ {
+  "ma": "GI005",
+  "preset": "Thiền Tâm Đức",
+  "vai": "Tướng Đen",
+  "cao_do": -1,
+  "cau": "Nhìn nhau qua một cột trống, là có chuyện lớn đấy.",
+  "whisper_nghe": "Nhìn nhau qua một cục trống là có chuyện lớn đấy.",
+  "khop": 0.909,
+  "khop_khong_dau": 0.909,
+  "dat": true
+ },
+ {
+  "ma": "GI006",
+  "preset": "Thiện Minh",
+  "vai": "Người dẫn chuyện",
+  "cao_do": 0,
+  "cau": "Ở Kỳ Quốc, đi sai một bước là lỡ cả một đời.",
+  "whisper_nghe": "Ở kỳ quốc, đi sai một bước là lỡ cả một đời.",
+  "khop": 1.0,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI007",
+  "preset": "Minh Đức",
+  "vai": "Sĩ Đỏ",
+  "cao_do": 0,
+  "cau": "Thần có một kế, nhưng kế này chỉ dùng được trong cung.",
+  "whisper_nghe": "Thần có một kế, nhưng kế này chỉ dùng được trong cung.",
+  "khop": 1.0,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI008",
+  "preset": "Ngọc Huyền",
+  "vai": "Sĩ Đen",
+  "cao_do": 0,
+  "cau": "Đại vương cứ yên tâm, đường chéo này để thiếp lo.",
+  "whisper_nghe": "Đại vương cứ yên tâm, đường cháo này để khiếp lo.",
+  "khop": 0.818,
+  "khop_khong_dau": 0.818,
+  "dat": true
+ },
+ {
+  "ma": "GI009",
+  "preset": "Thái Sơn",
+  "vai": "Tượng Đỏ",
+  "cao_do": -3,
+  "cau": "Ta to thế này, mà không qua nổi con sông.",
+  "whisper_nghe": "À, to thế này, mà không qua nỗi con sống.",
+  "khop": 0.7,
+  "khop_khong_dau": 0.9,
+  "dat": true
+ },
+ {
+  "ma": "GI010",
+  "preset": "Quang Sơn",
+  "vai": "Tượng Đen",
+  "cao_do": -3,
+  "cau": "Ai dám đứng vào mắt Tượng? Bước ra đây!",
+  "whisper_nghe": "Ai dạng đứng vào mắt tương? Bượt ra đi!",
+  "khop": 0.556,
+  "khop_khong_dau": 0.667,
+  "dat": false
+ },
+ {
+  "ma": "GI011",
+  "preset": "Hải Đăng",
+  "vai": "Xe Đỏ",
+  "cao_do": -1,
+  "cau": "Đường thẳng là đường của ta. Rẽ thì để hôm sau.",
+  "whisper_nghe": "Đường thẳng là đường của ta. Rẽ thì để hôm sau.",
+  "khop": 1.0,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI012",
+  "preset": "Adam",
+  "vai": "Xe Đen",
+  "cao_do": -2,
+  "cau": "Tránh ra, bánh xe này không biết phanh.",
+  "whisper_nghe": "Tránh ra bánh xe này không biết phân.",
+  "khop": 0.875,
+  "khop_khong_dau": 0.875,
+  "dat": true
+ },
+ {
+  "ma": "GI013",
+  "preset": "Trúc Ly",
+  "vai": "Pháo Đen",
+  "cao_do": 1,
+  "cau": "Nạp đạn xong rồi! Đếm một hai ba nhé!",
+  "whisper_nghe": "Nặp đạn xong rồi, đến 1, 2, 3 nhé!",
+  "khop": 0.778,
+  "khop_khong_dau": 0.889,
+  "dat": true
+ },
+ {
+  "ma": "GI014",
+  "preset": "Minh Triết",
+  "vai": "Quan phát lương",
+  "cao_do": 0,
+  "cau": "Ai đi quá quầy một bước, coi như hiến lương cho triều đình.",
+  "whisper_nghe": "Ai đi quá về một bước, coi như hiến lương cho Chủ đình.",
+  "khop": 0.846,
+  "khop_khong_dau": 0.846,
+  "dat": true
+ },
+ {
+  "ma": "GI015",
+  "preset": "Mai Anh",
+  "vai": "Sứ giả loa truyền",
+  "cao_do": 0,
+  "cau": "Chiếu chỉ mới! Từ hôm nay, cấm đi lùi!",
+  "whisper_nghe": "Chíu chỉ mới từ hôm nay cấm đi lùi.",
+  "khop": 0.889,
+  "khop_khong_dau": 0.889,
+  "dat": true
+ },
+ {
+  "ma": "GI016",
+  "preset": "Mỹ Duyên",
+  "vai": "Dì Bao",
+  "cao_do": 0,
+  "cau": "Bánh bao mới ra lò đây, nóng hổi cả nhà ơi!",
+  "whisper_nghe": "Bánh bao mới ra lò đây, nóng hội cả nhà ơi!",
+  "khop": 0.909,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI017",
+  "preset": "Kim Thanh",
+  "vai": "Bà chủ tửu quán",
+  "cao_do": 0,
+  "cau": "Uống thì được, thiếu nợ thì đừng hòng qua cửa.",
+  "whisper_nghe": "Uống thì được, thiếu nợ thì đừng hồng qua cửa.",
+  "khop": 0.9,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI018",
+  "preset": "Thục Đoan",
+  "vai": "Bà mối",
+  "cao_do": 1,
+  "cau": "Đám này khéo lắm, chỉ thiếu đúng một người làm ngòi.",
+  "whisper_nghe": "Đắm này khéo lắm. Chị thiếu đúng một người lầm ngồi.",
+  "khop": 0.636,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI019",
+  "preset": "Quỳnh Anh",
+  "vai": "Kim Chi",
+  "cao_do": 1,
+  "cau": "Bản công chúa muốn ra ngoài thành chơi một hôm.",
+  "whisper_nghe": "Bản công chúa muốn ra ngoài thành chơi một hôm.",
+  "khop": 1.0,
+  "khop_khong_dau": 1.0,
+  "dat": true
+ },
+ {
+  "ma": "GI020",
+  "preset": "Ngọc Trân",
+  "vai": "Tử Y",
+  "cao_do": 0,
+  "cau": "Đêm nay trăng tối, vừa đẹp để trèo tường.",
+  "whisper_nghe": "Đếm nay trắng tội vừa đẹp để trao tương.",
+  "khop": 0.444,
+  "khop_khong_dau": 0.889,
+  "dat": true
+ }
+]

@@ -75,7 +75,7 @@ def get(kind, color='#888888', **kw):
     s.m.diffuse_color = c
     R = s.rest()
     if kind == 'skin':
-        c = (c[0], c[1] * .86, c[2] * .66, 1)
+        c = (c[0], c[1] * .95, c[2] * .82, 1)
         att = s.n('ShaderNodeAttribute', attribute_name='tint').outputs['Color']
         base = s.mix(1.0, c, att, 'MULTIPLY')
         n = s.noise(R, 9, 2)
