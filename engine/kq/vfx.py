@@ -21,7 +21,7 @@ def R(i, j=0): return np.random.default_rng(i*7919+j*31+5).uniform(-1, 1, 6)
 def fx(code, name, grp, dur):
     def d(f): L[code] = (name, grp, dur, f); return f
     return d
-puff = lambda c, a: (lambda A: A.ball((0, 0, 0), 1., g('sheer', c, a=a), seg=14))
+puff = lambda c, a: (lambda A: A.ball((0, 0, 0), 1.25, g('puff', c, a=min(a*2.1, .95)), seg=20))
 star = lambda c, e=4: (lambda A: A.add(np.array([V(math.cos(a)*(1 if i % 2 == 0 else .42), y, math.sin(a)*(1 if i % 2 == 0 else .42)) for y in (-.10, .10) for i, a in enumerate(np.arange(10)*PI/5+PI/2)]+[V(0, -.22, 0), V(0, .22, 0)]), [(i, (i+1) % 10, 20) for i in range(10)]+[((i+1) % 10+10, i+10, 21) for i in range(10)]+[(i+10, (i+1) % 10+10, (i+1) % 10, i) for i in range(10)], g('glow', c, e=e)))
 def loop(t, i, n, T): return ((t/T+i/n) % 1)
 @fx('KX001', 'Hơi nước bánh bao', 'khoi', 3)
@@ -91,3 +91,5 @@ def _(**k): return Fx(1, lambda A: A.sheet([[V(math.sin(a)*(1-.16*q*math.cos(a)*
 def _(**k): return Fx(26, lambda A: A.box((0, 0, .5), (.18, .18, 1), g('glow', '#ffd98a', e=14), b=.03), lambda i, t: None if t > .45 else (lambda r: ((r[0]*2.4*t, r[1]*2.4*t, r[2]*2.4*t-3*t*t), (.05, .05, .10*(1-t/.45)), (r[1]*2, r[0]*2, 0)))(R(i)), **k)
 @fx('KX030', 'Sen nước bắn lên', 'nuoc', 1)
 def _(**k): return Multi(Fx(30, lambda A: A.ball((0, 0, 0), 1, g('gloss', '#bfe6f2', r=.05), seg=8), lambda i, t: None if t > .9 else (lambda r: ((r[0]*1.3*t, r[1]*1.3*t, (2.6+1.2*r[2])*t-4.9*t*t), .035*(1-t*.6), (0, 0, 0)))(R(i)), **k), Fx(3, lambda A: A.torus((0, 0, 0), 1, .03, g('gloss', '#dff2f8', r=.1), seg=48, s2=6), lambda i, t: None if t < i*.15 or t > 1.4 else ((0, 0, .02), .2+1.3*(t-i*.15), (0, 0, 0)), **k))
+
+from . import vfx2  # noqa: lô 2 tự ghi vào L

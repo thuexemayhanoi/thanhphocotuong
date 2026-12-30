@@ -10,7 +10,7 @@ if a.loai == 'chuyendong':
     S.new(); S.studio(); S.cam(60); c = make('NV01'); [setattr(o, 'hide_render', True) for o in c.objs if 'banh' in o.name]
     for k, m in sorted(MV.LIB.items()):
         if D and k not in D: continue
-        sp = k in ('CD014', 'CD018') or (m['loai'] == 'vo_thuat' and k in ('VT005', 'VT006', 'VT007', 'VT008', 'VT009', 'VT012', 'VT017')); [setattr(o, 'hide_render', not sp) for o in c.objs if 'cam_R' in o.name]; c.rig.reset()
+        sp = k in ('CD014', 'CD018') or 'aimR' in m['fn'](m['dai']*.45); [setattr(o, 'hide_render', not sp) for o in c.objs if 'cam_R' in o.name]; c.rig.reset()
         n = 5; T = m['dai']; ts = [T*i/(n if m['lap'] else n-1) for i in range(n)]; t = 0.; j = 0
         for q in range(int(T*30)+2):
             t = q/30; x = dict(m['fn'](t)); x['yaw'] = .55; c.pose(x)
@@ -28,6 +28,7 @@ elif a.loai == 'camera':
 else:
     S.new(); S.studio('#6b6258'); S.cam(45); bpy.context.scene.world.node_tree.nodes['Background'].inputs[1].default_value = .35
     for k, (n, g, du, f) in sorted(FX.L.items()):
-        x = f(at=(0, 0, 1.0 if g in ('khoi', 'lua', 'hai', 'kiem') and k not in ('KX002', 'KX005', 'KX006') else 0.)); L = x.a if isinstance(x, FX.Multi) else (x,)
-        for j, u in enumerate((.3, .7)): x.up(du*u if du > .3 else .1+.05*j); S.look((0, -4.6, 1.9), (0, -.4, .75)); sh(f'{k}_{j}', 180, 150, 8)
+        x = f(at=(0, 0, 1.0 if g in ('khoi', 'lua', 'hai', 'kiem') and k not in ('KX002', 'KX005', 'KX006', 'KX045', 'KX046') else 0.)); L = x.a if isinstance(x, FX.Multi) else (x,)
+        W = {'KX003': 2., 'KX015': 1.8, 'KX016': 1.9, 'KX017': .8, 'KX018': .8, 'KX021': 1.6, 'KX022': 1.5, 'KX023': 1.5, 'KX025': 1.4, 'KX026': 1.4, 'KX028': 1.3, 'KX031': 1.5, 'KX032': 1.3, 'KX033': 2.4, 'KX034': 1.3, 'KX036': 3.4, 'KX037': 1.4, 'KX046': 1.7, 'KX051': 2., 'KX052': 1.6}.get(k, .62 if g == 'hai' else 1.)
+        for j, u in enumerate((.3, .7)): x.up((.05, .22)[j] if k == 'KX033' else (du*u if du > .3 else .1+.05*j)); S.look((0, -4.6*W, 1.0+1.0*W), (0, -.3*W, (1.05 if g == 'hai' else .75*W if W > 1.6 else .8))); sh(f'{k}_{j}', 180, 150, 8)
         [bpy.data.objects.remove(o) for q in L for o in q.O]

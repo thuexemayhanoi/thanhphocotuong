@@ -68,4 +68,4 @@ def song(i):
         elif dr == 'le': put(T0, drum(r, 58, 1.), .42); put(T0+2*b, ring_(r, 392, 2., (.5, 1, 1.2, 1.5, 2), .7), .14); (bar % 4 == 0) and put(T0, gong(r, 85, 4.), .20)
         elif dr == 'vu_tru': put(T0+b*(bar % 3), ring_(r, hz(ch[3]+24), 2.6, (1, 2.01, 3.02), .8), .10); (bar % 2 == 0) and put(T0, gong(r, 60, 4.), .20)
     w = rev(buf, 1.5, .22, np.random.default_rng(i)); x = w[:n].copy(); tail = w[n:]; q = min(len(tail), n); x[:q] += tail[:q]  # đuôi vang gập về đầu nên lặp liền
-    x = hp(np.concatenate([x[-SR:], x]), 35)[SR:]; return np.tanh(x/np.abs(x).max()*1.25), dict(ten=nm, nhom=grp, thang=sc, bpm=bpm, dan=lead, dem=acc, dai=round(D, 3))
+    x = hp(np.concatenate([x[-SR:], x]), 35)[SR:]; y = np.tanh(x/np.abs(x).max()*1.25); q = 96; w_ = np.linspace(0, 1, q)**2; y[-q:] = y[-q:]*(1-w_)+y[0]*w_; return y, dict(ten=nm, nhom=grp, thang=sc, bpm=bpm, dan=lead, dem=acc, dai=round(D, 3))

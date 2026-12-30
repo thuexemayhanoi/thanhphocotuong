@@ -14,12 +14,12 @@ MOOD = {
  'ngay': dict(sky=('#cfe0ee', '#4f8fd6'), e=1.05, sun=(-.55, -.75, .95), se=3.6, sc='#ffe6bd', cloud=.55),
  'binh_minh': dict(sky=('#f6c9a0', '#7fa6d0'), e=.95, sun=(.9, -.55, .36), se=3.6, sc='#ffb37a', cloud=.6),
  'hoang_hon': dict(sky=('#f2a35e', '#5a5f9a'), e=1.0, sun=(-.95, -.45, .36), se=4.2, sc='#ff9a50', cloud=.65),
- 'dem': dict(sky=('#26365a', '#0a1026'), e=1.2, sun=(-.4, -.6, .9), se=.55, sc='#9db8ff', cloud=.2),
+ 'dem': dict(sky=('#2c3f6a', '#0c1430'), e=2.0, sun=(-.4, -.6, .9), se=.55, sc='#9db8ff', cloud=.2),
  'mua': dict(sky=('#8d99a5', '#5f6d7c'), e=1.35, sun=(-.3, -.5, .9), se=.7, sc='#dfe8f2', cloud=.1),
  'suong': dict(sky=('#d9dcd8', '#b9c4cc'), e=.85, sun=(-.5, -.6, .6), se=1.0, sc='#fff2df', cloud=.0),
  'tuyet': dict(sky=('#e3e9ef', '#a9bccd'), e=.85, sun=(-.5, -.7, .5), se=1.6, sc='#fff0e0', cloud=.1),
  'le_hoi': dict(sky=('#5b3a62', '#141636'), e=1.5, sun=(-.5, -.6, .8), se=.7, sc='#ffc08a', cloud=.3),
- 'trong_nha': dict(sky=('#e6cfa8', '#c8a878'), e=1.3, sun=(-.6, -.8, .7), se=1.2, sc='#ffd9a0', cloud=0),
+ 'trong_nha': dict(sky=('#e6cfa8', '#c8a878'), e=2.3, sun=(-.6, -.8, .7), se=1.2, sc='#ffd9a0', cloud=0),
  'nguc': dict(sky=('#3a4048', '#1a1e24'), e=1.2, sun=(.2, -.6, .8), se=.4, sc='#a8c0d8', cloud=0)}
 def mood(nm):
     m = MOOD[nm]; s = bpy.context.scene; w = bpy.data.worlds.new('troi'); s.world = w; t = w.node_tree
@@ -63,7 +63,7 @@ bc('BC07', 'Sân chầu điện Đen', 5, 10, (0, -15, 1.8), (0, 0, 3.6), 32, 'h
 @bc('BC08', 'Sân Cửu Cung', 5, 2, (-4.8, -7.4, 3.0), (0, 0, .7), 36)
 def cuucung(s=0): grassland(); paving(-10, 10, -10, 10, .8, '#b0a084'); I('KT028', 0, 0); [I('KT009', 0, 9.5)]; [I('KT011', q*11.5, 2, -q*PI/2, .85) for q in (-1, 1)]; [I('DC044', a*4.2, b*4.2) for a in (-1, 1) for b in (-1, 1)]; I('DC060', -6, 6); I('DC060', 6.4, 6.4); far(y=66)
 def room(w=9, d=7, h=3.6, wl='#b99a6a', fl='#7a4a2c', col=AR.RED, win=True, dark=False):
-    A = Part('phong'); [A.box((-w/2+w*(i+.5)/16, 0, -.03), (w/16*.985, d, .06), wood(fl, 'Y'), b=.006) for i in range(16)]; [AR.wallpanel(A, (-w/2+w*(i+.5)/4, d/2, 0), w/4-.2, h-.3, kind='cua_so' if win else 'mo', wl=wl, glow=.9 if win else 0) for i in range(4)]; [[AR.wallpanel(A, (q*w/2, -d/2+d*(i+.5)/3, 0), d/3-.2, h-.3, eul(0, 0, -q*PI/2), kind='cua_so' if win and i == 1 else 'mo', wl=wl, glow=.9 if win else 0) for i in range(3)] for q in (-1, 1)]; [A.cyl(V(x, d/2-.12, 0), V(x, d/2-.12, h), .13, wood(col)) for x in np.linspace(-w/2, w/2, 5)]; [A.cyl(V(q*(w/2-.1), y, 0), V(q*(w/2-.1), y, h), .13, wood(col)) for q in (-1, 1) for y in np.linspace(-d/2, d/2, 4)]; [A.box((0, y, h-.05), (w, .20, .24), wood(col, 'X'), b=.02) for y in np.linspace(-d/2, d/2, 4)]; A.box((0, d/2-.1, h-.35), (w, .16, .22), wood(col, 'X'), b=.02); A.box((0, 0, h+.16), (w+.4, d+.4, .1), wood('#5a3826', 'X'), b=.01); A.make()
+    A = Part('phong'); A.box((0, 0, -.12), (w+.4, d+.4, .08), wood('#3a2418', 'Y'), b=.005); [A.box((-w/2+w*(i+.5)/16, 0, -.03), (w/16*.985, d, .06), wood(fl, 'Y'), b=.006) for i in range(16)]; [AR.wallpanel(A, (-w/2+w*(i+.5)/4, d/2, 0), w/4-.2, h-.3, kind='cua_so' if win else 'mo', wl=wl, glow=.9 if win else 0) for i in range(4)]; [[AR.wallpanel(A, (q*w/2, -d/2+d*(i+.5)/3, 0), d/3-.2, h-.3, eul(0, 0, -q*PI/2), kind='cua_so' if win and i == 1 else 'mo', wl=wl, glow=.9 if win else 0) for i in range(3)] for q in (-1, 1)]; [A.cyl(V(x, d/2-.12, 0), V(x, d/2-.12, h), .13, wood(col)) for x in np.linspace(-w/2, w/2, 5)]; [A.cyl(V(q*(w/2-.1), y, 0), V(q*(w/2-.1), y, h), .13, wood(col)) for q in (-1, 1) for y in np.linspace(-d/2, d/2, 4)]; [A.box((0, y, h-.05), (w, .20, .24), wood(col, 'X'), b=.02) for y in np.linspace(-d/2, d/2, 4)]; A.box((0, d/2-.1, h-.35), (w, .16, .22), wood(col, 'X'), b=.02); A.box((0, 0, h+.16), (w+.4, d+.4, .1), wood('#5a3826', 'X'), b=.01); A.make()
 @bc('BC09', 'Trong tửu quán', 6, 3, (0, -5.6, 1.7), (0, .6, 1.05), 28, 'trong_nha')
 def tuuquan(s=0): room(); I('DC034', -2.3, .5); I('DC034', 2.3, .9, .1); [I('DC036', x, y) for x, y in ((-2.3, -.2), (-2.3, 1.2), (2.3, .2), (2.35, 1.6))]; one(lambda A: AR.table(A, (0, 0, 0), 3.0, .6, 1.0, '#5a3020'), (0, 2.6, 0), key='quay'); [one(lambda A: PR.winejar(A), (-1.1+.45*i, 2.6, 1.03), key='vo') for i in range(6)]; I('DC058', 3.7, 2.7); I('DC058', -3.7, 2.7, 2); I('DC037', 3.8, -1.2); [one(lambda A: AR.lantern(A, (0, 0, 0), .17, e=5), (x, y, 3.3), key='den') for x, y in ((-2.3, .4), (2.3, .8), (0, 2.2))]; S.light('AREA', (0, -1.5, 3.2), 110, '#ffca86', 3, (0, 1, .8)); S.light('AREA', (-3.4, -3.5, 2.6), 70, '#ffe2b8', 1.6, (0, .5, 1)); 
 @bc('BC10', 'Phòng ngai', 5, 1, (0, -7.4, 1.7), (0, 1.6, 1.35), 32, 'trong_nha')

@@ -167,6 +167,8 @@ def get(kind, color='#888888', **kw):
         s.set(Base_Color=c, Emission_Color=c, Emission_Strength=kw.get('e', 5.0))
     elif kind == 'glass':
         s.set(Base_Color=c, Roughness=.04, Transmission_Weight=.92, IOR=1.2, Alpha=1.0)
+    elif kind == 'puff':  # khói mềm: đặc ở giữa, tan dần ra mép
+        s.set(Base_Color=c, Roughness=1.0, Alpha=kw.get('a', .5), Emission_Color=c, Emission_Strength=.22); t = s.m.node_tree; b = next(n for n in t.nodes if n.type == 'BSDF_PRINCIPLED'); w = t.nodes.new('ShaderNodeLayerWeight'); w.inputs[0].default_value = .5; q = t.nodes.new('ShaderNodeMath'); q.operation = 'SUBTRACT'; q.inputs[0].default_value = 1.; t.links.new(w.outputs['Facing'], q.inputs[1]); r = t.nodes.new('ShaderNodeMath'); r.operation = 'POWER'; r.inputs[1].default_value = 1.5; t.links.new(q.outputs[0], r.inputs[0]); m = t.nodes.new('ShaderNodeMath'); m.operation = 'MULTIPLY'; m.inputs[1].default_value = kw.get('a', .5); t.links.new(r.outputs[0], m.inputs[0]); t.links.new(m.outputs[0], b.inputs['Alpha'])
     elif kind == 'sheer':
         s.set(Base_Color=c, Roughness=.6, Alpha=kw.get('a', .42), Sheen_Weight=.5)
     else:
