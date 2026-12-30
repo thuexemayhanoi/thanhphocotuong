@@ -1,0 +1,51 @@
+﻿Mã,Tên vai,Nhận diện,Ảnh,Hàng,Cột
+NV01,Tiểu Tốt,"giáo tua đỏ, giày vá, bánh bao",tot.jpg,1,1
+NV02,Mã Tiểu Thư,"giáp bạc, áo choàng xanh, cưỡi Bạch Phong",ma.jpg,1,1
+NV03,Pháo Đại Ca,"ria vểnh, mũ lông đỏ, đại bác đồng",phao.jpg,1,1
+NV04,Tướng Đỏ,"miện ngọc",red.jpg,1,1
+NV05,Sĩ Đỏ,"quạt lông",red.jpg,1,2
+NV06,Tượng Đỏ,"giáp vai ngà",red.jpg,1,3
+NV07,Xe Đỏ,"khiên bánh đồng",red.jpg,1,4
+NV08,Mã Đỏ,"khăn đỏ, roi ngựa",red.jpg,1,5
+NV09,Tướng Đen,"râu bạc",black.jpg,1,1
+NV10,Sĩ Đen,"quạt xếp",black.jpg,1,2
+NV11,Tượng Đen,"giáp ngực đầu voi",black.jpg,1,3
+NV12,Xe Đen,"khiên bạc",black.jpg,2,1
+NV13,Pháo Đen,"kính đồng",black.jpg,2,2
+NV14,Tốt Đen,"giáo tua lam",black.jpg,2,3
+NV15,Quan phát lương,"thỏi bạc",quan.jpg,1,1
+NV16,Quan thuế,"bàn tính",quan.jpg,1,2
+NV17,Quan xử án,"búa gỗ",quan.jpg,1,3
+NV18,Sứ giả,"chiếu chỉ",quan.jpg,1,4
+NV19,Hổ Tướng,"bịt mắt",quan.jpg,2,1
+NV20,Lão soái,"cờ đen",quan.jpg,2,2
+NV21,Quân sư Đỏ,"bản đồ",quan.jpg,2,3
+NV22,Quân sư Đen,"đồng hồ cát",quan.jpg,2,4
+NV23,Dì Bao,"xửng hấp",cho.jpg,1,1
+NV24,Bếp Cả,"muôi lớn",cho.jpg,1,2
+NV25,Chủ nợ,"sổ dài",cho.jpg,1,3
+NV26,Bà chủ tửu quán,"vò rượu",cho.jpg,2,1
+NV27,Lái buôn nước đi,"thẻ phép",cho.jpg,2,2
+NV28,Ông lái đò,"mái chèo",cho.jpg,2,3
+NV29,Cô thợ nhuộm,"tay tím",pho.jpg,1,1
+NV30,Bác thợ mộc,"cưa tay",pho.jpg,1,2
+NV31,Thầy kính,"giá kính",pho.jpg,1,3
+NV32,Bà mối,"dây kết",pho.jpg,2,1
+NV33,Tân lang,"hoa đỏ",pho.jpg,2,2
+NV34,Cò đất,"nhà mẫu",pho.jpg,2,3
+NV35,Kim Chi,"quạt hoa",hiep.jpg,1,1
+NV36,Lam Ngọc,"khăn voan xanh",hiep.jpg,1,2
+NV37,Trúc Diệp,"nón và kiếm",hiep.jpg,1,3
+NV38,Tử Y,"khăn che mặt và dây thừng",hiep.jpg,1,4
+NV39,Cu Cầu,"quả cầu lông",ky.jpg,1,1
+NV40,Bé Én,"diều chim",ky.jpg,1,2
+NV41,Ú Bánh,"tạp dề",ky.jpg,1,3
+NV42,Nhóc Hí,"ngựa gỗ",ky.jpg,1,4
+NV43,Ông kể chuyện,"phách gỗ",ky.jpg,2,1
+NV44,Bà Hoa,"ô giấy",ky.jpg,2,2
+NV45,Lão kỳ thủ,"áo chàm",ky.jpg,2,3
+NV46,Kỳ đồng,"bàn cờ gỗ",ky.jpg,2,4
+NV47,Gà Hạt Tiêu,"chặn chân Mã",vat.jpg,1,1
+NV48,Bạch Phong,"ngựa trắng của Mã Tiểu Thư",vat.jpg,1,2
+NV49,Xích Vân,"ngựa giáp đồng của Mã Đỏ",vat.jpg,1,3
+NV50,Lừa Cà Rốt,"hai túi hàng",vat.jpg,1,4

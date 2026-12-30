@@ -2,6 +2,12 @@
 
 **Thành Phố Cờ Tướng** là thế giới hoạt hình 3D hài cổ trang, kiếm hiệp và viễn tưởng. Tên loạt phim đề xuất là **Tiểu Tốt Giang Hồ**.
 
+| Tiểu Tốt | Mã Tiểu Thư | Pháo Đại Ca |
+|:---:|:---:|:---:|
+| ![Tiểu Tốt](nhan-vat/tot.jpg) | ![Mã Tiểu Thư](nhan-vat/ma.jpg) | ![Pháo Đại Ca](nhan-vat/phao.jpg) |
+
+**[Xem trọn bộ 50 mẫu nhân vật](nhan-vat/README.md)** · [Tra mã NV01–NV50](nhan-vat/danh-muc.csv)
+
 ## Một thành phố sống theo luật cờ
 
 Tiểu Tốt là anh lính quèn ham ăn, láu cá, mơ được thăng chức. Ngày đầu lĩnh lương, anh đi quá quầy phát bạc đúng một bước. Tiền ngay sau lưng, mà lính Tốt thì cả đời không được lùi.
