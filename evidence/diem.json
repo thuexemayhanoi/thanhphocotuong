@@ -85,7 +85,14 @@
   "VK048": 6,
   "VK051": 6.5,
   "VK064": 6.5,
-  "DC180": 6.5
+  "DC180": 6.5,
+  "KX069": 5,
+  "KX079": 5,
+  "KX090": 5,
+  "KX096": 6.5,
+  "KX082": 6.5,
+  "KX063": 6.5,
+  "KX072": 6.5
  },
  "nhom": {
   "nhanvat": 7.5,
@@ -147,7 +154,14 @@
   "VK048": "tay cầm chưa nối với lưỡi",
   "VK051": "lưỡi trăng phía dưới quá mảnh",
   "VK064": "răng cờ bị lật mặt nên đen",
-  "DC180": "tấm bạt phẳng, thiếu nếp"
+  "DC180": "tấm bạt phẳng, thiếu nếp",
+  "KX069": "tro quá nhỏ và chìm vào nền, chưa thấy",
+  "KX079": "bóng phân thân giống con ky, cần lấy dáng nhân vật thật",
+  "KX090": "ruồi quá nhỏ, chưa thấy",
+  "KX096": "dấu gạch chìm nửa dưới đất ở ảnh kiểm",
+  "KX082": "khói tai dính thành thanh",
+  "KX063": "cá còn nhỏ, nước văng mờ",
+  "KX072": "đá nhỏ, chưa rõ lực hút"
  },
  "bao_cao": [
   [

@@ -30,6 +30,6 @@ else:
     for k, (n, g, du, f) in sorted(FX.L.items()):
         if D and k not in D: continue
         x = f(at=(0, 0, 1.0 if g in ('khoi', 'lua', 'hai', 'kiem') and k not in ('KX002', 'KX005', 'KX006', 'KX045', 'KX046') or k == 'KX020' else 0.)); L = x.a if isinstance(x, FX.Multi) else (x,)
-        W = {'KX020': .4, 'KX049': .6, 'KX003': 2., 'KX015': 1.8, 'KX016': 1.9, 'KX017': .8, 'KX018': .8, 'KX021': 1.6, 'KX022': 1.5, 'KX023': 1.5, 'KX025': 1.4, 'KX026': 1.4, 'KX028': 1.3, 'KX031': 1.5, 'KX032': 1.3, 'KX033': 2.4, 'KX034': 1.3, 'KX036': 3.4, 'KX037': 1.4, 'KX046': 1.7, 'KX051': 2., 'KX052': 1.6}.get(k, .62 if g == 'hai' else 1.)
+        W = {'KX020': .4, 'KX056': 1.4, 'KX057': 1.4, 'KX058': 1.7, 'KX059': 1.5, 'KX060': 1.2, 'KX062': 1.3, 'KX066': 1.3, 'KX070': 1.3, 'KX073': 1.1, 'KX093': 1.2, 'KX097': 1.1, 'KX098': 1.2, 'KX099': 1.8, 'KX100': 1.8, 'KX049': .6, 'KX003': 2., 'KX015': 1.8, 'KX016': 1.9, 'KX017': .8, 'KX018': .8, 'KX021': 1.6, 'KX022': 1.5, 'KX023': 1.5, 'KX025': 1.4, 'KX026': 1.4, 'KX028': 1.3, 'KX031': 1.5, 'KX032': 1.3, 'KX033': 2.4, 'KX034': 1.3, 'KX036': 3.4, 'KX037': 1.4, 'KX046': 1.7, 'KX051': 2., 'KX052': 1.6}.get(k, .62 if g == 'hai' else 1.)
         for j, u in enumerate((.3, .7)): x.up((.05, .22)[j] if k == 'KX033' else (du*u if du > .3 else .1+.05*j)); S.look((0, -4.6*W, 1.0+1.0*W), (0, -.3*W, (1.05 if g == 'hai' or k in ('KX020', 'KX049') else .75*W if W > 1.6 else .8))); sh(f'{k}_{j}', 180, 150, 8)
         [bpy.data.objects.remove(o) for q in L for o in q.O]

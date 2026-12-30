@@ -92,4 +92,4 @@ def _(**k): return Fx(26, lambda A: A.box((0, 0, .5), (.18, .18, 1), g('glow', '
 @fx('KX030', 'Sen nước bắn lên', 'nuoc', 1)
 def _(**k): return Multi(Fx(30, lambda A: A.ball((0, 0, 0), 1, g('gloss', '#bfe6f2', r=.05), seg=8), lambda i, t: None if t > .9 else (lambda r: ((r[0]*1.3*t, r[1]*1.3*t, (2.6+1.2*r[2])*t-4.9*t*t), .035*(1-t*.6), (0, 0, 0)))(R(i)), **k), Fx(3, lambda A: A.torus((0, 0, 0), 1, .03, g('gloss', '#dff2f8', r=.1), seg=48, s2=6), lambda i, t: None if t < i*.15 or t > 1.4 else ((0, 0, .02), .2+1.3*(t-i*.15), (0, 0, 0)), **k))
 
-from . import vfx2  # noqa: lô 2 tự ghi vào L
+from . import vfx2, vfx3  # noqa: lô 2, 3 tự ghi vào L

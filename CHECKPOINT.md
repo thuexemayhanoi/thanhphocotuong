@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `scripts/lap_matrix.py`. Nhánh làm việc: `production/ky-quoc-60`.
 
-**Kế hoạch 1210 · đã tạo 1013 · PASS 789 · HOLD 224 · còn thiếu 197**
+**Kế hoạch 1210 · đã tạo 1058 · PASS 827 · HOLD 231 · còn thiếu 152**
 
 | Nhóm | Kế hoạch | Đã tạo | PASS | HOLD | Còn thiếu |
 |---|---:|---:|---:|---:|---:|
@@ -17,7 +17,7 @@ Sinh tự động bởi `scripts/lap_matrix.py`. Nhánh làm việc: `production
 | Biểu cảm khuôn mặt | 60 | 60 | 56 | 4 | 0 |
 | Khẩu hình | 20 | 20 | 20 | 0 | 0 |
 | Camera điện ảnh | 50 | 50 | 49 | 1 | 0 |
-| Kỹ xảo VFX | 100 | 55 | 54 | 1 | 45 |
+| Kỹ xảo VFX | 100 | 100 | 92 | 8 | 0 |
 | Âm thanh SFX | 120 | 120 | 0 | 120 | 0 |
 | Nhạc nền nguyên bản | 40 | 40 | 0 | 40 | 0 |
 | Giọng đọc TTS | 20 | 20 | 0 | 20 | 0 |
