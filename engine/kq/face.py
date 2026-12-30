@@ -95,8 +95,8 @@ class Face:
                     q = s.front(xx * p['w'] + p['ox'], np.clip(zz, -s.c * .9, 0)); q[..., 1] += dy + (.03 if h == 0 else 0); q[..., 1] = np.maximum(q[..., 1], q[n // 2, 1]) ; o.append(q)
             tn = []
             for r in np.linspace(0, 1, 6):
-                a = np.linspace(0, 2*math.pi, 14, endpoint=False); tw = p['w'] * .62; thh = max(p['hl'] * .50, .001); cz = s.mz - p['hl'] * .98
-                q = np.stack([p['ox'] + r * tw * np.cos(a), np.full(14, 0.), cz + r * thh * np.sin(a) * 1.05], 1); y0 = s.front(p['ox'], s.mz)[1]; q[:, 1] = y0 + .052 - .016 * (1 - r*r) + (0 if op > .02 else .04); tn.append(q)
+                a = np.linspace(0, 2*math.pi, 14, endpoint=False); tw = p['w'] * .62; thh = max(p['hl'] * .40, .001); cz = s.mz - p['hl'] * .66
+                q = np.stack([p['ox'] + r * tw * np.cos(a), np.full(14, 0.), cz + r * thh * np.sin(a) * 1.05], 1); y0 = s.front(p['ox'], s.mz)[1]; q[:, 1] = np.maximum(y0 + .052 - .016 * (1 - r*r), s.front(np.full(14, float(p['ox'])), np.clip(q[:, 2], -s.c * .9, 0))[..., 1] + .024) + (0 if op > .02 else .04); tn.append(q)
             return np.array(o).reshape(-1, 3), np.array(tn).reshape(-1, 3)
         a, b = shp({}); f = []
         for g in range(2): f += [(g*4*n + i*n + j, g*4*n + (i+1)*n + j, g*4*n + (i+1)*n + j+1, g*4*n + i*n + j+1) for i in range(3) for j in range(n-1)]
@@ -140,8 +140,8 @@ class Face:
                 up = line(l, tilt); lo = -r * low
                 if joy: up = .95 * r - .42; up = np.clip(up, -r, r); lo = up - .02
                 lo = np.minimum(lo, up); rows = []
-                off = lambda q, k: s.front(X, zz(q), s.dome(X, zz(q), cx) * .92 + k)
-                for t in (0, .33, .66, 1.0): q = r + (up - r) * t; rows.append(off(q, -.003 if t == 0 else .0055))
+                off = lambda q, k: s.front(X, zz(q), s.dome(X, zz(q), cx) + k)
+                for t in np.linspace(0, 1, 10): q = r + (up - r) * t; rows.append(off(q, -.003 if t == 0 else .0062))
                 rows.append(off(up, .0005)); lw = []
                 for t in (0, .5, 1.0): q = -r + (lo + r) * t; lw.append(off(q, -.003 if t == 0 else .0045))
                 lw.append(off(lo, 0.)); th = (.0075 if s.female else .0052) * (1.15 if joy else 1); ls = []
@@ -152,7 +152,7 @@ class Face:
                 return np.array(rows), np.array(lw), np.array(ls)
             def pack(*a, **k): return np.vstack([q.reshape(-1, 3) for q in shp(*a, **k)]) + s.C
             r, l, d = shp(); g = lambda k, off=0: [(i*nu+j, (i+1)*nu+j, (i+1)*nu+j+1, i*nu+j+1) for i in range(k-1) for j in range(nu-1)]
-            A.add(r.reshape(-1, 3) + s.C, g(5), skin, w, None, np.full((5*nu, 3), .96)); A.add(l.reshape(-1, 3) + s.C, g(4), skin, w, None, np.full((4*nu, 3), .97)); A.add(d.reshape(-1, 3) + s.C, g(4), dark, w)
+            A.add(r.reshape(-1, 3) + s.C, g(11), skin, w, None, np.full((11*nu, 3), .96)); A.add(l.reshape(-1, 3) + s.C, g(4), skin, w, None, np.full((4*nu, 3), .97)); A.add(d.reshape(-1, 3) + s.C, g(4), dark, w)
             A.keys = {'l_35_' + nm: pack(.38), 'l_70_' + nm: pack(.68), 'l_100_' + nm: pack(.93), 'l_gian_' + nm: pack(.30, .42), 'l_buon_' + nm: pack(.30, -.40), 'l_mo_' + nm: pack(0.), 'l_nheo_' + nm: pack(.36, 0, .35), 'l_vui_' + nm: pack(joy=True)}
             out.append(A)
         return out

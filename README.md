@@ -8,6 +8,18 @@
 
 **[Xem trọn bộ 50 mẫu nhân vật](nhan-vat/README.md)** · [Tra mã NV01–NV50](nhan-vat/danh-muc.csv)
 
+## Phim trường 3D
+
+| Thành phố | Chợ trước cổng thành | Bến thủy tạ |
+|:---:|:---:|:---:|
+| ![Thành phố](evidence/boi-canh/TP.jpg) | ![Chợ](evidence/boi-canh/BC01.jpg) | ![Thủy tạ](evidence/boi-canh/BC51.jpg) |
+
+![Tiểu Tốt từ bốn góc](evidence/nhan-vat/NV01.jpg)
+
+Toàn bộ nhân vật, thành phố, chuyển động và âm thanh được dựng bằng mã trong repo, chạy trên CPU. Số lượng thật nằm ở [CHECKPOINT.md](CHECKPOINT.md), cách chạy ở [AGENTS.md](AGENTS.md), việc tiếp theo ở [ROADMAP.md](ROADMAP.md).
+
+**5 clip thử:** [Tiểu Tốt ăn bánh bao](evidence/clip/CL01.mp4) · [Mã Tiểu Thư gặp gà con](evidence/clip/CL02.mp4) · [Pháo Đại Ca tìm ngòi](evidence/clip/CL03.mp4) · [Hai Tướng đối mặt](evidence/clip/CL04.mp4) · [Tiểu Tốt qua sông](evidence/clip/CL05.mp4)
+
 ## Một thành phố sống theo luật cờ
 
 Tiểu Tốt là anh lính quèn ham ăn, láu cá, mơ được thăng chức. Ngày đầu lĩnh lương, anh đi quá quầy phát bạc đúng một bước. Tiền ngay sau lưng, mà lính Tốt thì cả đời không được lùi.

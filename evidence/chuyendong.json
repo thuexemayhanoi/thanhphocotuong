@@ -1,0 +1,1632 @@
+{
+ "CD001": {
+  "ten": "Đi bộ thường",
+  "loai": "di",
+  "dai": 0.9,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD002": {
+  "ten": "Đi hiên ngang ưỡn ngực",
+  "loai": "di",
+  "dai": 1.0,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 4.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD003": {
+  "ten": "Rón rén mũi chân",
+  "loai": "di",
+  "dai": 1.4,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD004": {
+  "ten": "Chạy",
+  "loai": "di",
+  "dai": 0.52,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 10.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD005": {
+  "ten": "Chạy hoảng loạn tay giơ",
+  "loai": "di",
+  "dai": 0.42,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 13.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD006": {
+  "ten": "Đi khập khiễng",
+  "loai": "di",
+  "dai": 1.15,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD007": {
+  "ten": "Đi lom khom người già",
+  "loai": "di",
+  "dai": 1.3,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD008": {
+  "ten": "Nhảy chân sáo",
+  "loai": "di",
+  "dai": 1.24,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 5.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD009": {
+  "ten": "Hành quân đều bước",
+  "loai": "di",
+  "dai": 0.95,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 5.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD010": {
+  "ten": "Đi ngang như cua",
+  "loai": "di",
+  "dai": 0.7,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 4.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD011": {
+  "ten": "Lết chân mệt mỏi",
+  "loai": "di",
+  "dai": 1.5,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD012": {
+  "ten": "Say rượu loạng choạng",
+  "loai": "di",
+  "dai": 1.3,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD013": {
+  "ten": "Bê đồ nặng trước bụng",
+  "loai": "di",
+  "dai": 1.0,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD014": {
+  "ten": "Vác giáo tuần tra",
+  "loai": "di",
+  "dai": 0.95,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD015": {
+  "ten": "Vừa đi vừa ăn",
+  "loai": "di",
+  "dai": 0.98,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 4.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD016": {
+  "ten": "Quan lớn đi bệ vệ",
+  "loai": "di",
+  "dai": 1.35,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD017": {
+  "ten": "Công chúa lướt nhẹ",
+  "loai": "di",
+  "dai": 0.8,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD018": {
+  "ten": "Chạy đuổi vung giáo",
+  "loai": "di",
+  "dai": 0.5,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 10.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD019": {
+  "ten": "Lùi từng bước sợ hãi",
+  "loai": "di",
+  "dai": 1.1,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD020": {
+  "ten": "Trẻ con chạy lon ton",
+  "loai": "di",
+  "dai": 0.46,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 8.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD021": {
+  "ten": "Đứng nghỉ thở",
+  "loai": "bieu_cam",
+  "dai": 4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD022": {
+  "ten": "Chống nạnh",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD023": {
+  "ten": "Khoanh tay",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD024": {
+  "ten": "Gãi đầu bối rối",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 19.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD025": {
+  "ten": "Cười ôm bụng",
+  "loai": "bieu_cam",
+  "dai": 2.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD026": {
+  "ten": "Khóc nức nở",
+  "loai": "bieu_cam",
+  "dai": 3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD027": {
+  "ten": "Giận dậm chân",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 8.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD028": {
+  "ten": "Giật mình",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 26.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD029": {
+  "ten": "Sợ run cầm cập",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD030": {
+  "ten": "Chỉ tay ra lệnh",
+  "loai": "bieu_cam",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD031": {
+  "ten": "Vẫy gọi",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 14.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD032": {
+  "ten": "Cúi chào chắp tay",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 7.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD033": {
+  "ten": "Quỳ xuống van xin",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD034": {
+  "ten": "Ngồi ghế",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD035": {
+  "ten": "Ngồi xổm",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD036": {
+  "ten": "Nằm ngủ ngáy",
+  "loai": "bieu_cam",
+  "dai": 4,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 0.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD037": {
+  "ten": "Nhảy cẫng ăn mừng",
+  "loai": "bieu_cam",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 11.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD038": {
+  "ten": "Ngã ngửa",
+  "loai": "bieu_cam",
+  "dai": 2.9,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 81.2,
+  "loi": false,
+  "dat": false
+ },
+ "CD039": {
+  "ten": "Bò bốn chân",
+  "loai": "bieu_cam",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 3.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD040": {
+  "ten": "Ngó nghiêng tìm người",
+  "loai": "bieu_cam",
+  "dai": 3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD041": {
+  "ten": "Nhún vai chịu thua",
+  "loai": "bieu_cam",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 6.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD042": {
+  "ten": "Suy nghĩ vuốt cằm",
+  "loai": "bieu_cam",
+  "dai": 3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 8.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD043": {
+  "ten": "Bịt tai",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 22.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD044": {
+  "ten": "Vỗ tay",
+  "loai": "bieu_cam",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD045": {
+  "ten": "Thở dốc chống gối",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD046": {
+  "ten": "Tranh luận khua tay",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD047": {
+  "ten": "Uống cạn bát",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 3.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD048": {
+  "ten": "Lau mồ hôi",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 14.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD049": {
+  "ten": "Thì thầm che miệng",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD050": {
+  "ten": "Hét gọi bắc loa tay",
+  "loai": "bieu_cam",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 12.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD051": {
+  "ten": "Nhặt đồ dưới đất",
+  "loai": "bieu_cam",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD052": {
+  "ten": "Ngoái đầu, chân đứng yên",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD053": {
+  "ten": "Với tay không tới",
+  "loai": "bieu_cam",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD054": {
+  "ten": "Ôm đầu tuyệt vọng",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 32.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD055": {
+  "ten": "Phủi bụi áo",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD056": {
+  "ten": "Phán chuyện gõ búa",
+  "loai": "bieu_cam",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 24.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD057": {
+  "ten": "Ngất xỉu từ từ",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD058": {
+  "ten": "Lục túi tiền",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD059": {
+  "ten": "Vua phất tay áo",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 18.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD060": {
+  "ten": "Hai tay dang rộng khoe",
+  "loai": "bieu_cam",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 6.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD061": {
+  "ten": "Ngồi trên lưng ngựa cầm cương",
+  "loai": "bieu_cam",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 0.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD062": {
+  "ten": "Giật cương hãm ngựa",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 6.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD063": {
+  "ten": "Leo cầu thang",
+  "loai": "di",
+  "dai": 1.1,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 4.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD064": {
+  "ten": "Lội nước ngập gối",
+  "loai": "di",
+  "dai": 1.5,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD065": {
+  "ten": "Đi ngược gió bão",
+  "loai": "di",
+  "dai": 1.3,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD066": {
+  "ten": "Đẩy xe đẩy",
+  "loai": "di",
+  "dai": 1.05,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD067": {
+  "ten": "Kéo dây lùi lại",
+  "loai": "di",
+  "dai": 1.4,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD068": {
+  "ten": "Gánh hàng nhún nhảy",
+  "loai": "di",
+  "dai": 0.8,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD069": {
+  "ten": "Đi trên băng trơn",
+  "loai": "di",
+  "dai": 1.2,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD070": {
+  "ten": "Dắt ngựa đi",
+  "loai": "di",
+  "dai": 1.0,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 3.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD071": {
+  "ten": "Hoàng đế bước lên ngai",
+  "loai": "di",
+  "dai": 1.5,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 2.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD072": {
+  "ten": "Đi giật lùi hành lễ",
+  "loai": "di",
+  "dai": 1.2,
+  "truot": 0.0,
+  "chui_dat": 0.0,
+  "giat": 1.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD073": {
+  "ten": "Quét sân",
+  "loai": "viec",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD074": {
+  "ten": "Nhào bột làm bánh",
+  "loai": "viec",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD075": {
+  "ten": "Gảy bàn tính",
+  "loai": "viec",
+  "dai": 0.9,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD076": {
+  "ten": "Viết chữ bút lông",
+  "loai": "viec",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD077": {
+  "ten": "Đặt quân cờ",
+  "loai": "viec",
+  "dai": 2.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 14.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD078": {
+  "ten": "Rao hàng khua tay",
+  "loai": "viec",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD079": {
+  "ten": "Chẻ củi",
+  "loai": "viec",
+  "dai": 1.5,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 50.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD080": {
+  "ten": "Chèo thuyền",
+  "loai": "viec",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD081": {
+  "ten": "Kéo gàu giếng",
+  "loai": "viec",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 6.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD082": {
+  "ten": "Đánh trống lớn",
+  "loai": "viec",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD083": {
+  "ten": "Thổi sáo",
+  "loai": "viec",
+  "dai": 3.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD084": {
+  "ten": "Gảy đàn tranh",
+  "loai": "viec",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD085": {
+  "ten": "Quạt phe phẩy",
+  "loai": "viec",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD086": {
+  "ten": "Dán cáo thị lên tường",
+  "loai": "viec",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD087": {
+  "ten": "Múc cháo ra bát",
+  "loai": "viec",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD088": {
+  "ten": "Khâu vá",
+  "loai": "viec",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD089": {
+  "ten": "Nướng xiên quạt lửa",
+  "loai": "viec",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD090": {
+  "ten": "Gõ mõ tụng kinh",
+  "loai": "viec",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD091": {
+  "ten": "Lén ăn vụng ngó quanh",
+  "loai": "bieu_cam",
+  "dai": 2.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD092": {
+  "ten": "Ngáp vươn vai",
+  "loai": "bieu_cam",
+  "dai": 2.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 9.5,
+  "loi": false,
+  "dat": true
+ },
+ "CD093": {
+  "ten": "Hắt hơi",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 20.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD094": {
+  "ten": "Khoe cơ bắp",
+  "loai": "bieu_cam",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD095": {
+  "ten": "Đếm đầu ngón tay",
+  "loai": "bieu_cam",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD096": {
+  "ten": "Trốn sau tường ló đầu",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD097": {
+  "ten": "Tựa cột chờ đợi",
+  "loai": "bieu_cam",
+  "dai": 3.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD098": {
+  "ten": "Bưng khay dâng trà",
+  "loai": "viec",
+  "dai": 2.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD099": {
+  "ten": "Mở cuộn thánh chỉ đọc",
+  "loai": "viec",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.2,
+  "loi": false,
+  "dat": true
+ },
+ "CD100": {
+  "ten": "Bắt tay đẩy qua đẩy lại",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD101": {
+  "ten": "Giậm chân đá cầu",
+  "loai": "bieu_cam",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.9,
+  "loi": false,
+  "dat": true
+ },
+ "CD102": {
+  "ten": "Khóc ngồi bệt",
+  "loai": "bieu_cam",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 0.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD103": {
+  "ten": "Nín thở phình má",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.4,
+  "loi": false,
+  "dat": true
+ },
+ "CD104": {
+  "ten": "Đo bước chân ranh giới",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD105": {
+  "ten": "Bị trói giãy giụa",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD106": {
+  "ten": "Đứng một chân dang tay giữ thăng bằng",
+  "loai": "bieu_cam",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.7,
+  "loi": false,
+  "dat": true
+ },
+ "CD107": {
+  "ten": "Lạy sát đất",
+  "loai": "bieu_cam",
+  "dai": 2.8,
+  "truot": 0,
+  "chui_dat": 0,
+  "giat": 2.1,
+  "loi": false,
+  "dat": true
+ },
+ "CD108": {
+  "ten": "Chỉ trỏ cãi nhau từng bước",
+  "loai": "bieu_cam",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.0,
+  "loi": false,
+  "dat": true
+ },
+ "CD109": {
+  "ten": "Rùng mình vì lạnh",
+  "loai": "bieu_cam",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.6,
+  "loi": false,
+  "dat": true
+ },
+ "CD110": {
+  "ten": "Đỡ người ngã",
+  "loai": "bieu_cam",
+  "dai": 1.5,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD111": {
+  "ten": "Tung hoa ăn mừng",
+  "loai": "bieu_cam",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 11.3,
+  "loi": false,
+  "dat": true
+ },
+ "CD112": {
+  "ten": "Nghe lén áp tai",
+  "loai": "bieu_cam",
+  "dai": 2.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.8,
+  "loi": false,
+  "dat": true
+ },
+ "CD113": {
+  "ten": "Quay tròn chóng mặt",
+  "loai": "bieu_cam",
+  "dai": 2.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT001": {
+  "ten": "Thủ thế tay không",
+  "loai": "vo_thuat",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT002": {
+  "ten": "Đấm thẳng",
+  "loai": "vo_thuat",
+  "dai": 0.9,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 14.1,
+  "loi": false,
+  "dat": true
+ },
+ "VT003": {
+  "ten": "Đá thẳng",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 17.5,
+  "loi": false,
+  "dat": true
+ },
+ "VT004": {
+  "ten": "Đá xoay",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 16.5,
+  "loi": false,
+  "dat": true
+ },
+ "VT005": {
+  "ten": "Chém kiếm bổ xuống",
+  "loai": "vo_thuat",
+  "dai": 1.1,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 50.8,
+  "loi": false,
+  "dat": true
+ },
+ "VT006": {
+  "ten": "Chém kiếm ngang",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 43.8,
+  "loi": false,
+  "dat": true
+ },
+ "VT007": {
+  "ten": "Đâm giáo",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 24.4,
+  "loi": false,
+  "dat": true
+ },
+ "VT008": {
+  "ten": "Múa giáo quay tròn",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT009": {
+  "ten": "Đỡ đòn giơ ngang",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 22.4,
+  "loi": false,
+  "dat": true
+ },
+ "VT010": {
+  "ten": "Né ngả người",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 9.8,
+  "loi": false,
+  "dat": true
+ },
+ "VT011": {
+  "ten": "Né thụp xuống",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 19.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT012": {
+  "ten": "Rút kiếm",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 20.1,
+  "loi": false,
+  "dat": true
+ },
+ "VT013": {
+  "ten": "Tung chưởng",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 20.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT014": {
+  "ten": "Hạc trắng một chân",
+  "loai": "vo_thuat",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT015": {
+  "ten": "Bị đánh văng",
+  "loai": "vo_thuat",
+  "dai": 1.1,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 35.7,
+  "loi": false,
+  "dat": true
+ },
+ "VT016": {
+  "ten": "Tấn mã bộ",
+  "loai": "vo_thuat",
+  "dai": 2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT017": {
+  "ten": "Phi thân đâm kiếm",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.5,
+  "loi": false,
+  "dat": true
+ },
+ "VT018": {
+  "ten": "Giơ khiên chắn",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.7,
+  "loi": false,
+  "dat": true
+ },
+ "VT019": {
+  "ten": "Bắn pháo vai giật lùi",
+  "loai": "vo_thuat",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 30.3,
+  "loi": false,
+  "dat": true
+ },
+ "VT020": {
+  "ten": "Hồi khí hai tay",
+  "loai": "vo_thuat",
+  "dai": 3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 3.4,
+  "loi": false,
+  "dat": true
+ },
+ "VT021": {
+  "ten": "Liên hoàn ba đấm",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 13.5,
+  "loi": false,
+  "dat": true
+ },
+ "VT022": {
+  "ten": "Móc hàm từ dưới",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 31.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT023": {
+  "ten": "Quét chân trụ",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.6,
+  "loi": false,
+  "dat": true
+ },
+ "VT024": {
+  "ten": "Đá móc ngược",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 28.9,
+  "loi": false,
+  "dat": true
+ },
+ "VT025": {
+  "ten": "Lên gối",
+  "loai": "vo_thuat",
+  "dai": 0.9,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 20.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT026": {
+  "ten": "Vật qua vai",
+  "loai": "vo_thuat",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 15.6,
+  "loi": false,
+  "dat": true
+ },
+ "VT027": {
+  "ten": "Khóa tay đối phương",
+  "loai": "vo_thuat",
+  "dai": 1.6,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 4.7,
+  "loi": false,
+  "dat": true
+ },
+ "VT028": {
+  "ten": "Lộn nhào né",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 32.3,
+  "loi": false,
+  "dat": true
+ },
+ "VT029": {
+  "ten": "Bật nhảy lùi",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 6.7,
+  "loi": false,
+  "dat": true
+ },
+ "VT030": {
+  "ten": "Lướt bộ ngang thủ",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 1.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT031": {
+  "ten": "Kiếm hất từ dưới lên",
+  "loai": "vo_thuat",
+  "dai": 1.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 25.8,
+  "loi": false,
+  "dat": true
+ },
+ "VT032": {
+  "ten": "Kiếm đỡ rồi phản đòn",
+  "loai": "vo_thuat",
+  "dai": 1.5,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 19.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT033": {
+  "ten": "Song kiếm chém chéo",
+  "loai": "vo_thuat",
+  "dai": 1.2,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 28.4,
+  "loi": false,
+  "dat": true
+ },
+ "VT034": {
+  "ten": "Giáo quật ngang tầm chân",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 9.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT035": {
+  "ten": "Giáo chống đất đứng gác",
+  "loai": "vo_thuat",
+  "dai": 3.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.1,
+  "loi": false,
+  "dat": true
+ },
+ "VT036": {
+  "ten": "Phóng lao",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 43.3,
+  "loi": false,
+  "dat": true
+ },
+ "VT037": {
+  "ten": "Giương cung bắn",
+  "loai": "vo_thuat",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 14.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT038": {
+  "ten": "Đại đao vớt vòng cung",
+  "loai": "vo_thuat",
+  "dai": 1.5,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 10.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT039": {
+  "ten": "Chùy giáng trời",
+  "loai": "vo_thuat",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 36.6,
+  "loi": false,
+  "dat": true
+ },
+ "VT040": {
+  "ten": "Khiên húc",
+  "loai": "vo_thuat",
+  "dai": 1.1,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 5.8,
+  "loi": false,
+  "dat": true
+ },
+ "VT041": {
+  "ten": "Quăng lưới",
+  "loai": "vo_thuat",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 16.3,
+  "loi": false,
+  "dat": true
+ },
+ "VT042": {
+  "ten": "Roi quất",
+  "loai": "vo_thuat",
+  "dai": 1.1,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 24.4,
+  "loi": false,
+  "dat": true
+ },
+ "VT043": {
+  "ten": "Quạt sắt hất gió",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 30.0,
+  "loi": false,
+  "dat": true
+ },
+ "VT044": {
+  "ten": "Say quyền ngả nghiêng",
+  "loai": "vo_thuat",
+  "dai": 2.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 2.5,
+  "loi": false,
+  "dat": true
+ },
+ "VT045": {
+  "ten": "Đường lang trảo",
+  "loai": "vo_thuat",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 0.7,
+  "loi": false,
+  "dat": true
+ },
+ "VT046": {
+  "ten": "Hổ vồ",
+  "loai": "vo_thuat",
+  "dai": 1.3,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 8.2,
+  "loi": false,
+  "dat": true
+ },
+ "VT047": {
+  "ten": "Điểm huyệt",
+  "loai": "vo_thuat",
+  "dai": 1.1,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 20.1,
+  "loi": false,
+  "dat": true
+ },
+ "VT048": {
+  "ten": "Trúng đòn khuỵu gối",
+  "loai": "vo_thuat",
+  "dai": 1.4,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 7.3,
+  "loi": false,
+  "dat": true
+ },
+ "VT049": {
+  "ten": "Tuốt giáo chào quân lệnh",
+  "loai": "vo_thuat",
+  "dai": 1.8,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 8.6,
+  "loi": false,
+  "dat": true
+ },
+ "VT050": {
+  "ten": "Châm ngòi pháo rồi bịt tai",
+  "loai": "vo_thuat",
+  "dai": 2.0,
+  "truot": 0,
+  "chui_dat": 0.0,
+  "giat": 15.3,
+  "loi": false,
+  "dat": true
+ }
+}

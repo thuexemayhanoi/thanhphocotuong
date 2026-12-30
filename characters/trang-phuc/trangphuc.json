@@ -1,0 +1,484 @@
+[
+ {
+  "ma": "TR001",
+  "tu": "NV01",
+  "dinh": 14326,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR002",
+  "tu": "NV02",
+  "dinh": 17892,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 7
+ },
+ {
+  "ma": "TR003",
+  "tu": "NV03",
+  "dinh": 23208,
+  "manh": [
+   "than",
+   "mu",
+   "phao"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR004",
+  "tu": "NV04",
+  "dinh": 15312,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR005",
+  "tu": "NV05",
+  "dinh": 9287,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR006",
+  "tu": "NV06",
+  "dinh": 20570,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 17
+ },
+ {
+  "ma": "TR007",
+  "tu": "NV07",
+  "dinh": 14056,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 10
+ },
+ {
+  "ma": "TR008",
+  "tu": "NV08",
+  "dinh": 15498,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR009",
+  "tu": "NV09",
+  "dinh": 12442,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 10
+ },
+ {
+  "ma": "TR010",
+  "tu": "NV10",
+  "dinh": 12752,
+  "manh": [
+   "than",
+   "trang_suc"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR011",
+  "tu": "NV11",
+  "dinh": 18264,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 10
+ },
+ {
+  "ma": "TR012",
+  "tu": "NV12",
+  "dinh": 14846,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 14
+ },
+ {
+  "ma": "TR013",
+  "tu": "NV13",
+  "dinh": 14861,
+  "manh": [
+   "than",
+   "phao",
+   "ba_lo",
+   "khan",
+   "kinh"
+  ],
+  "vat_lieu": 19
+ },
+ {
+  "ma": "TR014",
+  "tu": "NV14",
+  "dinh": 13863,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 14
+ },
+ {
+  "ma": "TR015",
+  "tu": "NV15",
+  "dinh": 11764,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR016",
+  "tu": "NV16",
+  "dinh": 10834,
+  "manh": [
+   "than",
+   "trang_suc",
+   "kinh"
+  ],
+  "vat_lieu": 12
+ },
+ {
+  "ma": "TR017",
+  "tu": "NV17",
+  "dinh": 12284,
+  "manh": [
+   "than",
+   "mu"
+  ],
+  "vat_lieu": 12
+ },
+ {
+  "ma": "TR018",
+  "tu": "NV18",
+  "dinh": 10567,
+  "manh": [
+   "than",
+   "ken",
+   "mu",
+   "khan"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR019",
+  "tu": "NV19",
+  "dinh": 18426,
+  "manh": [
+   "than",
+   "kiem"
+  ],
+  "vat_lieu": 16
+ },
+ {
+  "ma": "TR020",
+  "tu": "NV20",
+  "dinh": 19294,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR021",
+  "tu": "NV21",
+  "dinh": 11484,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 8
+ },
+ {
+  "ma": "TR022",
+  "tu": "NV22",
+  "dinh": 13528,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 10
+ },
+ {
+  "ma": "TR023",
+  "tu": "NV23",
+  "dinh": 10580,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 15
+ },
+ {
+  "ma": "TR024",
+  "tu": "NV24",
+  "dinh": 10481,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 10
+ },
+ {
+  "ma": "TR025",
+  "tu": "NV25",
+  "dinh": 10398,
+  "manh": [
+   "than",
+   "tien",
+   "khan"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR026",
+  "tu": "NV26",
+  "dinh": 11210,
+  "manh": [
+   "than",
+   "trang_suc"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR027",
+  "tu": "NV27",
+  "dinh": 10017,
+  "manh": [
+   "than",
+   "mu",
+   "khan"
+  ],
+  "vat_lieu": 15
+ },
+ {
+  "ma": "TR028",
+  "tu": "NV28",
+  "dinh": 15530,
+  "manh": [
+   "than",
+   "mu",
+   "gio"
+  ],
+  "vat_lieu": 12
+ },
+ {
+  "ma": "TR029",
+  "tu": "NV29",
+  "dinh": 10458,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 12
+ },
+ {
+  "ma": "TR030",
+  "tu": "NV30",
+  "dinh": 11278,
+  "manh": [
+   "than",
+   "khan",
+   "go"
+  ],
+  "vat_lieu": 13
+ },
+ {
+  "ma": "TR031",
+  "tu": "NV31",
+  "dinh": 18202,
+  "manh": [
+   "than",
+   "kinh_deo",
+   "kinh",
+   "gia"
+  ],
+  "vat_lieu": 14
+ },
+ {
+  "ma": "TR032",
+  "tu": "NV32",
+  "dinh": 9458,
+  "manh": [
+   "than",
+   "trang_suc"
+  ],
+  "vat_lieu": 15
+ },
+ {
+  "ma": "TR033",
+  "tu": "NV33",
+  "dinh": 13248,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan",
+   "hoa"
+  ],
+  "vat_lieu": 9
+ },
+ {
+  "ma": "TR034",
+  "tu": "NV34",
+  "dinh": 12392,
+  "manh": [
+   "than",
+   "ban_tinh",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 15
+ },
+ {
+  "ma": "TR035",
+  "tu": "NV35",
+  "dinh": 13660,
+  "manh": [
+   "than",
+   "trang_suc"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR036",
+  "tu": "NV36",
+  "dinh": 18656,
+  "manh": [
+   "than",
+   "trang_suc",
+   "voan"
+  ],
+  "vat_lieu": 18
+ },
+ {
+  "ma": "TR037",
+  "tu": "NV37",
+  "dinh": 16304,
+  "manh": [
+   "than",
+   "kiem",
+   "mu",
+   "khan"
+  ],
+  "vat_lieu": 21
+ },
+ {
+  "ma": "TR038",
+  "tu": "NV38",
+  "dinh": 12884,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 16
+ },
+ {
+  "ma": "TR039",
+  "tu": "NV39",
+  "dinh": 8768,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 7
+ },
+ {
+  "ma": "TR040",
+  "tu": "NV40",
+  "dinh": 9504,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 7
+ },
+ {
+  "ma": "TR041",
+  "tu": "NV41",
+  "dinh": 9593,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 8
+ },
+ {
+  "ma": "TR042",
+  "tu": "NV42",
+  "dinh": 9350,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 8
+ },
+ {
+  "ma": "TR043",
+  "tu": "NV43",
+  "dinh": 11960,
+  "manh": [
+   "than",
+   "khan"
+  ],
+  "vat_lieu": 11
+ },
+ {
+  "ma": "TR044",
+  "tu": "NV44",
+  "dinh": 10194,
+  "manh": [
+   "than",
+   "trang_suc"
+  ],
+  "vat_lieu": 14
+ },
+ {
+  "ma": "TR045",
+  "tu": "NV45",
+  "dinh": 6906,
+  "manh": [
+   "than"
+  ],
+  "vat_lieu": 7
+ },
+ {
+  "ma": "TR046",
+  "tu": "NV46",
+  "dinh": 10286,
+  "manh": [
+   "than",
+   "trang_suc",
+   "khan"
+  ],
+  "vat_lieu": 9
+ }
+]

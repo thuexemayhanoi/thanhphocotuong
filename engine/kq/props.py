@@ -13,7 +13,7 @@ def wood(c='#5c3622', ax='Z'): return m_('wood', c, axis=ax)
 def brass(c='#b98a3c'): return m_('metal', c)
 def steel(c='#8f959c'): return m_('metal', c)
 def tas(A, p, m, ln=.12, r=.018, bead=None):
-    p = np.asarray(p, float)
+    p = np.asarray(p, float); A.cyl(p, p + V(0, 0, .075), r*.22, m, seg=6)  # dây treo tua
     if bead: A.ball(p, r, bead, seg=10)
     A.ball(p - V(0, 0, r*1.5), r*.9, m, seg=10)
     for i in range(10): a = i / 10 * 2 * math.pi; o = V(math.cos(a), math.sin(a), 0); A.tube([p + o*r*.5 - V(0, 0, r*1.7), p + o*r*1.0 - V(0, 0, r*2+ln*.4), p + o*r*1.05 - V(0, 0, r*2+ln)], r*.36, m, seg=5, n=6)

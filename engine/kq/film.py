@@ -3,7 +3,7 @@ import bpy, json, math, os
 import numpy as np
 from . import stage as S, env as E, moves as MV, expr as EX, cam as CM, vfx as FX
 from .geo import V, eul, norm
-from . import cast, env2, env3
+from . import cast, env2, env3, env4
 from .beast import make
 SR = 48000
 def envl(wav, fps=100):

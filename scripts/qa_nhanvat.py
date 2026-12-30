@@ -23,7 +23,7 @@ for code in L:
             from mathutils import Matrix
             for pb in c.arm.pose.bones: pb.matrix_basis = Matrix.Identity(4)
             c.arm.rotation_euler = (0, 0, 0); c.face({}); bpy.ops.object.select_all(action='DESELECT'); [o.select_set(True) for o in c.objs + [c.arm]]
-            bpy.ops.export_scene.gltf(filepath=os.path.abspath(f'{a.ra}/{code}.glb'), use_selection=True, export_morph=True, export_skins=True, export_animations=False, export_attributes=False, export_morph_normal=False)
+            bpy.ops.export_scene.gltf(filepath=os.path.abspath(f'{a.ra}/{code}.glb'), use_selection=True, export_morph=True, export_skins=True, export_animations=False, export_attributes=False, export_morph_normal=False, export_draco_mesh_compression_enable=True, export_draco_mesh_compression_level=6)
         log.append(dict(ma=code, dinh=nv, xuong=len(c.rig.order), morph=len(c.keys), giay=round(time.time() - t, 1)))
     except Exception as e: log.append(dict(ma=code, loi=traceback.format_exc()[-900:]))
     print(log[-1], flush=True); json.dump(log, open(f'{a.ra}/log_{i}.json', 'w'), ensure_ascii=False)

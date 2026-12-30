@@ -1,0 +1,352 @@
+[
+ {
+  "ma": "NV01",
+  "dinh": 35605,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 19.1
+ },
+ {
+  "ma": "NV02",
+  "dinh": 34675,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 18.7
+ },
+ {
+  "ma": "NV03",
+  "dinh": 37695,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 19.0
+ },
+ {
+  "ma": "NV04",
+  "dinh": 27783,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.5
+ },
+ {
+  "ma": "NV05",
+  "dinh": 24168,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 16.3
+ },
+ {
+  "ma": "NV06",
+  "dinh": 34027,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.2
+ },
+ {
+  "ma": "NV07",
+  "dinh": 32065,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 17.4
+ },
+ {
+  "ma": "NV08",
+  "dinh": 31743,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 16.7
+ },
+ {
+  "ma": "NV09",
+  "dinh": 29801,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.0
+ },
+ {
+  "ma": "NV10",
+  "dinh": 31541,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 18.1
+ },
+ {
+  "ma": "NV11",
+  "dinh": 37205,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 23.7
+ },
+ {
+  "ma": "NV12",
+  "dinh": 31385,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.7
+ },
+ {
+  "ma": "NV13",
+  "dinh": 29998,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.3
+ },
+ {
+  "ma": "NV14",
+  "dinh": 30874,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.5
+ },
+ {
+  "ma": "NV15",
+  "dinh": 25059,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.1
+ },
+ {
+  "ma": "NV16",
+  "dinh": 29241,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 16.6
+ },
+ {
+  "ma": "NV17",
+  "dinh": 25607,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.0
+ },
+ {
+  "ma": "NV18",
+  "dinh": 26938,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 16.8
+ },
+ {
+  "ma": "NV19",
+  "dinh": 39473,
+  "xuong": 42,
+  "morph": 49,
+  "giay": 18.3
+ },
+ {
+  "ma": "NV20",
+  "dinh": 40593,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 18.8
+ },
+ {
+  "ma": "NV21",
+  "dinh": 28534,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 16.7
+ },
+ {
+  "ma": "NV22",
+  "dinh": 31093,
+  "xuong": 48,
+  "morph": 61,
+  "giay": 17.6
+ },
+ {
+  "ma": "NV23",
+  "dinh": 32627,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.5
+ },
+ {
+  "ma": "NV24",
+  "dinh": 27336,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.6
+ },
+ {
+  "ma": "NV25",
+  "dinh": 28865,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 16.9
+ },
+ {
+  "ma": "NV26",
+  "dinh": 28088,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 18.6
+ },
+ {
+  "ma": "NV27",
+  "dinh": 26042,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 22.6
+ },
+ {
+  "ma": "NV28",
+  "dinh": 30303,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 20.4
+ },
+ {
+  "ma": "NV29",
+  "dinh": 25487,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.3
+ },
+ {
+  "ma": "NV30",
+  "dinh": 28567,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.5
+ },
+ {
+  "ma": "NV31",
+  "dinh": 34879,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.3
+ },
+ {
+  "ma": "NV32",
+  "dinh": 31495,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.4
+ },
+ {
+  "ma": "NV33",
+  "dinh": 29517,
+  "xuong": 51,
+  "morph": 61,
+  "giay": 17.6
+ },
+ {
+  "ma": "NV34",
+  "dinh": 35551,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 20.7
+ },
+ {
+  "ma": "NV35",
+  "dinh": 32823,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 17.5
+ },
+ {
+  "ma": "NV36",
+  "dinh": 49635,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 27.0
+ },
+ {
+  "ma": "NV37",
+  "dinh": 30019,
+  "xuong": 48,
+  "morph": 61,
+  "giay": 24.4
+ },
+ {
+  "ma": "NV38",
+  "dinh": 30717,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 25.3
+ },
+ {
+  "ma": "NV39",
+  "dinh": 25269,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 24.4
+ },
+ {
+  "ma": "NV40",
+  "dinh": 28615,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 18.5
+ },
+ {
+  "ma": "NV41",
+  "dinh": 23722,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 24.9
+ },
+ {
+  "ma": "NV42",
+  "dinh": 25533,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 24.5
+ },
+ {
+  "ma": "NV43",
+  "dinh": 30257,
+  "xuong": 48,
+  "morph": 61,
+  "giay": 26.4
+ },
+ {
+  "ma": "NV44",
+  "dinh": 30935,
+  "xuong": 42,
+  "morph": 61,
+  "giay": 21.8
+ },
+ {
+  "ma": "NV45",
+  "dinh": 22263,
+  "xuong": 39,
+  "morph": 61,
+  "giay": 16.8
+ },
+ {
+  "ma": "NV46",
+  "dinh": 27105,
+  "xuong": 45,
+  "morph": 61,
+  "giay": 17.1
+ },
+ {
+  "ma": "NV47",
+  "dinh": 12712,
+  "xuong": 10,
+  "morph": 28,
+  "giay": 18.9
+ },
+ {
+  "ma": "NV48",
+  "dinh": 23478,
+  "xuong": 22,
+  "morph": 28,
+  "giay": 17.7
+ },
+ {
+  "ma": "NV49",
+  "dinh": 24126,
+  "xuong": 22,
+  "morph": 28,
+  "giay": 15.1
+ },
+ {
+  "ma": "NV50",
+  "dinh": 18894,
+  "xuong": 22,
+  "morph": 28,
+  "giay": 14.6
+ }
+]

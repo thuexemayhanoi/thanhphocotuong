@@ -1,0 +1,719 @@
+{
+ "luoi": "9 cột × 10 hàng, 24 m mỗi ô, gốc toạ độ giữa sông",
+ "song": "giữa hàng 5 và 6",
+ "phe_do": "hàng 1–5",
+ "phe_den": "hàng 6–10",
+ "dia_diem": [
+  {
+   "ma": "BC01",
+   "ten": "Chợ cổ trang trước cổng thành",
+   "cot": 6,
+   "hang": 2,
+   "x": 24.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC02",
+   "ten": "Cổng kinh thành Đỏ",
+   "cot": 5,
+   "hang": 1,
+   "x": 0.0,
+   "y": -108.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC03",
+   "ten": "Cổng kinh thành Đen",
+   "cot": 5,
+   "hang": 10,
+   "x": 0.0,
+   "y": 108.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC04",
+   "ten": "Bến đò Sở Hà",
+   "cot": 7,
+   "hang": 5,
+   "x": 48.0,
+   "y": -12.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC05",
+   "ten": "Cầu đá Hán Giới",
+   "cot": 5,
+   "hang": 5,
+   "x": 0.0,
+   "y": -12.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC06",
+   "ten": "Sân chầu điện Đỏ",
+   "cot": 5,
+   "hang": 1,
+   "x": 0.0,
+   "y": -108.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC07",
+   "ten": "Sân chầu điện Đen",
+   "cot": 5,
+   "hang": 10,
+   "x": 0.0,
+   "y": 108.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC08",
+   "ten": "Sân Cửu Cung",
+   "cot": 5,
+   "hang": 2,
+   "x": 0.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC09",
+   "ten": "Trong tửu quán",
+   "cot": 6,
+   "hang": 3,
+   "x": 24.0,
+   "y": -60.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC10",
+   "ten": "Phòng ngai",
+   "cot": 5,
+   "hang": 1,
+   "x": 0.0,
+   "y": -108.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC11",
+   "ten": "Quầy lĩnh lương",
+   "cot": 4,
+   "hang": 2,
+   "x": -24.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC12",
+   "ten": "Công đường xử án",
+   "cot": 3,
+   "hang": 2,
+   "x": -48.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC13",
+   "ten": "Doanh trại",
+   "cot": 2,
+   "hang": 4,
+   "x": -72.0,
+   "y": -36.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC14",
+   "ten": "Chuồng ngựa chiến",
+   "cot": 1,
+   "hang": 4,
+   "x": -96.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC15",
+   "ten": "Sân kho lương",
+   "cot": 2,
+   "hang": 2,
+   "x": -72.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC16",
+   "ten": "Phố nghề",
+   "cot": 7,
+   "hang": 3,
+   "x": 48.0,
+   "y": -60.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC17",
+   "ten": "Sân học viện cờ tướng",
+   "cot": 8,
+   "hang": 2,
+   "x": 72.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC18",
+   "ten": "Quảng trường đài cờ",
+   "cot": 5,
+   "hang": 4,
+   "x": 0.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC19",
+   "ten": "Đường hầm nhà ngục",
+   "cot": 1,
+   "hang": 2,
+   "x": -96.0,
+   "y": -84.0,
+   "troi": "nguc"
+  },
+  {
+   "ma": "BC20",
+   "ten": "Rừng trúc",
+   "cot": 9,
+   "hang": 4,
+   "x": 96.0,
+   "y": -36.0,
+   "troi": "suong"
+  },
+  {
+   "ma": "BC21",
+   "ten": "Đường núi ngoài thành",
+   "cot": 9,
+   "hang": 7,
+   "x": 96.0,
+   "y": 36.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC22",
+   "ten": "Ngõ cụt",
+   "cot": 4,
+   "hang": 3,
+   "x": -24.0,
+   "y": -60.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC23",
+   "ten": "Đình bên hồ sen",
+   "cot": 8,
+   "hang": 4,
+   "x": 72.0,
+   "y": -36.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC24",
+   "ten": "Bàn cờ dưới bầu trời kỳ thủ",
+   "cot": 5,
+   "hang": 5.5,
+   "x": 0.0,
+   "y": 0.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC25",
+   "ten": "Phòng ngủ khách điếm",
+   "cot": 6,
+   "hang": 4,
+   "x": 24.0,
+   "y": -36.0,
+   "troi": "dem"
+  },
+  {
+   "ma": "BC26",
+   "ten": "Bếp tửu quán",
+   "cot": 6,
+   "hang": 3,
+   "x": 24.0,
+   "y": -60.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC27",
+   "ten": "Chợ đêm bán nước đi",
+   "cot": 7,
+   "hang": 4,
+   "x": 48.0,
+   "y": -36.0,
+   "troi": "le_hoi"
+  },
+  {
+   "ma": "BC28",
+   "ten": "Phố mưa",
+   "cot": 3,
+   "hang": 3,
+   "x": -48.0,
+   "y": -60.0,
+   "troi": "mua"
+  },
+  {
+   "ma": "BC29",
+   "ten": "Phố cưới",
+   "cot": 6,
+   "hang": 2,
+   "x": 24.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC30",
+   "ten": "Quán mì đầu ngõ",
+   "cot": 4,
+   "hang": 4,
+   "x": -24.0,
+   "y": -36.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC31",
+   "ten": "Trong kho bạc",
+   "cot": 4,
+   "hang": 1,
+   "x": -24.0,
+   "y": -108.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC32",
+   "ten": "Kho cà rốt",
+   "cot": 1,
+   "hang": 3,
+   "x": -96.0,
+   "y": -60.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC33",
+   "ten": "Kho lụa",
+   "cot": 7,
+   "hang": 2,
+   "x": 48.0,
+   "y": -84.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC34",
+   "ten": "Tháp đồng hồ nước",
+   "cot": 8,
+   "hang": 3,
+   "x": 72.0,
+   "y": -60.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC35",
+   "ten": "Sân khấu cung đình",
+   "cot": 6,
+   "hang": 1,
+   "x": 24.0,
+   "y": -108.0,
+   "troi": "le_hoi"
+  },
+  {
+   "ma": "BC36",
+   "ten": "Sân đá cầu",
+   "cot": 3,
+   "hang": 4,
+   "x": -48.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC37",
+   "ten": "Hội xuân",
+   "cot": 5,
+   "hang": 3,
+   "x": 0.0,
+   "y": -60.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC38",
+   "ten": "Cổng thành đêm giao thừa",
+   "cot": 5,
+   "hang": 1,
+   "x": 0.0,
+   "y": -108.0,
+   "troi": "le_hoi"
+  },
+  {
+   "ma": "BC39",
+   "ten": "Đình hòa đàm",
+   "cot": 5,
+   "hang": 5,
+   "x": 0.0,
+   "y": -12.0,
+   "troi": "suong"
+  },
+  {
+   "ma": "BC40",
+   "ten": "Hẻm biên giới hai nước",
+   "cot": 6,
+   "hang": 5,
+   "x": 24.0,
+   "y": -12.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC41",
+   "ten": "Lò rèn trong phố",
+   "cot": 2,
+   "hang": 3,
+   "x": -72.0,
+   "y": -60.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC42",
+   "ten": "Xưởng gốm",
+   "cot": 8,
+   "hang": 4,
+   "x": 72.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC43",
+   "ten": "Xưởng dệt",
+   "cot": 7,
+   "hang": 3,
+   "x": 48.0,
+   "y": -60.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC44",
+   "ten": "Thư viện kỳ phổ",
+   "cot": 4,
+   "hang": 2,
+   "x": -24.0,
+   "y": -84.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC45",
+   "ten": "Sân chùa có tháp",
+   "cot": 8,
+   "hang": 2,
+   "x": 72.0,
+   "y": -84.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC46",
+   "ten": "Ruộng lúa và bù nhìn",
+   "cot": 9,
+   "hang": 7,
+   "x": 96.0,
+   "y": 36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC47",
+   "ten": "Cối xay nước ven sông",
+   "cot": 9,
+   "hang": 5,
+   "x": 96.0,
+   "y": -12.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC48",
+   "ten": "Làng chài bên sông",
+   "cot": 9,
+   "hang": 6,
+   "x": 96.0,
+   "y": 12.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC49",
+   "ten": "Đèo tuyết biên ải",
+   "cot": 5,
+   "hang": 4,
+   "x": 0.0,
+   "y": -36.0,
+   "troi": "tuyet"
+  },
+  {
+   "ma": "BC50",
+   "ten": "Cầu treo vực sâu",
+   "cot": 4,
+   "hang": 5,
+   "x": -24.0,
+   "y": -12.0,
+   "troi": "suong"
+  },
+  {
+   "ma": "BC51",
+   "ten": "Nhà thủy tạ trên hồ",
+   "cot": 3,
+   "hang": 2,
+   "x": -48.0,
+   "y": -84.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC52",
+   "ten": "Sân tập võ",
+   "cot": 6,
+   "hang": 4,
+   "x": 24.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC53",
+   "ten": "Sân nhà dân phơi đồ",
+   "cot": 2,
+   "hang": 4,
+   "x": -72.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC54",
+   "ten": "Vườn thượng uyển",
+   "cot": 4,
+   "hang": 1,
+   "x": -24.0,
+   "y": -108.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC55",
+   "ten": "Rạp rối bóng đêm",
+   "cot": 6,
+   "hang": 5,
+   "x": 24.0,
+   "y": -12.0,
+   "troi": "le_hoi"
+  },
+  {
+   "ma": "BC56",
+   "ten": "Phố ăn vặt nướng xiên",
+   "cot": 7,
+   "hang": 5,
+   "x": 48.0,
+   "y": -12.0,
+   "troi": "dem"
+  },
+  {
+   "ma": "BC57",
+   "ten": "Vọng gác biên giới sông",
+   "cot": 3,
+   "hang": 6,
+   "x": -48.0,
+   "y": 12.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC58",
+   "ten": "Phòng học trẻ con",
+   "cot": 5,
+   "hang": 3,
+   "x": 0.0,
+   "y": -60.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC59",
+   "ten": "Bãi pháo công thành",
+   "cot": 5,
+   "hang": 7,
+   "x": 0.0,
+   "y": 36.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC60",
+   "ten": "Bữa cơm tất niên",
+   "cot": 2,
+   "hang": 5,
+   "x": -72.0,
+   "y": -12.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC61",
+   "ten": "Vườn cửa trăng",
+   "cot": 3,
+   "hang": 1,
+   "x": -48.0,
+   "y": -108.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC62",
+   "ten": "Hành lang cung điện",
+   "cot": 6,
+   "hang": 1,
+   "x": 24.0,
+   "y": -108.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC63",
+   "ten": "Hiệu thuốc bắc",
+   "cot": 2,
+   "hang": 4,
+   "x": -72.0,
+   "y": -36.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC64",
+   "ten": "Tiệm vải",
+   "cot": 8,
+   "hang": 5,
+   "x": 72.0,
+   "y": -12.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC65",
+   "ten": "Nhà trà ban công",
+   "cot": 4,
+   "hang": 3,
+   "x": -24.0,
+   "y": -60.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC66",
+   "ten": "Mương nước cầu gỗ",
+   "cot": 1,
+   "hang": 5,
+   "x": -96.0,
+   "y": -12.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC67",
+   "ten": "Lăng bia rùa đá",
+   "cot": 1,
+   "hang": 2,
+   "x": -96.0,
+   "y": -84.0,
+   "troi": "suong"
+  },
+  {
+   "ma": "BC68",
+   "ten": "Kho thóc nhà sàn",
+   "cot": 9,
+   "hang": 8,
+   "x": 96.0,
+   "y": 60.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC69",
+   "ten": "Đài phun nước rồng",
+   "cot": 5,
+   "hang": 2,
+   "x": 0.0,
+   "y": -84.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC70",
+   "ten": "Đài lửa báo hiệu biên ải",
+   "cot": 6,
+   "hang": 6,
+   "x": 24.0,
+   "y": 12.0,
+   "troi": "dem"
+  },
+  {
+   "ma": "BC71",
+   "ten": "Thủy đình rối nước",
+   "cot": 8,
+   "hang": 6,
+   "x": 72.0,
+   "y": 12.0,
+   "troi": "le_hoi"
+  },
+  {
+   "ma": "BC72",
+   "ten": "Thả hoa đăng đêm rằm",
+   "cot": 7,
+   "hang": 6,
+   "x": 48.0,
+   "y": 12.0,
+   "troi": "dem"
+  },
+  {
+   "ma": "BC73",
+   "ten": "Phòng tắm hơi",
+   "cot": 6,
+   "hang": 2,
+   "x": 24.0,
+   "y": -84.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC74",
+   "ten": "Khuê phòng công chúa",
+   "cot": 5,
+   "hang": 1,
+   "x": 0.0,
+   "y": -108.0,
+   "troi": "trong_nha"
+  },
+  {
+   "ma": "BC75",
+   "ten": "Quán xăm bói góc phố",
+   "cot": 3,
+   "hang": 3,
+   "x": -48.0,
+   "y": -60.0,
+   "troi": "hoang_hon"
+  },
+  {
+   "ma": "BC76",
+   "ten": "Trại quân Đen bến thuyền",
+   "cot": 8,
+   "hang": 7,
+   "x": 72.0,
+   "y": 36.0,
+   "troi": "binh_minh"
+  },
+  {
+   "ma": "BC77",
+   "ten": "Sân chọi dế trẻ con",
+   "cot": 3,
+   "hang": 5,
+   "x": -48.0,
+   "y": -12.0,
+   "troi": "ngay"
+  },
+  {
+   "ma": "BC78",
+   "ten": "Chợ cá sáng sớm",
+   "cot": 7,
+   "hang": 7,
+   "x": 48.0,
+   "y": 36.0,
+   "troi": "suong"
+  },
+  {
+   "ma": "BC79",
+   "ten": "Ngã tư cột mốc hai nước",
+   "cot": 5,
+   "hang": 6,
+   "x": 0.0,
+   "y": 12.0,
+   "troi": "binh_minh"
+  }
+ ]
+}
