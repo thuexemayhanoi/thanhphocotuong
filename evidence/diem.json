@@ -80,7 +80,12 @@
   "BC78": 7,
   "BC62": 8,
   "BC69": 8,
-  "BC61": 8
+  "BC61": 8,
+  "DC157": 6.5,
+  "VK048": 6,
+  "VK051": 6.5,
+  "VK064": 6.5,
+  "DC180": 6.5
  },
  "nhom": {
   "nhanvat": 7.5,
@@ -137,7 +142,12 @@
   "EX36": "chưa đọc được cảm xúc",
   "MQ040": "khung mẫu không có chủ thể",
   "MQ031": "máy đi ngang theo người, phải kiểm cột và người qua đường che khung",
-  "DC115": "bắp cải chưa có lớp lá cuộn"
+  "DC115": "bắp cải chưa có lớp lá cuộn",
+  "DC157": "vòng điểm trên bia bị khuất phía sau",
+  "VK048": "tay cầm chưa nối với lưỡi",
+  "VK051": "lưỡi trăng phía dưới quá mảnh",
+  "VK064": "răng cờ bị lật mặt nên đen",
+  "DC180": "tấm bạt phẳng, thiếu nếp"
  },
  "bao_cao": [
   [

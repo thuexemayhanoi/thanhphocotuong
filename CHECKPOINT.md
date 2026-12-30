@@ -2,15 +2,15 @@
 
 Sinh tự động bởi `scripts/lap_matrix.py`. Nhánh làm việc: `production/ky-quoc-60`.
 
-**Kế hoạch 1210 · đã tạo 952 · PASS 733 · HOLD 219 · còn thiếu 258**
+**Kế hoạch 1210 · đã tạo 1013 · PASS 789 · HOLD 224 · còn thiếu 197**
 
 | Nhóm | Kế hoạch | Đã tạo | PASS | HOLD | Còn thiếu |
 |---|---:|---:|---:|---:|---:|
 | Nhân vật 3D | 50 | 50 | 50 | 0 | 0 |
 | Bối cảnh 3D | 80 | 80 | 79 | 1 | 0 |
 | Trang phục và giáp trụ | 100 | 46 | 45 | 1 | 54 |
-| Vũ khí, chiến xa, chiến mã | 70 | 45 | 45 | 0 | 25 |
-| Đạo cụ sinh hoạt | 180 | 144 | 140 | 4 | 36 |
+| Vũ khí, chiến xa, chiến mã | 70 | 70 | 67 | 3 | 0 |
+| Đạo cụ sinh hoạt | 180 | 180 | 174 | 6 | 0 |
 | Kiến trúc, nhà cửa | 100 | 52 | 52 | 0 | 48 |
 | Chuyển động cơ thể | 120 | 120 | 100 | 20 | 0 |
 | Võ thuật, chiến đấu | 100 | 50 | 43 | 7 | 50 |
