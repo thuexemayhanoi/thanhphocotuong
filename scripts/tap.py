@@ -139,6 +139,9 @@ def dung(ma):
                     m = re.match(r'(\w+)@([-\d.,]+)(?:>([\d.]+))?(?:~([-\d.,]+))?(!?)$', w); q = [float(x) for x in m[2].split(',')]; q[1] += dy; e = dict(ma=m[1], o=q[:3], k=q[3] if len(q) > 3 else 1., t=round(t+float(m[3] or 0), 3)); r = [float(x) for x in m[4].split(',')] if m[4] else None
                     if r: r[1] += dy; e['den'] = r[:3]; e['tg'] = r[3]
                     if m[5]: e['het'] = round(t1, 3)
+                    tinh = [v_ for v_ in vat if v_['ma'] == e['ma'] and v_['t'] < e['t']-.01 and 'den' not in v_ and 'het' not in v_] if 'den' not in e else []
+                    if any(v_['o'] == e['o'] and v_.get('k') == e.get('k') for v_ in tinh) and 'het' not in e: continue  # đã đứng sẵn đúng chỗ ấy: khai lại là hai khối trùng nhau, quay ra mảng đen
+                    if len(tinh) == 1: tinh[0]['het'] = e['t']  # cùng món, chỗ mới: cất cái cũ
                     vat.append(e)
             for v in o.get('rung', []): rung.append([round(t+float(v.split(',')[0]), 3), .45, float((v.split(',')+['.03'])[1])])
             di(t+min(dl*.5, 1.2), t1); t = t1

@@ -1,0 +1,24 @@
+{
+ "ma": "CT14",
+ "ten": "Tận cùng thiên hạ",
+ "giay": 160.07,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 85.0,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 65,
+ "may_nghe_duoi_08": [
+  "Cái ấm này nặng quá. Mà nhà bà ngoại, ở tận cuối phố!",
+  "Mang bức thư này, tới nóc nhà đối diện.",
+  "Đơn thứ một trăm. Trả gấp mười lần!",
+  "Nhận! Nhận ngay!",
+  "Trả gấp hai mươi lần đấy nhé!",
+  "Khách sộp! Trả gấp mười. Giao xong bát này, ta nghỉ hưu!"
+ ],
+ "dat_ky_thuat": true
+}

@@ -1,0 +1,28 @@
+{
+ "ma": "CT13",
+ "ten": "Chợ đen bán nước đi",
+ "giay": 166.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.6,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 67,
+ "may_nghe_duoi_08": [
+  "Suỵt! Bước đi chéo, hàng xịn, mới lấy từ trong cung ra!",
+  "Phía trước còn hai mươi người. Bánh còn mười chín cái!",
+  "Chéo này!",
+  "Quầy hàng ấy, đông khách lắm.",
+  "Hàng giả! Trả lại ta ba đồng!",
+  "Đây ạ!",
+  "Chéo này!",
+  "Ba đồng? Trẫm muốn đi chéo ba mươi năm nay, mà không ai bán cho!",
+  "Để lại cho trẫm. Năm mươi lạng!",
+  "Năm mươi lạng đây! Dì Bao, bán cho ta cả xửng bánh!"
+ ],
+ "dat_ky_thuat": true
+}
