@@ -1,0 +1,149 @@
+TAP CT12 | Một ngày Tốt được lùi
+TIEUDE Một ngày duy nhất Tốt được đi lùi, và ai cũng dùng sai! | Tiểu Tốt Giang Hồ Tập 12 #Shorts
+MOTA Tốt cờ tướng không bao giờ được đi lùi. Bỗng một hôm có phép lạ, mỗi anh Tốt được lùi đúng một bước. Người dùng để né bùn, người dùng để rút lại lời lỡ miệng, còn Tiểu Tốt để dành đến phút cuối.
+THE cờ tướng, luật cờ tướng, quân tốt cờ tướng, tốt không đi lùi, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, đá cầu, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA TỐT ĐƯỢC LÙI! {canh=1 t=2.2}
+
+CANH BC13 {nhac=NH039}
+V NV01 -.7 -3.6 .1 CD021 BC12
+V NV14 .8 -3.6 -.1 CD021 BC12
+NV01 CD072 BC13: Lùi được rồi! Chân ta vừa đi lùi! {cam=MQ002 fx=KX014@-.7,-3.6,.02 sfx=SFX101:.5 NV14=CD072/BC13/@.5}
+NV14 CD037 BC23: Ta cũng thế! Một bước hẳn hoi nhé! {cam=MQ019 fx=KX011@NV14}
+KE: Từ ngày có cờ tướng, đây là lần đầu tiên, lính Tốt biết đi lùi. {cam=MQ035 vai=NV01+NV14}
+
+CANH BC13 {nhac=NH038}
+V NV27 0 -3.4 0 CD078 BC04
+V NV01 -1.6 -2.7 .6 CD021 BC23
+V NV14 1.6 -2.7 -.6 CD021 BC23
+NV27 CD078 BC04: Phép của ta đấy! Hôm nay, mỗi anh được lùi một bước! {cam=MQ014 fx=KX013@NV27.chest}
+NV01 CD095 BC24: Một bước thôi ạ? Cho con xin hai được không? {vai=NV01+NV27}
+NV27 CD095 BC48: Một! Dùng xong là hết! Mặt trời lặn, phép cũng tan. {cam=MQ019}
+NV14 CD042 BC56: Một bước, thì phải dùng cho thật đáng! {cam=MQ007}
+
+CANH BC13 {nhac=NH006}
+V NV01 -.7 -3.5 .2 CD042 BC16
+V NV14 .9 -3.4 -.4 CD021 BC23
+NV14 CD049 BC04: Này, hay là lùi luôn về nhà ngủ một giấc? {vai=NV14+NV01}
+NV01 CD095 BC48: Một bước thì về tới đâu? Tới cái chum nước mắm là cùng! {cam=MQ019 sfx=SFX086:.4>2.2}
+NV01 CD042 BC56: Lùi một bước, phải là bước đáng giá nhất đời lính! {cam=MQ014}
+NV14 CD023 BC17: Nói như ông cụ non. Ta thì gặp đâu, dùng đấy! {cam=MQ007}
+
+CANH BC16 {nhac=NH011}
+V NV14 0 -3.4 0 CD002 BC47
+KE: Anh Tốt Đen, dùng được đúng ba mươi giây. {cam=MQ030 vai=NV14}
+NV14 CD028 BC46: Ối! Phân ngựa! {cam=MQ021 sfx=SFX106:.4}
+- 1.2 NV14 CD072 BC39 {cam=MQ033 vai=NV14 sfx=SFX101:.5 fx=KX027@NV14.chest}
+NV14 CD044 BC22: Lùi kịp! Giày vẫn sạch! {cam=MQ014}
+NV14 CD021 BC59: Khoan. Thế là, hết lượt rồi à? {cam=MQ019 fx=KX083@NV14 sfx=SFX110:.5>1.4}
+
+CANH BC53 {nhac=NH008}
+V NV30 -.8 -3.3 .4 CD021 BC02
+V NV44 .9 -3.1 -.4 CD021 BC16
+KE: Phép lan ra cả phố. Ai cũng muốn lùi lại, sửa một câu lỡ miệng. {cam=MQ036 vai=NV30+NV44}
+NV44 CD022 BC16: Ông thấy canh hôm nay, tôi nấu thế nào? {vai=NV44+NV30}
+NV30 CD021 BC08: Mặn! {cam=MQ019 sfx=SFX075:.5>.4}
+- 1.0 NV44 CD027 BC06 {cam=MQ007 vai=NV44 fx=KX010@NV44}
+NV30 CD072 BC43: Lùi lại! Cho tôi lùi lại! {cam=MQ002 sfx=SFX101:.5 fx=KX027@NV30.chest}
+NV30 CD021 BC49: Ngon! Bà nấu ngon lắm! {cam=MQ005}
+NV44 CD023 BC50: Muộn rồi. Tôi vẫn nhớ. {cam=MQ019 sfx=SFX086:.5>1.2}
+
+CANH BC16 {nhac=NH005}
+V NV25 -.8 -3.3 .4 CD031 BC57
+V NV16 .9 -3.2 -.4 CD021 BC41
+KE: Có người lùi, để thoát thân. {cam=MQ028 vai=NV25+NV16}
+NV25 CD099 BC57: Kia rồi! Anh nợ tôi mười lạng, từ hồi năm ngoái! {vai=NV25+NV16}
+NV16 CD028 BC43: Lùi! Cho tôi lùi, về lúc chưa gặp ông! {cam=MQ019 fx=KX027@NV16.chest sfx=SFX101:.5}
+NV25 CD025 BC03: Lùi một bước, là lùi vào đúng tay tôi rồi! {cam=MQ014 sfx=SFX086:.4>1.8}
+
+CANH BC13 {nhac=NH003}
+V NV19 0 -3.4 0 CD022 BC40
+V NV01 1.5 -2.7 -.6 CD021 BC14
+NV19 CD056 BC07: Cả trại, đứa nào còn lượt lùi, giơ tay! {cam=MQ014}
+NV01 CD031 BC02: Dạ con! Con để dành ạ! {vai=NV01+NV19}
+NV19 CD042 BC12: Để dành làm gì?
+NV01 CD060 BC38: Chiều nay, chung kết đá cầu! Con lùi một bước lấy đà, là sút thủng trời! {cam=MQ014 fx=KX036@0,2,3}
+NV19 CD094 BC22: Khá lắm! Ta cược cả tháng lương vào nhà ngươi! {cam=MQ019 sfx=SFX055:.5>1.8}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV01 -.7 -3.4 .3 CD021 BC24
+V NV24 1.0 -2.8 -.5 CD021 BC02
+NV24 CD031 BC04: Tốt ơi! Vừa đi qua quán, có tô mì miễn phí đấy! {vai=NV24+NV01}
+NV01 CD052 BC24: Miễn phí? Ở đằng sau à? {cam=MQ019 sfx=SFX119:.6}
+NV24 CD078 BC57: Lùi một bước, là ăn được ngay! {cam=MQ007 fx=KX089@.9,-2.8,.8}
+- 1.4 NV01 CD053 BC39 {cam=MQ033 vai=NV01}
+NV01 CD004 BC11 -.2: Không! Ta phải để dành! Tạm biệt tô mì! {cam=MQ002 codinh=1 xa=1.3 fx=KX020@NV01}
+
+CANH BC36 {nhac=NH015}
+V NV01 -.9 -3.6 .4 CD101 BC38
+V NV14 .9 -3.6 -.4 CD101 BC55
+KE: Chiều hôm ấy. Mười bốn đều. Còn đúng một quả cuối cùng! {cam=MQ028 vai=NV01+NV14 sfx=SFX085:.6}
+NV14 CD094 BC55: Bỏ cuộc đi! Quả này ta đá cao tận mây! {cam=MQ014}
+NV01 CD042 BC56: Cứ đá đi. Ta vẫn còn một bước lùi! {cam=MQ019}
+- 1.2 NV14 VT003 BC39 {cam=MQ002 vai=NV14 vat=DC123@.7,-3.9,.4,2>.35~-1.2,-3.4,4.2,.8 sfx=SFX106:.6>.35}
+
+CANH BC01 {nhac=NH009}
+V NV01 -.7 -3.5 .3 CD002 BC38
+V NV23 1.0 -2.8 -.4 CD021 BC02
+NV23 CD050 BC12: Tiểu Tốt! Cậu làm rơi đồng tiền, ở phía sau kìa! {vai=NV23+NV01 sfx=SFX054:.6>.4}
+NV01 CD052 BC57: Tiền của ta! Có một bước thôi! {cam=MQ019}
+NV01 CD095 BC58: Không được! Một đồng, không bằng cả tháng lương của Hổ Tướng! {cam=MQ005}
+NV23 CD051 BC04: Thế thì tôi xin nhé! {cam=MQ007 sfx=SFX055:.5>.8}
+NV01 CD026 BC10: Ôi, đồng tiền của ta! {cam=MQ014 fx=KX020@NV01}
+
+CANH BC36 {nhac=NH026}
+V NV01 0 -3.4 0 CD040 BC33
+V NV39 -1.7 -2.4 .5 CD037 BC23
+V NV42 1.7 -2.4 -.5 CD037 BC23
+NV39 CD050 BC13: Cầu lên cao quá! Sắp rơi xuống rồi! {cam=MQ005}
+NV01 CD040 BC33: Rơi ngay trước mặt ta. Nhưng ta cần lấy đà! {cam=MQ019}
+NV42 CD050 BC43: Lùi đi anh Tốt! Lùi đi! {cam=MQ007 sfx=SFX085:.6}
+NV01 CD072 BC38: Bước lùi, để dành cả ngày của ta! {cam=MQ002 fx=KX014@0,-3.4,.02 sfx=SFX101:.7}
+
+CANH BC36 {nhac=NH026}
+V NV01 0 -2.4 0 CD016 BC38
+- 1.6 NV01 VT016 BC39 {cam=MQ014 vai=NV01 fx=KX073@NV01.chest}
+KE: Anh lùi lại, lấy đà, mắt nhìn trời, khí thế ngút ngàn. {cam=MQ026 vai=NV01}
+- 1.6 NV01 CD021 BC34 {cam=MQ002 vai=NV01 vat=DC123@0,-3.5,3.2,2>.1~0,-3.5,.05,.7 sfx=SFX107:.5>.1}
+KE: Và quả cầu, rơi đúng cái chỗ anh vừa đứng. {cam=MQ016 vai=NV01 sfx=SFX110:.6>1.8 vat=DC123@0,-3.5,.05,2}
+
+CANH BC36 {nhac=NH007}
+V NV01 -.6 -2.6 .2 CD028 BC13
+V NV14 1.1 -3.2 -.5 CD025 BC51
+NV14 CD025 BC51: Ha ha! Nếu đứng yên, là trúng đầu gối rồi! {cam=MQ005 vat=DC123@-.6,-3.7,.05,2}
+NV01 CD054 BC58: Cả ngày nhịn mì! Nhịn để làm cái này đây! {cam=MQ014 fx=KX044@NV01 vat=DC123@-.6,-3.7,.05,2}
+NV01 CD053 BC37: Ai còn lượt lùi, cho ta mượn một cái! {cam=MQ019 vat=DC123@-.6,-3.7,.05,2}
+NV14 CD041 BC52: Ta dùng để né phân ngựa mất rồi! {cam=MQ007 sfx=SFX086:.5>1.6 vat=DC123@-.6,-3.7,.05,2}
+
+CANH BC36 {nhac=NH003}
+V NV19 -.8 -3.4 .4 CD027 BC06
+V NV01 .9 -3.3 -.4 CD045 BC54
+NV19 CD027 BC07: Tháng lương của ta! Nhà ngươi lùi đi đâu thế hả? {vai=NV19+NV01 fx=KX010@NV19}
+NV01 CD032 BC54: Dạ, con lùi, để tiến xa hơn ạ!
+NV19 CD030 BC40: Thế tiến đi! Tiến thẳng ra kia, rửa chuồng ngựa! {cam=MQ014 sfx=SFX086:.4>2.4}
+NV01 CD028 BC41: Chuồng ngựa ở đằng sau mà! {cam=MQ019 fx=KX012@NV01}
+
+CANH BC38 {nhac=NH039}
+V NV27 -.8 -3.3 .4 CD021 BC04
+V NV01 .9 -3.3 -.4 CD045 BC09
+KE: Mặt trời lặn. Phép tan. Lính Tốt, lại chỉ biết đi tới. {cam=MQ028 vai=NV01+NV27 sfx=SFX099:.4}
+NV27 CD049 BC04: Sao rồi? Được lùi, có sướng không? {vai=NV27+NV01}
+NV01 CD042 BC35: Người thì lùi để né phân. Người thì lùi để khen canh.
+NV01 CD054 BC10: Còn ta lùi, để nhường quả cầu cho khoảng không! {cam=MQ019 sfx=SFX086:.5>2}
+NV27 CD060 BC57: Mai ta bán phép đi ngang! Đặt cọc không?
+
+CANH BC36 {nhac=NH027}
+V NV01 -.6 -2.6 .2 CD054 BC10
+V NV39 1.0 -3.1 -.4 CD021 BC12
+NV39 CD042 BC16: Anh ơi, sao anh không đứng yên mà đỡ? {vai=NV39+NV01}
+NV01 CD021 BC59: Vì ta tiếc. Để dành cả ngày, không dùng thì phí! {cam=MQ019}
+NV39 CD095 BC31: Mẹ em bảo, đồ để dành lâu quá, là đồ thiu. {cam=MQ007 sfx=SFX086:.5>2}
+NV01 CD032 BC54: Mẹ em, dạy binh pháp ở đâu thế? {cam=MQ005}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV01 -.6 -3.4 .3 CD004 BC24
+V NV24 1.1 -2.8 -.5 CD021 BC02
+NV01 CD045 BC24: Bếp Cả ơi! Ta đi vòng cả thành, mới quay lại đây được! Tô mì đâu? {vai=NV01+NV24}
+NV24 CD041 BC31: Mì miễn phí, hết từ trưa rồi. {cam=MQ007}
+NV24 CD078 BC57: Còn mì tính tiền, thì vẫn còn nhiều lắm! {cam=MQ019 sfx=SFX086:.5>1.6}
+- 3.4 NV01 CD057 BC42 {cam=MQ002 vai=NV01 NV24=CD025/BC03 sfx=SFX110:.5>.4}

@@ -2224,5 +2224,446 @@
   "giong": "Thiện Minh",
   "khop": 0.83,
   "may_nghe": "trong khi đó sau bức giảm."
+ },
+ "1c3636b95d": {
+  "tap": "CT05",
+  "loi": "Bà mối ơi, ngoài kia bắn xong chưa? Thiếp ngồi tê cả chân rồi!",
+  "giong": "Ngọc Linh",
+  "khop": 0.79,
+  "may_nghe": "Mà mũi ơi! Ngoài kia bán xong chưa? Thiết ngồi tê cả chân rồi!"
+ },
+ "8daaac73d7": {
+  "tap": "CT05",
+  "loi": "Bắn hai lần, tịt cả hai. Giờ thì cả họ đi ăn vịt.",
+  "giong": "Thục Đoan",
+  "khop": 0.92,
+  "may_nghe": "Bắn 2 lần, tịch cả 2, giờ thì cả họ đi ăn vịt."
+ },
+ "dd3d0be864": {
+  "tap": "CT05",
+  "loi": "Ăn vịt? Cỗ cưới của thiếp mà không ai để phần thiếp à?",
+  "giong": "Ngọc Linh",
+  "khop": 0.85,
+  "may_nghe": "Ăn vịt cố cưới của thiết mà không ai để phần thiết à?"
+ },
+ "96336dfeb6": {
+  "tap": "CT05",
+  "loi": "Cô bình tĩnh! Cô dâu ai lại xắn tay áo thế kia!",
+  "giong": "Thục Đoan",
+  "khop": 0.92,
+  "may_nghe": "Cô bình tĩnh, cô dầu ai lại sẵn tay áo thế kia?"
+ },
+ "c589251788": {
+  "tap": "CT05",
+  "loi": "Mở cửa ra! Để thiếp ra xem, cái đích nó to bằng nào!",
+  "giong": "Ngọc Linh",
+  "khop": 0.92,
+  "may_nghe": "Mở cửa ra để tiếp ra xem cái đích nó to bằng nào."
+ },
+ "0748140182": {
+  "tap": "CT05",
+  "loi": "Còn đúng một người! Bác thợ mộc bị điếc nhẹ!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.8,
+  "may_nghe": "Còn đúng một người và thợ mọc bị đứt nhẹ."
+ },
+ "17241fe783": {
+  "tap": "CT05",
+  "loi": "Hả? Cái gì vịt?",
+  "giong": "Thanh Bình",
+  "khop": 0.5,
+  "may_nghe": "À! Cái gì vậy?"
+ },
+ "111903a712": {
+  "tap": "CT05",
+  "loi": "Bác đứng yên! Đẹp trai lắm rồi!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Bác đứng yên, đẹp trai lắm rồi!"
+ },
+ "ad584af703": {
+  "tap": "CT05",
+  "loi": "Một ngòi! Vừa đủ một ngòi! Đại bác đâu!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Một ngòi, vừa đủ một ngòi, đại bác đâu?"
+ },
+ "34d3dd6fcb": {
+  "tap": "CT05",
+  "loi": "Bác cứ đứng yên đấy! Đừng có nghe rõ vội!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Và cứ đứng yên đấy, đừng có nghe rõ vội!"
+ },
+ "1ff5c026f4": {
+  "tap": "CT05",
+  "loi": "Nhắm chuẩn. Hít một hơi.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Nhắm chuẩn, hít một hơi."
+ },
+ "9bd2446fc7": {
+  "tap": "CT05",
+  "loi": "Khoan đã. Ai vừa nói vịt quay đấy?",
+  "giong": "Thanh Bình",
+  "khop": 0.88,
+  "may_nghe": "Khoan đá, ai vừa nói việc quay đây?"
+ },
+ "34759db9b6": {
+  "tap": "CT05",
+  "loi": "Đừng! Bác ơi, đừng đi!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Đừng, bác ơi, đừng đi."
+ },
+ "ffa42caab6": {
+  "tap": "CT05",
+  "loi": "Để phần tôi cái đùi!",
+  "giong": "Thanh Bình",
+  "khop": 0.8,
+  "may_nghe": "để phần tôi cái đuôi"
+ },
+ "ded298d242": {
+  "tap": "CT05",
+  "loi": "Hết ngòi rồi. Ta ế vợ thật rồi!",
+  "giong": "Đức Trí",
+  "khop": 0.88,
+  "may_nghe": "Hết ngồi rồi, ta ấy vỡ thật rồi."
+ },
+ "e8cad0d079": {
+  "tap": "CT05",
+  "loi": "Khóc cái gì! Đàn ông gì mà yếu đuối thế!",
+  "giong": "Ngọc Linh",
+  "khop": 0.9,
+  "may_nghe": "Khóc cái gì, nàn ông gì mà yếu đuối thế?"
+ },
+ "697cb4c040": {
+  "tap": "CT05",
+  "loi": "Nương tử? Chưa rước mà, sao nàng ra đây?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Nương tử chưa rước mà sao nặng ra đây"
+ },
+ "635f8bc56e": {
+  "tap": "CT05",
+  "loi": "Đợi chàng tìm ngòi, thì thiếp thành bà cô mất!",
+  "giong": "Ngọc Linh",
+  "khop": 0.8,
+  "may_nghe": "Đợi chàng tìm ngồi thì thiết thành bà của mất."
+ },
+ "27cf2436c3": {
+  "tap": "CT05",
+  "loi": "Thiếp đứng giữa cho. Chàng bắn đi!",
+  "giong": "Ngọc Linh",
+  "khop": 0.71,
+  "may_nghe": "Kết đứng dựa cho, chẳng bắn đi."
+ },
+ "378ce54833": {
+  "tap": "CT05",
+  "loi": "Bắn!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Bắn!"
+ },
+ "7832feb45a": {
+  "tap": "CT05",
+  "loi": "Trúng đích! Cả đời Pháo Đại Ca, chưa phát nào đẹp như thế.",
+  "giong": "Thiện Minh",
+  "khop": 0.92,
+  "may_nghe": "Chúng đích cả đời pháo đại ca chưa phát nào đẹp như thế."
+ },
+ "3eee7f8f8a": {
+  "tap": "CT05",
+  "loi": "Từ nay trong nhà, thiếp là ngòi. Không có thiếp, chàng đừng hòng bắn ai!",
+  "giong": "Ngọc Linh",
+  "khop": 0.93,
+  "may_nghe": "Từ nay trong nhà, thiếp là ngồi, không có thiếp chẳng đừng hồng bánh ai."
+ },
+ "00c3eaa35c": {
+  "tap": "CT05",
+  "loi": "Thế lỡ ta với nàng cãi nhau thì sao?",
+  "giong": "Đức Trí",
+  "khop": 0.89,
+  "may_nghe": "Thế lỡ ta với nàng cãi nhau kì sao?"
+ },
+ "2b6263a26c": {
+  "tap": "CT05",
+  "loi": "Thì chàng tịt ngòi, chứ còn sao nữa!",
+  "giong": "Ngọc Linh",
+  "khop": 0.88,
+  "may_nghe": "Thì chẳng tịp ngồi chứ còn sao nữa."
+ },
+ "71bb373ddc": {
+  "tap": "CT05",
+  "loi": "Dạ, nương tử nói gì cũng trúng!",
+  "giong": "Đức Trí",
+  "khop": 0.86,
+  "may_nghe": "Dạ, nương tử nói gì cũng chúng."
+ },
+ "96fe1f8875": {
+  "tap": "CT05",
+  "loi": "Thế rốt cuộc, tôi có được trả mười lạng không?",
+  "giong": "Thanh Bình",
+  "khop": 0.8,
+  "may_nghe": "Thế giấc cuộc, tôi có được trả mười lạ không?"
+ },
+ "8dfb29f045": {
+  "tap": "CT05",
+  "loi": "Bác đứng được có nửa nén hương! Trả bác cái cổ vịt!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.87,
+  "may_nghe": "Bác đứng được có nửa nén hương, trả bác cái COVID."
+ },
+ "a73842dee1": {
+  "tap": "CT05",
+  "loi": "Hả? Cô nào vịt?",
+  "giong": "Thanh Bình",
+  "khop": 0.75,
+  "may_nghe": "Hả? Cô nào thì..."
+ },
+ "e9ca463634": {
+  "tap": "CT05",
+  "loi": "Thôi, bác ăn đi ạ.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.8,
+  "may_nghe": "Thôi, mắt ăn đi ạ!"
+ },
+ "bff1da51f3": {
+  "tap": "CT06",
+  "loi": "Thiệp cưới? Của Lam Ngọc bên kia sông!",
+  "giong": "Thái Sơn",
+  "khop": 0.75,
+  "may_nghe": "Thì cưới của Lam Ngọc bên kia xong."
+ },
+ "358c226927": {
+  "tap": "CT06",
+  "loi": "Nàng lấy chồng rồi! Trời ơi, nàng lấy chồng rồi!",
+  "giong": "Thái Sơn",
+  "khop": 0.8,
+  "may_nghe": "Nàng lấy trầm rồi, trời ơi! Nàng lấy trầm rồi!"
+ },
+ "03f74fda3c": {
+  "tap": "CT06",
+  "loi": "Đây là anh Tượng. To nhất Kỳ Quốc, và khóc cũng to nhất Kỳ Quốc.",
+  "giong": "Thiện Minh",
+  "khop": 0.93,
+  "may_nghe": "Đây là anh trưởng to nhất kỳ quốc và khóc cũng to nhất kỳ quốc."
+ },
+ "086a57dfb4": {
+  "tap": "CT06",
+  "loi": "Anh Tượng! Anh khóc to thế, nước sông dâng lên rồi kìa!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Anh tượng, anh khóc tỏ thế, nước xung dâng lên rồi kia."
+ },
+ "669439b0c3": {
+  "tap": "CT06",
+  "loi": "Người yêu ta lấy chồng! Ngay hôm nay! Ở ngay bờ bên kia!",
+  "giong": "Thái Sơn",
+  "khop": 0.92,
+  "may_nghe": "Người yêu ta lấy chồng, ngay hôm nay, ở ngay bà bên kia."
+ },
+ "4eabf0126b": {
+  "tap": "CT06",
+  "loi": "Thì anh sang bên đó, mà cướp dâu!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "thì anh sang bên đó mà cướp dâu"
+ },
+ "5b9a3292c1": {
+  "tap": "CT06",
+  "loi": "Ta là quân Tượng! Tượng cả đời không được qua sông!",
+  "giong": "Thái Sơn",
+  "khop": 0.82,
+  "may_nghe": "đó là quân tượng, tượng cá đời không được qua xong."
+ },
+ "d728fd3765": {
+  "tap": "CT06",
+  "loi": "Ờ nhỉ. Voi qua sông là voi phạm luật.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ở nhỉ, voi qua sông là voi phạm luật."
+ },
+ "0f708e9677": {
+  "tap": "CT06",
+  "loi": "Không ai nhìn thấy. Ta sang có một tí thôi.",
+  "giong": "Thái Sơn",
+  "khop": 0.7,
+  "may_nghe": "Còn mà nhìn thấy, ta sang có 1 tý thôi."
+ },
+ "8e09d91a8d": {
+  "tap": "CT06",
+  "loi": "Có cái gì chặn ngay giữa không khí!",
+  "giong": "Thái Sơn",
+  "khop": 0.88,
+  "may_nghe": "có cái gì chẳng ngay giữa không khí"
+ },
+ "7b4c16cb8a": {
+  "tap": "CT06",
+  "loi": "Cái đó gọi là luật đấy anh ạ!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Cái đó gọi là luật đấy anh ạ"
+ },
+ "ac421638e5": {
+  "tap": "CT06",
+  "loi": "Anh không sang được. Nhưng cái khác thì sang được!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Anh không sang được, nhưng cái khác thì sang được."
+ },
+ "8889e0020f": {
+  "tap": "CT06",
+  "loi": "Cái gì? Thuyền à? Chim bồ câu à?",
+  "giong": "Thái Sơn",
+  "khop": 0.62,
+  "may_nghe": "Cái gì? Thuyền hả? Chính bộ câu hả?"
+ },
+ "de0aed695e": {
+  "tap": "CT06",
+  "loi": "Pháo hoa! Nhờ Pháo Đại Ca bắn một phát, cả hai bờ đều thấy!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.86,
+  "may_nghe": "Phá hoa, nhiều pháo đại ca bắn một phát cả 2 bờ đều thấy."
+ },
+ "1174884d3c": {
+  "tap": "CT06",
+  "loi": "Hay! Bắn cho nàng thấy lòng ta!",
+  "giong": "Thái Sơn",
+  "khop": 0.57,
+  "may_nghe": "Đây, bắn cho nhanh thấy lầm ta"
+ },
+ "aae876361f": {
+  "tap": "CT06",
+  "loi": "Ta bắn đạn, không bắn hoa! Pháo thủ có danh dự của pháo thủ!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "ta bắn đạn không bắn hoa, pháo thủ có danh dự của pháo thủ."
+ },
+ "ea6d4a0bda": {
+  "tap": "CT06",
+  "loi": "Đại ca ơi, anh Tượng khóc nãy giờ, ngập mất nửa cái chợ rồi.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.93,
+  "may_nghe": "Đại ca ơi, anh tự khóc nãy giờ, ngập mất nửa cái chợ rồi."
+ },
+ "07983564da": {
+  "tap": "CT06",
+  "loi": "Ngập chợ? Thế sạp vịt quay có làm sao không?",
+  "giong": "Đức Trí",
+  "khop": 0.8,
+  "may_nghe": "Ngập trở thế xạp vịt quay có làm sao không?"
+ },
+ "a9d0ff8c92": {
+  "tap": "CT06",
+  "loi": "Vịt bơi hết ra sông rồi ạ.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Vịt bơi hết ra sông rồi ạ!"
+ },
+ "fe1dd237fc": {
+  "tap": "CT06",
+  "loi": "Đại bác đâu! Cứu vịt! À không, cứu tình yêu!",
+  "giong": "Đức Trí",
+  "khop": 0.9,
+  "may_nghe": "Đại bắt đầu, cứu vịt, à không, cứu tình yêu."
+ },
+ "b9c91c3426": {
+  "tap": "CT06",
+  "loi": "Bắn hoa thì được. Nhưng hoa phải viết chữ gì?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Bắn hoa thì được, nhưng hoa phải viết chữ gì."
+ },
+ "e74e301aa8": {
+  "tap": "CT06",
+  "loi": "Viết là, chúc nàng hạnh phúc.",
+  "giong": "Thái Sơn",
+  "khop": 0.83,
+  "may_nghe": "Biết là, chúc nàng hạnh phúc!"
+ },
+ "90973ad224": {
+  "tap": "CT06",
+  "loi": "Hả? Tưởng chú định cướp dâu?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Hả? Tường chú định cướp dầu"
+ },
+ "f453cc35fe": {
+  "tap": "CT06",
+  "loi": "Ta to thế này, mà không qua nổi con sông. Thôi thì chúc nàng, lấy được người qua được sông.",
+  "giong": "Thái Sơn",
+  "khop": 0.95,
+  "may_nghe": "À, tò thế này mà không qua nổi con sông, thôi thì chúc nàng, lấy được người qua được sông."
+ },
+ "27467d076d": {
+  "tap": "CT06",
+  "loi": "Trời ơi. Pháo thủ mà cay mắt thế này, thì ngắm làm sao được!",
+  "giong": "Đức Trí",
+  "khop": 0.93,
+  "may_nghe": "Trời ơi, pháu thủ mà cây mắt thế này thì ngắm làm sao được?"
+ },
+ "13eb802fae": {
+  "tap": "CT06",
+  "loi": "Lên đường nhé, tình yêu! Bắn!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Lên đường nhé, tình yêu, bắn!"
+ },
+ "acac26b526": {
+  "tap": "CT06",
+  "loi": "Cả bầu trời Sở Hà, nở đúng một chùm hoa.",
+  "giong": "Thiện Minh",
+  "khop": 0.9,
+  "may_nghe": "Cả bầu trời sở Hà nở đúng 1 trùm hoa."
+ },
+ "8f131e35f9": {
+  "tap": "CT06",
+  "loi": "Đẹp quá anh ơi! Bên kia chắc cũng thấy đấy!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đẹp quá anh ơi, bên kia chắc cũng thấy đấy."
+ },
+ "5520d2938f": {
+  "tap": "CT06",
+  "loi": "Bên kia sông, cô dâu ngẩng đầu lên.",
+  "giong": "Thiện Minh",
+  "khop": 0.88,
+  "may_nghe": "Bên kia sông, cô Dâu ngẳng đổ lên."
+ },
+ "daca45794f": {
+  "tap": "CT06",
+  "loi": "Bà mối ơi, ai bắn hoa chúc phúc thế kia?",
+  "giong": "Ngọc Linh",
+  "khop": 0.8,
+  "may_nghe": "Bà mọi ơi, ai bắn hoa chút phút thế kia?"
+ },
+ "484b995fa4": {
+  "tap": "CT06",
+  "loi": "Còn ai nữa! Cái anh to đùng, khóc nghe tận bên này!",
+  "giong": "Thục Đoan",
+  "khop": 0.83,
+  "may_nghe": "Còn ai nữa? Cái ăn to đùng, khóc nhe tận bên này."
+ },
+ "da60533b0e": {
+  "tap": "CT06",
+  "loi": "Đồ ngốc. Thiệp gửi rồi mà không đọc cho hết.",
+  "giong": "Ngọc Linh",
+  "khop": 0.8,
+  "may_nghe": "đừng ngốc, thiệt gửi rồi mà không đọc cho hết."
+ },
+ "8492c97a1d": {
+  "tap": "CT06",
+  "loi": "Tiểu Tốt này. Hồi đó, ta với nàng quen nhau qua dòng sông.",
+  "giong": "Thái Sơn",
+  "khop": 0.92,
+  "may_nghe": "Kiểu tốt này, hồi đó ta với nàng quen nhau qua dòng sông."
+ },
+ "a35bfffe7f": {
+  "tap": "CT06",
+  "loi": "Nàng giặt áo bờ bên kia, ta canh gác bờ bên này. Ngày nào cũng vẫy tay một cái.",
+  "giong": "Thái Sơn",
+  "khop": 0.89,
+  "may_nghe": "Cần giặt áo bờ bên kia, ta canh gác bờ bên này, ngay nào cũng vỡ tay 1 cái."
  }
 }

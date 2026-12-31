@@ -1,0 +1,148 @@
+TAP CT11 | Hoàng đế đi du lịch
+TIEUDE Vua không được ra khỏi cung, thế là cả ngọn núi phải chạy tới! | Tiểu Tốt Giang Hồ Tập 11 #Shorts
+MOTA Tướng cờ tướng cả đời chỉ quanh quẩn trong chín giao điểm. Vua đòi đi du lịch, quan Sĩ bèn cho núi, rừng và biển chạy ngang qua cửa cung. Vua đứng yên một chỗ mà vẫn say sóng.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, cửu cung cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA NÚI BIẾT CHẠY! {canh=1 t=2.4}
+
+CANH BC08 {nhac=NH018}
+V NV04 0 -3.6 0 CD021 BC02
+NV04 CD028 BC13: Ơ kìa! Ngọn núi vừa chạy ngang qua sân trẫm! {cam=MQ002 xa=1.15 fx=KX011@NV04 vat=DC066@-3.6,-.9,0,.05~4.2,-.9,0,2.6 sfx=SFX097:.4}
+NV04 CD037 BC23: Còn vẫy đuôi nữa chứ! {cam=MQ019}
+KE: Núi thì không có đuôi. Cái đuôi ấy, là anh lính đang đẩy núi. {cam=MQ035 vai=NV04 sfx=SFX086:.4>2.4}
+
+CANH BC10 {nhac=NH022}
+V NV04 -.8 -1.6 .4 CD034 BC35
+V NV05 .9 -1.8 -.4 CD021 BC01
+KE: Chuyện bắt đầu từ sáng nay. {cam=MQ014 vai=NV04}
+NV04 CD054 BC35: Trẫm muốn đi du lịch! Đi núi, đi rừng, đi biển! {vai=NV04+NV05}
+NV05 CD042 BC48: Muôn tâu, bệ hạ là quân Tướng. Tướng thì không được ra khỏi cung ạ.
+NV04 CD095 BC08: Chín cái giao điểm! Trẫm đi mòn cả chín cái rồi! {cam=MQ007}
+NV04 CD030 BC09: Cái góc kia, trẫm đi nghỉ mát mười bốn lần rồi đấy! {cam=MQ014}
+
+CANH BC10 {nhac=NH027}
+V NV04 -.8 -1.6 .4 CD034 BC09
+V NV21 .9 -1.8 -.4 CD021 BC01
+NV21 CD095 BC01: Muôn tâu, hay là, bệ hạ đọc sách du lịch cho đỡ buồn ạ? {vai=NV21+NV04}
+NV04 CD054 BC10: Đọc rồi! Đọc xong, trẫm lại càng muốn đi hơn! {cam=MQ019}
+NV21 CD042 BC31: Thế, bệ hạ nằm mơ thấy biển cũng được mà. {cam=MQ007}
+NV04 CD027 BC07: Tối qua trẫm mơ rồi! Trong mơ, trẫm cũng bị kẹt ở cổng cung! {cam=MQ014 fx=KX010@NV04 sfx=SFX086:.4>2.6}
+
+CANH BC62 {nhac=NH019}
+V NV05 0 -3.2 0 CD042 BC48
+V NV01 1.5 -2.6 -.6 CD021 BC12
+NV05 CD042 BC48: Vua không đến được với núi. {cam=MQ019}
+NV05 CD049 BC04: Thì núi, phải đến với vua! {cam=MQ014 fx=KX043@NV05}
+NV01 CD024 BC41: Quan ơi, núi nào mà chịu đi ạ? {vai=NV01+NV05}
+NV05 CD030 BC38: Núi vẽ trên vải. Còn chân núi, là chân nhà ngươi! {cam=MQ005 sfx=SFX086:.4>2.2}
+
+CANH BC08 {nhac=NH001}
+V NV04 -.8 -3.5 .3 CD060 BC23
+V NV05 .9 -3.3 -.4 CD021 BC02
+NV05 CD078 BC49: Chuyến đi bắt đầu! Bên trái bệ hạ, là núi! {vai=NV05+NV04 cam=MQ002 xa=1.2 vat=DC066@-4.4,-.7,0,.05~4.4,-.7,0,5}
+NV04 CD040 BC12: Hùng vĩ quá! Sao đỉnh núi lại có tiếng thở? {cam=MQ019}
+NV05 CD049 BC52: Dạ, núi lửa ạ. {cam=MQ007 sfx=SFX086:.4>.9}
+- .8 NV04 CD044 BC03 {cam=MQ006 vai=NV04 sfx=SFX085:.3}
+
+CANH BC08 {nhac=NH032}
+V NV04 0 -3.6 0 CD060 BC03
+V NV01 1.7 -1.6 -.3 CD066 BC39
+NV04 CD060 BC23: Bây giờ, trẫm muốn đi rừng! {cam=MQ014 vat=DC060@-4.6,-.6,0,.42~-1.7,-.6,0,2.4+DC062@4.8,-.2,0,.5~2.7,-.2,0,2.6 sfx=SFX095:.5}
+NV01 CD050 BC27: Cúc cu! Cúc cu! Gâu gâu! {cam=MQ014 goc=0}
+NV04 CD040 BC16: Rừng nào mà có chó? {cam=MQ019 fx=KX012@NV04}
+NV01 CD043 BC52: Dạ, chó đi lạc ạ! {cam=MQ007 sfx=SFX086:.4>1}
+
+CANH BC62 {nhac=NH013}
+V NV01 -.8 -3.0 .4 CD013 BC21
+V NV30 .9 -2.8 -.4 CD021 BC02
+NV30 CD060 BC47: Tranh núi đây! Tôi vẽ cả đêm. Nhìn xa, giống y như thật! {vai=NV30+NV01}
+NV01 CD040 BC16: Thế nhìn gần thì sao hả bác? {cam=MQ005}
+NV30 CD049 BC52: Nhìn gần, thì giống cái bánh bao mốc. {cam=MQ019 sfx=SFX086:.4>1.6}
+NV01 CD042 BC24: Bánh bao à? Thế thì con đẩy được! {cam=MQ014 fx=KX043@NV01}
+
+CANH BC62 {nhac=NH005}
+V NV01 -.8 -3.0 .4 CD045 BC21
+V NV05 .9 -2.9 -.4 CD021 BC48
+NV01 CD045 BC21: Con vừa làm núi, vừa làm rừng, vừa làm chó. Lương tính mấy suất ạ? {vai=NV01+NV05}
+NV05 CD095 BC48: Một suất. Vì chỉ có một cái mồm ăn cơm. {cam=MQ007}
+NV01 CD054 BC10: Thế còn biển thì ai làm? {cam=MQ005}
+NV05 CD031 BC04: Biển, thì cần nhiều nước hơn. Gọi cả đội khiêng thùng ra đây! {cam=MQ014}
+
+CANH BC08 {nhac=NH012}
+V NV04 0 -3.5 0 CD106 BC23 {z=.11}
+V NV05 1.6 -2.5 -.5 CD030 BC02
+KE: Biển của nhà vua, gồm một cái bè, và ba mươi thùng nước. {cam=MQ002 xa=1.2 vai=NV04 vat=DC104@0,-3.5,0,.85 sfx=SFX091:.5}
+NV05 CD030 BC38: Sóng nhỏ! Hắt! {cam=MQ014 goc=.3 sfx=SFX093:.5>.9}
+NV04 CD060 BC03: Mát quá! Trẫm là vua của biển cả! {cam=MQ014 fx=KX061@0,-3.8,.1}
+NV05 CD050 BC07: Sóng to! Hắt cả thùng cho ta! {cam=MQ019 sfx=SFX093:.7>1.3}
+- 1.3 NV04 CD028 BC43 {cam=MQ034 vai=NV04 fx=KX061@0,-3.9,.12+KX061@.4,-3.7,.12 sfx=SFX091:.8 rung=.1,.04}
+
+CANH BC08 {nhac=NH019}
+V NV04 -.8 -3.5 .4 CD060 BC23
+V NV05 .9 -3.3 -.4 CD021 BC02
+NV04 CD030 BC23: Còn ngọn núi kia, cái mái cong cong ấy, tên là núi gì? {vai=NV04+NV05}
+NV05 CD028 BC52: Dạ, đấy là nóc nhà bếp ạ. {cam=MQ019}
+NV04 CD059 BC47: Thế mà trẫm sống ở đây ba mươi năm, chưa ai giới thiệu! {cam=MQ014}
+NV05 CD049 BC48: Vậy thì thêm một điểm tham quan. Tính thêm một vé! {cam=MQ007 sfx=SFX054:.5>2}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.2 -3.5 0 CD106 BC42 {z=.11}
+V NV01 1.6 -2.7 -.5 CD067 BC39
+NV04 CD069 BC42: Sao cái cung điện, nó cứ lắc lư thế? {cam=MQ018 fx=KX008@NV04 vat=DC104@-.2,-3.5,0,.85}
+NV01 CD067 BC03: Tại con lắc cái bè đấy ạ! Quan bảo, phải lắc cho giống thật! {cam=MQ005}
+NV04 CD103 BC27: Dừng lại. Trẫm say sóng rồi! {cam=MQ019 sfx=SFX119:.5>.6}
+NV04 CD057 BC42: Trẫm say sóng, ngay giữa sân nhà trẫm! {cam=MQ014 sfx=SFX110:.5>1.6}
+
+CANH BC08 {nhac=NH017}
+V NV04 -.8 -3.6 .3 CD045 BC42
+V NV05 .9 -3.3 -.4 CD021 BC01
+NV04 CD033 BC37: Cho trẫm về nhà! Trẫm nhớ cung điện lắm rồi! {vai=NV04+NV05}
+NV05 CD042 BC48: Muôn tâu, đường về còn xa ạ. {cam=MQ007}
+NV04 CD030 BC13: Xa cái gì? Cái ngai của trẫm, ở ngay kia kìa! {cam=MQ019}
+NV05 CD095 BC01: Đi qua núi, qua rừng, rồi mới tới biển. Về, cũng phải đúng thứ tự ấy! {cam=MQ014 sfx=SFX086:.4>3}
+
+CANH BC08 {nhac=NH039}
+V NV04 -.6 -3.6 .2 CD045 BC35
+V NV05 1.2 -3.0 -.5 CD021 BC02
+KE: Thế là, cả ngọn núi, phải chạy ngược trở lại. {cam=MQ002 xa=1.2 vai=NV04 vat=DC066@4.4,-.7,0,.05~-4.4,-.7,0,3.4 sfx=SFX101:.4}
+NV04 CD040 BC16: Ơ, ngọn núi này, ban nãy trẫm gặp rồi mà! {cam=MQ019}
+NV05 CD078 BC49: Dạ, đấy là mặt sau của núi. Tính thêm vé ạ! {cam=MQ005 fx=KX081@NV04}
+
+CANH BC62 {nhac=NH034}
+V NV01 0 -3.1 0 CD102 BC10
+V NV05 1.5 -2.6 -.6 CD023 BC08
+NV01 CD102 BC10: Ba canh giờ rồi! Núi cũng phải được nghỉ chân chứ! {cam=MQ016}
+NV05 CD049 BC48: Cố lên! Bệ hạ bảo, tháng sau đi xem tuyết. {cam=MQ007}
+NV01 CD028 BC13: Tuyết thì ai làm? {cam=MQ019 fx=KX011@NV01}
+NV05 CD021 BC31: Nhà ngươi có sẵn gàu trên đầu không? {cam=MQ007 goc=.2 sfx=SFX086:.5>1.6}
+
+CANH BC08 {nhac=NH003}
+V NV04 -.8 -3.6 .3 CD057 BC42
+V NV24 .9 -3.2 -.4 CD098 BC02
+NV24 CD098 BC02: Hải sản tươi đây ạ! Mời bệ hạ dùng cho đúng kiểu đi biển! {vai=NV24+NV04}
+NV04 CD103 BC27: Đừng! Đừng có nhắc tới cá! {cam=MQ019}
+NV24 CD042 BC31: Cá kho, cá rán, hay là cá nấu canh chua ạ? {cam=MQ007}
+NV04 CD043 BC43: Trẫm đã bảo là đừng nhắc! {cam=MQ021 fx=KX008@NV04 sfx=SFX086:.4>1.2}
+
+CANH BC10 {nhac=NH018}
+V NV04 -.7 -1.5 .3 CD034 BC60
+V NV05 1.0 -1.8 -.4 CD021 BC02
+NV04 CD034 BC44: Về tới nhà rồi! Đi đâu, cũng không bằng nhà mình! {cam=MQ014}
+NV05 CD042 BC48: Bệ hạ đã đi được bao xa ạ? {vai=NV05+NV04}
+NV04 CD060 BC47: Ba nghìn dặm! Núi, rừng, biển, đủ cả! {cam=MQ019}
+NV05 CD049 BC04: Dạ. Còn cái ghế này, vẫn chưa kịp nguội. {cam=MQ007 sfx=SFX086:.5>1.7}
+
+CANH BC10 {nhac=NH002}
+V NV04 -.8 -1.6 .4 CD021 BC24
+V NV01 .9 -1.8 -.4 CD098 BC05
+NV01 CD078 BC49: Đặc sản miền biển đây! Mua làm quà cho người ở nhà đi ạ! {vai=NV01+NV04}
+NV04 CD022 BC23: Đắt mấy trẫm cũng mua! Ngon! Đúng là hương vị phương xa! {cam=MQ005 sfx=SFX059:.6>1.2}
+NV01 CD049 BC31: Bánh này, lấy từ bếp nhà bệ hạ. {cam=MQ019 fx=KX043@NV01 sfx=SFX086:.5>1.6}
+- 3.6 NV04 CD015 BC26 {cam=MQ004 vai=NV04 NV01=CD025/BC03}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.6 .4 CD034 BC38
+V NV21 .9 -1.8 -.4 CD021 BC12
+NV21 CD042 BC12: Bệ hạ đi du lịch về, có học được điều gì không ạ? {vai=NV21+NV04}
+NV04 CD095 BC47: Có! Núi thì thở. Rừng thì biết sủa. Còn biển, thì đựng ở trong thùng! {cam=MQ014 sfx=SFX086:.5>3.4}
+NV21 CD028 BC13: Muôn tâu, để thần ghi vào sách địa lý! {cam=MQ019}

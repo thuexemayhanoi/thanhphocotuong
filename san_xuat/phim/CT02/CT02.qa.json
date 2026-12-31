@@ -1,0 +1,25 @@
+{
+ "ma": "CT02",
+ "ten": "Lần đầu biết đi ngang",
+ "giay": 161.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 88.8,
+ "lufs": -14.0,
+ "dinh_db": -2.3,
+ "loi_tren_nhac_db": 24.1,
+ "loi_tren_sfx_db": 20.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 60,
+ "may_nghe_duoi_08": [
+  "Nó tự bước ngang! Bước ngang như con cua!",
+  "Ngang à? Ngang thì có gì mà vui?",
+  "Thế là anh đi. Lộ một, lộ hai, lộ ba.",
+  "Bắt lấy nó! Đứa nào chen ngang, phạt mua hết sọt cá ươn!",
+  "Suỵt! Cứ múa đi. Được khối tiền rồi đấy!",
+  "Mười đồng rồi. Mười hai đồng!",
+  "Vé về hả? Tiền thì đủ. Nhưng mà này."
+ ],
+ "dat_ky_thuat": true
+}

@@ -1,0 +1,150 @@
+TAP CT17 | Ngày kỳ thủ lật bàn
+TIEUDE Kỳ thủ thua cờ lật bàn, cả thành phố rơi lên trời! | Tiểu Tốt Giang Hồ Tập 17 #Shorts
+MOTA Kỳ thủ trên trời thua cờ tướng, tức quá lật luôn cái bàn. Rượu chảy ngược lên trần, nhà cửa trôi lềnh bềnh. Chỉ có một tửu quán đứng vững vì bàn ghế đã đóng đinh, và hoá đơn thì vẫn đúng chiều.
+THE cờ tướng, luật cờ tướng, ván cờ tướng, đánh cờ tướng, chơi cờ tướng, quân pháo cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, cờ tướng hay, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI LẬT BÀN? {canh=1 t=2.0}
+
+CANH BC09 {nhac=NH010}
+V NV03 -.7 -1.6 .3 CD047 BC60
+V NV01 .9 -1.7 -.4 CD021 BC02
+NV03 CD028 BC13: Ơ! Rượu trong chén ta, chảy ngược lên trần nhà! {cam=MQ019 sfx=SFX063:.6}
+NV01 CD040 BC33: Đại ca uống mấy vò rồi? {cam=MQ007}
+NV03 CD095 BC43: Mới có một! Mà nó vừa uống ngược lại ta! {cam=MQ021 sfx=SFX086:.4>1.6}
+
+CANH BC24 {nhac=NH037}
+V NV04 -.7 -3.6 .3 CD069 BC14 {z=.42}
+V NV05 .9 -3.6 -.3 CD029 BC14 {z=.42}
+KE: Trên trời, có người vừa thua cờ. {cam=MQ035 vai=NV04+NV05}
+NV45 CD021 BC07: Thua nữa à? Không chơi nữa! Ta lật bàn! {cam=MQ016 vai=NV04+NV05 sfx=SFX090:.7}
+NV05 CD028 BC43: Muôn tâu, ông trời chơi xấu ạ! {cam=MQ019 rung=.1,.05}
+NV04 CD069 BC43: Trẫm trượt! Trẫm đang trượt! {cam=MQ018 rung=.05,.06 sfx=SFX107:.6>.4}
+
+CANH BC10 {nhac=NH018}
+V NV04 -.7 -1.6 .3 CD067 BC43
+V NV21 1.0 -1.8 -.4 CD029 BC14
+NV21 CD029 BC14: Muôn tâu! Sổ sách bay hết lên trần rồi ạ! {vai=NV21+NV04 cam=MQ018 fx=KX093@NV21.chest rung=.1,.04}
+NV04 CD067 BC39: Kệ sổ! Giữ lấy cái ngai cho trẫm! {cam=MQ019}
+NV21 CD067 BC39: Ngai thì thần giữ được. Nhưng bệ hạ, thì nặng quá ạ! {cam=MQ007 sfx=SFX086:.5>2}
+
+CANH BC16 {nhac=NH007}
+V NV44 -.8 -3.3 .4 CD005 BC43
+V NV30 1.0 -3.1 -.4 CD067 BC39
+- 1.2 NV44 CD005 BC43 {cam=MQ018 vai=NV44+NV30 rung=.05,.07 sfx=SFX097:.6 vat=DC037@-1.6,-2.4,.2,1>.1~-1.2,-2.6,4.4,1.0+DC035@1.5,-2.6,.2,1>.2~1.7,-2.6,4.2,.9}
+NV44 CD050 BC43: Cái chum tương của tôi! Nó bay lên trời rồi! {cam=MQ019}
+NV30 CD067 BC39: Bám vào cột! Nhà nghiêng rồi, bà con ơi! {cam=MQ018 rung=.3,.04}
+
+CANH BC09 {nhac=NH026}
+V NV03 -.8 -1.6 .4 CD042 BC56
+V NV01 .9 -1.7 -.4 CD029 BC14
+NV01 CD029 BC14: Đại ca! Cả thành sắp rơi lên trời rồi! {vai=NV01+NV03}
+NV03 CD042 BC38: Bình tĩnh. Nhà chỉ rơi, khi không buộc vào cái gì. {cam=MQ019}
+NV01 CD042 BC41: Thế thì, buộc vào cái gì ạ?
+NV03 CD030 BC22: Đường kẻ! Bàn cờ có mười đường ngang, chín đường dọc. Chắc nhất thiên hạ! {cam=MQ014 fx=KX043@NV03}
+
+CANH BC36 {nhac=NH015}
+V NV39 -.7 -3.4 .3 CD037 BC03
+V NV42 .9 -3.4 -.4 CD037 BC03
+NV39 CD037 BC03: Vui quá! Em nhảy một cái, bay qua cả nóc nhà! {cam=MQ014 vai=NV39+NV42}
+NV42 CD050 BC23: Cho em bay với! Đá quả cầu, nó không rơi xuống nữa kìa! {cam=MQ005}
+NV39 CD042 BC16: Không rơi, thì tính cho ai thua? {cam=MQ019}
+NV42 CD030 BC31: Tính cho anh! Vì anh hỏi! {cam=MQ007 sfx=SFX086:.5>1.1}
+
+CANH BC16 {nhac=NH024}
+V NV03 -.8 -3.4 .4 CD067 BC39
+V NV01 1.0 -3.3 -.4 CD067 BC39
+KE: Pháo Đại Ca vác dây thừng, đi buộc cả phố vào đường kẻ. {cam=MQ036 vai=NV03+NV01 fx=KX100@0,-2,.03}
+NV03 CD050 BC07: Thắt hai nút! Nhà ai to, thắt ba nút! {cam=MQ014 rung=.2,.03}
+NV01 CD067 BC39: Nhà em thì sao ạ? {cam=MQ005}
+NV03 CD042 BC31: Nhà ngươi là cái chum. Tự ôm lấy nó! {cam=MQ019 sfx=SFX086:.5>1.8}
+
+CANH BC53 {nhac=NH004}
+V NV30 -.8 -3.2 .4 CD039 BC43
+V NV44 .9 -3.2 -.4 CD022 BC06
+NV30 CD039 BC43: Bà ơi, tôi đang đứng, hay là đang nằm đấy? {vai=NV30+NV44 cam=MQ018}
+NV44 CD022 BC06: Ông đang trốn rửa bát! {cam=MQ019}
+NV30 CD043 BC37: Bát bay hết lên trời rồi, thì rửa cái gì! {cam=MQ018 sfx=SFX065:.6>1.8}
+NV44 CD031 BC40: Thì trèo lên trời mà rửa! {cam=MQ007 sfx=SFX086:.5>1}
+
+CANH BC08 {nhac=NH017}
+V NV05 -.8 -3.4 .4 CD067 BC43
+V NV03 .9 -3.4 -.4 CD060 BC38
+NV05 CD067 BC43: Pháo Đại Ca! Cung vua, có buộc được không? {vai=NV05+NV03}
+NV03 CD060 BC47: Buộc xong rồi! Buộc chéo hai đường, y như chữ X! {cam=MQ014 fx=KX054@0,-1,.03}
+NV05 CD028 BC13: Chéo à? Thì ra, đường của ta, dùng để buộc nhà! {cam=MQ019 sfx=SFX086:.4>2.2}
+
+CANH BC16 {nhac=NH009}
+V NV29 -.8 -3.4 .4 CD004 BC43
+V NV33 1.0 -3.2 -.4 CD031 BC23
+NV33 CD031 BC23: Chạy vào tửu quán! Ở đấy, bàn ghế không nhúc nhích! {vai=NV33+NV29 cam=MQ018}
+NV29 CD028 BC12: Sao lại không nhúc nhích? {cam=MQ007 rung=.2,.03}
+NV33 CD049 BC22: Bà chủ đóng đinh hết rồi! Từ hồi, có khách ăn quỵt vác cả ghế về! {cam=MQ019 sfx=SFX086:.4>3}
+
+CANH BC16 {nhac=NH007}
+V NV16 -.8 -3.4 .4 CD069 BC43
+V NV34 .9 -3.2 -.4 CD078 BC57
+NV34 CD078 BC57: Bán đất trên trời đây! Nhà bay lên rồi, thì phải có chỗ đặt chứ! {vai=NV34+NV16 cam=MQ018 rung=.2,.03}
+NV16 CD028 BC12: Bao nhiêu một mảnh? {cam=MQ019}
+NV34 CD095 BC04: Mười lạng. Nhìn xuống, thấy hết hàng xóm! {cam=MQ007 sfx=SFX086:.5>1.8}
+
+CANH BC09 {nhac=NH010}
+V NV26 0 -1.6 0 CD060 BC47
+V NV29 -1.6 -1.3 .5 CD045 BC44
+V NV33 1.6 -1.3 -.5 CD045 BC44
+NV26 CD078 BC57: Vào đây! Bàn đóng đinh, ghế đóng đinh, khách cũng có dây buộc! {cam=MQ014}
+KE: Cả thành phố chen vào một cái quán. {cam=MQ036 vai=NV26 sfx=SFX084:.6}
+NV29 CD045 BC44: May quá! Ở đây, rượu vẫn chảy xuống dưới! {cam=MQ005}
+NV26 CD095 BC48: Chảy xuống, là có tính thêm tiền đấy nhé! {cam=MQ019 sfx=SFX086:.4>1.7}
+
+CANH BC09 {nhac=NH011}
+V NV03 -.8 -1.6 .4 CD022 BC22
+V NV26 .9 -1.8 -.4 CD085 BC49
+NV26 CD085 BC49: Đại ca buộc nhà giỏi thế, đã buộc được ai chưa? {vai=NV26+NV03}
+NV03 CD028 BC36: Ta, ta chỉ mới buộc được mỗi cái chum. {cam=MQ019 fx=KX042@NV03}
+NV26 CD049 BC04: Chum cũng được. Miễn là chum đầy bạc! {cam=MQ007 sfx=SFX055:.6>1.4}
+
+CANH BC09 {nhac=NH005}
+V NV25 -.8 -1.6 .4 CD099 BC57
+V NV01 .9 -1.7 -.4 CD067 BC43
+NV25 CD099 BC57: Đông đủ cả nhỉ! Tiện quá, tôi thu nợ luôn thể! {vai=NV25+NV01}
+NV01 CD028 BC43: Trời sập đến nơi rồi, mà bác còn thu nợ? {cam=MQ019}
+NV25 CD042 BC48: Trời sập, thì càng phải thu nhanh! {cam=MQ014 sfx=SFX055:.6>1.2}
+
+CANH BC09 {nhac=NH037}
+V NV03 -.8 -1.6 .4 CD022 BC38
+V NV01 .9 -1.7 -.4 CD029 BC14
+- 1.0 NV01 CD029 BC14 {cam=MQ018 vai=NV03+NV01 rung=.05,.08 sfx=SFX090:.7}
+NV46 CD021 BC02: Ông ơi, ông giận làm gì! Để cháu dựng lại bàn cho! {cam=MQ002 vai=NV03+NV01 sfx=SFX112:.5}
+NV03 CD040 BC33: Tiếng trẻ con? Ở trên trời, cũng có người lớn trẻ con à? {cam=MQ019}
+NV45 CD021 BC54: Ừ, ông xin lỗi. Tại ông quên mất, mình có con Pháo. {cam=MQ016 vai=NV03 sfx=SFX090:.3}
+NV03 CD054 BC58: Quên ta? Thua là phải! {cam=MQ014 fx=KX010@NV03 sfx=SFX086:.5>.9}
+
+CANH BC16 {nhac=NH029}
+V NV03 -.8 -3.4 .4 CD094 BC22
+V NV04 1.0 -3.2 -.4 CD045 BC42
+KE: Bàn cờ dựng lại. Mọi thứ, rơi về đúng chỗ. Gần đúng. {cam=MQ036 vai=NV03+NV04 sfx=SFX053:.6}
+NV04 CD040 BC41: Sao trẫm lại đứng ở giữa chợ thế này? {vai=NV04+NV03}
+NV03 CD032 BC49: Bẩm, bệ hạ rơi nhầm ô ạ. {cam=MQ019}
+NV04 CD049 BC23: Suỵt. Đừng nói với ai. Để trẫm ăn bát mì đã! {cam=MQ007 sfx=SFX086:.5>2}
+
+CANH BC09 {nhac=NH010}
+V NV26 -.8 -1.6 .4 CD021 BC02
+V NV03 .9 -1.7 -.4 CD021 BC60
+NV26 CD099 BC02: Của đại ca, bốn vò rượu. Cộng tiền ghế, tiền đinh, tiền dây! {vai=NV26+NV03}
+NV03 CD028 BC13: Tiền đinh là cái gì? Ta có ăn cái đinh nào đâu! {cam=MQ019}
+NV26 CD030 BC48: Không có đinh, giờ này đại ca đang ngồi trên mây! {cam=MQ014}
+NV03 CD095 BC41: Thế rượu ta uống, chảy ngược lên trần, sao vẫn tính? {cam=MQ005}
+NV26 CD049 BC04: Trần nhà uống, thì khách trả! {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC09 {nhac=NH010}
+V NV01 -.7 -1.6 .3 CD021 BC41
+V NV26 1.0 -1.8 -.4 CD095 BC57
+NV01 CD040 BC12: Lúc đảo lộn, cái gì cũng bay. Sao tờ hoá đơn không bay hả chị? {vai=NV01+NV26}
+NV26 CD094 BC47: Vì chị đóng đinh nó, đầu tiên! {cam=MQ019 sfx=SFX051:.6>1}
+- 2.8 NV01 CD025 BC51 {cam=MQ005 vai=NV01+NV26 NV26=CD025/BC03 sfx=SFX086:.5}
+
+CANH BC24 {nhac=NH038}
+V NV03 0 -3.6 0 CD022 BC38 {z=.42}
+NV45 CD021 BC02: Nào, ván mới. Ông hứa, thua cũng không lật bàn nữa. {cam=MQ035 vai=NV03 sfx=SFX071:.5}
+NV03 CD050 BC16: Hứa thật không đấy? {cam=MQ019}
+NV45 CD021 BC04: Thật. Ông chỉ, xoá đi, chơi lại thôi! {cam=MQ016 vai=NV03 sfx=SFX086:.5>2}

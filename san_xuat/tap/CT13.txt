@@ -1,0 +1,147 @@
+TAP CT13 | Chợ đen bán nước đi
+TIEUDE Tốt mua lậu một bước đi chéo ở chợ đêm, và cái kết! | Tiểu Tốt Giang Hồ Tập 13 #Shorts
+MOTA Tốt cờ tướng chỉ đi thẳng, còn bước đi chéo là của quan Sĩ. Tiểu Tốt ra chợ đêm mua lậu một bước đi chéo để vượt hàng mua bánh. Nhưng dòng chữ nhỏ xíu trên vé mới là thứ đắt nhất.
+THE cờ tướng, luật cờ tướng, quân sĩ cờ tướng, sĩ đi chéo, quân tốt cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA MUA BƯỚC ĐI CHÉO! {canh=1 t=2.0}
+
+CANH BC27 {nhac=NH006}
+V NV27 -.8 -3.4 .4 CD049 BC04
+V NV01 .9 -3.4 -.4 CD021 BC12
+NV27 CD049 BC04: Suỵt! Bước đi chéo, hàng xịn, mới lấy từ trong cung ra! {cam=MQ019}
+NV01 CD028 BC13: Đi chéo? Lính Tốt cũng đi chéo được ạ? {cam=MQ005 fx=KX011@NV01}
+KE: Cờ tướng có một cái chợ đen. Ở đó, người ta bán cả nước đi. {cam=MQ035 vai=NV01+NV27 sfx=SFX084:.4}
+
+CANH BC01 {nhac=NH009}
+V NV01 -.5 -3.5 .2 CD092 BC35
+V NV44 .9 -2.6 -.1 CD021 BC08
+KE: Tại sao anh cần đi chéo? Vì sáng nào anh cũng xếp hàng mua bánh. {cam=MQ028 vai=NV01+NV44}
+NV01 CD040 BC24: Phía trước còn hai mươi người. Bánh còn mười chín cái! {cam=MQ019 sfx=SFX119:.6}
+NV44 CD022 BC40: Cấm chen ngang! Tôi già nhưng tôi không mù! {cam=MQ007}
+NV01 CD042 BC56: Đi thẳng thì phải xếp hàng. Giá mà đi chéo được một bước! {cam=MQ005 fx=KX043@NV01}
+
+CANH BC01 {nhac=NH002}
+V NV23 -.8 -3.0 .4 CD078 BC02
+V NV01 .9 -3.2 -.4 CD045 BC09
+NV23 CD078 BC02: Hết bánh rồi! Mai mời mọi người quay lại sớm nhé! {vai=NV23+NV01 sfx=SFX084:.4}
+NV01 CD054 BC10: Ngày thứ bảy rồi! Lần nào tới lượt con, cũng hết đúng một cái! {cam=MQ019 fx=KX020@NV01}
+NV23 CD042 BC01: Cậu đi nhanh hơn một bước, là kịp rồi. {cam=MQ007}
+NV01 CD042 BC59: Một bước! Đúng, ta chỉ cần thêm một bước! {cam=MQ014 fx=KX043@NV01}
+
+CANH BC27 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD021 BC04
+V NV01 .9 -3.4 -.4 CD021 BC23
+NV27 CD078 BC04: Nước của Mã, mười lạng! Nước của Xe, hai mươi lạng! {cam=MQ014}
+NV01 CD058 BC41: Con có ba đồng, với nửa cái bánh. {vai=NV01+NV27}
+NV27 CD042 BC48: Ba đồng, thì được một bước đi chéo của quan Sĩ. Nửa cái bánh, tính là thuế! {cam=MQ019}
+- 1.2 NV27 CD015 BC26 {cam=MQ007 vai=NV27 sfx=SFX059:.6}
+NV01 CD037 BC23: Mua! Gói lại cho con! {cam=MQ014 goc=0 fx=KX013@NV01.chest sfx=SFX099:.5}
+
+CANH BC01 {nhac=NH001}
+V NV01 -.6 -3.6 .3 CD022 BC22
+V NV44 .9 -2.6 -.1 CD021 BC08
+NV01 CD022 BC22: Hôm nay, ta đi chéo một phát, tới thẳng quầy bánh! {cam=MQ014}
+NV01 CD010 BC38: Chéo này! {cam=MQ033 sfx=SFX107:.5>.3}
+- 1.2 NV01 CD010 BC39 {cam=MQ009 vai=NV01 fx=KX002@-.6,-3.6,.02}
+NV01 CD028 BC41: Ơ. Sao chân cứ trượt thẳng thế này? {cam=MQ019 fx=KX012@NV01}
+NV44 CD030 BC07: Này! Cậu vừa giẫm vào chân tôi! {cam=MQ021 sfx=SFX109:.5}
+
+CANH BC27 {nhac=NH006}
+V NV27 -.8 -3.4 .4 CD040 BC31
+V NV08 .9 -3.3 -.4 CD021 BC15
+KE: Quầy hàng ấy, đông khách lắm. {cam=MQ028 vai=NV27+NV08}
+NV08 CD049 BC15: Có bán nước nào, mà không bị cản chân không? {vai=NV08+NV27}
+NV27 CD058 BC04: Có! Cái ghế đẩu này. Đứng lên ghế, thì ai cản được chân! {cam=MQ019 sfx=SFX086:.4>2.4}
+NV08 CD044 BC23: Thông minh quá! Bán cho ta hai cái! {cam=MQ007 sfx=SFX054:.5>1}
+
+CANH BC01 {nhac=NH004}
+V NV01 -.7 -3.5 .2 CD016 BC39
+V NV41 1.0 -3.0 -.4 CD021 BC26
+NV01 CD067 BC39: Chéo! Chéo đi! Ta trả ba đồng rồi đấy! {cam=MQ002}
+NV41 CD025 BC51: Anh ơi, anh đang nhảy điệu gì thế? {cam=MQ005}
+NV01 CD010 BC38: Đây là, à, thể dục buổi sáng! {cam=MQ019 sfx=SFX086:.4>1.7}
+NV41 CD010 BC05: Em tập với! Một, hai! Một, hai! {cam=MQ014 vai=NV41 NV01=CD010/BC41}
+
+CANH BC27 {nhac=NH003}
+V NV01 -.8 -3.4 .4 CD027 BC06
+V NV27 .9 -3.4 -.4 CD021 BC52
+NV01 CD027 BC07: Hàng giả! Trả lại ta ba đồng! {vai=NV01+NV27 fx=KX010@NV01}
+NV27 CD060 BC52: Giả thế nào được! Vé có đóng dấu hẳn hoi!
+NV01 CD030 BC06: Ta bước chéo, mà nó cứ đi thẳng!
+NV27 CD031 BC49: Hỏng ở chân, không hỏng ở vé! Muốn bảo hành, thì hỏi quan Sĩ! {cam=MQ019 sfx=SFX086:.4>2.6}
+
+CANH BC62 {nhac=NH019}
+V NV05 -.8 -3.0 .4 CD085 BC01
+V NV01 .9 -3.0 -.4 CD032 BC37
+NV01 CD032 BC37: Quan Sĩ ơi, bước đi chéo của quan, sao con dùng không chạy? {vai=NV01+NV05}
+NV05 CD028 BC13: Bước của ta? Hèn gì tối qua, ta đi ngủ mà cứ đụng đầu vào cửa! {cam=MQ019 fx=KX087@NV05}
+NV05 CD042 BC56: Đưa vé đây ta xem. Đưa cả cái kính lúp nữa. {cam=MQ007}
+- 1.4 NV05 CD040 BC56 {cam=MQ008 vai=NV05 fx=KX083@NV05}
+
+CANH BC01 {nhac=NH006}
+V NV01 -.7 -3.5 .3 CD021 BC21
+V NV17 1.0 -3.0 -.4 CD022 BC40
+NV17 CD030 BC40: Anh kia! Vừa đi thẳng, vừa đòi đi chéo, là có ý đồ gì? {vai=NV17+NV01}
+NV01 CD024 BC52: Dạ, con đang tập, đi thẳng một cách hơi nghiêng ạ. {cam=MQ019}
+NV17 CD042 BC16: Nghiêng thế nào, đi thử ta xem! {cam=MQ007}
+NV01 CD010 BC39: Đây ạ! {cam=MQ018 sfx=SFX107:.5>.2}
+NV17 CD025 BC51: Thôi, về đi! Ta cười đau cả bụng rồi! {cam=MQ014 sfx=SFX086:.5>.4}
+
+CANH BC62 {nhac=NH019}
+V NV05 -.8 -3.0 .4 CD099 BC56
+V NV01 .9 -3.0 -.4 CD021 BC15
+NV05 CD099 BC56: Đây rồi. Chữ nhỏ bằng con kiến. {cam=MQ005}
+NV05 CD099 BC01: Vé này, chỉ có giá trị, trong Cửu Cung. {cam=MQ019 sfx=SFX075:.4>2.2}
+NV01 CD028 BC41: Cửu Cung là đâu ạ? {vai=NV01+NV05}
+NV05 CD030 BC47: Là trong cung vua. Quan Sĩ, cả đời chỉ đi chéo ở trong đó thôi! {cam=MQ014}
+
+CANH BC08 {nhac=NH018}
+V NV01 -.7 -3.6 .3 CD003 BC14
+V NV05 1.0 -3.1 -.4 CD021 BC02
+KE: Quan dẫn anh vào cung, thử vé. {cam=MQ036 vai=NV01+NV05 fx=KX054@0,-1,.03}
+NV05 CD030 BC02: Đứng vào góc này. Rồi, bước chéo vào giữa! {vai=NV05+NV01}
+NV01 CD002 BC38 .5: Chéo này! {cam=MQ033 fx=KX097@-.7,-3.6,.03 sfx=SFX105:.6>.3}
+NV01 CD037 BC03: Được rồi! Ta đi chéo rồi! Cả nhà ơi, ta đi chéo rồi! {cam=MQ025 fx=KX037@NV01.chest sfx=SFX085:.4}
+
+CANH BC08 {nhac=NH029}
+V NV01 -.6 -3.6 .2 CD060 BC22
+V NV05 1.1 -3.1 -.4 CD044 BC02
+NV01 CD031 BC24: Thế, quầy bánh đâu? {cam=MQ019}
+- 1.0 NV05 CD021 BC31 {cam=MQ007 vai=NV05 fx=KX083@NV05}
+NV05 CD030 BC52: Quầy bánh, ở ngoài cung. {cam=MQ005 sfx=SFX110:.6>1}
+NV01 CD028 BC13: Ngoài cung, thì không đi chéo được! {cam=MQ021}
+NV05 CD044 BC03: Giỏi! Học luật nhanh đấy! {cam=MQ007 sfx=SFX086:.4>.9}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.8 -3.4 .4 CD021 BC16
+V NV01 .9 -3.4 -.4 CD021 BC43
+NV04 CD030 BC16: Lính Tốt nào, đi chéo trong sân nhà trẫm? {vai=NV04+NV01}
+NV01 CD107 BC14: Dạ, con mua vé rồi ạ! Có ba đồng thôi! {cam=MQ016}
+NV04 CD028 BC13: Ba đồng? Trẫm muốn đi chéo ba mươi năm nay, mà không ai bán cho! {cam=MQ019 fx=KX011@NV04}
+NV04 CD049 BC57: Để lại cho trẫm. Năm mươi lạng! {cam=MQ007 sfx=SFX055:.6>1}
+NV01 CD037 BC23: Bán luôn ạ! {cam=MQ014 sfx=SFX056:.6}
+
+CANH BC08 {nhac=NH013}
+V NV05 -.8 -3.4 .4 CD085 BC01
+V NV01 .9 -3.4 -.4 CD021 BC41
+NV01 CD042 BC16: Thế quan đi chéo, có được đi xa không ạ? {vai=NV01+NV05}
+NV05 CD095 BC01: Mỗi nước, đúng một bước. Cả cung, chỉ có năm chỗ đứng. {cam=MQ007}
+NV01 CD028 BC12: Có năm chỗ thôi ạ? Thế quan không chán à? {cam=MQ019}
+NV05 CD022 BC47: Chán chứ! Nên ta mới đi bán, à không, đi mất bước chân! {cam=MQ014 sfx=SFX086:.4>2.6}
+
+CANH BC27 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD026 BC10
+V NV01 .9 -3.4 -.4 CD022 BC47
+KE: Đêm hôm sau, chợ đen, có thêm một ông chủ mới. {cam=MQ035 vai=NV01+NV27}
+NV01 CD078 BC04: Đi chéo đây! Hàng xịn, vua cũng mua! {cam=MQ014}
+NV27 CD054 BC58: Năm mươi lạng! Ta bán có ba đồng! {cam=MQ019 fx=KX020@NV27}
+NV01 CD049 BC04: Tại ngươi, không chịu đọc chữ nhỏ! {cam=MQ007 sfx=SFX086:.5>1.5}
+
+CANH BC01 {nhac=NH002}
+V NV01 -.6 -3.5 .2 CD002 BC22
+V NV23 1.0 -2.8 -.4 CD021 BC02
+NV01 CD060 BC47: Năm mươi lạng đây! Dì Bao, bán cho ta cả xửng bánh! {vai=NV01+NV23}
+NV23 CD030 BC01: Bán chứ. Nhưng mà, xuống cuối hàng! {cam=MQ019}
+- 1.0 NV01 CD052 BC43 {cam=MQ006 vai=NV01}
+NV01 CD054 BC10: Cuối hàng ở đằng sau! Tốt không đi lùi được! {cam=MQ014 fx=KX044@NV01 sfx=SFX110:.5>1.8}
+- 3.0 NV23 CD041 BC03 {cam=MQ002 vai=NV01 sfx=SFX086:.5}

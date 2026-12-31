@@ -40,7 +40,11 @@ def doc(ma):
             if loi: n['id'] = ma_thoai(q[0], loi)
             C['nhip'].append(n)
     return T
-def giay(i): from scipy.io import wavfile; sr, x = wavfile.read(f'{G}/audio/thoai/tap/wav/{i}.wav'); return len(x)/sr
+def giay(i, loi=''):
+    from scipy.io import wavfile
+    f = f'{G}/audio/thoai/tap/wav/{i}.wav'
+    if os.environ.get('UOC') and not os.path.exists(f): return len(re.findall(r'\w+', loi))/4.85+.1  # UOC=1: chưa thu giọng thì ước lượng để xem thử hình
+    sr, x = wavfile.read(f); return len(x)/sr
 def wavs(): 
     os.makedirs(G+'/audio/thoai/tap/wav', exist_ok=True)
     for f in glob.glob(G+'/audio/thoai/tap/*.ogg'):
@@ -100,13 +104,13 @@ def dung(ma):
             if 'lech' in o: s['lech'] = json.loads(o['lech'][0])
             may.append(s)
         for ni, n in enumerate(C['nhip']):
-            o = n['o']; dl = giay(n['id']) if n['loi'] else n['dai']; ng = float(o['nghi'][0]) if 'nghi' in o else (.24 if n['loi'] else 0.); t1 = t+dl+ng
-            for q in n['dien']: dat(q[0], q[1:], t)
+            o = n['o']; dl = giay(n['id'], n['loi']) if n['loi'] else n['dai']; ng = float(o['nghi'][0]) if 'nghi' in o else (.24 if n['loi'] else 0.); t1 = t+dl+ng
+            for q in n['dien']: q[0] in A and dat(q[0], q[1:], t)  # người nói ngoài khung hình thì chỉ có tiếng
             for k in list(o):
                 if re.match(r'(NV|gc)\w*$', k) and k in A:
                     for v in o[k]: x = v.split('/'); tr = 0.; (x[-1][0] == '@') and (tr := float(x.pop()[1:])); dat(k, x, t+tr)
             if n['loi']:
-                (A[n['ai']]['thoai'] if n['ai'] != 'KE' else C.setdefault('ke', [])).append(dict(id=n['id'], t=round(t, 3), loi=n['loi']))
+                (A[n['ai']]['thoai'] if n['ai'] in A else C.setdefault('ke', [])).append(dict(id=n['id'], t=round(t, 3), loi=n['loi']))
             di(t, t+min(dl*.5, 1.2)); vai = o['vai'][0].split('+') if 'vai' in o else [n['ai']] if n['ai'] in A else [n['dien'][0][0]] if n['dien'] else list(A)
             lo = NOI if n['ai'] in A else RONG
             if 'cat' in o or (dl > 4.3 and 'cam' not in o and 'vai' not in o and n['ai'] in A):  # câu dài: cắt sang người nghe rồi trở lại

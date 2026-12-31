@@ -1,0 +1,154 @@
+TAP CT15 | Bàn tay khổng lồ nhấc mất vua
+TIEUDE Bàn tay trên trời nhấc mất vua, cả triều đình loạn cào cào! | Tiểu Tốt Giang Hồ Tập 15 #Shorts
+MOTA Một bàn tay khổng lồ từ trên trời thò xuống, nhấc bổng nhà vua. Quan Sĩ đi tìm, Pháo bắn báo hiệu, còn Tiểu Tốt đã kịp nhận tiền may cờ tang. Vua rơi về, việc đầu tiên là hỏi ai đã ngồi thử ngai.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, đánh cờ tướng, chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, cờ tướng hay, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI BẮT MẤT VUA? {canh=2 t=1.6}
+
+CANH BC08 {nhac=NH018}
+V NV04 0 -3.4 0 CD059 BC47
+V NV05 1.6 -2.4 -.5 CD085 BC01
+NV04 CD059 BC47: Trên đời này, không ai dám động vào một ngón tay của trẫm! {cam=MQ014}
+- 1.5 NV04 CD021 BC33 {cam=MQ002 xa=1.45 vai=NV04 vat=DC182@0,-3.0,5.4,.75>.05~0,-3.0,1.72,1.2 sfx=SFX112:.8 NV05=CD028/BC13/@.7}
+NV05 CD028 BC43: Bệ hạ! Trên đầu bệ hạ, có tới năm ngón! {cam=MQ019 fx=KX011@NV05}
+
+CANH BC08 {nhac=NH037}
+V NV04 0 -3.4 0 CD105 BC43 {z=.9}
+V NV05 1.75 -2.2 -.5 CD053 BC43
+NV04 CD105 BC43: Thả trẫm xuống! Trẫm là vua đấy nhé! {cam=MQ002 xa=1.45 vat=DC181@.1,-3.2,1.62,.75}
+NV05 CD053 BC43: Hộ giá! Lấy cái thang ra đây! {cam=MQ005 vat=DC181@.1,-3.2,1.62,.75}
+KE: Bàn tay kẹp nhà vua, nhấc lên, rồi biến mất trong mây. {cam=MQ002 vai=NV04 xa=1.6 vat=DC181@.1,-3.2,1.62,.75 sfx=SFX108:.5>1.4}
+
+CANH BC10 {nhac=NH017}
+V NV05 -.8 -1.7 .4 CD054 BC43
+V NV21 .9 -1.8 -.4 CD029 BC14
+NV21 CD029 BC14: Mất vua rồi! Biên bản, ghi là gì đây? {vai=NV21+NV05}
+NV05 CD042 BC41: Ghi là, bệ hạ đi công tác trên cao. {cam=MQ019}
+NV21 CD076 BC56: Lý do?
+NV05 CD041 BC52: Bị bốc. {cam=MQ007 sfx=SFX086:.5>.5}
+NV21 CD042 BC16: Thế ngày về?
+NV05 CD030 BC33: Để ta hỏi ông trời đã! {cam=MQ014}
+
+CANH BC62 {nhac=NH026}
+V NV05 -.8 -3.0 .4 CD004 BC43
+V NV24 .9 -2.8 -.4 CD098 BC41
+NV24 CD098 BC41: Quan Sĩ, bữa trưa của bệ hạ, bưng đi đâu ạ? {vai=NV24+NV05}
+NV05 CD030 BC33: Bưng lên mây! {cam=MQ019}
+NV24 CD040 BC33: Lên mây, thì canh nguội mất! {cam=MQ007}
+NV05 CD042 BC48: Vậy đưa đây. Ta ăn thay, vì đại cuộc! {cam=MQ014 sfx=SFX062:.5>1.8}
+
+CANH BC06 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD022 BC07
+V NV05 .9 -3.2 -.4 CD045 BC43
+NV05 CD050 BC43: Pháo Đại Ca! Bắn pháo hiệu gọi vua về mau! {vai=NV05+NV03}
+NV03 CD042 BC41: Bắn lên trời á? Nhỡ trúng bệ hạ thì sao? {cam=MQ019}
+NV05 CD049 BC48: Thì bắn nhẹ thôi!
+NV03 VT050 BC38: Pháo hiệu nhẹ! Ba, hai, một! {cam=MQ014 sfx=SFX037:.5}
+- 1.0 NV03 VT019 BC27 {cam=MQ002 vai=NV03 fx=KX003@-.8,-3.8,1.1 sfx=SFX036:.8 rung=.05,.05}
+NV05 CD043 BC21: Thế này, mà gọi là nhẹ à? {cam=MQ007 fx=KX008@NV05}
+
+CANH BC16 {nhac=NH005}
+V NV01 -.8 -3.4 .4 CD088 BC57
+V NV29 .9 -3.2 -.4 CD021 BC12
+KE: Dưới phố, đã có người nghĩ xa hơn. {cam=MQ036 vai=NV01+NV29}
+NV29 CD028 BC13: Anh Tốt, may cờ tang làm gì? Vua mới mất có nửa canh giờ! {vai=NV29+NV01}
+NV01 CD088 BC48: Đặt trước thì rẻ. Để tới lúc cần, là hết vải trắng! {cam=MQ019}
+NV29 CD042 BC16: Nhỡ vua về thì sao?
+NV01 CD049 BC04: Thì lật mặt sau. Mặt sau, em thêu chữ chúc mừng rồi! {cam=MQ014 sfx=SFX086:.5>2.6}
+
+CANH BC18 {nhac=NH009}
+V NV34 0 -3.5 0 CD078 BC57
+V NV44 1.6 -2.6 -.5 CD021 BC12
+NV34 CD078 BC57: Bán chỗ xem trời đây! Nhìn thấy đế giày nhà vua, thu mười đồng! {cam=MQ002}
+NV44 CD040 BC33: Tôi thấy có mỗi con quạ. {cam=MQ019 fx=KX086@1.2,-2,2.4 sfx=SFX020:.6}
+NV34 CD095 BC04: Quạ, thì năm đồng ạ! {cam=MQ007 sfx=SFX054:.5>1}
+
+CANH BC07 {nhac=NH021}
+V NV09 -.8 -3.4 .4 CD025 BC51
+V NV10 .9 -3.2 -.4 CD085 BC04
+KE: Tin bay sang cả nước Đen. {cam=MQ036 vai=NV09+NV10}
+NV09 CD025 BC51: Vua Đỏ bị bốc mất rồi à? Đáng đời lão! {vai=NV09+NV10}
+NV10 CD049 BC48: Bệ hạ cười nhỏ thôi. Bàn tay ấy, bốc cả hai màu đấy ạ. {cam=MQ019}
+- .9 NV09 CD040 BC33 {cam=MQ006 vai=NV09 fx=KX009@NV09}
+NV09 CD004 BC43 .3: Trẫm đi ngủ sớm đây! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.5>.7}
+
+CANH BC24 {nhac=NH037}
+V NV04 0 -3.6 0 CD029 BC14 {z=.42}
+NV04 CD029 BC14: Đây là đâu? Sao dưới chân trẫm, toàn đường kẻ to thế này? {cam=MQ035}
+NV04 CD040 BC12: Còn mấy cái mâm gỗ kia, sao lại giống triều đình của trẫm? {cam=MQ019 fx=KX012@NV04}
+NV45 CD021 BC01: Để ta nghĩ đã. Đi Tướng, hay là đi Sĩ nhỉ? {cam=MQ016 vai=NV04 sfx=SFX072:.3}
+NV04 CD043 BC43: Tiếng ai to như sấm thế! Nghĩ thì nghĩ, đặt trẫm xuống trước đã! {cam=MQ021 sfx=SFX090:.4}
+
+CANH BC24 {nhac=NH037}
+V NV04 0 -3.6 0 CD046 BC43 {z=.42}
+NV04 CD050 BC43: Này ông trời! Đi thế này, là mất Tướng đấy! {cam=MQ014}
+NV45 CD021 BC16: Ơ, con Tướng này, nó vừa nói đấy à? {cam=MQ016 vai=NV04 sfx=SFX090:.3}
+NV04 CD030 BC38: Nói rồi đấy! Đặt trẫm về chỗ cũ, rồi muốn nghĩ gì thì nghĩ! {cam=MQ019}
+NV45 CD021 BC01: Ừ. Thôi, trả về chỗ cũ vậy. {cam=MQ035 vai=NV04 sfx=SFX070:.6>1.6}
+
+CANH BC10 {nhac=NH006}
+V NV01 -.7 -1.6 .2 CD003 BC31
+V NV05 1.0 -1.9 -.4 CD021 BC31
+KE: Còn ở nhà, cái ngai vàng, bỗng dưng vắng chủ. {cam=MQ035 vai=NV01+NV05}
+NV01 CD049 BC23: Quan ơi, cái ghế này, ngồi có êm không ạ? {vai=NV01+NV05}
+NV05 CD040 BC31: Ta không biết. Mà ta cũng, chưa từng thắc mắc. {cam=MQ019}
+- 1.0 NV01 CD021 BC31 {cam=MQ006 vai=NV01 NV05=CD021/BC32}
+NV01 CD049 BC04: Hay là, thử xem nó có hỏng không ạ? {cam=MQ007}
+NV05 CD049 BC48: Kiểm tra thôi nhé. Kiểm tra, vì an toàn của bệ hạ! {cam=MQ014 sfx=SFX086:.4>2}
+
+CANH BC10 {nhac=NH010}
+V NV01 0 -1.6 0 CD034 BC60
+V NV21 1.5 -1.6 -.5 CD097 BC23
+V NV05 -1.5 -1.6 .5 CD095 BC08
+KE: Nửa canh giờ sau, người ta đã phải phát số. {cam=MQ002 xa=1.15 vai=NV01}
+NV05 CD095 BC08: Hết giờ rồi! Mỗi người ba mươi nhịp thở thôi! {cam=MQ005}
+NV01 CD034 BC60: Êm quá! Ở nhà, con ngồi trên cái chum! {cam=MQ014}
+NV21 CD031 BC23: Tới lượt tôi! Tôi số bốn mươi hai! {cam=MQ007 sfx=SFX084:.5}
+
+CANH BC10 {nhac=NH037}
+V NV05 -.8 -1.7 .4 CD028 BC13
+V NV01 .9 -1.7 -.4 CD028 BC13
+- 1.0 NV05 CD028 BC13 {cam=MQ034 vai=NV05+NV01 sfx=SFX112:.8 rung=.1,.05}
+NV05 CD050 BC43: Bàn tay quay lại rồi! Trả ghế về chỗ cũ! {cam=MQ019}
+NV01 CD005 BC43 .3: Lau ghế! Lau cả vết bánh bao nữa! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.4>1.4}
+
+CANH BC08 {nhac=NH026}
+V NV04 0 -3.4 0 CD038 BC42
+V NV05 -1.6 -2.6 .5 CD032 BC49
+V NV01 1.6 -2.6 -.5 CD032 BC49
+KE: Bịch! Vua đáp xuống, cách ngai vàng, đúng một bước. {cam=MQ016 vai=NV04 fx=KX002@0,-3.4,.02 sfx=SFX010:.8 rung=.1,.05}
+NV05 CD032 BC49: Mừng bệ hạ hồi cung! Bệ hạ có sao không ạ? {cam=MQ005}
+NV04 CD040 BC16: Trẫm không sao. Trẫm chỉ hỏi một câu. {cam=MQ019}
+NV04 CD030 BC40: Đứa nào, vừa ngồi thử ghế của trẫm? {cam=MQ021 fx=KX010@NV04 sfx=SFX075:.6>1.4}
+
+CANH BC10 {nhac=NH006}
+V NV01 -.7 -1.6 .3 CD048 BC43
+V NV21 1.0 -1.8 -.4 CD055 BC41
+NV21 CD055 BC41: Ngai còn ấm! Quạt đi, quạt cho nguội mau lên! {vai=NV21+NV01}
+NV01 CD085 BC43: Quạt rồi! Mà nó còn thơm mùi bánh bao! {cam=MQ019}
+NV21 CD042 BC48: Cứ nói là, mùi của trời. {cam=MQ007 sfx=SFX086:.5>1.2}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.8 -3.4 .4 CD022 BC40
+V NV05 .9 -3.2 -.4 CD021 BC52
+V NV01 1.9 -2.7 -.6 CD021 BC52
+- .9 NV05 CD021 BC31 {cam=MQ007 vai=NV05 fx=KX083@NV05}
+NV05 CD107 BC54: Muôn tâu, không có ai ạ! {vai=NV05+NV04}
+NV04 CD095 BC08: Ở trên cao, trẫm nhìn thấy hết. Bốn mươi hai người! {cam=MQ014 sfx=SFX075:.5>2}
+NV01 CD028 BC14: Bốn mươi mốt thôi ạ! Quan quân sư chưa kịp ngồi! {cam=MQ019 sfx=SFX086:.6>1.8}
+
+CANH BC16 {nhac=NH029}
+V NV01 -.7 -3.4 .3 CD060 BC52
+V NV04 1.0 -3.2 -.4 CD021 BC16
+NV04 CD040 BC12: Cái cờ trắng này, treo để làm gì? {vai=NV04+NV01}
+NV01 CD067 BC43: Dạ, lật mặt sau ạ! Chúc mừng bệ hạ, đáp đất an toàn! {cam=MQ019 sfx=SFX074:.5>.5}
+NV04 CD042 BC45: Chu đáo quá. Thưởng cho nhà ngươi, ngồi ghế trẫm một ngày!
+NV01 CD037 BC03: Thật ạ? {cam=MQ014}
+NV04 CD049 BC04: Thật. Nếu bàn tay kia có xuống, thì nó nhấc nhà ngươi đi! {cam=MQ007 sfx=SFX086:.5>2.6}
+- 2.6 NV01 CD057 BC42 {cam=MQ002 vai=NV01 sfx=SFX112:.6}
+
+CANH BC08 {nhac=NH005}
+V NV04 -.8 -3.4 .4 CD021 BC47
+V NV21 .9 -3.2 -.4 CD076 BC49
+NV21 CD076 BC49: Muôn tâu, chuyến đi trên trời, có gì đáng ghi vào sử sách ạ? {vai=NV21+NV04}
+NV04 CD042 BC47: Ghi là, trẫm lên trời, để dạy ông trời đánh cờ! {cam=MQ014 sfx=SFX086:.4>2.6}

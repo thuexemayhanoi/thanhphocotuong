@@ -1,0 +1,141 @@
+TAP CT14 | Tận cùng thiên hạ
+TIEUDE Tốt đi tới tận cùng bàn cờ rồi mới biết mình hết đường! | Tiểu Tốt Giang Hồ Tập 14 #Shorts
+MOTA Tốt cờ tướng cứ tiến mãi rồi cũng chạm hàng cuối. Hết đường tiến, không được lùi, Tiểu Tốt chỉ còn biết đi ngang. Anh bèn mở đội giao hàng ngang, cho tới khi gặp vị khách ở ngay sau lưng.
+THE cờ tướng, luật cờ tướng, tốt xuống đáy, quân tốt cờ tướng, tốt qua sông, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA HẾT ĐƯỜNG RỒI! {canh=1 t=2.0}
+
+CANH BC49 {nhac=NH040}
+V NV01 0 -3.6 0 VT007 BC38
+NV01 VT007 BC39: Tiến lên! Ơ, giáo đâm phải cái gì thế này? {cam=MQ014 fx=KX015@0,-4.3,.6 sfx=SFX081:.7>.4 rung=.4,.04}
+NV01 CD112 BC12: Bầu trời, nó cứng! {cam=MQ019 fx=KX011@NV01 sfx=SFX049:.6>.6}
+KE: Đi thẳng mãi cả đời, cuối cùng, anh chạm vào mép thiên hạ. {cam=MQ035 vai=NV01 sfx=SFX088:.4}
+
+CANH BC49 {nhac=NH040}
+V NV01 -.8 -3.4 .4 CD109 BC15
+V NV43 .9 -3.0 -.4 CD097 BC01
+NV43 CD085 BC02: Chào cậu. Đây là hàng cuối. Hết bàn cờ rồi. {vai=NV43+NV01}
+NV01 CD028 BC13: Hết? Thế con tiến đi đâu nữa ạ? {cam=MQ019}
+NV43 CD041 BC01: Không đi đâu cả. {cam=MQ007}
+NV01 CD042 BC15: Thế con lùi về nhà vậy.
+NV43 CD025 BC03: Lính Tốt mà đòi lùi! Lâu lắm, ta mới được cười thế này! {cam=MQ014 sfx=SFX086:.4>1.6}
+
+CANH BC49 {nhac=NH034}
+V NV01 0 -3.6 0 CD102 BC10
+NV01 CD102 BC10: Tiến thì đụng trời. Lùi thì phạm luật. Ta mắc kẹt ở đây rồi! {cam=MQ016 fx=KX022@0,-3,0}
+KE: Tốt xuống tới đáy bàn cờ, chỉ còn một cách đi. {cam=MQ002 vai=NV01}
+NV01 CD040 BC59: Khoan. Còn hai bên trái phải! {cam=MQ019 fx=KX043@NV01}
+NV01 CD010 BC23: Đi ngang! Ta vẫn đi ngang được! {cam=MQ031 fx=KX019@NV01.chest}
+
+CANH BC03 {nhac=NH001}
+V NV01 -.7 -3.6 .2 CD010 BC02
+V NV37 1.1 -3.0 -.5 CD021 BC08
+NV37 CD054 BC08: Cái ấm này nặng quá. Mà nhà bà ngoại, ở tận cuối phố! {cam=MQ005}
+NV01 CD042 BC48: Cuối phố, về bên nào? {vai=NV01+NV37}
+NV37 CD030 BC12: Bên kia, thẳng một đường ngang!
+NV01 CD037 BC22: Ngang à? Ngang, thì đúng nghề của ta! {cam=MQ014 fx=KX085@NV01}
+
+CANH BC03 {nhac=NH009}
+V NV01 0 -3.6 0 CD078 BC03
+NV01 CD078 BC04: Giao hàng ngang đây! Không tiến, không lùi, giá rẻ bất ngờ! {cam=MQ014 sfx=SFX080:.4}
+KE: Thế là cả thiên hạ, có đội giao hàng đầu tiên, chỉ biết đi ngang. {cam=MQ036 vai=NV01}
+- 1.4 NV01 CD010 BC05 {cam=MQ031 vai=NV01 fx=KX024@NV01.chest sfx=SFX007:.4}
+NV01 CD095 BC57: Một ấm, một đồng! Hai con gà, hai đồng! {cam=MQ007 sfx=SFX054:.5>1.2}
+
+CANH BC03 {nhac=NH013}
+V NV38 -.8 -3.3 .4 CD023 BC50
+V NV01 .9 -3.5 -.4 CD010 BC02
+NV38 CD023 BC50: Mang bức thư này, tới nóc nhà đối diện. {vai=NV38+NV01}
+NV01 CD040 BC33: Nóc nhà ạ? Con chỉ đi ngang, chứ có đi lên đâu! {cam=MQ019}
+NV38 CD042 BC08: Vậy đặt ở chân tường. Người ấy, sẽ tự nhảy xuống. {cam=MQ007}
+NV01 CD049 BC04: Thư tình hay thư thách đấu ạ? Để con còn tính phí. {cam=MQ005 sfx=SFX086:.4>2.4}
+
+CANH BC03 {nhac=NH010}
+V NV26 -.8 -3.3 .4 CD021 BC02
+V NV01 .9 -3.4 -.4 CD013 BC21
+NV26 CD078 BC23: Giao hộ chị ba vò rượu! Đừng có lắc! {vai=NV26+NV01}
+NV01 CD013 BC21: Đi ngang mà không lắc, thì khó lắm chị ạ! {cam=MQ019 vat=DC014@.9,-3.8,.0,1 fx=KX009@NV01}
+NV26 CD022 BC40: Vỡ một vò, đền hai vò! {cam=MQ007 vat=DC014@.9,-3.8,.0,1}
+- 1.2 NV01 CD010 BC39 {cam=MQ034 vai=NV01 sfx=SFX065:.6>.6}
+NV01 CD028 BC52: À, cái vò ấy, nó tự hết ạ. {cam=MQ019 sfx=SFX086:.5>1.3}
+
+CANH BC07 {nhac=NH017}
+V NV09 -.8 -3.4 .4 CD021 BC16
+V NV01 .9 -3.4 -.4 CD010 BC02
+NV09 CD030 BC16: Lính Đỏ kia! Sao cứ đi qua đi lại, trước cửa cung ta? {vai=NV09+NV01}
+NV01 CD032 BC49: Dạ, con giao cơm trưa ạ! Của bệ hạ, một suất, không hành! {cam=MQ005}
+NV09 CD028 BC12: Không hành thật à? {cam=MQ019 fx=KX011@NV09}
+NV09 CD059 BC60: Cho qua! Từ nay, ngày nào cũng giao cho trẫm! {cam=MQ014 sfx=SFX120:.6>.6}
+
+CANH BC03 {nhac=NH004}
+V NV01 -.6 -3.6 .3 CD010 BC05
+V NV14 1.0 -3.4 -.4 CD014 BC40
+NV14 CD023 BC40: Đứng lại! Đường này là đường của ta! {vai=NV14+NV01}
+NV01 CD042 BC31: Thế ngươi có tránh được không?
+NV14 CD021 BC41: Ta chưa qua sông. Ta chỉ biết đi thẳng. {cam=MQ019}
+NV01 CD025 BC03: Thế thì, cứ đi thẳng đi! Đi xong, là ta qua! {cam=MQ014 sfx=SFX086:.4>1.8}
+- 1.0 NV14 CD009 BC39 {cam=MQ033 vai=NV14 sfx=SFX009:.5}
+
+CANH BC07 {nhac=NH021}
+V NV12 -.8 -3.2 .4 CD023 BC40
+V NV10 .9 -3.0 -.4 CD085 BC48
+NV12 CD023 BC40: Lính địch, đứng ngay cạnh cung ta! Sao không ai bắt? {vai=NV12+NV10}
+NV10 CD085 BC48: Bắt hắn, thì trưa nay ai giao cơm? {cam=MQ019}
+- .9 NV12 CD042 BC31 {cam=MQ007 vai=NV12 fx=KX083@NV12}
+NV12 CD049 BC24: Đặt cho ta, một suất nữa nhé. {cam=MQ005 sfx=SFX086:.5>1.4}
+
+CANH BC03 {nhac=NH005}
+V NV01 0 -3.5 0 CD075 BC57
+NV01 CD075 BC57: Hôm nay, chín mươi chín đơn! Sắp đủ tiền mua cả tiệm bánh! {cam=MQ019 sfx=SFX057:.5}
+- 1.3 NV01 CD028 BC12 {cam=MQ002 vai=NV01 vat=DC131@1.8,-3.6,2.2,1.7~.3,-4.0,.1,.9 sfx=SFX072:.4}
+NV01 CD099 BC13: Đơn thứ một trăm. Trả gấp mười lần! {cam=MQ014 fx=KX025@NV01.chest}
+NV01 CD004 BC23 .2: Nhận! Nhận ngay! {cam=MQ002 codinh=1 xa=1.3}
+
+CANH BC03 {nhac=NH024}
+V NV01 -.4 -3.7 .2 CD040 BC41
+V NV34 .5 -2.3 -.1 CD021 BC02
+KE: Món hàng, là một bát canh nóng. Còn địa chỉ, ghi gần lắm. {cam=MQ036 vai=NV01}
+NV01 CD040 BC41: Khách đâu nhỉ? Bên trái không có. Bên phải cũng không! {cam=MQ005}
+NV34 CD031 BC05: Tôi đây! Ở đây này! {cam=MQ019 vai=NV34}
+NV01 CD052 BC13: Hả? Tiếng ở đằng sau! {cam=MQ021 fx=KX011@NV01 sfx=SFX104:.6}
+
+CANH BC03 {nhac=NH027}
+V NV01 -.5 -3.7 .3 CD067 BC39
+V NV34 .6 -2.4 -.3 CD021 BC16
+NV34 CD031 BC02: Có một bước thôi! Lùi lại, là tới! {vai=NV34+NV01}
+NV01 CD053 BC10: Một bước! Mà là một bước lùi! {cam=MQ019 fx=KX020@NV01}
+NV34 CD095 BC04: Trả gấp hai mươi lần đấy nhé!
+NV01 CD054 BC43: Đừng có tăng nữa! Càng tăng, ta càng đau! {cam=MQ014 fx=KX044@NV01 sfx=SFX110:.5>1.9}
+
+CANH BC03 {nhac=NH022}
+V NV01 -.7 -3.6 .2 CD013 BC23
+V NV37 1.0 -3.1 -.4 CD021 BC02
+NV37 CD021 BC12: Anh ơi, bát canh thơm thế! Anh giao cho ai? {vai=NV37+NV01}
+NV01 CD013 BC47: Khách sộp! Trả gấp mười. Giao xong bát này, ta nghỉ hưu! {cam=MQ014 fx=KX089@NV01.chest}
+NV37 CD042 BC15: Khách trả cao thế, coi chừng có bẫy đấy anh.
+NV01 CD025 BC22: Bẫy gì! Đời ta, chỉ sợ có hai thứ. Đói, và phía sau! {cam=MQ019 sfx=SFX086:.4>3}
+
+CANH BC03 {nhac=NH019}
+V NV01 -.5 -3.7 .2 CD042 BC56
+V NV34 .6 -2.5 -.3 CD023 BC08
+NV01 CD042 BC56: Ta không lùi được. Nhưng mà, khách thì tiến được! {cam=MQ019 fx=KX043@NV01}
+NV34 CD042 BC16: Ý anh là, tôi tự đi ra lấy? {vai=NV34+NV01}
+NV01 CD060 BC49: Đấy gọi là, dịch vụ khách hàng chủ động! {cam=MQ014 sfx=SFX086:.4>1.8}
+NV34 CD044 BC03: Hay! Thế thì, tiền công cũng tự về túi tôi! {cam=MQ007 sfx=SFX055:.6>1.6}
+
+CANH BC49 {nhac=NH040}
+V NV01 -.8 -3.4 .4 CD034 BC09
+V NV43 .9 -3.0 -.4 CD085 BC02
+NV01 CD102 BC58: Đi tận cùng thiên hạ, mà mất đơn to nhất, vì một bước chân! {vai=NV01+NV43}
+NV43 CD085 BC01: Đời lính Tốt là thế. Thứ mình cần, hay ở ngay sau lưng.
+NV01 CD042 BC45: Câu ấy hay quá. Con chép lại được không? {cam=MQ019}
+NV43 CD031 BC04: Được chứ. Một chữ, một đồng! {cam=MQ007 sfx=SFX086:.5>1.2}
+- 3.2 NV01 CD057 BC42 {cam=MQ002 vai=NV01 fx=KX081@NV01 sfx=SFX110:.5>.3}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV24 -.8 -3.0 .4 CD021 BC02
+V NV34 .9 -3.2 -.4 CD047 BC60
+KE: Còn vị khách kia, từ đấy, ngày nào cũng đặt món. {cam=MQ028 vai=NV24+NV34}
+NV24 CD042 BC16: Sao bác toàn chọn địa chỉ, ngay sau lưng người ta thế? {vai=NV24+NV34}
+NV34 CD049 BC04: Vì không giao được, thì được ăn miễn phí! {cam=MQ019 sfx=SFX086:.5>1.7}
+NV24 CD030 BC40: Thế tô này, ăn ngay trước mặt tôi. Trả tiền! {cam=MQ014}

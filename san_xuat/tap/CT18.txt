@@ -1,0 +1,155 @@
+TAP CT18 | Một trăm kiếp làm lính
+TIEUDE Chơi lại 100 ván cờ, Tốt thuộc lòng cả tương lai! | Tiểu Tốt Giang Hồ Tập 18 #Shorts
+MOTA Sau một trăm ván cờ chơi đi chơi lại, Tiểu Tốt thuộc mọi nước đi và mở sạp tiên tri. Trận nào cũng đoán trúng, cho tới khi người ngồi vào bàn là một đứa bé năm tuổi không biết luật cờ tướng.
+THE cờ tướng, luật cờ tướng, ván cờ tướng, khai cuộc cờ tướng, quân tốt cờ tướng, học cờ tướng, cờ tướng cho bé, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA BIẾT TRƯỚC TƯƠNG LAI! {canh=1 t=2.0}
+
+CANH BC13 {nhac=NH039}
+V NV01 0 -3.5 0 CD023 BC18
+NV01 CD095 BC18: Ba, hai, một. Né! {cam=MQ019}
+- 1.1 NV01 VT011 BC01 {cam=MQ002 vai=NV01 vat=DC031@-2.4,-3.3,.95,1>.05~2.6,-3.3,.9,.7 sfx=SFX027:.7>.2}
+NV19 CD028 BC13: Ơ? Ta còn chưa kịp ném, mà nó đã né rồi! {cam=MQ002 vai=NV01 fx=KX012@NV01}
+KE: Anh biết trước. Vì ngày hôm nay, anh đã sống lại một trăm lần. {cam=MQ035 vai=NV01}
+
+CANH BC13 {nhac=NH038}
+V NV01 -.8 -3.4 .4 CD092 BC18
+V NV14 .9 -3.4 -.4 CD021 BC12
+NV14 CD042 BC16: Một trăm lần là thế nào? {vai=NV14+NV01}
+NV01 CD095 BC35: Hết một ván cờ, ông trời xếp lại quân. Thế là, quay lại từ đầu! {cam=MQ019 fx=KX027@NV01.chest}
+NV01 CD095 BC18: Ván nào cũng thế. Pháo vào giữa, Mã nhảy lên, còn ta, thì chết ở nước thứ chín. {cam=MQ014}
+NV14 CD028 BC13: Chết á? Thế ai giết? {cam=MQ007}
+- .9 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01 sfx=SFX086:.4>.6}
+NV01 CD030 BC50: Ngươi đấy. {cam=MQ019 sfx=SFX075:.5>.3}
+
+CANH BC13 {nhac=NH006}
+V NV01 -.8 -3.4 .4 CD049 BC04
+V NV14 .9 -3.4 -.4 CD055 BC54
+NV14 CD032 BC54: Một trăm lần cơ à? Cho ta xin lỗi nhé. {vai=NV14+NV01}
+NV01 CD041 BC01: Không sao. Lần thứ ba mươi, ngươi còn khóc nữa mà. {cam=MQ019}
+NV14 CD042 BC36: Ta mà khóc á? Đừng kể cho ai đấy! {cam=MQ007}
+NV01 CD058 BC04: Một cái bánh, là ta quên ngay! {cam=MQ014 sfx=SFX086:.5>1}
+
+CANH BC13 {nhac=NH005}
+V NV01 0 -3.4 0 CD056 BC47
+V NV03 -1.6 -2.6 .5 CD021 BC12
+V NV08 1.6 -2.6 -.5 CD021 BC12
+NV01 CD078 BC04: Tiên tri đây! Biết trước tương lai! Mỗi câu, một cái bánh! {cam=MQ014 sfx=SFX082:.6}
+NV03 CD022 BC16: Thế nói xem, sáng nay ta làm gì? {cam=MQ005}
+NV01 CD042 BC19: Đại ca, sẽ bước vào giữa sân. Rồi hắt hơi. {cam=MQ019}
+- 1.3 NV03 CD093 BC27 {cam=MQ007 vai=NV03 sfx=SFX106:.6>.6}
+NV08 CD044 BC13: Thần thánh! Lấy cho ta hai câu! {cam=MQ014 sfx=SFX085:.5}
+
+CANH BC13 {nhac=NH010}
+V NV08 -.8 -3.4 .4 CD021 BC23
+V NV01 .9 -3.4 -.4 CD042 BC19
+NV08 CD031 BC23: Bao giờ thì ta lấy được vợ? {vai=NV08+NV01}
+NV01 CD042 BC19: Cái đó, ván nào cũng chưa kịp thấy. {cam=MQ019}
+NV08 CD042 BC09: Chưa kịp thấy, là sao?
+NV01 CD049 BC54: Là nước thứ mười hai, Mã bị bắt. {cam=MQ007}
+NV08 CD026 BC10: Trả bánh lại cho ta! {cam=MQ014 fx=KX020@NV08 sfx=SFX086:.5>.8}
+
+CANH BC06 {nhac=NH018}
+V NV04 -.8 -3.4 .4 CD021 BC23
+V NV01 .9 -3.4 -.4 CD032 BC49
+KE: Tiếng lành đồn xa. Vua cũng cho gọi. {cam=MQ036 vai=NV04+NV01}
+NV04 CD049 BC15: Nói nhỏ cho trẫm nghe. Hôm nay, ai chiếu trẫm? {vai=NV04+NV01}
+NV01 CD095 BC56: Giờ Tỵ, Xe Đen chiếu dọc. Giờ Ngọ, Mã chiếu góc. Giờ Mùi, thì bí. {cam=MQ019}
+NV04 CD028 BC13: Bí à? Thế trẫm phải làm sao? {cam=MQ021}
+NV01 CD049 BC04: Bệ hạ ăn trưa sớm hơn một chút ạ! {cam=MQ007 sfx=SFX086:.5>1.4}
+
+CANH BC12 {nhac=NH019}
+V NV17 -.8 -3.0 .4 CD022 BC40
+V NV01 .9 -3.2 -.4 CD021 BC47
+NV17 CD030 BC40: Mở sạp tiên tri, có giấy phép không? {vai=NV17+NV01}
+NV01 CD042 BC19: Bẩm, quan sẽ phạt con ba đồng. {cam=MQ019}
+NV17 CD028 BC12: Ơ, ta định phạt ba đồng thật!
+NV01 CD042 BC19: Rồi quan nghĩ lại. Vì quan muốn hỏi, bao giờ được thăng chức. {cam=MQ014}
+NV17 CD049 BC49: Thế, bao giờ hả con? {cam=MQ007 sfx=SFX086:.6>.7}
+
+CANH BC16 {nhac=NH009}
+V NV23 -.8 -3.2 .4 CD021 BC02
+V NV01 .9 -3.4 -.4 CD060 BC47
+NV01 CD060 BC47: Dì Bao, ba nhịp nữa, dì sẽ hỏi con, ăn mấy cái? {vai=NV01+NV23}
+NV23 CD028 BC12: Cậu ăn mấy cái? Ơ, sao cậu biết? {cam=MQ019}
+NV01 CD094 BC22: Con còn biết, dì sẽ cho con ghi nợ! {cam=MQ014}
+NV23 CD030 BC40: Cái đấy, thì sai bét! {cam=MQ007 sfx=SFX086:.5>.8}
+
+CANH BC24 {nhac=NH015}
+V NV01 0 -3.6 0 CD092 BC18 {z=.42}
+KE: Rồi, tới ván thứ một trăm linh một. {cam=MQ035 vai=NV01}
+NV01 CD095 BC18: Giờ, ông trời sẽ đẩy Pháo vào giữa. Như mọi khi. {cam=MQ019}
+NV46 CD021 BC03: Ông ơi, hôm nay cho cháu chơi nhé! {cam=MQ016 vai=NV01 sfx=SFX112:.6}
+NV01 CD028 BC13: Khoan! Giọng này, một trăm ván rồi, chưa có! {cam=MQ021 fx=KX011@NV01}
+
+CANH BC57 {nhac=NH034}
+V NV01 -.6 -3.5 .3 CD034 BC09
+V NV02 1.0 -3.4 -.4 CD021 BC09
+NV02 CD042 BC09: Biết trước hết mọi chuyện, chắc là vui lắm nhỉ? {vai=NV02+NV01}
+NV01 CD042 BC09: Không. Chuyện cười nào, ta cũng nghe một trăm lần rồi. {cam=MQ019}
+NV02 CD042 BC29: Con ngựa nhà ta, sáng nay nó nói tiếng người đấy.
+- .9 NV01 CD028 BC12 {cam=MQ006 vai=NV01 fx=KX011@NV01}
+NV01 CD025 BC51: Câu này, lần đầu tiên ta nghe! {cam=MQ014 sfx=SFX086:.5>1.2}
+
+CANH BC13 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD029 BC14
+V NV19 .9 -3.3 -.4 CD022 BC08
+NV19 CD022 BC08: Tiên tri! Nước đầu tiên, ông trời đi con gì? {vai=NV19+NV01}
+NV01 CD042 BC41: Dạ, con, con không biết ạ! {cam=MQ019 fx=KX009@NV01}
+NV46 CD021 BC03: Con ngựa! Con ngựa thích đi dạo! {cam=MQ002 vai=NV01+NV19 sfx=SFX112:.5}
+NV19 CD028 BC13: Đi dạo? Nước đấy, ở trong sách nào? {cam=MQ014 sfx=SFX086:.5>1.7}
+
+CANH BC16 {nhac=NH025}
+V NV48 0 -3.2 .25 MA002 BC02 {ten=NV48}
+V NV01 -1.4 -3.6 .4 CD028 BC13
+NV46 CD021 BC03: Chú lính bé xíu, lên cưỡi ngựa đi! Cháu cho chú đi ăn kem! {cam=MQ002 vai=NV01+NV48 sfx=SFX014:.5>1}
+NV01 CD054 BC43: Luật cờ tướng, làm gì có nước này! {cam=MQ019}
+NV46 CD021 BC02: Cháu có biết luật đâu! {cam=MQ014 vai=NV01 sfx=SFX086:.6>.8}
+
+CANH BC56 {nhac=NH009}
+V NV14 -.8 -3.4 .4 CD014 BC41
+V NV01 .9 -3.4 -.4 CD015 BC60
+NV14 CD042 BC41: Theo sách, giờ này ta phải bắt ngươi rồi. {vai=NV14+NV01}
+NV01 CD098 BC02: Bắt thì bắt. Nhưng ăn thử một miếng đã! {cam=MQ019}
+- .9 NV14 CD015 BC12 {cam=MQ007 vai=NV14 fx=KX042@NV14}
+NV14 CD049 BC36: Thôi, để kiếp sau. {cam=MQ014 sfx=SFX086:.5>.7}
+
+CANH BC56 {nhac=NH002}
+V NV01 -.7 -3.4 .3 CD015 BC45
+V NV41 1.0 -3.0 -.4 CD037 BC03
+KE: Một trăm kiếp, kiếp nào anh cũng chết ở nước thứ chín. {cam=MQ028 vai=NV01 vat=DC169@-.1,-2.2,0,1}
+KE: Kiếp này, ở nước thứ chín, anh ngồi ăn kem. {cam=MQ019 vai=NV01 vat=DC169@-.1,-2.2,0,1}
+NV01 CD026 BC45: Ngon quá! Ta sống lại cả trăm lần, mà chưa biết vị kem! {cam=MQ014 fx=KX042@NV01 vat=DC169@-.1,-2.2,0,1}
+NV41 CD031 BC05: Anh ơi, ăn nữa không? Em trả! {cam=MQ007 vat=DC169@-.1,-2.2,0,1}
+
+CANH BC13 {nhac=NH001}
+V NV19 -.8 -3.3 .4 CD050 BC23
+V NV14 .9 -3.4 -.4 CD037 BC23
+V NV03 1.9 -2.8 -.5 CD031 BC24
+NV19 CD050 BC23: Bé ơi! Chú Hổ Tướng cũng thích ăn kem! {cam=MQ014 sfx=SFX084:.5}
+NV14 CD031 BC24: Chú Tốt Đen nữa! Chú đứng ngoan nhất trại! {cam=MQ019}
+NV03 CD037 BC23: Cho chú vị dưa hấu! {cam=MQ007 sfx=SFX086:.4>.9}
+KE: Cả trại xếp hàng, xin được một nước đi sai luật. {cam=MQ036 vai=NV19}
+
+CANH BC56 {nhac=NH015}
+V NV01 -.7 -3.4 .3 CD037 BC23
+V NV48 1.3 -2.6 -.5 MA004 BC02
+NV46 CD021 BC03: Bây giờ, chú lính với con ngựa, chơi trốn tìm! {cam=MQ002 xa=1.2 vai=NV01+NV48 sfx=SFX112:.4}
+NV01 CD040 BC41: Con ngựa to thế kia, trốn vào đâu được? {cam=MQ019}
+NV46 CD021 BC02: Trốn sau cái kem! {cam=MQ014 vai=NV01 sfx=SFX086:.6>.6}
+
+CANH BC06 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD040 BC15
+V NV05 .9 -3.2 -.4 CD021 BC52
+NV04 CD040 BC15: Giờ Mùi rồi. Sao chưa ai chiếu bí trẫm? {vai=NV04+NV05}
+NV05 CD032 BC52: Muôn tâu, quân Đen đi ăn kem hết rồi ạ. {cam=MQ019}
+NV04 CD028 BC13: Thế quân của trẫm đâu? {cam=MQ014}
+NV05 CD049 BC04: Dạ, đi trả tiền kem ạ! {cam=MQ007 sfx=SFX086:.6>.9}
+
+CANH BC24 {nhac=NH038}
+V NV01 -.7 -3.6 .3 CD021 BC45 {z=.42}
+V NV14 .9 -3.6 -.3 CD015 BC60 {z=.42}
+NV45 CD021 BC02: Thôi, tới giờ ngủ rồi. Để ông xếp lại quân nào. {cam=MQ016 vai=NV01+NV14 sfx=SFX071:.6>1.8}
+NV01 CD050 BC37: Bé ơi! Mai lại sang chơi nhé! {cam=MQ019}
+NV46 CD021 BC03: Mai cháu cho chú Tốt đi bơi! {cam=MQ002 vai=NV01+NV14 sfx=SFX112:.4}
+- 2.8 NV01 CD037 BC03 {cam=MQ014 vai=NV01 fx=KX037@NV01.chest NV14=CD037/BC03 sfx=SFX085:.5}

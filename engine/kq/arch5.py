@@ -127,3 +127,17 @@ def _(A): A.lathe([(.15, 0), (.18, .06), (.18, .14), (.15, .20)], g('gloss', '#2
 def _(A): [A.cyl(V(.34*math.cos(a), .34*math.sin(a), 0), V(0, 0, .72), .020, wood('#7a4a2c')) for a in np.arange(3)*2*PI/3+.5]; A.ball((0, 0, .74), .045, brass()); d = norm(V(0, -1, .28)); C = V(0, 0, .82); [A.cyl(C+d*a, C+d*b, r, m) for a, b, r, m in ((-.34, -.12, .034, brass()), (-.13, .14, .044, g('leather', '#5a2a1c')), (.13, .42, .056, brass()))]; [A.torus(C+d*q, r, .008, brass('#a8803a'), R=frame(d), seg=24) for q, r in ((-.34, .035), (-.12, .045), (.14, .057), (.42, .058))]; A.lathe([(.01, 0), (.052, .002)], g('gloss', '#8ac0d8', r=.04), c=C+d*.421, R=frame(d), seg=22, cap=(1, 0))
 @a_('VK070', 'Chiến thuyền nhỏ mũi sắt', 'vukhi', 2.4)
 def _(A): n = 19; T = L_(-1, 1, n); W = lambda t: .55*(1-abs(t)**2.6)+.02; H = lambda t: .06+.30*abs(t)**3; A.sheet([[V(W(t)*math.sin(a), 1.9*t, H(t)+.46*(1-math.cos(a))) for a in L_(-1.4, 1.4, 11)] for t in T], wood('#5a3a28', 'Y'), th=.045); A.lathe([(.09, 0), (.05, .30), (.001, .62)], st('#5a5e64'), c=(0, -1.72, .44), R=RX, seg=10); [A.box((s*.52, y, .60), (.05, .42, .46), g('leather', c), b=.04) for s in (-1, 1) for y, c in ((-.7, '#8a2a20'), (-.2, '#b98a3c'), (.3, '#8a2a20'), (.8, '#b98a3c'))]; [A.box((0, y, .34), (.95*W(y/1.9)/.55*1.0, .18, .04), wood('#8a5a34', 'X'), b=.01) for y in (-.8, 0, .8)]; [A.cyl(V(s*.45, y, .55), V(s*1.25, y+.25, .02), .018, wood('#a8783f')) for s in (-1, 1) for y in (-.45, .05, .55)]; banner(A, (0, 1.45, .25), '#a3261d', 1.7, w=.4)
+def bantay(A, kep=1., da='#d98f5f'):
+    """bàn tay kỳ thủ: gốc ở đầu ngón, tay áo vươn lên trời; kep 1 = chụm ngón cái và ngón trỏ, 0 = xoè"""
+    m = M.get('skin', da); mg = g('gloss', '#f3c9ae', r=.35); h = 2.35
+    A.box((.12, .06, h+.55), (1.42, .60, 1.42), m, b=.27); A.ball((-.42, -.10, h+.55), (.36, .34, .55), m, e=2.3); A.cyl(V(.05, .06, h+1.0), V(.05, .06, h+1.9), .50, m)
+    for i, (x, L, r) in enumerate(((-.36, 1.45, .205), (.02, 1.60, .215), (.40, 1.48, .205), (.74, 1.15, .175))):
+        b = V(x, .0, h-.02); u = kep*(1. if i < 1 else .55); xo = (1-kep)*(x-.15)*.45; k1 = b+V(xo*.5+(-.02 if i else .0), -.18-.42*u, -L*.50); k2 = k1+V(xo*.5+(.16*kep if i == 0 else 0), -.05+.30*u, -L*(.52-.02*u)); k2 = k1+V((.20*kep if i == 0 else xo*.5), -.10+.25*u, -L*.50)
+        A.tube([b+(b-k1)*.25, b, k1, k2], lambda t, r=r: r*(1.05-.16*t), m, seg=18, n=26, up=(0, 1, 0)); A.ball(k2, r*.90, m, seg=18); d = norm(k2-k1); A.ball(k2+d*r*.15+V(0, -r*.62, .02), (r*.55, r*.30, r*.62), mg, seg=14)
+        i or setattr(A, 'dich', k2)
+    b = V(-.62, -.14, h+.42); k1 = V(-1.02-.30*(1-kep), -.42, h-.36); k2 = V(-.52-.98*(1-kep), -.52, A.dich[2]+.10+.75*(1-kep)); A.tube([b+(b-k1)*.3, b, k1, k2], lambda t: .27*(1.02-.16*t), m, seg=18, n=26, up=(0, 1, 0)); A.ball(k2, .222, m, seg=18); A.ball(k2+V(-.02, -.15, .02), (.13, .07, .15), mg, seg=14)
+    A.lathe([(.50, h+1.55), (.78, h+1.38), (.86, h+1.5), (1.05, h+3.2), (1.35, h+7.0), (.01, h+7.1)], clo('#2f4a7a'), c=(.05, .06, 0), seg=40); A.lathe([(.76, h+1.34), (.88, h+1.36), (.92, h+1.70), (.82, h+1.72)], clo('#e9dcc0'), c=(.05, .06, 0), seg=40)
+@a_('DC181', 'Bàn tay trên trời, chụm hai ngón', 'daocu', 3)
+def _(A): bantay(A, 1.)
+@a_('DC182', 'Bàn tay trên trời, xoè năm ngón', 'daocu', 3)
+def _(A): bantay(A, .12)

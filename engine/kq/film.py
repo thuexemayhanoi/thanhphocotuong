@@ -12,7 +12,7 @@ def envl(wav, fps=100):
 class Actor:
     def __init__(s, d, voices, words=None):
         s.d = d; s.c = make(d['ma']); s.key = d.get('ten', d['ma']); s.seed = sum(map(ord, s.key)); s.pos = np.array(list(d['o'])+[0]*(3-len(d['o'])), float); s.yaw = d.get('huong', 0.); s.tr = d['dien']; s.lib = MV.LIB if s.c.human else MV.QL; s.say = []; s.ride = d.get('cuoi')
-        for l in d.get('thoai', []): e, f = envl(voices[l['id']]); s.say.append((l['t'], len(e)/f, EX.lips(l['loi'], e, f, 0, None)))
+        for l in [l for l in d.get('thoai', []) if l['id'] in voices or not os.environ.get('UOC')]: e, f = envl(voices[l['id']]); s.say.append((l['t'], len(e)/f, EX.lips(l['loi'], e, f, 0, None)))
         s.last = None; s.t = 0.; s.nhe_duoc = True
     def seg(s, t):
         i = max(j for j, q in enumerate(s.tr) if q[0] <= t+1e-6); return i, s.tr[i]

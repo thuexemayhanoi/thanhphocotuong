@@ -1,0 +1,148 @@
+TAP CT16 | Hai nước chỉ là một ván cờ
+TIEUDE Tốt phát hiện cả thế giới chỉ là một ván cờ tướng! | Tiểu Tốt Giang Hồ Tập 16 #Shorts
+MOTA Nghe trộm tiếng trên trời, Tiểu Tốt và Mã Tiểu Thư phát hiện hai nước chỉ là một ván cờ. Thay vì hoảng sợ, họ mở dịch vụ mách nước cho cả hai kỳ thủ để đổi lấy bánh. Và bánh trên trời thì to lắm.
+THE cờ tướng, luật cờ tướng, ván cờ tướng, đánh cờ tướng, chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, cờ tướng hay, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA THẾ GIỚI LÀ BÀN CỜ! {canh=3 t=2.0}
+
+CANH BC57 {nhac=NH037}
+V NV01 -.7 -3.5 .3 CD112 BC12
+V NV02 .9 -3.4 -.4 CD021 BC16
+NV45 CD021 BC01: Đi con nào bây giờ nhỉ? {cam=MQ016 vai=NV01+NV02 sfx=SFX090:.4}
+NV01 CD028 BC13: Cô nghe thấy gì không? Ông trời, đang phân vân! {cam=MQ019 fx=KX011@NV01}
+NV02 CD040 BC33: Ông trời mà cũng phân vân, thì mình sống thế nào? {cam=MQ007 sfx=SFX086:.4>2}
+
+CANH BC57 {nhac=NH006}
+V NV01 -.7 -3.5 .3 CD112 BC56
+V NV02 .9 -3.4 -.4 CD112 BC56
+KE: Trên vọng gác biên giới, có một chỗ nghe trời rất rõ. {cam=MQ035 vai=NV01+NV02}
+NV45 CD021 BC01: Để ta tiến con Tốt đầu biên lên một bước. {cam=MQ016 vai=NV01 sfx=SFX070:.6>1.8}
+- 1.3 NV01 CD002 BC41 {cam=MQ033 vai=NV01 sfx=SFX104:.5}
+NV01 CD028 BC43: Chân ta! Nó tự bước lên! {cam=MQ021}
+NV02 CD042 BC59: Khoan. Ông ấy bảo tiến Tốt. Thế là anh tiến! {cam=MQ019 fx=KX043@NV02}
+
+CANH BC24 {nhac=NH038}
+V NV01 -.8 -3.7 .3 CD040 BC13 {z=.42}
+V NV02 .9 -3.7 -.3 CD040 BC13 {z=.42}
+KE: Hai người trèo lên chỗ cao nhất. Và lần đầu, họ nhìn thấy tất cả. {cam=MQ035 vai=NV01+NV02}
+NV01 CD030 BC13: Cái sông này, chỉ là một khoảng trống! Còn thành mình, là đường kẻ! {cam=MQ014}
+NV02 CD042 BC59: Hai nước, hoá ra, chỉ là một ván cờ. {cam=MQ019}
+- .9 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD042 BC24: Thế, ai trả lương cho mình nhỉ? {cam=MQ007 sfx=SFX086:.5>1.2}
+
+CANH BC24 {nhac=NH037}
+V NV01 -.8 -3.7 .3 CD042 BC41 {z=.42}
+V NV02 .9 -3.7 -.3 CD021 BC31 {z=.42}
+NV01 CD040 BC12: Kia là Cửu Cung. Nhìn từ trên này, bé như cái khăn tay! {cam=MQ016}
+NV02 CD030 BC03: Còn anh, đứng ngay cạnh cái vết nước trà! {cam=MQ019}
+NV01 CD028 BC59: Hoá ra, trận lụt năm ngoái, là ông ấy làm đổ trà à? {cam=MQ014 fx=KX011@NV01 sfx=SFX086:.5>2.4}
+
+CANH BC13 {nhac=NH027}
+V NV19 -.8 -3.4 .4 CD022 BC08
+V NV01 .9 -3.4 -.4 CD046 BC43
+NV01 CD046 BC43: Báo cáo! Chúng ta sống trên một cái bàn! {vai=NV01+NV19}
+NV19 CD042 BC16: Bàn gì? Bàn ăn, hay là bàn nhậu?
+NV01 CD030 BC12: Bàn cờ! Có hai ông già, đang chơi mình! {cam=MQ019}
+NV19 CD025 BC51: Ha ha! Thảo nào, sáng nào ta cũng thấy đau lưng! {cam=MQ014 sfx=SFX086:.4>1.8}
+
+CANH BC06 {nhac=NH018}
+V NV04 -.8 -3.4 .4 CD022 BC47
+V NV02 .9 -3.3 -.4 CD032 BC01
+NV02 CD032 BC01: Muôn tâu, bệ hạ là một miếng gỗ tròn ạ. {vai=NV02+NV04}
+NV04 CD028 BC13: Trẫm mà tròn á? {cam=MQ019}
+- .9 NV04 CD034 BC34 {cam=MQ039 vai=NV04 fx=KX083@NV04}
+NV04 CD059 BC36: Thôi được. Tròn thì tròn. Nhưng gỗ, phải là gỗ quý! {cam=MQ014 sfx=SFX086:.5>2}
+
+CANH BC57 {nhac=NH019}
+V NV01 -.7 -3.5 .3 CD034 BC09
+V NV02 .9 -3.4 -.4 CD042 BC48
+NV01 CD042 BC09: Biết rồi thì làm gì được. Mình vẫn là quân cờ thôi. {vai=NV01+NV02}
+NV02 CD030 BC04: Khoan. Hai ông ấy, đang bí nước đi. {cam=MQ019}
+NV02 CD049 BC48: Mà mình đứng ngay trên bàn. Mình nhìn rõ hơn hai ông ấy! {cam=MQ007 fx=KX043@NV02}
+NV01 CD037 BC57: Bán lời khuyên! Lấy tiền ông trời! {cam=MQ014 fx=KX025@NV01.chest}
+
+CANH BC57 {nhac=NH005}
+V NV01 -.7 -3.5 .2 CD050 BC23
+V NV02 .9 -3.4 -.4 CD021 BC02
+NV01 CD050 BC07: Ông ơi! Ông áo xanh ơi! Đi con Pháo bên trái ấy! {cam=MQ016 sfx=SFX079:.5}
+NV45 CD021 BC12: Ơ, tiếng ai nhỏ như con muỗi thế? {cam=MQ002 vai=NV01+NV02 sfx=SFX090:.4}
+NV01 CD094 BC47: Muỗi biết đánh cờ ạ! {cam=MQ019}
+NV45 CD021 BC02: Ừ nhỉ. Pháo bên trái, hay đấy! Thưởng cho cháu cái vụn bánh! {cam=MQ016 vai=NV01 sfx=SFX070:.6>3.4}
+- 1.3 NV02 CD028 BC13 {cam=MQ002 xa=1.3 vai=NV02 vat=DC001@.1,-3.6,3.4,5>.1~.1,-3.6,.02,.5 sfx=SFX010:.7>.6 rung=.6,.05}
+
+CANH BC57 {nhac=NH002}
+V NV01 -.8 -3.4 .4 CD037 BC24
+V NV02 1.1 -3.2 -.5 CD021 BC12
+NV01 CD060 BC24: Vụn bánh của ông ấy, bằng cả tháng lương của ta! {vai=NV01+NV02 vat=DC001@.1,-3.3,.02,5}
+NV02 CD042 BC48: Mới một ông thôi đấy. Vẫn còn ông thứ hai. {cam=MQ019 vat=DC001@.1,-3.3,.02,5}
+NV01 CD049 BC04: Mách cả hai bên à? Có ăn gian quá không? {cam=MQ007 vat=DC001@.1,-3.3,.02,5}
+NV02 CD023 BC47: Không ăn gian. Ăn bánh! {cam=MQ014 sfx=SFX086:.5>1.3 vat=DC001@.1,-3.3,.02,5}
+
+CANH BC57 {nhac=NH013}
+V NV01 -.7 -3.5 .3 CD050 BC38
+V NV02 .9 -3.4 -.4 CD095 BC56
+NV02 CD095 BC56: Muốn làm nghề này, phải nhìn trước ba nước. {vai=NV02+NV01}
+NV01 CD095 BC22: Ta nhìn trước ba bữa! Sáng, trưa, với tối! {cam=MQ019 sfx=SFX086:.4>1.6}
+NV02 CD030 BC38: Kìa, Xe Đen sắp quét ngang! Mau, báo ông áo xanh nhảy Mã!
+NV01 CD050 BC07: Ông ơi! Nhảy Mã! Không phải con kia, con đẹp trai hơn ấy! {cam=MQ014}
+
+CANH BC76 {nhac=NH019}
+V NV14 -.8 -3.4 .4 CD021 BC16
+V NV01 .9 -3.4 -.4 CD078 BC04
+KE: Bên kia sông, dịch vụ mở thêm chi nhánh. {cam=MQ036 vai=NV14+NV01}
+NV14 CD023 BC16: Ngươi mách cho cả hai bên, thế rốt cuộc, bên nào thắng? {vai=NV14+NV01}
+NV01 CD095 BC57: Bên nào thắng, cũng được. Miễn là ván cờ, đừng có hết! {cam=MQ019}
+NV14 CD042 BC24: Có tuyển thêm muỗi không? {cam=MQ007 sfx=SFX086:.5>1}
+
+CANH BC57 {nhac=NH017}
+V NV02 -.8 -3.4 .4 CD042 BC56
+V NV14 .9 -3.4 -.4 CD042 BC56
+NV02 CD030 BC38: Bên tôi vừa đi Xe. Bên anh, đáp lại bằng Mã nhé! {vai=NV02+NV14}
+NV14 CD076 BC56: Được. Nhưng Mã của ta đang ngủ trưa. {cam=MQ019}
+NV02 CD042 BC31: Thế thì đi Tượng. Đi chậm thôi, cho ván cờ nó dài.
+NV14 CD100 BC04: Hợp tác vui vẻ! {cam=MQ014 NV02=CD100/BC04 sfx=SFX120:.5>.6}
+
+CANH BC16 {nhac=NH009}
+V NV23 -.8 -3.2 .4 CD054 BC10
+V NV01 .9 -3.4 -.4 CD021 BC60
+NV23 CD054 BC10: Tiểu Tốt! Từ hôm có vụn bánh trời, chẳng ai mua bánh của tôi nữa! {vai=NV23+NV01}
+NV01 CD042 BC54: Dì Bao đừng lo. Con lấy bánh trời, đổi lấy nước chấm của dì! {cam=MQ019}
+NV23 CD095 BC48: Nước chấm, tính theo chum nhé! {cam=MQ007 sfx=SFX054:.5>1}
+
+CANH BC13 {nhac=NH003}
+V NV19 -.8 -3.4 .4 CD042 BC41
+V NV03 .9 -3.4 -.4 CD023 BC08
+NV03 CD022 BC08: Lạ thật. Ba ngày rồi, bên kia đánh, y như bạn mình đánh! {vai=NV03+NV19}
+NV19 CD042 BC16: Sáng nay, Xe Đen còn nhường đường cho ta. Nó chào, nữa chứ! {cam=MQ019}
+NV03 CD049 BC16: Hay là, chúng nó định mượn tiền? {cam=MQ007 sfx=SFX086:.5>1.4}
+
+CANH BC57 {nhac=NH037}
+V NV01 -.7 -3.5 .3 CD050 BC23
+V NV02 .9 -3.4 -.4 CD021 BC16
+NV45 CD021 BC02: Muỗi ơi, muỗi giỏi lắm! Hôm nay, ông thưởng to nhé! {cam=MQ016 vai=NV01+NV02 sfx=SFX090:.3}
+NV01 CD050 BC57: To cỡ nào cũng được ạ! {cam=MQ019}
+NV02 CD040 BC15: Anh Tốt. Sao trời tự nhiên tối thế? {cam=MQ007}
+- 1.6 NV01 CD028 BC13 {cam=MQ002 xa=1.45 vai=NV01+NV02 vat=DC182@.1,-2.4,5.6,.75>.05~.1,-2.4,2.0,1.3 sfx=SFX112:.8}
+
+CANH BC18 {nhac=NH003}
+V NV01 -.9 -3.6 .3 CD028 BC13
+V NV14 1.0 -3.6 -.3 CD028 BC13
+KE: Bịch! Nguyên một xửng bánh bao của ông trời. {cam=MQ002 xa=1.6 vai=NV01+NV14 vat=DC083@0,-1.7,0,5 sfx=SFX010:.8 rung=.05,.06}
+NV01 CD040 BC24: Bánh nằm bên trong. Ai nhấc nổi cái nắp? {cam=MQ014 vat=DC083@0,-1.7,0,5}
+NV14 CD053 BC39: Một nước, không nhấc nổi! {cam=MQ005 vat=DC083@0,-1.7,0,5}
+NV01 CD031 BC38: Thế thì, hai nước! {cam=MQ019 vat=DC083@0,-1.7,0,5 sfx=SFX080:.6>.4}
+
+CANH BC18 {nhac=NH029}
+V NV01 -1.0 -3.5 .3 CD067 BC39
+V NV14 1.1 -3.5 -.3 CD067 BC39
+V NV02 0 -3.8 0 CD050 BC07
+NV02 CD050 BC07: Hai bên cùng kéo! Một, hai, ba! {cam=MQ002 xa=1.5 vai=NV01+NV14 vat=DC083@0,-1.7,0,5 sfx=SFX078:.5}
+NV14 CD067 BC39: Lần đầu, hai nước kéo cùng một hướng! {cam=MQ005 vat=DC083@0,-1.7,0,5}
+KE: Đánh nhau cả nghìn năm không xong. Vì bánh bao, họ hoà trong một buổi. {cam=MQ036 vai=NV01+NV14 vat=DC083@0,-1.7,0,5 fx=KX001@0,-1.7,2.6 sfx=SFX085:.6>2.4}
+
+CANH BC57 {nhac=NH002}
+V NV01 -.7 -3.5 .3 CD015 BC26
+V NV02 .9 -3.4 -.4 CD015 BC60
+NV45 CD021 BC16: Quái lạ. Sao hôm nay, quân hai bên dính vào nhau thế này? {cam=MQ016 vai=NV01+NV02 sfx=SFX090:.3}
+NV02 CD049 BC04: Tại nước chấm ạ! {cam=MQ019 sfx=SFX086:.5>.6}
+- 2.6 NV01 CD025 BC03 {cam=MQ005 vai=NV01+NV02}
