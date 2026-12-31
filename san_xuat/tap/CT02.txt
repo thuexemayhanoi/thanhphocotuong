@@ -1,0 +1,124 @@
+TAP CT02 | Lần đầu biết đi ngang
+TIEUDE Tốt qua sông biết đi ngang như cua! Luật cờ tướng hài | Tiểu Tốt Giang Hồ Tập 2 #Shorts
+MOTA Quân Tốt cờ tướng qua sông thì được đi ngang. Tiểu Tốt vừa đặt chân sang bờ bên kia, hai cái chân đã tự bước ngang như con cua. Đi hết chín lộ rồi mới nhớ ra: đường về ở đâu?
+THE cờ tướng, luật cờ tướng, tốt qua sông, quân tốt đi ngang, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA ĐI NGANG NHƯ CUA! {canh=1 t=3.4}
+
+CANH BC05 {nhac=NH006 troi=ngay}
+V NV01 .9 -4.3 0 CD021 BC02
+NV01 CD028 BC13: Ơ! Chân ta bị sao thế này? {cam=MQ019 fx=KX011@NV01+KX019@NV01.hips}
+NV01 CD010 BC43: Nó tự bước ngang! Bước ngang như con cua! {cam=MQ002 sfx=SFX105:.4}
+NV01 CD010 BC42: Dừng lại! Ta có bảo đi đâu! {cam=MQ033 sfx=SFX106:.4}
+- 1.0 NV01 CD106 BC41 {cam=MQ004 sfx=SFX107:.3}
+
+CANH BC04 {nhac=NH012}
+V NV01 -.85 -5.2 .7 CD021 BC23
+V NV28 .75 -5.0 -.6 CD021 BC01
+KE: Chuyện là sáng nay, Tiểu Tốt lần đầu qua sông. {cam=MQ049 vai=NV01+NV28 sfx=SFX091:.3}
+NV28 CD030 BC02: Tới nơi rồi. Chỗ này là đất người ta, cẩn thận đấy!
+NV01 CD037 BC03: Cả đời cháu chỉ biết đi thẳng. Hôm nay cháu thử đi ngang một bước! 
+NV28 CD042 BC16: Ngang à? Ngang thì có gì mà vui?
+NV01 CD060 BC23: Bác không hiểu đâu. Hai mươi năm rồi, cháu chưa biết bên phải nhà mình có cái gì!
+
+CANH BC57 {nhac=NH004}
+V NV01 1.6 -4.4 0 CD010 BC03
+V NV14 -1.7 -3.2 .7 CD021 BC16
+KE: Thế là anh đi. Lộ một, lộ hai, lộ ba. {cam=MQ028 vai=NV01}
+NV14 CD030 BC40: Đứng lại! Lính Đỏ kia, đi đâu đấy? {sfx=SFX030:.5}
+NV01 CD010 BC05: Đi ngang thôi anh! Em chỉ đi ngang qua thôi! {cam=MQ030}
+NV14 CD024 BC41: Đi ngang qua, mà đi thế thì biết bao giờ mới qua?
+NV14 CD042 BC16: Binh thư dạy đánh lính đi thẳng, chứ có dạy đánh cua đâu!
+NV01 CD010 BC51: Em cũng không biết! Chân nó thích quá, nó không chịu dừng! {cam=MQ002 sfx=SFX086:.35>1}
+
+CANH BC48 {nhac=NH009}
+V NV01 1.5 -3.8 0 CD010 BC04
+V NV39 -1.0 -3.0 .5 CD021 BC12
+V NV40 -1.9 -3.6 .8 CD021 BC02
+NV39 CD030 BC12: Én ơi, ra mà xem! Có chú kia múa lạ lắm! {vai=NV39+NV40}
+NV40 CD044 BC03: Múa cua! Chú ấy múa điệu con cua! {sfx=SFX085:.35>.6}
+NV01 CD010 BC47: Các cháu tránh ra, chú không múa! Chú đang hành quân! {cam=MQ005}
+NV39 CD025 BC51: Hành quân kiểu gì mà lắc mông thế kia? {NV40=CD025/BC51 cat=NV40}
+
+CANH BC48 {nhac=NH009}
+V NV39 -.7 -3.4 .5 CD010 BC03
+V NV40 .1 -4.0 0 CD010 BC03
+V NV41 .95 -3.3 -.4 CD010 BC03
+KE: Chưa đầy một tuần trà, cả làng chài cùng đi như cua. {cam=MQ002 vai=NV40 xa=1.15 sfx=SFX085:.45>.5}
+NV41 CD010 BC24: Đi ngang thế này, có được bánh không ạ? {cam=MQ005}
+NV40 CD010 BC51: Không có bánh, nhưng mà vui! {cam=MQ030}
+NV39 CD010 BC03: Mẹ ơi! Từ nay con đi học bằng kiểu này nhé! {cam=MQ029}
+
+CANH BC78 {nhac=NH009}
+V NV01 1.7 -3.6 0 CD010 BC05
+V NV44 -.2 -2.6 .1 CD021 BC08
+V NV23 -1.4 -2.8 .5 CD021 BC15
+KE: Anh đi qua chợ cá, đúng lúc bà con đang xếp hàng. {cam=MQ028 vai=NV44 sfx=SFX084:.4}
+NV44 CD030 BC07: Này anh kia! Sao lại chen ngang? {cam=MQ014}
+NV01 CD010 BC52: Dạ, cháu có chen đâu! Cháu đi ngang thật mà! {cam=MQ030}
+NV23 CD046 BC06: Đi ngang vào đúng giữa hàng, thì gọi là chen ngang chứ gì nữa! {NV44=CD022/BC06}
+NV01 CD010 BC43: Oan quá bà con ơi! Tại cái chân! Không phải tại cháu!
+NV44 CD027 BC07: Bắt lấy nó! Đứa nào chen ngang, phạt mua hết sọt cá ươn! {sfx=SFX085:.4>.8 rung=0,.02}
+
+CANH BC48 {nhac=NH006}
+V NV01 -.6 -3.6 .4 CD067 BC39
+V NV14 .9 -3.4 -.5 CD021 BC16
+NV01 CD067 BC39: Phải ôm cái cột này mới đứng lại được! {cam=MQ004 fx=KX009@NV01}
+NV14 CD024 BC41: Anh ôm cột làm gì? Cột nhà tôi mà!
+NV01 CD067 BC37: Anh giữ hộ em cái chân trái! Chân phải để em tự giữ! {vai=NV01+NV14}
+NV14 CD067 BC39: Hai, ba! Kéo! Ơ, sao chân tôi cũng đi theo thế này? {cam=MQ002 sfx=SFX106:.4>1.6 fx=KX011@NV14>1.4}
+KE: Vậy là thành hai người đi ngang. Một Đỏ, một Đen, cùng một điệu. {cam=MQ002 vai=NV01+NV14 xa=1.25 NV01=CD010/BC43 NV14=CD010/BC43 sfx=SFX086:.4>1.4}
+
+CANH BC04 {nhac=NH002}
+V NV28 .8 -4.9 -.5 CD021 BC04
+V NV01 -.9 -5.3 .3 CD010 BC38
+V NV44 1.9 -4.2 -.8 CD044 BC03
+NV28 CD078 BC23: Bà con ơi! Múa cua đất Đỏ, xem tùy hỉ, thưởng tùy tâm! {NV44=CD044/BC51}
+- 1.4 NV28 CD060 BC57 {cam=MQ005 vai=NV28 vat=DC013@.6,-5.3,1.0,3~.6,-5.3,.03,.4+DC013@.9,-5.4,1.1,3>.4~.95,-5.4,.03,.4+DC013@.75,-5.6,1.1,3>.8~.75,-5.6,.03,.4 sfx=SFX054:.5>.3+SFX054:.5>.7+SFX054:.4>1.1}
+NV01 CD028 BC12: Bác lái đò! Bác úp nón xin tiền ai thế? {cam=MQ007}
+NV28 CD049 BC04: Suỵt! Cứ múa đi. Được khối tiền rồi đấy!
+NV01 CD010 BC58: Cháu là lính! Lính ai lại đi múa thuê! {fx=KX010@NV01}
+NV28 CD095 BC57: Mười đồng rồi. Mười hai đồng!
+NV01 CD010 BC05: Thế thì, cháu múa thêm vòng nữa! {cam=MQ002 sfx=SFX086:.45>.9}
+
+CANH BC57 {nhac=NH006}
+V NV01 1.2 -4.2 0 CD010 BC60
+V NV14 -1.4 -3.4 .6 CD023 BC35
+KE: Tới lộ thứ chín, hết đường. Anh gặp lại đúng cái anh lính gác ban nãy. {cam=MQ028 vai=NV01}
+NV14 CD022 BC35: Lại là anh! Đi một vòng về đúng chỗ cũ à? 
+NV01 CD045 BC44: Không phải vòng. Em đi ngang sang, rồi lại đi ngang về! {fx=KX009@NV01}
+NV14 CD042 BC16: Thế rốt cuộc, anh sang đây làm gì? {cat=NV01}
+- 1.5 NV01 CD042 BC41 {cam=MQ006 fx=KX083@NV01}
+NV01 CD024 BC52: Em quên mất rồi. {cam=MQ019 sfx=SFX110:.45>.6 fx=KX086@NV01}
+
+CANH BC04 {nhac=NH034}
+V NV01 -.85 -5.1 .7 CD021 BC60
+V NV28 .75 -5.0 -.6 CD021 BC02
+NV01 CD058 BC03: Bác ơi, đủ tiền mua vé về rồi! Cho cháu một vé! {vai=NV01+NV28 sfx=SFX055:.5}
+NV28 CD042 BC16: Vé về hả? Tiền thì đủ. Nhưng mà này.
+NV28 CD049 BC48: Cháu là quân Tốt. Về bên kia, là phải đi lùi đấy! {cat=NV01}
+- 1.6 NV01 CD021 BC13 {cam=MQ023 vai=NV01 fx=KX083@NV01}
+NV01 CD054 BC43: Lùi? Cháu quên mất! Tốt qua sông là không có đường về! {cam=MQ016 goc=.3 rung=.1,.03 sfx=SFX102:.35}
+NV28 CD025 BC51: Tiến được, ngang được. Chỉ có về là không được! {sfx=SFX086:.35>.8}
+
+CANH BC04 {nhac=NH034}
+V NV01 -.85 -5.1 .4 CD035 BC09
+V NV28 .75 -5.0 -.6 CD021 BC45
+NV01 CD035 BC09: Thế tối nay cháu ngủ ở đâu? Ăn cái gì? {vai=NV01+NV28 sfx=SFX119:.4>1.5}
+NV28 CD031 BC02: Lo gì. Bên này cũng có quán mì. Đi ngang ba bước là tới!
+NV01 CD037 BC03: Ba bước ngang! Cái đó thì cháu giỏi nhất! {cam=MQ014}
+NV28 CD060 BC04: Còn mười hai đồng này, bác giữ hộ. Phí quản lý nghệ sĩ!
+NV01 CD028 BC07: Bác lái đò! Trả tiền cho cháu! {rung=0,.02 fx=KX010@NV01 cam=MQ021}
+
+CANH BC05 {nhac=NH037 troi=hoang_hon}
+V NV01 .3 -4.2 0 CD021 BC09
+NV01 CD031 BC09: Mẹ ơi! Con nhìn thấy nhà mình rồi! Mà con không về được! {cam=MQ031}
+NV01 CD042 BC53: Thôi, đã qua sông thì phải khá. Tiến một bước, là gần Tướng địch một bước! {cam=MQ014}
+NV01 CD028 BC41: Khoan, Tướng địch ở hướng nào ấy nhỉ? {cam=MQ006 fx=KX012@NV01}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV01 .5 -3.3 0 CD010 BC24
+KE: Từ hôm đó, dân ven sông có thêm một câu dặn con. {cam=MQ030 vai=NV01}
+KE: Qua sông thì cứ việc qua. Nhưng nhớ mang theo cái chăn. {cam=MQ016 vai=NV01 NV01=CD021/BC60 sfx=SFX082:.4>2.6}
+NV01 CD028 BC13: Ơ, chăn! Ba lô! Cái nồi! Ta để quên hết ở bờ bên kia rồi! {cam=MQ019 fx=KX011@NV01 sfx=SFX110:.4>2.4}
+- 4.4 NV01 CD031 BC30 {cam=MQ004}

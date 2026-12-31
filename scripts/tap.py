@@ -148,7 +148,7 @@ def quay(ma, canh, ra, khung=None, tu=0, den=None, w=414, h=736, spp=7):
     from kq import film; wavs(); v = {os.path.basename(f)[:-4]: f for f in glob.glob(G+'/audio/thoai/tap/wav/*.wav')}
     return film.run(f'{G}/san_xuat/canh/{ma}/{canh:02d}.json', f'{ra}/{ma}/{canh:02d}', v, tu, den, FPS, w, h, spp, khung)
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('lenh'); p.add_argument('ma'); p.add_argument('--canh', type=int, default=0); p.add_argument('--ra', default='/home/claude/khung'); p.add_argument('--khung', default=''); p.add_argument('--tu', type=int, default=0); p.add_argument('--den', type=int); p.add_argument('--w', type=int, default=414); p.add_argument('--h', type=int, default=736); p.add_argument('--spp', type=int, default=7); a = p.parse_args()
+    p = argparse.ArgumentParser(); p.add_argument('lenh'); p.add_argument('ma'); p.add_argument('--canh', type=int, default=0); p.add_argument('--ra', default='/home/claude/khung'); p.add_argument('--khung', default=''); p.add_argument('--tu', type=int, default=0); p.add_argument('--den', type=int); p.add_argument('--w', type=int, default=540); p.add_argument('--h', type=int, default=960); p.add_argument('--spp', type=int, default=4); a = p.parse_args()
     if a.lenh == 'dung': dung(a.ma)
     elif a.lenh == 'loi': [print(json.dumps(dict(id=n['id'], voice=GIONG[n['ai']][0], cao=GIONG[n['ai']][1], text=n['loi']), ensure_ascii=False)) for c in doc(a.ma)['canh'] for n in c['nhip'] if n['loi']]
     elif a.lenh == 'quay':

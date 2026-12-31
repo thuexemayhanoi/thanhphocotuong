@@ -1,0 +1,122 @@
+TAP CT03 | Hoàng đế của chín giao điểm
+TIEUDE Vua có 9 phòng ngủ mà không ra nổi cửa cung! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 3 #Shorts
+MOTA Tướng cờ tướng cả đời quanh quẩn trong Cửu Cung, đúng chín giao điểm. Vua xây luôn chín biệt điện để sáng nào cũng thức dậy ở một chỗ mới. Rồi lính gác ngủ vào đâu?
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, cửu cung, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA 9 PHÒNG NGỦ! {canh=1 t=2.2}
+
+CANH BC10 {nhac=NH018}
+V NV04 0 -.6 0 CD001 BC20
+- .9 NV04 CD001 BC20 {cam=MQ002 vai=NV04 goc=.2 sfx=SFX045:.4}
+NV04 CD043 BC21: Ái! Trán của trẫm! {cam=MQ021 fx=KX007@NV04+KX008@NV04 sfx=SFX046:.6 rung=0,.04}
+NV04 CD054 BC42: Ai để cái ngai vàng ngay cửa phòng ngủ thế này? {cam=MQ005}
+- .8 NV04 CD022 BC08 {cam=MQ014}
+
+CANH BC10 {nhac=NH018}
+V NV04 -.85 -1.6 .6 CD022 BC08
+V NV05 .85 -1.8 -.6 CD032 BC49
+NV05 CD032 BC49: Muôn tâu, tối qua chính bệ hạ bảo dời giường ra đây ạ! {vai=NV05+NV04}
+NV04 CD042 BC41: Trẫm bảo thế à? Hôm nay là phòng số mấy?
+NV05 CD095 BC48: Dạ, phòng số bảy. Hôm qua số ba. Mai là số năm.
+KE: Vua cờ tướng không được bước ra khỏi Cửu Cung. Cả giang sơn của ngài, đúng chín điểm. {cam=MQ014 vai=NV04 NV04=CD059/BC47}
+
+CANH BC08 {nhac=NH017}
+V NV04 0 -2.9 0 CD016 BC47
+V NV05 1.6 -1.6 -.6 CD021 BC02
+NV04 CD060 BC47: Đi đâu cũng chỉ có chín chỗ. Thì trẫm xây chín cái cung điện! {cam=MQ035 fx=KX054@0,0,0 sfx=SFX099:.35}
+NV04 CD095 BC53: Cung Mùa Xuân, cung Mùa Hạ, cung Mưa Phùn. {cam=MQ007}
+NV04 CD095 BC22: Cung Ăn Sáng, cung Ăn Trưa, và cung Ăn Vụng! {cam=MQ019 sfx=SFX111:.3>2}
+NV05 CD044 BC49: Bệ hạ anh minh! Nhưng thưa, chín điểm xây hết chín cung rồi. {cat=NV04}
+NV05 CD049 BC15: Thế lính gác đứng vào đâu ạ?
+- 1.3 NV04 CD042 BC35 {cam=MQ006 fx=KX083@NV04}
+
+CANH BC62 {nhac=NH006}
+V NV04 -.8 -3.0 .5 CD005 BC43
+V NV05 .9 -3.0 -.5 CD021 BC02
+NV04 CD049 BC15: Sĩ này. Cái chỗ ấy ấy, nằm ở phòng số mấy? {vai=NV04+NV05}
+NV05 CD042 BC41: Bệ hạ hỏi chỗ nào ạ?
+NV04 CD029 BC21: Cái chỗ mà vua cũng phải đi một mình ấy! {cam=MQ006 fx=KX009@NV04 sfx=SFX119:.5}
+NV05 CD043 BC13: Chết! Thần xây chín phòng ngủ, quên xây nhà xí! {sfx=SFX110:.5>1.8}
+NV04 CD005 BC43 .3: Tránh đường! Trẫm đi ngang, trẫm đi dọc! {cam=MQ002 codinh=1 xa=1.3}
+
+CANH BC07 {nhac=NH028}
+V NV09 -.85 -4.2 .5 CD023 BC50
+V NV10 .85 -4.2 -.5 CD021 BC04
+KE: Tin bay sang bên kia sông. Tướng Đen nghe xong, mất ngủ. {cam=MQ049 vai=NV09+NV10 sfx=SFX020:.4}
+NV10 CD049 BC04: Đại vương, bên Đỏ xây tận chín cung!
+NV09 CD059 BC06: Thế thì ta xây mười!
+NV10 CD095 BC15: Thưa, trong cung ta cũng chỉ có chín điểm.
+NV09 CD042 BC48: Vậy xây chín cung, đánh số từ hai tới mười! {cat=NV10 sfx=SFX086:.4>1.6}
+
+CANH BC06 {nhac=NH016 troi=dem}
+V NV01 -.8 -4.2 .3 CD014 BC18
+V NV19 .85 -4.0 -.3 CD092 BC20
+KE: Thế là đêm đến, cả đội cận vệ ra ngoài sân mà ngủ. {cam=MQ020 vai=NV01+NV19 sfx=SFX021:.4}
+NV19 CD092 BC20: Nhà ngươi là lính Tốt, sao cũng ở đây?
+NV01 CD029 BC09: Bẩm tướng quân, con được mượn sang gác đêm. Lạnh quá! {fx=KX045@-.8,-4.2,0}
+NV19 CD109 BC15: Ta là Hổ Tướng, lừng lẫy ba quân. Giờ ta ôm con sư tử đá ngủ!
+NV01 CD042 BC41: Con sư tử bên kia còn trống không ạ? Cho con ôm nhờ với!
+NV01 CD036 BC19: Khò. {cam=MQ016 goc=.3 fx=KX041@NV01 sfx=SFX118:.6}
+NV19 CD027 BC07: Dậy! Không được ngủ trước ta! {sfx=SFX086:.3>.8}
+
+CANH BC10 {nhac=NH019}
+V NV04 -.85 -1.5 .6 CD021 BC16
+V NV05 .85 -1.8 -.6 CD021 BC48
+NV05 CD032 BC48: Muôn tâu, thần có một kế! {fx=KX043@NV05 vai=NV05+NV04}
+NV05 CD060 BC23: Đất thì hết, nhưng trời thì còn. Ta kê giường tầng! {cam=MQ014}
+NV04 CD037 BC03: Hay! Tầng trên trẫm ngủ, tầng dưới lính nằm!
+NV05 CD095 BC04: Mỗi điểm ba tầng, là hai mươi bảy phòng! {cat=NV04}
+NV04 CD042 BC57: Hai mươi bảy phòng. Vậy gần tháng trời, trẫm mới phải ngủ lại chỗ cũ!
+NV04 CD060 BC57: Tức là trẫm vừa mở mang bờ cõi, mà không tốn một mũi tên! {cam=MQ019 fx=KX073@NV04.chest sfx=SFX075:.4}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.6 -1.6 .5 CD063 BC38
+V NV01 1.0 -1.3 -.6 CD021 BC12
+V NV05 -1.7 -.9 .9 CD021 BC02
+KE: Giường tầng đóng xong. Đích thân nhà vua leo lên khánh thành. {cam=MQ036 vai=NV04 sfx=SFX002:.4}
+NV04 CD063 BC45: Một bậc. Hai bậc. Trẫm lên cao thật rồi! {cam=MQ014}
+NV01 CD024 BC41: Quan Sĩ ơi, cho con hỏi. Vua đi ngang, vua đi dọc, con biết rồi.
+NV01 CD030 BC16: Thế đi lên trên, thì tính là nước gì ạ? {cam=MQ007 fx=KX012@NV01}
+- 1.7 NV05 CD021 BC13 {cam=MQ023 vai=NV05 sfx=SFX103:.4}
+
+CANH BC26 {nhac=NH010}
+V NV24 -.7 -1.6 .4 CD021 BC43
+V NV23 .9 -1.6 -.5 CD021 BC15
+NV24 CD046 BC43: Cháo của vua nguội rồi! Ai biết hôm nay vua ngủ phòng nào? {vai=NV24+NV23}
+NV23 CD095 BC41: Hôm nay ngày lẻ. Trời mưa thì cung Mưa Phùn, trời nắng thì cung Mùa Hạ.
+NV24 CD028 BC13: Thế nửa mưa nửa nắng thì sao?
+NV24 CD054 BC42: Cháo thì một nồi, mà cung thì chín cái!
+NV23 CD041 BC35: Thì chia cháo làm hai bát. {cam=MQ006}
+
+CANH BC10 {nhac=NH019}
+V NV05 .85 -1.8 -.6 CD054 BC43
+V NV04 -.85 -1.5 .6 CD106 BC43
+NV05 CD054 BC43: Chết rồi! Luật chỉ có ngang với dọc. Không có nước đi lên! {vai=NV05+NV04}
+NV04 CD106 BC14: Thế trẫm đang ở đâu? Trẫm có còn trên bàn cờ không? {cam=MQ017 goc=0}
+NV05 CD040 BC14: Bệ hạ xuống mau, kẻo bên kia họ bảo là vua bỏ trốn!
+NV04 CD043 BC10: Trẫm nhắm mắt lại rồi. Các khanh đừng ai nhìn lên nhé!
+NV04 CD029 BC43: Trẫm không xuống được! Leo lên thì dễ, nhìn xuống sợ quá! {rung=0,.02 fx=KX009@NV04}
+
+CANH BC06 {nhac=NH018 troi=ngay}
+V NV01 -.8 -4.2 .4 CD021 BC04
+V NV19 .85 -4.0 -.4 CD021 BC41
+NV19 CD046 BC41: Vua kẹt trên giường tầng ba ngày rồi. Cơm phải đưa bằng cần câu! {vai=NV19+NV01}
+NV01 CD025 BC51: Còn chúng ta thì sao? Chín căn phòng, trống trơn!
+NV19 CD028 BC59: Khoan. Phòng trống? {cam=MQ019 fx=KX043@NV19}
+NV01 CD049 BC04: Tám phòng, tám cái giường ấm. Đêm nay con ngủ cung Ăn Vụng! {cam=MQ007}
+NV19 CD037 BC03: Ta lấy cung Mùa Xuân! {sfx=SFX085:.4>.5}
+
+CANH BC10 {nhac=NH014}
+V NV04 -.8 -1.6 .5 CD022 BC08
+V NV01 .85 -1.8 -.5 CD021 BC02
+KE: Đêm ấy, cả hoàng cung ngủ ngon. Chỉ có một người thức. {cam=MQ016 vai=NV04 sfx=SFX118:.4>1.2}
+NV04 CD050 BC07: Có ai không? Sao phòng nào cũng nghe tiếng ngáy thế này? {cam=MQ014 sfx=SFX118:.5>1.4}
+NV01 CD098 BC05: Bệ hạ cứ yên tâm! Lính gác đủ cả chín cung, gác tận trong chăn ạ! {cam=MQ005}
+NV04 CD042 BC41: Ừ. Thế thì tốt. Khoan đã, trong chăn là sao? {cat=NV01 fx=KX012@NV04}
+
+CANH BC08 {nhac=NH029}
+V NV01 0 -3.6 0 CD021 BC60
+KE: Từ đó, Cửu Cung có câu: vua chín phòng, vẫn thiếu một chỗ ngủ. {cam=MQ036 vai=NV01}
+NV01 CD049 BC04: Vua thì không ra được khỏi cung. Còn tôi ngủ một giấc, là phải đi tiếp. {cam=MQ006}
+NV01 CD040 BC12: Ơ kìa! Đứa bé nào đứng chặn cả đội kỵ binh ngoài cổng chợ thế kia? {cam=MQ019 fx=KX011@NV01 sfx=SFX014:.5>1}
+- 4.4 NV01 CD031 BC30 {cam=MQ004}

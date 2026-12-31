@@ -1,0 +1,135 @@
+TAP CT06 | Tượng nhìn người yêu lấy chồng
+TIEUDE Tượng đứng khóc nhìn người yêu lấy chồng bên kia sông! | Tiểu Tốt Giang Hồ Tập 6 #Shorts
+MOTA Tượng cờ tướng không bao giờ được qua sông. Nên khi thiệp cưới của người yêu bay sang từ bờ bên kia, anh Tượng to nhất Kỳ Quốc chỉ biết đứng khóc. Khoan, nhưng mà tên chú rể trên thiệp là ai?
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, tượng không qua sông, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA NGƯỜI YÊU LẤY CHỒNG! {canh=1 t=3.0}
+
+CANH BC04 {nhac=NH035}
+V NV06 0 -5.0 0 CD021 BC09
+- 1.0 NV06 CD040 BC12 {cam=MQ002 vai=NV06 vat=DC131@1.6,-4.6,2.2,1.7~.25,-5.5,.12,.9 sfx=SFX072:.4}
+NV06 CD028 BC13: Thiệp cưới? Của Lam Ngọc bên kia sông! {cam=MQ019 fx=KX011@NV06}
+NV06 CD026 BC10: Nàng lấy chồng rồi! Trời ơi, nàng lấy chồng rồi! {cam=MQ014 fx=KX020@NV06 sfx=SFX110:.5>.6}
+KE: Đây là anh Tượng. To nhất Kỳ Quốc, và khóc cũng to nhất Kỳ Quốc. {cam=MQ035 vai=NV06 sfx=SFX091:.4}
+
+CANH BC04 {nhac=NH028}
+V NV06 -.9 -5.0 .5 CD102 BC10
+V NV01 .9 -5.2 -.5 CD021 BC12
+NV01 CD028 BC12: Anh Tượng! Anh khóc to thế, nước sông dâng lên rồi kìa! {vai=NV01+NV06}
+NV06 CD026 BC10: Người yêu ta lấy chồng! Ngay hôm nay! Ở ngay bờ bên kia!
+NV01 CD042 BC41: Thì anh sang bên đó, mà cướp dâu!
+NV06 CD054 BC58: Ta là quân Tượng! Tượng cả đời không được qua sông! {cam=MQ023}
+NV01 CD024 BC09: Ờ nhỉ. Voi qua sông là voi phạm luật. {cam=MQ006}
+
+CANH BC05 {nhac=NH006 troi=ngay}
+V NV06 .2 -4.6 3.0 CD003 BC48
+V NV01 -1.2 -3.6 .9 CD021 BC16
+NV06 CD003 BC48: Không ai nhìn thấy. Ta sang có một tí thôi. {cam=MQ013 vai=NV06}
+- 1.2 NV06 CD028 BC21 0 {cam=MQ022 vai=NV06 goc=0 fx=KX048@NV06.chest+KX007@NV06 sfx=SFX104:.6+SFX106:.5>.1 rung=0,.05}
+NV06 CD045 BC42: Có cái gì chặn ngay giữa không khí! {cam=MQ004 goc=.2 fx=KX008@NV06}
+NV01 CD025 BC51: Cái đó gọi là luật đấy anh ạ! {sfx=SFX086:.3>.7}
+
+CANH BC04 {nhac=NH019}
+V NV06 -.9 -5.0 .5 CD042 BC41
+V NV01 .9 -5.2 -.5 CD021 BC48
+NV01 CD042 BC48: Anh không sang được. Nhưng cái khác thì sang được! {fx=KX043@NV01 vai=NV01+NV06}
+NV06 CD040 BC23: Cái gì? Thuyền à? Chim bồ câu à?
+NV01 CD030 BC22: Pháo hoa! Nhờ Pháo Đại Ca bắn một phát, cả hai bờ đều thấy!
+NV06 CD037 BC23: Hay! Bắn cho nàng thấy lòng ta! {cam=MQ014 sfx=SFX085:.3}
+
+CANH BC59 {nhac=NH003}
+V NV01 -.8 -3.4 .4 CD046 BC23
+V NV03 .9 -3.4 -.4 CD023 BC08
+NV03 CD023 BC08: Ta bắn đạn, không bắn hoa! Pháo thủ có danh dự của pháo thủ! {vai=NV03+NV01}
+NV01 CD049 BC48: Đại ca ơi, anh Tượng khóc nãy giờ, ngập mất nửa cái chợ rồi.
+NV03 CD028 BC13: Ngập chợ? Thế sạp vịt quay có làm sao không?
+NV01 CD041 BC09: Vịt bơi hết ra sông rồi ạ. {cam=MQ006}
+NV03 CD030 BC07: Đại bác đâu! Cứu vịt! À không, cứu tình yêu! {cam=MQ014 sfx=SFX077:.5}
+
+CANH BC57 {nhac=NH003 troi=dem}
+V NV03 -.8 -3.6 .4 CD022 BC08
+V NV06 1.0 -3.4 -.5 CD033 BC37
+NV03 CD022 BC47: Bắn hoa thì được. Nhưng hoa phải viết chữ gì? {vai=NV03+NV06}
+NV06 CD042 BC53: Viết là, chúc nàng hạnh phúc.
+NV03 CD028 BC13: Hả? Tưởng chú định cướp dâu? {cam=MQ019}
+NV06 CD026 BC45: Ta to thế này, mà không qua nổi con sông. Thôi thì chúc nàng, lấy được người qua được sông. {cam=MQ006 fx=KX020@NV06}
+NV03 CD048 BC10: Trời ơi. Pháo thủ mà cay mắt thế này, thì ngắm làm sao được! {fx=KX020@NV03}
+
+CANH BC57 {nhac=NH037 troi=dem}
+V NV03 -.8 -4.0 .2 VT019 BC38
+V NV06 1.0 -4.2 -.2 CD021 BC45
+V NV01 0 -3.2 0 CD021 BC23
+NV03 VT019 BC07: Lên đường nhé, tình yêu! Bắn! {cam=MQ014 vai=NV03 fx=KX003@-.5,-4.6,1.1>1.0 sfx=SFX036:.7>1.0 rung=1.0,.05}
+KE: Cả bầu trời Sở Hà, nở đúng một chùm hoa. {cam=MQ013 vai=NV01 fx=KX036@0,14,7+KX036@-3,16,8>.9 sfx=SFX083:.5>.3}
+NV01 CD044 BC45: Đẹp quá anh ơi! Bên kia chắc cũng thấy đấy! {cam=MQ005}
+
+CANH BC29 {nhac=NH008 troi=dem}
+V NV36 -.8 -3.2 .4 CD021 BC53
+V NV32 .85 -3.2 -.4 CD085 BC02
+KE: Bên kia sông, cô dâu ngẩng đầu lên. {cam=MQ038 vai=NV36}
+NV36 CD040 BC33: Bà mối ơi, ai bắn hoa chúc phúc thế kia?
+NV32 CD025 BC03: Còn ai nữa! Cái anh to đùng, khóc nghe tận bên này!
+NV36 CD025 BC36: Đồ ngốc. Thiệp gửi rồi mà không đọc cho hết. {cam=MQ006 vai=NV36}
+
+CANH BC57 {nhac=NH035 troi=dem}
+V NV06 -.8 -3.8 .4 CD035 BC09
+V NV01 .9 -3.9 -.4 CD035 BC18
+NV06 CD035 BC53: Tiểu Tốt này. Hồi đó, ta với nàng quen nhau qua dòng sông. {vai=NV06+NV01}
+NV06 CD031 BC02: Nàng giặt áo bờ bên kia, ta canh gác bờ bên này. Ngày nào cũng vẫy tay một cái.
+NV01 CD042 BC41: Thế hai người nói chuyện kiểu gì? Sông rộng thế cơ mà?
+NV06 CD050 BC07: Hét! Cả làng đều biết hết chuyện của hai ta! {cam=MQ014 sfx=SFX087:.3}
+NV01 CD043 BC21: Em ngồi ngay cạnh anh mà. Hét nhỏ thôi! {cam=MQ006}
+
+CANH BC48 {nhac=NH035 troi=binh_minh}
+V NV06 -.9 -3.6 .5 CD076 BC09
+V NV01 .9 -3.6 -.5 CD021 BC09
+NV06 CD021 BC09: Ta viết thêm một bức thư. Dài ba mươi trang. {vai=NV06+NV01}
+NV01 CD042 BC41: Ba mươi trang viết những gì thế ạ?
+NV06 CD095 BC10: Trang một, ta nhớ nàng. Trang hai, ta nhớ nàng lắm.
+NV01 CD035 BC35: Thôi, em đoán được hai mươi tám trang còn lại rồi. {cam=MQ006 sfx=SFX086:.35>1.3}
+
+CANH BC04 {nhac=NH012 troi=binh_minh}
+V NV28 -.8 -5.0 .5 CD021 BC15
+V NV06 .95 -4.9 -.5 CD021 BC54
+NV28 CD040 BC43: Thư với chả từ! Sáng nay tôi chở cả đoàn rước dâu, bận lắm! {vai=NV28+NV06}
+NV06 CD042 BC41: Rước dâu à? Rước đi đâu hả bác?
+NV28 CD030 BC16: Thì rước sang bờ này chứ đi đâu! Kìa, sắp cập bến rồi kia!
+NV28 CD048 BC45: Mà cô dâu khỏe lắm nhé. Đòi chèo thuyền giúp tôi, vì sốt ruột!
+NV06 CD028 BC13: Bờ này? Chú rể ở bờ này á? {cam=MQ021 fx=KX011@NV06}
+NV06 CD027 BC06: Thằng nào! Thằng nào bên bờ ta mà dám! {cam=MQ014 rung=0,.03 fx=KX010@NV06}
+
+CANH BC04 {nhac=NH036 troi=ngay}
+V NV36 -.8 -4.8 .4 CD022 BC08
+V NV06 1.0 -4.9 -.5 CD023 BC58
+V NV32 -2.0 -4.0 .8 CD044 BC03
+- 1.0 NV36 CD017 BC02 {cam=MQ038 vai=NV36 sfx=SFX074:.4+SFX081:.3}
+NV06 CD023 BC58: Chúc mừng nàng. Chú rể đâu? Cho ta nhìn mặt một cái. {vai=NV06+NV36}
+NV36 CD022 BC35: Chàng đọc thiệp chưa?
+NV06 CD021 BC09: Đọc rồi. Đọc tới tên nàng, là nước mắt nhòe hết.
+NV36 CD030 BC29: Thế lật mặt sau thiệp ra xem! {cam=MQ007 vat=DC131@-.35,-5.4,1.1,2.2!}
+
+CANH BC04 {nhac=NH029 troi=ngay}
+V NV06 0 -5.0 0 CD042 BC34
+V NV36 -1.3 -4.2 .6 CD023 BC22
+V NV01 1.4 -4.2 -.6 CD040 BC23
+NV06 CD042 BC56: Chú rể, là anh Tượng. Nhà số bảy, bờ Nam. {cam=MQ019}
+- 1.4 NV06 CD021 BC13 {cam=MQ008 vai=NV06 fx=KX083@NV06}
+NV06 CD028 BC59: Tượng nhà số bảy, là ta mà! {cam=MQ021 fx=KX011@NV06 sfx=SFX103:.4}
+NV01 CD025 BC51: Chú rể khóc đám cưới của chính mình, từ hôm qua tới giờ! {sfx=SFX086:.5>.8 cam=MQ005}
+
+CANH BC04 {nhac=NH036 troi=ngay}
+V NV06 .85 -4.9 -.5 CD037 BC51
+V NV36 -.8 -4.8 .5 CD025 BC03
+NV36 CD060 BC45: Chàng không qua sông được, thì thiếp qua. Có gì đâu mà khóc! {vai=NV36+NV06}
+NV06 CD033 BC10: Nàng ơi! Vậy ba mươi trang thư kia, ta gửi cho ai? {fx=KX020@NV06}
+NV36 CD022 BC04: Đọc cho thiếp nghe. Mỗi tối một trang!
+NV06 CD095 BC36: Nhưng trang nào cũng chỉ có một câu, ta nhớ nàng. {cam=MQ006}
+NV36 CD025 BC45: Thì thiếp nghe ba mươi lần! {cam=MQ007}
+KE: Luật cờ giữ chân anh ở lại một bờ. Còn người thương anh, thì không có luật nào giữ nổi. {cam=MQ049 vai=NV36+NV06 fx=KX042@NV06+KX023@0,-3,3 sfx=SFX085:.4>2}
+
+CANH BC04 {nhac=NH036 troi=ngay}
+V NV01 -.6 -5.1 .3 CD044 BC45
+V NV03 1.0 -4.4 -.4 CD048 BC10
+NV03 CD026 BC10: Đứa nào bắn khói mù thế! Cay hết cả mắt ta rồi! {vai=NV03+NV01}
+NV01 CD049 BC04: Đại ca ơi, hôm nay làm gì có ai bắn đâu? {cam=MQ005}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

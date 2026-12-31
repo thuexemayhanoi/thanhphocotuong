@@ -1,0 +1,141 @@
+TAP CT07 | Hai vua suýt chạm mặt
+TIEUDE Lính xin nghỉ ăn trưa, hai vua cùng hét! Luật lộ mặt Tướng cờ tướng | Tiểu Tốt Giang Hồ Tập 7
+MOTA Trong cờ tướng, hai Tướng không bao giờ được nhìn thẳng mặt nhau trên một cột trống. Mà ở giữa chỉ còn đúng một anh lính Tốt đang đói bụng. Anh mà đi ăn trưa, là loạn cả hai nước.
+THE cờ tướng, luật cờ tướng, lộ mặt tướng, hai tướng đối mặt, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho #shorts
+BIA CẤM ĐI ĂN TRƯA! {canh=1 t=2.0}
+
+CANH BC79 {nhac=NH027}
+V NV01 0 -3.6 0 CD021 BC24
+NV01 CD031 BC24: Báo cáo! Con đói quá, cho con đi ăn trưa! {cam=MQ019 sfx=SFX119:.6}
+KE: Câu nói vừa dứt, hai ông vua cùng hét. {cam=MQ016 vai=NV01 sfx=SFX075:.4>1.5}
+
+CANH BC06 {nhac=NH026}
+V NV04 0 -4.2 0 CD028 BC43
+NV04 CD050 BC43: Không được đi! {cam=MQ021 fx=KX010@NV04 rung=0,.04 sfx=SFX102:.4}
+
+CANH BC07 {nhac=NH026}
+V NV09 0 -4.2 0 CD028 BC43
+NV09 CD050 BC43: Đứng yên đó! {cam=MQ021 fx=KX010@NV09 rung=0,.04 sfx=SFX102:.4}
+
+CANH BC18 {nhac=NH021}
+V NV09 0 6.0 0 CD023 BC50
+V NV04 0 -7.6 3.14 CD022 BC40
+V NV01 0 -1.0 0 CD021 BC15
+KE: Luật cờ tướng có một điều đáng sợ nhất. Hai Tướng không được nhìn thẳng mặt nhau. {cam=MQ036 vai=NV01 fx=KX099@0,-1,0}
+KE: Ai để lộ mặt trước, người đó thua. Mà ở giữa hai vua, bây giờ chỉ còn đúng một anh lính. {cam=MQ014 vai=NV01 NV01=CD029/BC14}
+
+CANH BC79 {nhac=NH017}
+V NV01 -.8 -3.6 .5 CD021 BC24
+V NV05 .85 -3.6 -.5 CD045 BC43
+NV05 CD045 BC43: Tiểu Tốt! Nhà ngươi mà bước đi, là cả nước Đỏ lộ mặt! {vai=NV05+NV01}
+NV01 CD024 BC09: Nhưng con đói từ hôm qua. Bụng kêu to hơn trống trận rồi! {sfx=SFX119:.6>1.5}
+NV05 CD031 BC49: Đứng yên! Cơm sẽ tự đi tới chỗ ngươi!
+NV01 CD028 BC23: Cơm biết đi ạ? {cam=MQ006 fx=KX011@NV01}
+NV05 CD022 BC47: Ở Kỳ Quốc, cái gì cũng biết đi. Riêng nhà ngươi, hôm nay thì không! {cam=MQ014}
+
+CANH BC79 {nhac=NH010}
+V NV24 -1.0 -3.2 .6 CD013 BC02
+V NV01 0 -3.8 0 CD021 BC24
+V NV15 1.1 -3.2 -.6 CD021 BC08
+NV24 CD060 BC47: Ngự thiện phòng nước Đỏ, dâng cơm! Gà quay, vịt quay, heo quay! {vai=NV24+NV01}
+NV01 CD037 BC03: Trời ơi! Cả đời con chưa thấy cái gì quay nhiều thế!
+NV15 CD058 BC39: Phụ cấp đứng yên. Ba lạng bạc. Ký vào đây! {sfx=SFX056:.4>.8}
+NV01 CD021 BC57: Đứng yên cũng có phụ cấp ạ? {cam=MQ007}
+
+CANH BC79 {nhac=NH017}
+V NV01 -.8 -3.7 .4 CD053 BC24
+V NV15 .85 -3.6 -.4 CD021 BC08
+NV01 CD053 BC24: Mâm cơm để cách ba bước thế kia, con với sao tới? {vai=NV01+NV15 sfx=SFX072:.4}
+NV15 CD042 BC16: Nhà ngươi mà nhúc nhích, là ta mất đầu. Há miệng ra!
+NV01 CD021 BC27: Quan đút cơm cho lính ạ? {cam=MQ006}
+NV15 CD046 BC58: Đây là việc quốc gia! Há to ra, máy bay, à không, chiến xa tới đây! {cam=MQ014 sfx=SFX042:.4>1.6}
+
+CANH BC79 {nhac=NH022}
+V NV10 -1.0 -3.2 .6 CD021 BC04
+V NV01 0 -3.8 0 CD021 BC60
+V NV13 1.1 -3.2 -.6 CD098 BC02
+KE: Bên Đen thấy thế, cuống cả lên. {cam=MQ028 vai=NV10}
+NV10 CD049 BC49: Tiểu ca, cơm bên thiếp ngon hơn. Có cả tráng miệng! {vai=NV10+NV01}
+NV13 CD060 BC03: Chè hạt sen, bánh trung thu, với cả người quạt mát!
+NV01 CD042 BC04: Thế phụ cấp bên cô thì sao ạ?
+NV10 CD095 BC48: Năm lạng! Cộng một cái ghế ngồi. {cat=NV01 sfx=SFX055:.4>.5}
+
+CANH BC06 {nhac=NH018}
+V NV04 -.8 -4.0 .4 CD027 BC06
+V NV05 .85 -4.0 -.4 CD095 BC43
+NV05 CD045 BC43: Muôn tâu, bên Đen trả năm lạng! {vai=NV05+NV04}
+NV04 CD059 BC07: Mười lạng! Thêm đệm lông ngỗng!
+NV04 CD046 BC06: Trẫm là vua, chẳng lẽ thua người ta cái đệm! {cam=MQ007}
+NV05 CD004 BC43 .3: Bẩm, họ trả mười hai lạng, kèm gối ôm!
+NV04 CD054 BC43: Phong cho nó làm Đại tướng quân đứng yên! {cam=MQ014}
+
+CANH BC79 {nhac=NH029}
+V NV01 0 -3.6 0 CD034 BC60
+V NV13 1.2 -3.0 -.6 CD085 BC02
+V NV24 -1.2 -3.0 .6 CD021 BC15
+KE: Chưa hết buổi trưa, Tiểu Tốt có hai mâm cơm, hai cái ghế, ba chức tước. {cam=MQ020 vai=NV01 sfx=SFX085:.3}
+NV01 CD095 BC22: Quạt mạnh lên một tí. Đùi gà thì để bên trái. {cam=MQ005}
+NV13 CD085 BC08: Dạ, thưa ngài Đại tướng quân đứng yên. 
+NV24 CD042 BC16: Mà sao chưa thấy ăn miếng nào thế?
+NV24 CD030 BC15: Nguội hết cả rồi kìa, ngài Đại tướng quân!
+NV01 CD049 BC04: Để dành. Càng để lâu, giá càng lên! {cam=MQ006 fx=KX025@0,-4.2,.8}
+
+CANH BC79 {nhac=NH006}
+V NV14 -.85 -3.4 .5 CD021 BC23
+V NV01 .8 -3.8 -.4 CD034 BC22
+NV14 CD049 BC49: Này bạn, cho tớ đứng thay một lúc được không? Tớ cũng đói! {vai=NV14+NV01}
+NV01 CD023 BC47: Chỗ này có người đặt rồi. Tháng sau quay lại nhé!
+NV14 CD033 BC37: Thế cho tớ xin cái cánh gà thôi! Lính với nhau cả mà!
+NV01 CD042 BC02: Lính với nhau thì bạn cầm hộ cái đùi. Cầm thôi, đừng cắn đấy! {cam=MQ007}
+- 1.2 NV14 CD091 BC48 {cam=MQ006 vai=NV14 sfx=SFX059:.6>.4}
+
+CANH BC79 {nhac=NH016}
+V NV01 0 -3.7 0 CD029 BC21
+V NV05 1.2 -3.0 -.6 CD021 BC16
+NV01 CD029 BC21: Quan Sĩ ơi. Con muốn đi vệ sinh. {cam=MQ019 fx=KX009@NV01}
+NV05 CD054 BC43: Không! Ăn uống thì được, chuyện đó thì tuyệt đối không! {vai=NV05+NV01 rung=0,.02}
+NV01 CD103 BC27: Vậy con xin thêm hai lạng, tiền nhịn. {cam=MQ006}
+NV05 CD058 BC10: Ghi vào sổ! Hai lạng, tiền nhịn! {sfx=SFX116:.5>1 cam=MQ007}
+
+CANH BC07 {nhac=NH021}
+V NV09 -.85 -4.0 .4 CD042 BC48
+V NV10 .85 -4.0 -.4 CD054 BC43
+NV10 CD054 BC43: Đại vương, ngân khố sắp cạn vì một anh lính! {vai=NV10+NV09}
+NV09 CD021 BC16: Khoan. Tại sao ta phải nuôi nó?
+NV10 CD046 BC41: Vì nó đi, là hai vua lộ mặt.
+NV09 CD023 BC50: Nó ăn hết của ta sáu con gà, bốn con vịt, một mâm chè!
+NV09 CD042 BC59: Thế nếu ta bước sang ngang một bước, thì còn chung cột nữa đâu? {cam=MQ019 fx=KX043@NV09}
+- 1.5 NV10 CD021 BC13 {cam=MQ023 vai=NV10 fx=KX083@NV10}
+
+CANH BC07 {nhac=NH026}
+V NV09 .7 -4.2 0 CD023 BC50
+V NV10 -1.4 -3.4 .6 CD044 BC45
+KE: Và nhà vua nước Đen, bước ngang đúng một bước. {cam=MQ033 vai=NV09 NV09=CD010/BC50 sfx=SFX077:.5}
+NV10 CD044 BC45: Đại vương anh minh! Một bước, cứu cả ngân khố! {cam=MQ014 vai=NV09 NV09=CD059/BC47 sfx=SFX075:.4>.5}
+
+CANH BC79 {nhac=NH002}
+V NV01 0 -3.7 0 CD035 BC24
+V NV15 1.2 -3.0 -.6 CD021 BC04
+NV01 CD015 BC24: Giá lên cao rồi. Giờ thì ta ăn miếng đầu tiên! {cam=MQ019 fx=KX089@NV01}
+NV15 CD030 BC07: Khoan! Bỏ cái đùi gà xuống! {cam=MQ021 vai=NV15 sfx=SFX046:.5}
+NV15 CD095 BC47: Hai vua hết chung cột. Từ giờ, nhà ngươi hết phụ cấp! {vai=NV15+NV01}
+NV01 CD028 BC13: Ơ! Con còn chưa cắn mà! {sfx=SFX110:.5>.6}
+
+CANH BC79 {nhac=NH005}
+V NV24 -1.0 -3.0 .6 CD013 BC47
+V NV01 0 -3.8 0 CD054 BC43
+V NV13 1.1 -3.0 -.6 CD013 BC08
+NV24 CD021 BC08: Thu lại gà quay, vịt quay, heo quay! {vai=NV24+NV01}
+NV13 CD021 BC35: Thu lại ghế, đệm, gối ôm. Cả cái quạt!
+NV01 CD033 BC10: Để lại cho con quả trứng luộc thôi cũng được! {cam=MQ016 goc=.2 fx=KX020@NV01}
+KE: Đại tướng quân đứng yên, tại chức được đúng một canh giờ. {cam=MQ020 vai=NV01 sfx=SFX086:.4>1.6 fx=KX086@NV01}
+
+CANH BC30 {nhac=NH034 troi=ngay}
+V NV01 -.6 -3.3 .4 CD058 BC09
+V NV23 .95 -2.8 -.5 CD021 BC02
+NV23 CD098 BC02: Ăn đi con. Bánh bao hôm qua, dì hấp lại cho. {vai=NV23+NV01}
+NV01 CD015 BC60: Cơm vua thì phải đứng canh. Bánh dì Bao, thì ăn được ngay! {cam=MQ005 fx=KX001@NV01.head}
+NV01 CD049 BC04: Mai có phiên gác nữa, con ăn no trước rồi mới ra đứng! {cam=MQ006}
+NV23 CD025 BC04: Hai đồng. Vua cũng không được nợ! {cam=MQ007 sfx=SFX086:.4>.8}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

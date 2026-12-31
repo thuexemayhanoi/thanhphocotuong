@@ -45,7 +45,7 @@ jobs:
           pip install -q -r san_xuat/requirements.txt
       - name: Quay
         run: |
-          python -W ignore scripts/tap.py quay ${{ matrix.c.tap }} --canh ${{ matrix.c.canh }} --ra "$RUNNER_TEMP/k" --w 540 --h 960 --spp 8 | grep -v "^Fra\|Saved\|Time:" | tail -5
+          python -W ignore scripts/tap.py quay ${{ matrix.c.tap }} --canh ${{ matrix.c.canh }} --ra "$RUNNER_TEMP/k" --w 540 --h 960 --spp 4 | grep -v "^Fra\|Saved\|Time:" | tail -5
           python - <<'PY'
           import glob, os
           from PIL import Image

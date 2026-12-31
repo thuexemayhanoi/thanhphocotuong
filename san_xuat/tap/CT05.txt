@@ -1,0 +1,147 @@
+TAP CT05 | Đám cưới thiếu ngòi
+TIEUDE Pháo muốn cưới vợ phải thuê đúng một người làm ngòi! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 5 #Shorts
+MOTA Pháo cờ tướng muốn ăn quân thì giữa đường phải có đúng một ngòi. Nhà gái thách Pháo Đại Ca bắn trúng đích mới cho rước dâu. Không ai đứng thì thiếu, mà cả họ xông vào thì lại thừa.
+THE cờ tướng, luật cờ tướng, ngòi pháo cờ tướng, quân pháo cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, đám cưới cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA THIẾU MỘT NGÒI! {canh=1 t=2.0}
+
+CANH BC29 {nhac=NH036}
+V NV03 -.8 -3.2 .4 CD022 BC08
+V NV01 .85 -3.3 -.4 CD021 BC02
+NV03 CD050 BC07: Ai đứng giữa đường cho ta, ta trả mười lạng bạc! {cam=MQ019 fx=KX010@NV03}
+NV01 CD028 BC13: Mười lạng? Đứng không thôi á? {cam=MQ005 fx=KX011@NV01}
+NV01 CD095 BC57: Cả năm con lĩnh lương, chưa được năm lạng! {cam=MQ007}
+NV03 CD046 BC43: Đứng không! Nhưng phải đứng đúng một người! {vai=NV03+NV01}
+NV01 CD042 BC16: Đại ca, hôm nay đại ca cưới vợ cơ mà?
+NV03 CD054 BC10: Thì thế mới phải thuê! Không có ngòi, là ta mất vợ! {cam=MQ007}
+
+CANH BC29 {nhac=NH008}
+V NV32 -.8 -3.2 .5 CD085 BC02
+V NV03 .85 -3.2 -.5 CD021 BC15
+V NV25 -2.0 -2.4 .8 CD023 BC08
+KE: Đúng. Nhưng nhà gái có một lời thách. {cam=MQ049 vai=NV32+NV03 sfx=SFX076:.4}
+NV32 CD030 BC47: Muốn rước dâu, chú rể phải bắn trúng cái đích ở cuối sân!
+NV03 CD025 BC03: Tưởng gì! Ta là Pháo Đại Ca, bắn cả đời rồi!
+NV32 CD049 BC04: Nhưng Pháo mà ăn quân, thì ở giữa phải có đúng một cái ngòi.
+NV03 CD028 BC13: Ngòi! Ta quên thuê ngòi! {cam=MQ023 sfx=SFX038:.5}
+
+CANH BC29 {nhac=NH003}
+V NV03 0 -3.6 0 VT019 BC38
+V NV32 1.6 -2.4 -.6 CD043 BC05
+NV03 VT019 BC38: Không ngòi thì cũng thử! Bắn! {cam=MQ014 fx=KX002@0,-4.6,0>1 sfx=SFX037:.5+SFX038:.7>1.2}
+- 1.3 NV03 CD021 BC35 {cam=MQ019 vai=NV03 fx=KX086@NV03}
+NV32 CD025 BC51: Không ngòi, viên đạn nó còn chẳng buồn chui ra! {sfx=SFX086:.4>1}
+NV32 CD095 BC48: Một phát tịt, trừ một mâm sính lễ nhé!
+NV03 CD054 BC43: Nhà trai đâu! Cứu tôi với!
+
+CANH BC29 {nhac=NH036}
+V NV33 -1.3 -3.0 .5 CD037 BC03
+V NV30 -.2 -2.6 .1 CD031 BC03
+V NV24 .8 -3.0 -.3 CD022 BC22
+V NV44 1.8 -2.5 -.6 CD037 BC23
+KE: Nghe chú rể kêu, cả họ xông vào. {cam=MQ002 vai=NV30 xa=1.5 sfx=SFX085:.5}
+NV30 CD031 BC03: Để bác! Bác đứng chắc như cột đình!
+NV24 CD022 BC47: Để tôi! Bụng tôi to, che được cả đường!
+NV44 CD046 BC07: Tránh ra! Bà đẻ ra nó, bà phải làm ngòi! {cam=MQ014}
+NV33 CD037 BC51: Cháu cũng làm! Đứng giữa thì được ăn cỗ trước! {sfx=SFX085:.4>.5}
+
+CANH BC29 {nhac=NH036}
+V NV24 -1.1 -3.0 .4 CD022 BC47
+V NV44 0 -2.6 0 CD022 BC55
+V NV30 1.1 -3.0 -.4 CD022 BC55
+NV30 CD046 BC07: Tôi là bác cả! Tôi phải đứng đầu!
+NV44 CD030 BC07: Đứng đầu cái gì! Lùi ra sau cho bà!
+NV24 CD046 BC47: Xếp hàng đi! Ai nặng nhất thì đứng giữa!
+NV44 CD028 BC06: Anh bảo ai nặng nhất? {cam=MQ019 fx=KX010@NV44}
+KE: Bốn người chắn chung một đường. Đứng thẳng tắp như đũa trong ống. {cam=MQ012 goc=1.0 vai=NV44 xa=1.2 sfx=SFX084:.4}
+
+CANH BC18 {nhac=NH003}
+V NV03 -.8 -3.4 .5 CD046 BC43
+V NV32 .9 -3.3 -.5 CD023 BC22
+NV03 VT019 BC38: Bây giờ có ngòi rồi! Bắn! {cam=MQ014 vai=NV03 sfx=SFX037:.5+SFX038:.7>1.1}
+- 1.2 NV03 CD021 BC13 {cam=MQ006 vai=NV03 fx=KX083@NV03}
+NV32 CD095 BC48: Bốn cái ngòi. Thừa ba! {vai=NV32+NV03}
+NV03 CD027 BC06: Thiếu cũng không được, thừa cũng không xong! {rung=0,.02 fx=KX010@NV03}
+NV32 CD060 BC04: Thế mới gọi là Pháo. Không ngòi thì tịt, nhiều ngòi cũng tịt! {cat=NV03}
+
+CANH BC29 {nhac=NH019}
+V NV01 -.8 -3.3 .5 CD042 BC48
+V NV03 .85 -3.2 -.5 CD054 BC43
+NV03 CD054 BC10: Họ hàng nhà tôi, đuổi ai ra bây giờ? Đuổi ai người ấy giận! {vai=NV03+NV01}
+NV01 CD049 BC04: Không phải đuổi. Đại ca có ngửi thấy mùi gì không?
+NV03 CD040 BC24: Mùi vịt quay! {fx=KX089@NV03}
+NV01 CD049 BC48: Cả họ nhà đại ca, có ai chê vịt quay bao giờ chưa?
+NV01 CD050 BC03: Bà con ơi! Khai tiệc rồi! Vịt quay vừa ra lò! {cam=MQ019 sfx=SFX075:.5>.3}
+
+CANH BC29 {nhac=NH001}
+V NV24 -1.0 -2.2 .1 CD004 BC24
+V NV44 .2 -1.6 0 CD004 BC24
+V NV33 1.2 -2.2 -.1 CD005 BC03
+KE: Chưa kịp đếm tới ba, giữa sân sạch bóng người. {cam=MQ002 vai=NV44 codinh=1 xa=1.7 sfx=SFX007:.6+SFX084:.4}
+- 1.0 NV44 CD004 BC24 {cam=MQ033 vai=NV24 sfx=SFX007:.6}
+
+CANH BC56 {nhac=NH010}
+V NV24 -.8 -3.0 .4 CD015 BC24
+V NV44 .8 -3.0 -.4 CD015 BC60
+V NV33 1.9 -2.2 -.8 CD021 BC24
+NV44 CD015 BC60: Ngòi thì ngòi. Ăn cái đã rồi tính! {vai=NV44+NV24 fx=KX088@NV44}
+NV24 CD046 BC41: Ai nướng vịt mà nhạt thế này? Đưa tôi cái chảo!
+NV33 CD026 BC10: Còn cái cánh nào cho cháu không ạ? {cam=MQ005}
+NV44 CD030 BC47: Cánh để dành cho cô dâu! Mày ăn cái chân đi! {cam=MQ014 sfx=SFX086:.35>1}
+
+CANH BC35 {nhac=NH008}
+V NV36 -.8 -3.4 .4 CD023 BC35
+V NV32 .85 -3.4 -.4 CD085 BC02
+KE: Trong khi đó, sau bức rèm. {cam=MQ038 vai=NV36}
+NV36 CD092 BC20: Bà mối ơi, ngoài kia bắn xong chưa? Thiếp ngồi tê cả chân rồi! {vai=NV36+NV32}
+NV32 CD095 BC48: Bắn hai lần, tịt cả hai. Giờ thì cả họ đi ăn vịt.
+NV36 CD028 BC13: Ăn vịt? Cỗ cưới của thiếp mà không ai để phần thiếp à? {cam=MQ019 fx=KX010@NV36}
+NV32 CD044 BC49: Cô bình tĩnh! Cô dâu ai lại xắn tay áo thế kia! {fx=KX009@NV32}
+NV36 CD022 BC38: Mở cửa ra! Để thiếp ra xem, cái đích nó to bằng nào! {cam=MQ014}
+
+CANH BC29 {nhac=NH026}
+V NV30 -.8 -3.0 .4 CD021 BC01
+V NV01 .85 -3.3 -.4 CD021 BC03
+V NV03 2.0 -2.4 -.8 CD021 BC12
+NV01 CD030 BC03: Còn đúng một người! Bác thợ mộc bị điếc nhẹ! {vai=NV01+NV30}
+NV30 CD042 BC41: Hả? Cái gì vịt? {fx=KX012@NV30}
+NV01 CD050 BC03: Bác đứng yên! Đẹp trai lắm rồi! {cam=MQ014}
+NV03 CD037 BC03: Một ngòi! Vừa đủ một ngòi! Đại bác đâu! {cam=MQ014 sfx=SFX077:.5}
+NV01 CD043 BC05: Bác cứ đứng yên đấy! Đừng có nghe rõ vội! {cam=MQ007}
+
+CANH BC29 {nhac=NH027}
+V NV03 -.8 -3.4 .3 CD056 BC56
+V NV30 .9 -2.4 -.3 CD021 BC16
+NV03 CD042 BC56: Nhắm chuẩn. Hít một hơi. {cam=MQ008}
+NV30 CD112 BC24: Khoan đã. Ai vừa nói vịt quay đấy? {cam=MQ019 fx=KX043@NV30}
+NV03 CD028 BC43: Đừng! Bác ơi, đừng đi! {cam=MQ021}
+NV30 CD004 BC24 .9: Để phần tôi cái đùi! {cam=MQ002 codinh=1 goc=0 xa=1.4 sfx=SFX007:.5}
+NV03 CD033 BC10: Hết ngòi rồi. Ta ế vợ thật rồi! {cam=MQ016 goc=.3 sfx=SFX110:.5>1 fx=KX044@NV03}
+
+CANH BC29 {nhac=NH036}
+V NV36 -.8 -3.2 .4 CD017 BC08
+V NV03 .9 -3.2 -.5 CD102 BC10
+- 1.0 NV36 CD022 BC08 {cam=MQ038 vai=NV36 sfx=SFX074:.4}
+NV36 CD022 BC08: Khóc cái gì! Đàn ông gì mà yếu đuối thế! {vai=NV36+NV03}
+NV03 CD028 BC13: Nương tử? Chưa rước mà, sao nàng ra đây?
+NV36 CD030 BC38: Đợi chàng tìm ngòi, thì thiếp thành bà cô mất! {cam=MQ014}
+NV36 CD060 BC47: Thiếp đứng giữa cho. Chàng bắn đi! {cat=NV03 sfx=SFX075:.4>1.2}
+
+CANH BC29 {nhac=NH029}
+V NV03 -.8 -3.4 .3 VT019 BC38
+V NV36 .9 -2.5 -.3 CD043 BC05
+NV03 VT019 BC07: Bắn! {cam=MQ014 vai=NV03 fx=KX003@-.5,-4.0,1.0>.5+KX004@-.5,-4.0,1.0>.45 sfx=SFX036:.7>.45 rung=.45,.06}
+KE: Trúng đích! Cả đời Pháo Đại Ca, chưa phát nào đẹp như thế. {cam=MQ002 vai=NV03 NV03=CD037/BC51 fx=KX036@0,2,5+KX037@0,-2.6,2 sfx=SFX085:.6>.3}
+NV36 CD049 BC04: Từ nay trong nhà, thiếp là ngòi. Không có thiếp, chàng đừng hòng bắn ai! {vai=NV36+NV03}
+NV03 CD024 BC41: Thế lỡ ta với nàng cãi nhau thì sao?
+NV36 CD022 BC22: Thì chàng tịt ngòi, chứ còn sao nữa! {cam=MQ007}
+NV03 CD032 BC49: Dạ, nương tử nói gì cũng trúng! {sfx=SFX086:.4>.8}
+
+CANH BC29 {nhac=NH036}
+V NV01 -.6 -3.4 .3 CD015 BC24
+V NV30 .9 -3.0 -.4 CD015 BC60
+NV30 CD021 BC60: Thế rốt cuộc, tôi có được trả mười lạng không? {vai=NV30+NV01}
+NV01 CD025 BC51: Bác đứng được có nửa nén hương! Trả bác cái cổ vịt! {cam=MQ005 sfx=SFX086:.35>.8}
+NV30 CD042 BC41: Hả? Cô nào vịt? {cam=MQ019 fx=KX012@NV30}
+NV01 CD041 BC35: Thôi, bác ăn đi ạ. {cam=MQ005}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

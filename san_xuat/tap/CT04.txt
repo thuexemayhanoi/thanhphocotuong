@@ -1,0 +1,137 @@
+TAP CT04 | Đứa trẻ chặn chân chiến mã
+TIEUDE Một đứa bé chặn đứng cả đội kỵ binh! Luật cản chân Mã cờ tướng | Tiểu Tốt Giang Hồ Tập 4 #Shorts
+MOTA Mã cờ tướng đi hình chữ L, nhưng có ai đứng ngay sát chân là chịu chết. Cu Cầu chỉ muốn đòi lại quả cầu mắc trên cổng thành, thế mà cả đội kỵ binh của Mã Tiểu Thư không nhúc nhích nổi.
+THE cờ tướng, luật cờ tướng, cản chân mã, quân mã cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẢN CHÂN MÃ! {canh=1 t=2.6}
+
+CANH BC02 {nhac=NH025}
+V NV48 0 .2 0 MA002 BC38
+V NV02 0 0 0 CD061 BC38 {cuoi=NV48}
+V NV39 0 -5.4 3.14 CD060 BC55
+- 1.0 NV02 CD061 BC38 {cam=MQ014 vai=NV48 sfx=SFX013:.6}
+NV39 CD060 BC55: Đứng lại! {cam=MQ013 vai=NV39 xa=1.15 NV48=MA005 NV02=CD062/BC13 fx=KX002@0,-3.6,0 sfx=SFX014:.6>.3 rung=.2,.04}
+NV02 CD062 BC07: Nhóc con! Muốn chết hả? Tránh ra! {cam=MQ014 vai=NV02}
+NV39 CD022 BC55 3.14: Không tránh! {cam=MQ003 goc=2.4}
+- 1.0 NV48 MA004 BC16 {cam=MQ002 vai=NV48 sfx=SFX015:.5}
+
+CANH BC02 {nhac=NH004}
+V NV48 .6 -2.2 -.3 MA004 BC16
+V NV02 0 0 0 CD061 BC06 {cuoi=NV48}
+V NV39 -1.1 -4.3 1.6 CD022 BC55
+V NV01 -2.2 -3.0 .8 CD021 BC12
+NV02 CD061 BC06: Ta là Mã Tiểu Thư! Ngựa của ta nhảy qua ba con phố! {cam=MQ014 vai=NV02}
+NV39 CD023 BC55: Cô có là Mã Đại Thư, cháu cũng không tránh! {cam=MQ014 goc=1.3}
+NV01 CD049 BC15: Tiểu thư ơi, không nhảy được đâu. Nó đứng đúng chỗ chân Mã rồi! {cam=MQ005 vai=NV01}
+NV02 CD061 BC16: Chân Mã là chân nào?
+NV01 CD042 BC02: Không phải chân ngựa đâu ạ. Là cái ô ngay trước mặt ngựa ấy.
+NV01 CD030 BC48: Mã đi chữ L. Bước đầu đi thẳng một ô, rồi mới tạt chéo. {cam=MQ007 vai=NV01 fx=KX098@.6,-3.0,.03}
+NV01 CD095 BC04: Ô thẳng mà có người đứng, là Mã chịu. Dù người đó cao có một mét! {cat=NV39}
+
+CANH BC01 {nhac=NH015}
+V NV39 -.7 -3.0 .5 CD022 BC08
+V NV02 .9 -2.6 -.6 CD023 BC08
+NV02 CD023 BC08: Thôi được. Nhóc muốn gì? Kẹo? Bạc? {vai=NV02+NV39}
+NV39 CD030 BC58: Cháu muốn quả cầu! Nó mắc trên cổng thành kia kìa!
+NV02 CD040 BC33: Quả cầu? Chỉ vì một quả cầu lông gà á? {cat=NV39}
+NV39 CD046 BC58: Quả cầu đó đá được một trăm hai mươi cái, chưa rơi lần nào!
+NV39 CD022 BC55: Các cô phi ngựa rầm rầm, nó giật mình bay lên đấy! {cam=MQ014}
+NV02 CD042 BC36: Ờ, thế ra là tại ta. {cam=MQ006}
+
+CANH BC02 {nhac=NH019}
+V NV08 -.8 -4.2 .5 CD021 BC06
+V NV02 .85 -4.1 -.5 CD042 BC41
+V NV01 1.9 -3.2 -.8 CD021 BC02
+NV08 CD046 BC06: Bẩm tiểu thư! Quân lệnh giờ Ngọ phải tới biên ải! {vai=NV08+NV02}
+NV02 CD042 BC48: Thì đi vòng sang trái!
+NV08 CD031 BC43: Bên trái, nó cũng chạy sang trái rồi ạ!
+NV01 CD049 BC04: Nó chơi trò này cả buổi sáng rồi. Vui nhất phố đấy ạ!
+NV02 CD030 BC07: Thế thì sang phải! 
+NV08 CD054 BC43: Nó chạy sang phải còn nhanh hơn ngựa! {sfx=SFX104:.5>.4}
+NV01 CD025 BC51: Ba trăm kỵ binh, thua một đứa trẻ thò lò mũi xanh! {cam=MQ005}
+
+CANH BC79 {nhac=NH020}
+V NV18 -.8 -3.6 .4 CD021 BC43
+V NV20 .9 -3.4 -.5 CD021 BC08
+KE: Tin báo về trại chỉ huy. {cam=MQ028 vai=NV18 sfx=SFX080:.4}
+NV18 CD045 BC43: Cấp báo! Đội Mã bị một người chặn đứng ở cổng thành! {vai=NV18+NV20}
+NV20 CD028 BC13: Cao thủ phương nào? Dùng binh khí gì?
+NV18 CD024 BC41: Bẩm, cao một mét mốt. Binh khí là, cái mũi thò lò.
+NV20 CD042 BC48: Nhỏ con mà chặn được cả đội Mã. Mời cậu ấy về làm quân sư cho ta! {cam=MQ019}
+NV18 CD024 BC09: Bẩm, cậu ấy bảo phải hỏi mẹ đã ạ. {cam=MQ005}
+
+CANH BC01 {nhac=NH009}
+V NV23 -.8 -2.8 .5 CD021 BC02
+V NV08 .9 -2.8 -.5 CD021 BC08
+V NV24 2.0 -1.8 -.8 CD078 BC03
+NV24 CD078 BC03: Mời các anh kỵ binh! Đứng chờ thì ăn bát mì! {cam=MQ005}
+NV08 CD023 BC08: Bọn ta đang hành quân thần tốc! {vai=NV08+NV23}
+NV23 CD025 BC04: Thần tốc mà đứng từ sáng tới giờ, bán được sáu mươi cái bánh bao rồi đấy!
+NV08 CD058 BC36: Thế, cho ta hai cái. Nhân thịt. {cam=MQ006 sfx=SFX119:.5}
+NV24 CD049 BC04: Cảm ơn cậu nhóc nhé! Mai lại ra đứng chỗ đấy, bác cho ăn không mất tiền! {cam=MQ019}
+
+CANH BC02 {nhac=NH006}
+V NV08 -.8 -4.0 .3 CD053 BC39
+V NV01 .85 -4.2 -.4 CD021 BC33
+V NV39 1.9 -3.0 -.8 CD021 BC33
+NV08 CD053 BC39: Để ta lấy giáo khều! Cao quá! {vai=NV08+NV01 fx=KX009@NV08}
+NV01 CD042 BC48: Hay là tướng quân đứng lên lưng ngựa?
+NV08 CD106 BC14: Đứng rồi đây! Vẫn thiếu một gang tay! {cam=MQ014}
+NV39 CD025 BC51: Chú ơi, chú đứng nhầm sang cái đèn lồng rồi! {cam=MQ005}
+- 1.1 NV08 CD057 BC42 {cam=MQ022 vai=NV08 sfx=SFX010:.6+SFX109:.4>.6 fx=KX008@NV08}
+
+CANH BC02 {nhac=NH038}
+V NV02 -.8 -4.2 .4 CD022 BC38
+V NV39 .85 -4.0 -.4 CD021 BC16
+V NV08 1.9 -3.0 -.8 CD045 BC42
+NV02 CD022 BC38: Tránh hết ra! Việc này, để bổn cô nương! {cam=MQ014}
+NV08 CD028 BC13: Tiểu thư leo cổng thành? Người ta cười cho đấy!
+NV02 CD063 BC38: Kệ họ cười. Ba quân đứng chờ, mới là đáng cười! {cam=MQ038}
+KE: Vậy là nữ tướng oai nhất Kỳ Quốc, trèo cổng nhặt cầu cho một đứa bé. {cam=MQ036 vai=NV02 NV02=CD053/BC39 sfx=SFX084:.4}
+
+CANH BC02 {nhac=NH038}
+V NV39 -.8 -3.8 .3 CD021 BC33
+V NV01 .85 -3.9 -.4 CD021 BC33
+NV39 CD050 BC23: Cô Mã ơi! Sang trái một tí! Không, trái của cháu cơ! {vai=NV39+NV01}
+NV01 CD050 BC15: Tiểu thư cẩn thận! Viên ngói thứ ba nó long đấy ạ!
+NV39 CD031 BC43: Cô ơi, trên đó có cả cái diều của cháu nữa!
+NV01 CD042 BC35: Còn gì nữa không, nói luôn một thể đi nhóc?
+NV39 CD095 BC57: Hai quả cầu, một cái diều, với cả con mèo nhà bà Hoa! {cam=MQ019 sfx=SFX086:.4>1.5}
+
+CANH BC02 {nhac=NH029}
+V NV02 -.8 -4.2 .5 CD060 BC22
+V NV39 .85 -4.1 -.5 CD021 BC13
+NV02 CD060 BC22: Cầu của nhóc đây! {vai=NV02+NV39 vat=DC123@.1,-4.5,1.6,1.6~.1,-4.5,.12,.5 sfx=SFX111:.4}
+NV39 CD037 BC03: A! Cầu của cháu! Cháu cảm ơn cô Mã! {sfx=SFX085:.4>.3}
+NV02 CD055 BC08: Tóc ta có ba cái mạng nhện, áo ta có hai cái lông mèo. Nhớ lấy! {cam=MQ007}
+NV02 CD021 BC02: Giờ thì, tránh đường cho cô được chưa?
+NV39 CD020 BC03 1.2: Dạ được! Cô đi mạnh giỏi! {cam=MQ002 codinh=1 goc=0}
+NV02 CD049 BC45: Trẻ con bây giờ, lễ phép ra phết. {cam=MQ006 vai=NV02}
+
+CANH BC02 {nhac=NH025}
+V NV48 0 -1.8 0 MA004 BC38
+V NV02 0 0 0 CD061 BC38 {cuoi=NV48}
+V NV01 -1.9 -3.6 .7 CD021 BC02
+NV02 CD061 BC07: Toàn quân! Lên ngựa! Phi thẳng ra biên ải! {cam=MQ014 vai=NV02 sfx=SFX080:.5}
+NV01 CD043 BC05: Đi thật rồi. Lạy trời, đừng có ai đứng vào chân Mã nữa! {cam=MQ005 vai=NV01}
+- 1.0 NV48 MA002 BC38 {cam=MQ014 vai=NV48 sfx=SFX012:.6}
+
+CANH BC02 {nhac=NH004}
+V NV48 0 -1.6 0 MA005 BC12
+V NV02 0 0 0 CD062 BC13 {cuoi=NV48}
+V NV47 0 -5.6 3.14 GA001 BC07
+- 1.3 NV47 GA001 BC07 {cam=MQ005 vai=NV47 goc=3.6 h=.4 sfx=SFX018:.7 fx=KX017@0,-5.6,0}
+NV02 CD062 BC13: Cái gì nữa đây? {cam=MQ014 vai=NV02 sfx=SFX014:.5}
+KE: Đứa bé vừa chạy đi. Một chú gà con, bước đúng vào chỗ trống. {cam=MQ013 vai=NV47 h=.55 xa=1.6}
+NV02 CD061 BC43: Trời ơi là trời! {cam=MQ016 vai=NV02 sfx=SFX110:.5>.5 fx=KX044@NV02}
+
+CANH BC01 {nhac=NH009}
+V NV01 -.8 -3.2 .5 CD025 BC51
+V NV39 .8 -3.1 -.5 CD021 BC03
+NV39 CD101 BC03: Một trăm hai mốt! Một trăm hai hai! {vai=NV39+NV01 vat=DC123@.3,-3.6,.2,1.6~.3,-3.6,1.5,.4!}
+NV01 CD042 BC04: Này nhóc. Con gà ấy, có phải nhóc nuôi không đấy? {cam=MQ007}
+NV39 CD049 BC29: Nó tên là Hạt Tiêu. Nó học chặn đường từ cháu đấy! {cam=MQ019 sfx=SFX017:.5>2}
+NV01 CD028 BC13: Nhóc mở cả lớp dạy gà chặn ngựa à?
+NV39 CD022 BC22: Mai cháu dạy tiếp hai con vịt! {cam=MQ014}
+NV01 CD025 BC51: Kỵ binh ơi là kỵ binh! {cam=MQ014 sfx=SFX086:.4>.4}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01 NV39=CD031/BC03}
