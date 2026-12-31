@@ -1,0 +1,2 @@
+date +%H:%M; tail -n1 /tmp/nha_ds; wc -l < /tmp/nha_ds; cat /tmp/nha_loi 2>/dev/null; python3 -c "
+import json;L=json.load(open('/home/claude/thanhphocotuong/san_xuat/lich.json'));print('đã hẹn',[k for k,v in L.items() if v['video_id']][-1],sum(bool(v['video_id']) for v in L.values()))"; ls /tmp/dang_CT*.hong 2>/dev/null; pgrep -f tuan.sh >/dev/null || echo 'MÁY ĐĂNG TẮT'; pgrep -f quaynha.sh >/dev/null || echo 'MÁY QUAY TẮT'; for r in $@; do bash /tmp/dem.sh $r; done
