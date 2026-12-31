@@ -1,0 +1,161 @@
+TAP CT37 | Nước đi đắt nhất hoàng cung
+TIEUDE Vua đánh thuế từng bước chân, rồi tự nộp phạt! Tướng cờ tướng | Tiểu Tốt Giang Hồ Tập 37 #Shorts
+MOTA Tướng cờ tướng mỗi nước chỉ đi thẳng một bước, không được đi chéo. Nhà vua ban thuế qua giao điểm để kiếm thêm, ai ngờ chính mình phải nộp hai lần mới sang được góc sân. Quan thuế thì chỉ biết làm đúng luật.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, tướng đi như thế nào, cửu cung cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA VUA PHẢI NỘP THUẾ! {canh=1 t=2.0}
+
+CANH BC08 {nhac=NH005}
+V NV04 -.6 -3.5 .3 CD028 BC13
+V NV16 1.0 -3.2 -.4 CD099 BC56
+- .9 NV04 CD021 BC02 {cam=MQ033 vai=NV04 sfx=SFX081:.8>.3}
+NV16 CD099 BC56: Keng! Một bước, một lạng! {cam=MQ014}
+NV04 CD028 BC13: Đi vệ sinh, trẫm cũng phải nộp à? {cam=MQ019}
+NV16 CD095 BC01: Dạ. Cả đi, cả về. {cam=MQ007 sfx=SFX086:.7>.8}
+
+CANH BC10 {nhac=NH018}
+V NV04 -.8 -1.6 .4 CD034 BC48
+V NV15 .9 -1.8 -.4 CD075 BC09
+KE: Mọi chuyện, bắt đầu từ một cái ngân khố, trống rỗng. {cam=MQ028 vai=NV04+NV15}
+NV15 CD075 BC09: Bẩm, trong kho, còn đúng ba đồng, và một con chuột. {vai=NV15+NV04}
+NV04 CD042 BC48: Dân ta, ngày nào cũng đi lại. Đi lại, thì mòn đường! {cam=MQ019}
+NV04 CD059 BC47: Truyền chỉ! Qua mỗi giao điểm, nộp một lạng! {cam=MQ014 sfx=SFX120:.7>1.6}
+
+CANH BC16 {nhac=NH009}
+V NV18 0 -3.5 0 CD099 BC07
+V NV44 -1.6 -2.6 .5 CD021 BC12
+V NV07 1.6 -2.6 -.5 CD021 BC12
+NV18 CD099 BC07: Loa loa loa! Thuế bước chân! Đi thẳng cũng thu, đi chéo cũng thu! {cam=MQ014 sfx=SFX076:.6}
+NV44 CD028 BC41: Tôi lẩy bẩy, một bước thành ba, thì tính sao? {cam=MQ019}
+NV18 CD095 BC01: Tính ba! {cam=MQ007 sfx=SFX086:.7>.4}
+
+CANH BC16 {nhac=NH024}
+V NV07 -.8 -3.4 .4 CD094 BC22
+V NV16 .9 -3.3 -.4 CD075 BC56
+NV07 CD094 BC22: Xe ta, một nước chạy chín điểm. Tính mấy lạng? {vai=NV07+NV16}
+NV16 CD075 BC41: Một nước, thì là một lần đi. Một lạng. {cam=MQ019}
+NV07 CD025 BC03: Rẻ thế! Từ nay, đi mua muối, ta cũng chạy tới biên giới! {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC14 {nhac=NH025}
+V NV08 -.8 -3.4 .4 CD046 BC58
+V NV16 .9 -3.3 -.4 CD075 BC56
+NV16 CD075 BC56: Anh Mã. Thẳng một bước, chéo một bước. Là hai bước! {vai=NV16+NV08}
+NV08 CD046 BC58: Nhưng chân tôi, chỉ chạm đất có một lần! {cam=MQ014}
+NV16 CD042 BC41: Thế lúc ở trên không, anh có thở không? {cam=MQ019}
+NV08 CD021 BC41: Có.
+NV16 CD099 BC04: Vậy thu thêm, thuế không khí! {cam=MQ007 sfx=SFX086:.8>.9}
+
+CANH BC16 {nhac=NH001}
+V NV01 -.8 -3.4 .4 CD021 BC04
+V NV16 .9 -3.3 -.4 CD099 BC16
+NV16 CD042 BC16: Anh Tốt. Sao cả ngày, chưa nộp đồng nào? {vai=NV16+NV01}
+NV01 CD023 BC22: Con có bước đâu ạ. Con đứng từ sáng! {cam=MQ014}
+NV16 CD042 BC41: Đứng mãi thế, không mỏi à?
+NV01 CD041 BC04: Mỏi, thì miễn phí ạ! {cam=MQ019 sfx=SFX086:.7>.8}
+
+CANH BC53 {nhac=NH009}
+V NV30 -.8 -3.2 .4 CD106 BC52
+V NV44 .9 -3.2 -.4 CD022 BC08
+KE: Cả thành, bắt đầu sống theo một kiểu mới. {cam=MQ028 vai=NV30+NV44}
+NV44 CD022 BC08: Ông! Sao đứng một chân, giữa sân thế kia? {vai=NV44+NV30}
+NV30 CD106 BC52: Tôi đang tiết kiệm! Một chân, chắc chỉ nộp nửa lạng! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC08 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD059 BC02
+V NV16 .9 -3.2 -.4 CD032 BC49
+KE: Hôm sau, chính nhà vua, đi dạo sân. {cam=MQ036 vai=NV04+NV16}
+NV16 CD032 BC49: Bẩm, bệ hạ vừa bước một bước. Xin bệ hạ, một lạng ạ. {vai=NV16+NV04}
+NV04 CD028 BC13: Trẫm là vua! Trẫm đặt ra thuế! {cam=MQ014}
+NV16 CD099 BC01: Trong chiếu ghi, mọi giao điểm. Không ghi, trừ bệ hạ. {cam=MQ019 sfx=SFX086:.6>2}
+
+CANH BC08 {nhac=NH019}
+V NV04 0 -3.5 0 CD058 BC35
+NV04 CD058 BC35: Trẫm chỉ muốn sang góc sân kia, ngắm hoa. {cam=MQ014}
+NV04 CD095 BC48: Đi ngang một bước, rồi đi lên một bước. Là hai lạng! {cam=MQ019 fx=KX018@0,-3.5,.03}
+NV04 CD049 BC04: Nhưng nếu đi chéo, thì chỉ có một bước. Một lạng thôi! {cam=MQ007 fx=KX043@NV04}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.6 -3.5 .3 CD003 BC31
+V NV16 1.1 -3.2 -.4 CD021 BC16
+NV04 CD010 BC38: Chéo này! {cam=MQ033 fx=KX096@0,-3.1,.03 sfx=SFX104:.8>.4}
+- 1.0 NV04 CD069 BC43 {cam=MQ018 vai=NV04 sfx=SFX107:.5}
+NV16 CD030 BC01: Bẩm, Tướng không đi chéo. Nước ấy, không hợp lệ. {cam=MQ014}
+NV04 CD054 BC58: Trẫm chỉ muốn, tiết kiệm một lạng! {cam=MQ019 sfx=SFX086:.7>1.2}
+
+CANH BC08 {nhac=NH013}
+V NV05 -.8 -3.4 .4 CD094 BC22
+V NV04 .9 -3.4 -.4 CD021 BC08
+NV05 CD002 BC22: Thần đi chéo được! Một bước tới góc, có một lạng thôi ạ! {vai=NV05+NV04 fx=KX097@-.8,-3.4,.03}
+NV04 CD042 BC48: Khanh cõng trẫm, thì tính là một hay là hai? {cam=MQ019}
+NV16 CD021 BC01: Tính theo đầu người ạ! {cam=MQ002 vai=NV05+NV04 sfx=SFX086:.7>.7}
+
+CANH BC62 {nhac=NH006}
+V NV04 -.8 -3.0 .4 CD003 BC31
+V NV16 .9 -3.0 -.4 CD036 BC19
+KE: Nửa đêm, vua đi rón rén, qua mặt quan thuế đang ngủ. {cam=MQ035 vai=NV04+NV16 sfx=SFX118:.5}
+NV04 CD003 BC31: Nhẹ thôi. Trốn được một lạng, là trẫm lãi một lạng. {cam=MQ033}
+NV16 CD036 BC19: Một lạng ạ. {cam=MQ016 sfx=SFX081:.7>.1}
+NV04 CD028 BC13: Ngủ, mà hắn cũng thu được! {cam=MQ021 sfx=SFX086:.8>.8}
+
+CANH BC08 {nhac=NH005}
+V NV04 -.7 -3.5 .3 CD058 BC09
+V NV16 1.0 -3.2 -.4 CD098 BC02
+NV04 CD001 BC35: Bước một. {cam=MQ033 sfx=SFX081:.8>.4}
+NV16 CD095 BC02: Một lạng ạ! {cam=MQ014 sfx=SFX054:.7>.5}
+NV04 CD001 BC35: Bước hai. {cam=MQ033 sfx=SFX081:.8>.4}
+NV16 CD095 BC02: Hai lạng ạ! {cam=MQ014 sfx=SFX054:.7>.5}
+NV04 CD060 BC10: Tới rồi. Mà hoa, thì tàn mất rồi! {cam=MQ019 sfx=SFX110:.6>1.4}
+
+CANH BC08 {nhac=NH009}
+V NV24 -.8 -3.2 .4 CD098 BC02
+V NV04 .9 -3.4 -.4 CD053 BC24
+NV24 CD098 BC02: Bệ hạ, cơm trưa ở bên này ạ. Cách có bốn bước! {vai=NV24+NV04}
+NV04 CD095 BC10: Bốn lạng, một bữa trưa. Cơm gì, mà đắt thế! {cam=MQ019}
+NV24 CD042 BC41: Hay thần bưng tới? À, thần bưng, thì thần cũng phải nộp! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC10 {nhac=NH034}
+V NV04 -.8 -1.6 .4 CD034 BC10
+V NV01 .9 -1.8 -.4 CD015 BC26
+NV04 CD034 BC10: Cả ngày nay, trẫm mất ba mươi hai lạng. Đi đâu, cũng nghe keng! {vai=NV04+NV01}
+NV01 CD042 BC41: Bệ hạ bãi thuế đi, là xong mà? {cam=MQ019}
+NV04 CD059 BC36: Vua nói ra, không rút lại được. Mất mặt lắm! {cam=MQ014}
+NV01 CD049 BC04: Thế thì, bệ hạ hỏi thử xem, tiền thuế, chảy đi đâu? {cam=MQ007 fx=KX043@NV01}
+
+CANH BC06 {nhac=NH017}
+V NV21 -.8 -3.4 .4 CD050 BC41
+V NV04 .9 -3.4 -.4 CD021 BC16
+KE: Giờ thiết triều. Sân chầu, vắng tanh. {cam=MQ036 vai=NV21+NV04}
+NV04 CD042 BC16: Các quan đâu hết cả rồi? {vai=NV04+NV21}
+NV21 CD042 BC41: Bẩm, từ cổng vào đây, là hai mươi bước. Các quan, xin họp bằng cách hét ạ! {cam=MQ014}
+NV19 CD021 BC07: Muôn tâu! Biên giới, vẫn yên ổn! {cam=MQ016 vai=NV21+NV04 sfx=SFX086:.8>1.4}
+
+CANH BC10 {nhac=NH005}
+V NV16 -.8 -1.7 .4 CD013 BC21
+V NV04 .9 -1.6 -.4 CD021 BC16
+KE: Cuối ngày, quan thuế, khệ nệ khiêng hòm vào chầu. {cam=MQ036 vai=NV16+NV04 vat=DC073@-.2,-2.3,0,1}
+NV16 CD099 BC01: Tổng thu, ba mươi lăm lạng. Trong đó, của bệ hạ, ba mươi hai lạng! {vai=NV16+NV04 vat=DC073@-.2,-2.3,0,1}
+NV04 CD028 BC12: Thế cả nước, nộp có ba lạng? {cam=MQ019}
+NV16 CD041 BC41: Dạ. Cả nước, đứng yên hết rồi ạ. {cam=MQ014 sfx=SFX086:.8>1.2}
+
+CANH BC10 {nhac=NH029}
+V NV16 -.8 -1.7 .4 CD098 BC02
+V NV04 .9 -1.6 -.4 CD028 BC13
+NV16 CD098 BC02: Theo lệ, tiền thuế, đổ vào túi bệ hạ ạ. {vai=NV16+NV04 sfx=SFX056:.8>1}
+NV04 CD058 BC59: Tiền của trẫm. Ra khỏi túi trẫm. Rồi lại, vào túi trẫm! {cam=MQ019}
+NV04 CD037 BC03: Vậy là trẫm, được lãi ba lạng! {cam=MQ014 fx=KX025@NV04.chest sfx=SFX086:.7>1.4}
+
+CANH BC16 {nhac=NH001}
+V NV18 0 -3.5 0 CD099 BC07
+V NV44 -1.6 -2.6 .5 CD021 BC16
+KE: Sáng hôm sau, có chiếu chỉ mới. {cam=MQ035 vai=NV18}
+NV18 CD099 BC07: Loa loa loa! Bãi thuế bước chân! {cam=MQ014 sfx=SFX085:.7>1}
+NV18 CD099 BC04: Từ nay, chỉ thu thuế, đứng yên! {cam=MQ019 sfx=SFX086:.7>.9}
+NV01 CD021 BC43: Hả? Đứng yên á? {cam=MQ002 vai=NV18 sfx=SFX110:.6>.5}
+
+CANH BC16 {nhac=NH007}
+V NV01 0 -3.6 0 CD004 BC43
+V NV16 1.4 -2.4 -.4 CD099 BC04
+- 1.2 NV01 CD004 BC43 {cam=MQ030 vai=NV01 sfx=SFX007:.7}
+NV16 CD050 BC04: Anh Tốt! Hôm qua, anh đứng yên, cả ngày đấy nhé! {cam=MQ014}
+NV01 CD005 BC43: Con có đứng đâu! Con đang đi, rất chậm! {cam=MQ019 sfx=SFX086:.8>1.2}
+- 2.6 NV01 CD005 BC10 {cam=MQ002 vai=NV01}

@@ -1,0 +1,155 @@
+TAP CT35 | Đường hầm vượt cung
+TIEUDE Vua đào hầm vượt cung, chui lên vẫn ở trong cung! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 35 #Shorts
+MOTA Tướng cờ tướng không được ra khỏi chín điểm Cửu Cung, kể cả khi đi dưới lòng đất. Nhà vua thuê thợ đào hầm bí mật, đào tới chín cửa mà cửa nào mở ra cũng là sân nhà mình.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, cửu cung cờ tướng, tướng không ra khỏi cung, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA VUA ĐÀO HẦM TRỐN! {canh=1 t=2.0}
+
+CANH BC10 {nhac=NH018}
+V NV04 0 -1.6 0 CD037 BC03 {z=.05}
+V NV05 1.5 -1.7 -.5 CD085 BC01
+NV04 CD037 BC03: Tự do rồi! Trẫm đã ra khỏi cung! {cam=MQ014 fx=KX002@0,-1.6,.02 sfx=SFX097:.6}
+NV05 CD085 BC01: Kính chào bệ hạ. Đây là, phòng ngai ạ. {cam=MQ019}
+- 1.2 NV04 CD021 BC31 {cam=MQ006 vai=NV04 fx=KX083@NV04 sfx=SFX086:.7>.3}
+KE: Đào ba tháng ròng, vua chui lên, đúng dưới ghế nhà mình. {cam=MQ035 vai=NV04+NV05}
+
+CANH BC54 {nhac=NH019}
+V NV04 -.8 -3.4 .4 CD049 BC15
+V NV30 .9 -3.3 -.4 CD032 BC41
+KE: Ba tháng trước. Một cuộc gặp bí mật. {cam=MQ028 vai=NV04+NV30}
+NV04 CD049 BC15: Khanh là thợ giỏi nhất. Đào cho trẫm, một đường hầm! {vai=NV04+NV30}
+NV30 CD042 BC41: Bẩm, thần là thợ mộc ạ. {cam=MQ019}
+NV04 CD041 BC31: Mộc hay đất, thì cũng là đục! {cam=MQ014 sfx=SFX086:.6>1}
+
+CANH BC54 {nhac=NH019}
+V NV04 -.8 -3.4 .4 CD042 BC53
+V NV30 .9 -3.3 -.4 CD095 BC48
+NV04 CD042 BC53: Đi trên mặt đất, thì luật cấm. Nhưng dưới lòng đất, có ai viết luật đâu! {vai=NV04+NV30}
+NV30 CD095 BC48: Bệ hạ muốn hầm, thông ra đâu ạ? {cam=MQ019}
+NV04 CD060 BC23: Ra chợ! Trẫm muốn ăn bún ốc! {cam=MQ014 sfx=SFX086:.4>1}
+
+CANH BC54 {nhac=NH005}
+V NV30 -.8 -3.3 .4 CD104 BC56
+V NV04 .9 -3.4 -.4 CD021 BC23
+NV30 CD104 BC56: Từ ngai vàng ra tới chợ, là một trăm bước chân. {vai=NV30+NV04}
+NV30 CD095 BC48: Mỗi bước, đào một đêm. Vậy là, một trăm đêm!
+NV04 CD028 BC13: Một trăm đêm? Bún nguội mất! {cam=MQ019 sfx=SFX086:.6>1}
+
+CANH BC19 {nhac=NH011}
+V NV30 -.8 -3.0 .4 CD079 BC39
+V NV01 .9 -2.8 -.4 CD013 BC42
+KE: Đào, đêm nào cũng đào. {cam=MQ035 vai=NV30+NV01 sfx=SFX050:.5}
+NV01 CD013 BC42: Bác ơi, con được thuê đi gác, hay là đi gánh đất thế? {vai=NV01+NV30}
+NV30 CD079 BC04: Gác đất! Đất chạy đi đâu, thì cậu gánh theo đấy! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC10 {nhac=NH006 troi=dem}
+V NV05 -.8 -1.7 .4 CD112 BC16
+V NV04 .9 -1.6 -.4 CD043 BC52
+NV05 CD112 BC16: Bệ hạ, dưới đất, có tiếng gì cứ thình thịch? {vai=NV05+NV04}
+NV04 CD043 BC52: À, bụng trẫm đấy! Trẫm đói! {cam=MQ019}
+NV05 CD028 BC41: Bụng bệ hạ, mà có cả tiếng, bác thợ mộc hát ạ? {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC19 {nhac=NH011}
+V NV30 -.7 -3.0 .3 CD048 BC60
+V NV04 .9 -3.0 -.4 CD037 BC23
+NV30 CD048 BC60: Bẩm, xong cửa thứ nhất! Cách ngai vàng, tận ba mươi bước! {vai=NV30+NV04}
+NV04 CD059 BC23: Ba mươi bước? Vậy là ra ngoài rồi! {cam=MQ014}
+NV04 CD063 BC38: Bún ốc ơi, trẫm tới đây! {cam=MQ033 sfx=SFX002:.6}
+
+CANH BC08 {nhac=NH027}
+V NV04 0 -3.5 0 CD060 BC03
+V NV24 1.6 -2.6 -.5 CD021 BC16
+NV04 CD060 BC03: Trời xanh! Gió mát! Bà hàng bún, cho trẫm một tô! {cam=MQ014 sfx=SFX096:.4}
+NV24 CD042 BC16: Bún nào ạ? Đây là góc sân cung mà bệ hạ. {cam=MQ019}
+NV04 CD028 BC13: Góc sân, cung của ai? {cam=MQ021}
+NV24 CD030 BC01: Của bệ hạ. {cam=MQ007 sfx=SFX086:.7>.4}
+
+CANH BC19 {nhac=NH003}
+V NV04 -.8 -3.0 .4 CD022 BC07
+V NV30 .9 -3.0 -.4 CD032 BC41
+NV04 CD022 BC07: Khanh đào kiểu gì, mà quay về nhà trẫm? {vai=NV04+NV30}
+NV30 CD042 BC41: Lạ thật. Thần đào thẳng băng mà! {cam=MQ019}
+NV04 CD030 BC38: Đào tiếp! Đào về hướng khác! {cam=MQ014 sfx=SFX077:.6>1}
+
+CANH BC54 {nhac=NH010}
+V NV24 -.8 -3.2 .4 CD054 BC58
+V NV30 .9 -3.2 -.4 CD032 BC54
+NV24 CD054 BC58: Ai đào vườn cải của tôi? Sáng nay, cả luống cải, tụt xuống đất! {vai=NV24+NV30}
+NV30 CD032 BC52: Chắc là, cải nó tự lặn! {cam=MQ019}
+NV24 CD030 BC40: Cải nhà tôi, chưa bao giờ biết bơi! {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC08 {nhac=NH026}
+V NV04 0 -3.5 0 CD039 BC41
+KE: Cửa thứ hai, chui lên giữa sân. Cửa thứ ba, chui lên góc bên kia. {cam=MQ035 vai=NV04 fx=KX054@0,-1,.03 sfx=SFX106:.6>1.6}
+NV04 CD040 BC10: Cửa thứ tư, cũng là sân trẫm! {cam=MQ019}
+NV04 CD040 BC10: Cửa thứ năm, thứ sáu, thứ bảy! Sao đâu cũng là sân trẫm! {cam=MQ021 sfx=SFX086:.6>2}
+
+CANH BC62 {nhac=NH013}
+V NV01 -.8 -3.0 .4 CD095 BC48
+V NV30 .9 -3.0 -.4 CD042 BC41
+NV01 CD095 BC48: Bác đếm xem. Cung của vua, có mấy điểm? {vai=NV01+NV30}
+NV30 CD042 BC56: Chín. {cam=MQ019}
+NV01 CD095 BC04: Bác đào được mấy cửa rồi?
+NV30 CD028 BC59: Tám. Vậy là, còn đúng một cửa nữa, là đủ bộ! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC19 {nhac=NH024}
+V NV04 -.7 -3.0 .3 CD067 BC39
+V NV30 1.0 -3.0 -.4 CD045 BC43
+NV04 CD050 BC38: Đào dài gấp mười! Đào qua khỏi tường cung cho trẫm! {vai=NV04+NV30}
+KE: Đường hầm dài thật. Chạy ra tận ngoài chợ. {cam=MQ035 vai=NV04+NV30}
+NV04 CD001 BC23: Trẫm ngửi thấy, mùi bún ốc rồi! {cam=MQ014 fx=KX089@NV04.chest}
+- 1.2 NV04 CD053 BC43 {cam=MQ033 vai=NV04 fx=KX096@0,-3.6,.03 sfx=SFX104:.8>.3}
+
+CANH BC19 {nhac=NH017}
+V NV16 -.8 -3.0 .4 CD099 BC56
+V NV30 .9 -3.0 -.4 CD028 BC13
+KE: Đang đào, thì gặp người quen. {cam=MQ028 vai=NV16+NV30}
+NV16 CD099 BC56: Đào hầm, phải nộp thuế đất. Thuế trên, và cả thuế dưới! {vai=NV16+NV30}
+NV30 CD042 BC41: Dưới này tối om, sao ngài cũng tìm ra? {cam=MQ019}
+NV16 CD041 BC47: Chỗ nào có tiếng cuốc, là chỗ ấy có thuế! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC19 {nhac=NH027}
+V NV04 -.6 -3.0 .3 CD053 BC10
+V NV01 1.1 -3.0 -.4 CD063 BC02
+NV04 CD053 BC10: Chân trẫm! Nó dừng lại, ngay dưới chân tường! {cam=MQ014}
+NV01 CD031 BC02: Bệ hạ bước đi! Còn ba bước nữa, là tới tô bún! {cam=MQ019}
+NV04 CD067 BC39: Trẫm bước rồi! Nhưng chân, nó không nghe! {cam=MQ018 fx=KX009@NV04}
+NV01 CD042 BC01: Vậy là, luật, có cả ở dưới lòng đất ạ. {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC19 {nhac=NH034}
+V NV04 -.7 -3.0 .3 CD102 BC10
+V NV01 1.0 -3.0 -.4 CD098 BC02
+NV04 CD102 BC10: Ba tháng đào hầm. Mà trẫm, chỉ ngửi được mùi bún! {vai=NV04+NV01}
+NV01 CD049 BC02: Bệ hạ ngồi đây. Để con chạy ra mua. {cam=MQ019}
+NV04 CD028 BC59: Khoan. Mua được, mà sao trước giờ, không ai bảo trẫm? {cam=MQ014}
+NV01 CD041 BC31: Tại bệ hạ, có hỏi đâu ạ! {cam=MQ007 sfx=SFX086:.7>1}
+
+CANH BC08 {nhac=NH018}
+V NV04 -.8 -3.4 .4 CD047 BC45
+V NV01 .9 -3.4 -.4 CD098 BC02
+NV01 CD098 BC02: Bún ốc đây ạ! Con mua ở chợ về, còn nóng nguyên! {vai=NV01+NV04}
+NV04 CD047 BC45: Ngon quá! Đáng từng nhát cuốc! {cam=MQ014 fx=KX042@NV04}
+NV01 CD095 BC57: Tiền bún, năm đồng. Tiền công chạy, năm mươi đồng ạ. {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC10 {nhac=NH005}
+V NV30 -.8 -1.7 .4 CD099 BC48
+V NV04 .9 -1.6 -.4 CD047 BC60
+NV30 CD099 BC48: Bẩm bệ hạ, tiền công, chín cửa hầm, chín trăm lạng ạ. {vai=NV30+NV04}
+NV04 CD042 BC16: Hầm, để đi ra ngoài. Khanh đào, có ra được ngoài đâu? {cam=MQ019}
+NV30 CD042 BC41: Nhưng mà, lỗ thì vẫn là lỗ ạ!
+NV04 CD049 BC04: Lỗ à? Được. Trẫm phong khanh, làm quan trông giếng! {cam=MQ014 sfx=SFX086:.6>2.2}
+
+CANH BC08 {nhac=NH029}
+V NV30 0 -3.4 0 CD081 BC58
+V NV01 1.5 -2.7 -.5 CD042 BC41
+KE: Chín cái hầm, thành chín cái giếng. {cam=MQ036 vai=NV30 vat=DC047@-1.3,-2.6,0,.9}
+NV30 CD081 BC58: Ta là thợ mộc cơ mà! {cam=MQ014 vat=DC047@-1.3,-2.6,0,.9}
+NV01 CD049 BC04: Bác có muốn trốn khỏi cung không? Con biết một cái hầm! {cam=MQ019 sfx=SFX086:.7>1.8 vat=DC047@-1.3,-2.6,0,.9}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV30 -.8 -3.4 .4 CD047 BC60
+V NV24 .9 -2.8 -.4 CD028 BC13
+KE: Còn đường hầm dài ra chợ, thì mở đúng dưới quán mì. {cam=MQ035 vai=NV30+NV24}
+NV24 CD028 BC13: Bác thợ mộc! Sao bác, chui lên từ gầm bếp nhà tôi? {vai=NV24+NV30}
+NV30 CD047 BC02: Cho tô bún ốc. Tính tiền cho vua! {cam=MQ014 sfx=SFX086:.7>1.2}
+- 2.4 NV24 CD041 BC35 {cam=MQ007 vai=NV24}

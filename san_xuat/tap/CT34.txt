@@ -1,0 +1,178 @@
+TAP CT34 | Quan Sĩ giả bị lộ vì trời mưa
+TIEUDE Hai quan Sĩ giống hệt nhau, ai là thật? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 34 #Shorts
+MOTA Hai người cùng xưng là quan Sĩ, áo mũ y hệt. Tiểu Tốt chỉ cần một cơn mưa là biết ngay ai giả: Sĩ cờ tướng thật thì chỉ đi chéo, còn người kia vội tránh mưa đã bước thẳng một bước. Nhưng kẻ giả mạo lại không ai dám bắt.
+THE cờ tướng, luật cờ tướng, quân sĩ cờ tướng, sĩ đi chéo, quân tướng cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA QUAN NÀO LÀ GIẢ? {canh=1 t=2.0}
+
+CANH BC02 {nhac=NH026}
+V NV01 0 -3.8 0 CD028 BC13
+V NV05 -1.3 -2.8 .4 CD023 BC40
+V NV10 1.3 -2.8 -.4 CD023 BC40
+NV01 CD028 BC13: Có tới hai quan Sĩ! {cam=MQ014 fx=KX011@NV01}
+NV05 CD030 BC40: Hắn là giả! {cam=MQ019}
+NV10 CD030 BC40: Ngươi mới là giả! {cam=MQ007}
+KE: Giống từ cái quạt, tới cái cau mày. Chỉ có bước chân, là không giống. {cam=MQ035 vai=NV01 sfx=SFX086:.4>3}
+
+CANH BC02 {nhac=NH006}
+V NV14 -.8 -3.4 .4 CD014 BC16
+V NV01 .9 -3.4 -.4 CD021 BC02
+KE: Sáng nay, Tiểu Tốt đổi việc, đứng gác cổng cung. {cam=MQ036 vai=NV14+NV01}
+NV14 CD042 BC16: Sao ta là quân Đen, mà cũng phải sang đây gác? {vai=NV14+NV01}
+NV01 CD099 BC31: Chương trình trao đổi lính gác. Bên kia, đang có người của ta ăn cơm. {cam=MQ019 sfx=SFX086:.5>2.4}
+
+CANH BC02 {nhac=NH017}
+V NV05 -.8 -3.4 .4 CD016 BC47
+V NV01 .9 -3.4 -.4 CD032 BC49
+NV05 CD059 BC47: Mở cổng. Ta vào chầu! {vai=NV05+NV01}
+NV01 CD032 BC41: Bẩm, quan vừa mới vào rồi mà? {cam=MQ019}
+NV05 CD028 BC13: Vào rồi? Ta còn chưa ăn sáng! {cam=MQ021 fx=KX011@NV05 sfx=SFX086:.5>1.5}
+
+CANH BC62 {nhac=NH026}
+V NV05 -.8 -3.0 .4 CD022 BC07
+V NV10 .9 -3.0 -.4 CD022 BC07
+NV05 CD022 BC07: Kẻ kia! Sao dám mặc áo quan? {vai=NV05+NV10}
+NV10 CD022 BC07: Kẻ kia! Sao dám hỏi giọng của ta? {cam=MQ014}
+NV05 CD023 BC16: Ngươi, đừng có nhại ta!
+NV10 CD023 BC16: Ngươi, đừng có nhại ta! {cam=MQ019 sfx=SFX086:.7>1.4}
+
+CANH BC62 {nhac=NH013}
+V NV01 -.8 -3.0 .4 CD042 BC56
+V NV21 .9 -3.0 -.4 CD076 BC16
+NV21 CD076 BC16: Hai người cùng áo, cùng mũ, cùng đòi lương. Nhà nước, chỉ có một suất! {vai=NV21+NV01}
+NV01 CD094 BC22: Để con thử. Con quen mặt quan lắm! {cam=MQ014}
+NV21 CD042 BC31: Quen mặt, thì cả hai đều giống mà?
+NV01 CD041 BC01: Con quen, cái cách quan quỵt nợ. {cam=MQ019 sfx=SFX086:.7>1.2}
+
+CANH BC54 {nhac=NH009}
+V NV24 -.8 -3.2 .4 CD095 BC16
+V NV01 .9 -3.4 -.4 CD076 BC56
+NV01 CD042 BC16: Bếp Cả, sáng nay, quan Sĩ ăn món gì? {vai=NV01+NV24}
+NV24 CD095 BC41: Quan thứ nhất, ăn cháo trắng. Quan thứ hai, ăn sáu cái đùi gà! {cam=MQ019}
+NV01 CD028 BC12: Sáu cái? Quan Sĩ, xưa nay ăn như mèo mà! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC62 {nhac=NH005}
+V NV01 -.8 -3.0 .4 CD099 BC16
+V NV05 .9 -3.0 -.4 CD028 BC52
+NV01 CD099 BC16: Câu một. Quan nợ con, mấy cái bánh? {vai=NV01+NV05}
+NV05 CD043 BC52: Ta, ta không nợ cái nào cả! {cam=MQ014}
+NV01 CD095 BC48: Còn quan bên này? {cam=MQ019}
+NV10 CD021 BC02: Ta nợ hai mươi cái. Mai ta trả. {cam=MQ002 vai=NV01+NV05}
+NV01 CD042 BC41: Quan này, tốt thế! Chắc chắn là giả! {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC62 {nhac=NH027}
+V NV05 -.8 -3.0 .4 CD054 BC58
+V NV10 .9 -3.0 -.4 CD085 BC47
+NV05 CD054 BC58: Thế mà cũng gọi là chứng cứ à? {vai=NV05+NV10}
+NV10 CD085 BC47: Ta trả nợ, thì sao lại là giả? {cam=MQ019}
+NV05 CD030 BC40: Quan thật, thì không bao giờ nói, mai ta trả! {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC08 {nhac=NH013}
+V NV01 0 -3.6 0 CD042 BC56
+V NV05 -1.5 -2.6 .4 CD023 BC08
+V NV10 1.5 -2.6 -.4 CD023 BC08
+NV01 CD042 BC59: Hỏi miệng, thì ai cũng cãi được. Phải hỏi, cái chân! {cam=MQ014 fx=KX043@NV01}
+NV01 CD030 BC38: Mời hai quan, từ góc sân, đi về chính giữa! {cam=MQ035}
+NV05 CD002 BC47: Dễ ợt! {cam=MQ033 fx=KX097@-1.5,-2.6,.03}
+NV10 CD021 BC31: Để ta, đi giày cho chặt đã. {cam=MQ019 fx=KX009@NV10 sfx=SFX086:.5>1.4}
+
+CANH BC08 {nhac=NH006}
+V NV10 0 -3.5 0 CD042 BC15
+KE: Từ góc về giữa, thì phải bước chéo. Người này, có vẻ quên mất. {cam=MQ036 vai=NV10}
+NV10 CD040 BC41: Chéo à? Chéo, thì ta chéo! {cam=MQ014}
+- 1.2 NV10 CD069 BC39 {cam=MQ033 vai=NV10 sfx=SFX107:.6}
+NV10 CD037 BC52: Đấy! Ta tới giữa rồi! Thấy chưa! {cam=MQ019 sfx=SFX086:.5>1.2}
+
+CANH BC08 {nhac=NH019}
+V NV14 -.8 -3.4 .4 CD042 BC48
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV14 CD049 BC04: Hay là, giữ cả hai? Một người đi họp, một người ở nhà ngủ. {vai=NV14+NV01}
+NV01 CD028 BC59: Ý hay! Ta cũng muốn, có hai ta! {cam=MQ019}
+NV14 CD042 BC31: Hai ngươi, thì tốn gấp đôi bánh bao. Thôi, ta rút lại ý kiến! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC08 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV21 .9 -3.3 -.4 CD076 BC35
+NV21 CD076 BC35: Cả hai, đều tới giữa. Hoà! {vai=NV21+NV01}
+NV01 CD045 BC09: Khó quá. Người này, học bài kỹ thật! {cam=MQ019}
+NV21 CD040 BC33: Mây đen kéo tới rồi. Hôm nay, họp nhanh thôi! {cam=MQ014 sfx=SFX090:.6>1.6}
+
+CANH BC28 {nhac=NH016}
+V NV05 -.9 -3.2 .3 CD028 BC43
+V NV10 .9 -3.2 -.3 CD028 BC43
+- 1.2 NV05 CD028 BC43 {cam=MQ002 xa=1.2 vai=NV05+NV10 fx=KX021@0,-3,0 sfx=SFX089:.8}
+NV05 CD043 BC43: Mưa! Mái hiên ở đâu? {cam=MQ019 fx=KX021@0,-3,0}
+NV10 CD004 BC43 0: Mái hiên, ngay trước mặt! Chạy! {cam=MQ033 fx=KX021@0,-3,0+KX061@.9,-3.4,.05 sfx=SFX007:.7}
+
+CANH BC28 {nhac=NH016}
+V NV44 -.8 -3.2 .4 CD085 BC02
+V NV05 .9 -3.3 -.4 CD109 BC10
+NV44 CD031 BC02: Quan ơi, vào đây trú mưa! Có một bước thôi! {vai=NV44+NV05 fx=KX021@0,-3,0}
+NV05 CD053 BC10: Bước ấy, là bước thẳng bà ơi! {cam=MQ019 fx=KX021@0,-3,0}
+NV44 CD042 BC41: Thế thì, để tôi mang cái mái hiên ra cho quan nhé? {cam=MQ014 fx=KX021@0,-3,0 sfx=SFX086:.7>1.8}
+
+CANH BC28 {nhac=NH026}
+V NV01 -.8 -3.4 .4 CD030 BC59
+V NV10 .9 -2.8 -.4 CD028 BC13
+NV01 CD050 BC59: Đứng lại! Quan vừa bước thẳng! {cam=MQ021 fx=KX021@0,-3,0 sfx=SFX075:.7>.4}
+- 1.1 NV10 CD021 BC31 {cam=MQ019 vai=NV10 fx=KX096@NV10}
+NV10 CD043 BC52: Đâu? Ta, ta trượt chân đấy chứ! {cam=MQ014 fx=KX021@0,-3,0 sfx=SFX086:.6>1}
+
+CANH BC28 {nhac=NH013}
+V NV05 -.6 -3.4 .3 CD109 BC58
+V NV01 1.1 -3.3 -.4 CD030 BC01
+NV05 CD109 BC58: Còn ta, vẫn đứng ở ngoài mưa! Mái hiên ở ngay trước mặt, mà ta có tới được đâu! {cam=MQ014 fx=KX021@0,-3,0}
+NV01 CD030 BC38: Ướt như chuột lột, đây mới là quan Sĩ thật! {cam=MQ019 fx=KX021@0,-3,0 sfx=SFX086:.7>2.2}
+
+CANH BC62 {nhac=NH026}
+V NV01 -.8 -3.0 .4 CD030 BC40
+V NV10 .9 -3.0 -.4 CD029 BC14
+NV01 CD030 BC40: Kẻ giả mạo kia! Bỏ mũ ra! {vai=NV01+NV10}
+NV10 CD043 BC15: Đừng. Bỏ mũ ra, là ngươi hối hận đấy. {cam=MQ019}
+NV14 CD021 BC23: Lột đi! Lột đi! {cam=MQ002 vai=NV01+NV10 sfx=SFX084:.6}
+NV01 CD067 BC38: Để xem, ngươi là ai! {cam=MQ014 sfx=SFX074:.7>.7}
+
+CANH BC62 {nhac=NH018}
+V NV04 .4 -3.1 -.1 CD045 BC36
+V NV01 -1.3 -3.2 .5 CD028 BC13
+- 1.0 NV01 CD028 BC13 {cam=MQ021 vai=NV01 fx=KX026@.4,-3.3,.9 sfx=SFX100:.7}
+NV01 CD107 BC14: Bệ hạ! {cam=MQ016}
+NV04 CD049 BC36: Suỵt. Nhỏ tiếng thôi. Trẫm đang trốn. {cam=MQ019 sfx=SFX086:.7>1.4}
+
+CANH BC62 {nhac=NH019}
+V NV04 -.8 -3.0 .4 CD049 BC15
+V NV05 .9 -3.0 -.4 CD109 BC16
+NV05 CD042 BC16: Bệ hạ trốn ai, mà phải mặc áo của thần? {vai=NV05+NV04}
+NV04 CD054 BC10: Trốn buổi tập thể dục! Lão soái, bắt trẫm chạy quanh cung, ba mươi vòng! {cam=MQ014}
+NV05 CD028 BC13: Nhưng cung có chín ô thôi mà!
+NV04 CD026 BC10: Thì thế! Ba mươi vòng, chóng mặt lắm! {cam=MQ019 fx=KX008@NV04 sfx=SFX086:.7>1.4}
+
+CANH BC62 {nhac=NH017}
+V NV21 -.8 -3.0 .4 CD076 BC16
+V NV04 .9 -3.0 -.4 CD055 BC36
+NV21 CD076 BC16: Muôn tâu, việc bệ hạ giả làm quan, thần có phải ghi vào sử không ạ? {vai=NV21+NV04}
+NV04 CD059 BC52: Ghi là, trẫm vi hành, tìm hiểu đời sống quan lại! {cam=MQ014}
+NV21 CD042 BC31: Tìm hiểu, bằng sáu cái đùi gà ạ? {cam=MQ019 sfx=SFX086:.7>1}
+
+CANH BC08 {nhac=NH023}
+V NV20 -.8 -3.4 .4 CD056 BC40
+V NV05 .9 -3.4 -.4 CD028 BC13
+NV20 CD022 BC40: Bệ hạ đây rồi! Mời bệ hạ, vào vị trí xuất phát! {vai=NV20+NV05}
+NV05 CD043 BC43: Ta là quan Sĩ! Ta là quan Sĩ thật mà! {cam=MQ019}
+NV20 CD025 BC04: Trò này, sáng nay bệ hạ dùng rồi! Chạy đi! {cam=MQ014 sfx=SFX080:.6>1.6}
+- 1.2 NV05 CD005 BC10 {cam=MQ030 vai=NV05 sfx=SFX086:.6}
+
+CANH BC08 {nhac=NH024}
+V NV20 -.8 -3.4 .4 CD095 BC38
+V NV05 .9 -3.4 -.4 CD045 BC42
+NV20 CD095 BC38: Vòng thứ mười hai! Bệ hạ chạy kiểu gì, mà toàn chạy chéo thế? {vai=NV20+NV05}
+NV05 CD045 BC42: Vì ta, là Sĩ! Ta kêu từ sáng tới giờ rồi! {cam=MQ019}
+NV20 CD028 BC59: Ơ. Chạy chéo thật à? Chết, tôi bắt nhầm người rồi! {cam=MQ014 fx=KX011@NV20 sfx=SFX086:.7>2.4}
+
+CANH BC62 {nhac=NH018}
+V NV04 -.7 -3.0 .3 CD085 BC02
+V NV01 1.0 -3.0 -.4 CD021 BC31
+NV04 CD085 BC04: Áo này, dùng được việc phết. Ngày mai, trẫm mặc tiếp! {vai=NV04+NV01}
+NV01 CD042 BC16: Thế, hai mươi cái bánh, quan Sĩ hẹn trả con, thì sao ạ? {cam=MQ019}
+NV04 CD041 BC04: Quan Sĩ hẹn. Chứ trẫm, có hẹn đâu! {cam=MQ014 sfx=SFX086:.7>1.4}
+- 2.4 NV01 CD057 BC42 {cam=MQ002 vai=NV01 sfx=SFX110:.5>.3}

@@ -31,7 +31,7 @@ V NV04 1.0 -3.2 -.4 CD036 BC19
 KE: Trong cung, vua ngủ gật, giữa một câu nói dở. {cam=MQ028 vai=NV01+NV04 sfx=SFX118:.5}
 NV04 CD036 BC19: Trẫm ban thưởng cho nhà ngươi... {cam=MQ016}
 NV01 CD112 BC23: Thưởng gì ạ? Thưởng cái gì hả bệ hạ? {cam=MQ019}
-- 1.0 NV04 CD036 BC19 {cam=MQ007 vai=NV04 fx=KX041@NV04 sfx=SFX118:.7}
+- 1.0 NV04 CD036 BC19 {cam=MQ016 vai=NV04 fx=KX041@NV04 sfx=SFX118:.7}
 NV01 CD054 BC58: Nghìn năm trước, sao không nói nhanh hơn hai chữ! {cam=MQ014 sfx=SFX086:.5>2}
 
 CANH BC16 {nhac=NH005}
@@ -86,7 +86,7 @@ CANH BC12 {nhac=NH006 troi=binh_minh}
 V NV01 -.8 -3.0 .4 CD046 BC43
 V NV17 .9 -2.6 -.4 CD036 BC19
 NV01 CD050 BC43: Quan ơi, dậy xử án! Có vụ án một nghìn năm tuổi! {vai=NV01+NV17}
-NV17 CD036 BC19: Phạt, phạt hai mươi roi. {cam=MQ019 sfx=SFX118:.5}
+NV17 CD036 BC19: Phạt, phạt hai mươi roi. {cam=MQ016 sfx=SFX118:.5}
 NV01 CD028 BC13: Khoan! Phạt ai cơ ạ? {cam=MQ014}
 NV17 CD092 BC20: Phạt con muỗi! Nó đốt ta, từ triều đại trước! {cam=MQ007 sfx=SFX086:.5>1.6}
 

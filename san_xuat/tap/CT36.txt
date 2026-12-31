@@ -1,0 +1,154 @@
+TAP CT36 | Vua thuê người che mặt
+TIEUDE Hai vua trùm chăn để khỏi thấy mặt nhau! Luật lộ mặt tướng | Tiểu Tốt Giang Hồ Tập 36 #Shorts
+MOTA Hai Tướng cờ tướng không được nhìn thẳng mặt nhau trên một cột trống, gọi là lộ mặt tướng. Tiểu Tốt đang đứng chắn giữa thì buồn đi tắm, hai vua bèn trùm chăn kín đầu. Nhưng luật cờ đâu có tính bằng mắt.
+THE cờ tướng, luật cờ tướng, lộ mặt tướng, hai tướng đối mặt, quân tướng cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA HAI VUA TRÙM CHĂN! {canh=1 t=2.0}
+
+CANH BC79 {nhac=NH021}
+V NV04 -1.1 -3.4 .4 CD043 BC43
+V NV09 1.2 -3.4 -.4 CD043 BC43
+V NV01 0 -2.8 0 CD021 BC41
+NV04 CD043 BC43: Trẫm trùm kín rồi! Lão bên kia, có nhìn thấy trẫm không? {cam=MQ014}
+NV09 CD043 BC43: Trẫm cũng trùm rồi! Đừng ai nói, trẫm đang đứng ở đây! {cam=MQ019}
+NV01 CD042 BC41: Hai bệ hạ ơi. Luật cờ, có mắt đâu mà bịt! {cam=MQ007 sfx=SFX086:.6>2}
+
+CANH BC79 {nhac=NH013}
+V NV01 0 -3.5 0 CD014 BC35
+KE: Trên cột giữa bàn cờ, Tiểu Tốt đứng gác, đã ba ngày. {cam=MQ035 vai=NV01 fx=KX099@0,-3.4,.03}
+NV01 CD042 BC09: Bên trái, là vua Đỏ. Bên phải, là vua Đen. Ở giữa, là ta. Và cái ngứa lưng! {cam=MQ014}
+NV01 CD067 BC46: Ta phải đi tắm. Ba ngày rồi, tới ruồi cũng chê ta! {cam=MQ019 fx=KX090@NV01.head sfx=SFX086:.5>2}
+
+CANH BC06 {nhac=NH018}
+V NV04 -.8 -3.4 .4 CD029 BC14
+V NV05 .9 -3.2 -.4 CD085 BC15
+NV05 CD049 BC15: Muôn tâu, lính Tốt ở cột giữa, xin nghỉ đi tắm ạ. {vai=NV05+NV04}
+NV04 CD028 BC43: Không được! Nó đi, thì trẫm nhìn thẳng mặt lão già bên kia! {cam=MQ021}
+NV05 CD095 BC01: Hai Tướng, mà không có ai đứng giữa. Bên nào vừa đi, bên ấy phạm luật! {cam=MQ014}
+NV04 CD043 BC14: Mà nhìn lão ấy, là trẫm mất ngủ cả tháng! {cam=MQ019 sfx=SFX086:.5>1.7}
+
+CANH BC07 {nhac=NH021}
+V NV09 -.8 -3.4 .4 CD029 BC14
+V NV10 .9 -3.2 -.4 CD085 BC48
+NV09 CD043 BC43: Ngày mai, tên lính ấy đi tắm à? {vai=NV09+NV10}
+NV10 CD042 BC01: Bẩm, đúng giờ Thìn ạ.
+NV09 CD054 BC10: Trẫm còn chưa cắt tóc! Sao gặp được hắn! {cam=MQ014 sfx=SFX086:.6>1.2}
+NV10 CD049 BC04: Thần có cách. Mình, trùm chăn! {cam=MQ019 fx=KX043@NV10}
+
+CANH BC06 {nhac=NH005}
+V NV15 -.8 -3.3 .4 CD075 BC48
+V NV04 .9 -3.4 -.4 CD021 BC16
+NV15 CD075 BC48: Bệ hạ, hay là thuê một người, đứng che mặt cho bệ hạ? {vai=NV15+NV04}
+NV04 CD042 BC16: Bao nhiêu tiền một ngày?
+NV15 CD095 BC57: Năm lạng. Nếu mặt to, thì bảy lạng! {cam=MQ019}
+NV04 CD059 BC08: Trùm chăn! Chăn, không đòi lương! {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC06 {nhac=NH019}
+V NV04 -.8 -3.4 .4 CD042 BC59
+V NV05 .9 -3.2 -.4 CD042 BC48
+NV04 CD042 BC59: Trẫm nghĩ ra rồi. Không nhìn thấy, tức là không gặp! {vai=NV04+NV05}
+NV05 CD028 BC41: Ý bệ hạ là, nhắm mắt lại?
+NV04 CD060 BC47: Nhắm mắt, thì còn hé. Trùm chăn! Trùm hẳn cả cái chăn bông! {cam=MQ014 sfx=SFX074:.6>2}
+
+CANH BC79 {nhac=NH026}
+V NV01 0 -3.5 0 CD003 BC02
+KE: Giờ Thìn. Tiểu Tốt xách khăn, rời khỏi cột giữa. {cam=MQ035 vai=NV01}
+- 1.1 NV01 CD010 BC02 {cam=MQ033 vai=NV01}
+NV01 CD053 BC43: Ơ! Chân ta! Không nhấc lên được! {cam=MQ019 fx=KX065@0,-3.5,0 sfx=SFX104:.8}
+
+CANH BC76 {nhac=NH010}
+V NV12 -.8 -3.4 .4 CD040 BC16
+V NV14 .9 -3.4 -.4 CD014 BC41
+NV12 CD040 BC16: Sao giữa trưa nắng, mà bệ hạ lại trùm chăn bông? {vai=NV12+NV14}
+NV14 CD049 BC41: Nghe nói, bệ hạ đang luyện, thần công tàng hình.
+NV12 CD042 BC56: Ta vẫn nhìn thấy, hai cái chân. {cam=MQ019}
+NV14 CD041 BC31: Thì mới luyện, tới đầu gối thôi mà! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC79 {nhac=NH026}
+V NV01 -.8 -3.5 .4 CD067 BC39
+V NV02 .9 -3.4 -.4 CD021 BC16
+NV01 CD067 BC39: Cô Mã! Kéo hộ ta với! Chân ta, dính xuống đất rồi! {vai=NV01+NV02}
+NV02 CD042 BC01: Không phải dính. Anh đang bị ghim! {cam=MQ014 fx=KX099@0,-3.4,.03}
+NV01 CD028 BC13: Ghim? Ai ghim? {cam=MQ019}
+NV02 CD030 BC31: Hai ông, đang trùm chăn kia kìa. {cam=MQ007 sfx=SFX086:.7>1}
+
+CANH BC79 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD095 BC01
+V NV01 .9 -3.5 -.4 CD042 BC41
+NV02 CD095 BC01: Anh mà bước sang bên, là hai vua, đối mặt nhau trên cột trống. {vai=NV02+NV01}
+NV02 CD030 BC38: Nước đi ấy, luật cấm. Nên chân anh, không nhấc lên được!
+NV01 CD042 BC41: Nhưng họ trùm chăn rồi mà? {cam=MQ019}
+NV02 CD041 BC04: Trùm chăn, thì vẫn là vua. Chỉ là, vua ngột ngạt hơn! {cam=MQ014 sfx=SFX086:.7>2.2}
+
+CANH BC79 {nhac=NH027}
+V NV04 -.7 -3.4 .3 CD045 BC42
+V NV05 1.0 -3.3 -.4 CD085 BC15
+NV04 CD048 BC42: Nóng quá! Trẫm sắp chín rồi! Nó đi chưa? {vai=NV04+NV05}
+NV05 CD040 BC41: Muôn tâu, nó vẫn đứng nguyên ạ. {cam=MQ019}
+NV04 CD054 BC58: Trẫm hy sinh thế này, mà nó còn chưa chịu đi tắm! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC79 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD085 BC41
+V NV09 .9 -3.4 -.4 CD043 BC27
+NV44 CD042 BC41: Ai vứt cái chăn đẹp thế này, ở giữa đường nhỉ? {vai=NV44+NV09}
+NV09 CD043 BC43: Đừng có kéo! Trẫm ở trong này! {cam=MQ019}
+NV44 CD028 BC12: Ơ, chăn biết nói! Thế thì, đắt tiền lắm đây! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC79 {nhac=NH019}
+V NV01 -.8 -3.5 .4 CD050 BC37
+V NV05 .9 -3.3 -.4 CD042 BC56
+NV01 CD050 BC37: Quan Sĩ ơi! Con không đi được. Phải có người, vào đứng thay con! {vai=NV01+NV05}
+NV05 CD028 BC41: Đứng thay? Đứng ở đâu? {cam=MQ019}
+NV01 CD030 BC38: Trên cột này! Ở đâu cũng được! Trước mặt bệ hạ một bước, cũng được! {cam=MQ014 fx=KX043@NV01}
+
+CANH BC08 {nhac=NH029}
+V NV05 0 -3.6 0 CD002 BC22
+V NV04 .2 -2.2 0 CD043 BC41
+NV05 CD094 BC22: Chỗ ấy, ta bước chéo một cái, là vào được! {cam=MQ033 fx=KX097@0,-3.6,.03 sfx=SFX105:.7>.6}
+NV05 CD023 BC47: Xong! Ta chắn ngay trước mặt bệ hạ rồi! {cam=MQ014}
+NV04 CD021 BC58: Khanh, đứng xê ra tí. Khanh giẫm vào chăn của trẫm! {cam=MQ019 sfx=SFX086:.7>1.4}
+
+CANH BC79 {nhac=NH001}
+V NV01 0 -3.5 0 CD037 BC03
+- 1.0 NV01 CD010 BC23 {cam=MQ033 vai=NV01 fx=KX019@NV01.chest sfx=SFX105:.6}
+NV01 CD037 BC03: Nhấc được chân rồi! Đi tắm thôi! {cam=MQ014 sfx=SFX086:.4>.8}
+NV01 CD004 BC03 .4: Xà phòng ơi, ta tới đây! {cam=MQ002 codinh=1 xa=1.3 fx=KX039@0,-3.6,.6}
+
+CANH BC79 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD044 BC02
+V NV05 .9 -3.3 -.4 CD023 BC22
+NV02 CD044 BC02: Giỏi! Giờ giữa hai vua, đã có quan Sĩ. Tốt đi đâu, cũng được! {vai=NV02+NV05}
+NV05 CD094 BC22: Ta, một người gánh cả giang sơn! {cam=MQ014}
+NV02 CD042 BC16: Mà quan định đứng, tới bao giờ? {cam=MQ019}
+NV05 CD028 BC15: Ơ. Chưa ai nói với ta, chuyện ấy! {cam=MQ007 sfx=SFX086:.7>1.2}
+
+CANH BC79 {nhac=NH021}
+V NV04 -1.0 -3.4 .4 CD045 BC44
+V NV09 1.1 -3.4 -.4 CD045 BC44
+KE: Hai vua cùng bỏ chăn ra. {cam=MQ035 vai=NV04+NV09 sfx=SFX074:.7>.6}
+NV04 CD028 BC13: Khoan. Bộ đồ ngủ của lão! {cam=MQ019}
+NV09 CD028 BC13: Bộ đồ ngủ của ngươi! {cam=MQ007}
+NV04 CD030 BC58: Cùng hoa văn vịt con! Ngươi, bắt chước trẫm! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC16 {nhac=NH009}
+V NV29 -.8 -3.4 .4 CD085 BC02
+V NV01 .9 -3.4 -.4 CD048 BC60
+NV29 CD049 BC36: Mẫu vịt con ấy, em bán một lúc hai bộ. Mua hai, giảm nửa giá! {vai=NV29+NV01}
+NV01 CD028 BC12: Ai mua, mà mua cả hai? {cam=MQ019}
+NV29 CD049 BC04: Hai người, đứng cách nhau rất xa. Không ai dám quay lại nhìn! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC79 {nhac=NH013}
+V NV01 -.8 -3.5 .4 CD060 BC60
+V NV05 .9 -3.3 -.4 CD045 BC21
+NV01 CD060 BC60: Con tắm xong rồi! Thơm chưa quan? {vai=NV01+NV05}
+NV05 CD045 BC21: Thơm! Giờ thì, vào đứng thay cho ta! Ta mỏi chân rồi! {cam=MQ019}
+NV01 CD042 BC31: Dạ, nhưng mà, con lại buồn ngủ ạ. {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC79 {nhac=NH018}
+V NV04 -1.0 -3.4 .4 CD049 BC15
+V NV09 1.1 -3.4 -.4 CD049 BC15
+V NV05 0 -2.8 0 CD023 BC08
+NV04 CD049 BC36: Này lão già. Cái chăn của lão, mua ở đâu mà ấm thế? {cam=MQ019}
+NV09 CD049 BC02: Chợ biên giới. Mai trẫm gửi sang cho một cái. {cam=MQ007}
+NV05 CD054 BC58: Hai bệ hạ nói chuyện qua lưng thần, thì thần đứng đây làm gì! {cam=MQ014 sfx=SFX086:.7>2.2}
+- 2.4 NV04 CD043 BC03 {cam=MQ002 vai=NV04+NV09}

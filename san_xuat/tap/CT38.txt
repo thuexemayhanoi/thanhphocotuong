@@ -1,0 +1,170 @@
+TAP CT38 | Ai chiếu ai ở rạp hát?
+TIEUDE Nghe hô Chiếu là vua chạy, hoá ra người ta bán chiếu! | Tiểu Tốt Giang Hồ Tập 38 #Shorts
+MOTA Trong cờ tướng, khi Tướng bị chiếu thì phải chạy, phải chắn hoặc phải bắt quân chiếu. Đúng buổi tập báo động ở rạp hát, một người bán chiếu đi rao hàng, làm nhà vua nhảy khỏi ghế liên tục cho tới khi Xe thật xuất hiện.
+THE cờ tướng, luật cờ tướng, chiếu tướng, cách đỡ chiếu tướng, quân tướng cờ tướng, quân xe cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CHIẾU... CÓI ĐÂY! {canh=1 t=2.0}
+
+CANH BC35 {nhac=NH026}
+V NV04 -.6 -2.6 .2 CD034 BC02
+V NV34 1.2 -3.4 -.4 CD078 BC57
+NV34 CD078 BC57: Chiếu! {cam=MQ019 sfx=SFX102:.8>.2}
+- 1.0 NV04 CD037 BC43 {cam=MQ014 vai=NV04 sfx=SFX106:.8>.1 fx=KX011@NV04}
+NV04 CD005 BC43: Ở đâu? Ai chiếu trẫm? {cam=MQ034}
+NV34 CD031 BC57: Chiếu cói đây! Ba đồng một cái! {cam=MQ002 vai=NV34 sfx=SFX086:.8>1.2}
+
+CANH BC62 {nhac=NH018}
+V NV04 -.8 -3.0 .4 CD037 BC23
+V NV05 .9 -3.0 -.4 CD076 BC48
+NV04 CD037 BC23: Hôm nay, trẫm được đi xem hát! {vai=NV04+NV05}
+NV05 CD076 BC48: Vâng. Nhưng rạp thì có một hàng ghế dài. Ghế dài, thì hợp với quân Xe. {cam=MQ014}
+NV04 CD042 BC41: Khanh đi xem hát, mà cũng nghĩ tới quân Xe à?
+NV05 CD049 BC04: Thần được trả lương, để nghĩ tới chuyện ấy ạ. {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC35 {nhac=NH019}
+V NV05 -.8 -2.8 .4 CD056 BC01
+V NV04 .9 -2.8 -.4 CD034 BC35
+KE: Chuyện là, hôm nay, triều đình tập báo động, ngay trong rạp hát. {cam=MQ028 vai=NV05+NV04}
+NV05 CD056 BC01: Nghe hô chiếu, là bệ hạ phải làm một trong ba việc! {vai=NV05+NV04}
+NV05 CD095 BC01: Một là chạy. Hai là gọi người chắn. Ba là, bắt luôn kẻ chiếu! {cam=MQ014}
+NV04 CD042 BC41: Có việc thứ tư không? Ví dụ, ăn cho hết hạt dưa? {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC35 {nhac=NH013}
+V NV05 -.8 -2.8 .4 CD050 BC07
+V NV04 .9 -2.8 -.4 CD034 BC26
+NV05 CD050 BC07: Tập lần một! Chiếu! {cam=MQ014 sfx=SFX102:.8>.8}
+NV04 CD004 BC38 .4: Trẫm chạy! {cam=MQ033 sfx=SFX002:.7}
+NV05 CD044 BC02: Tốt lắm! Bệ hạ né sang bên, đúng một bước! {cam=MQ019}
+NV04 CD045 BC42: Có một bước, mà sao mệt thế! {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC35 {nhac=NH013}
+V NV05 -.8 -2.8 .4 CD050 BC07
+V NV04 .9 -2.8 -.4 CD021 BC23
+NV05 CD050 BC07: Tập lần hai! Lần này, gọi người chắn! Chiếu! {cam=MQ014 sfx=SFX102:.8>1.6}
+NV04 CD050 BC43: Tượng đâu! Vào chắn cho trẫm! {cam=MQ019}
+- 1.0 NV04 CD028 BC13 {cam=MQ034 vai=NV04 sfx=SFX010:.9>.2 rung=.2,.06}
+NV06 CD021 BC02: Thần chắn rồi ạ! {cam=MQ002 vai=NV05+NV04}
+NV04 CD067 BC21: Khanh, chắn luôn cả không khí của trẫm! {cam=MQ007 sfx=SFX086:.8>1}
+
+CANH BC35 {nhac=NH009}
+V NV34 0 -3.5 0 CD013 BC21
+KE: Đúng lúc ấy, có một người, vác chiếu vào rạp bán. {cam=MQ036 vai=NV34 sfx=SFX084:.4}
+NV34 CD040 BC57: Rạp hát, đông người, toàn ngồi đất! Trúng mánh rồi! {cam=MQ014}
+NV34 CD050 BC03: Chiếu! Chiếu đây! {cam=MQ019 sfx=SFX102:.8>.3}
+
+CANH BC35 {nhac=NH013}
+V NV05 -.8 -2.8 .4 CD050 BC07
+V NV01 .9 -3.0 -.4 CD014 BC22
+NV05 CD050 BC07: Tập lần ba! Bắt luôn kẻ chiếu! Chiếu! {cam=MQ014 sfx=SFX102:.8>1.4}
+NV01 CD018 BC38: Để con! Con bắt được rồi! {cam=MQ019 sfx=SFX028:.6}
+NV05 CD105 BC43: Ngươi bắt ta làm gì! Ta chỉ, đóng vai thôi! {cam=MQ034 sfx=SFX086:.8>1.2}
+
+CANH BC35 {nhac=NH026}
+V NV04 -.6 -2.7 .2 CD028 BC43
+V NV05 1.1 -2.8 -.4 CD028 BC41
+NV04 CD028 BC43: Lại chiếu! Trẫm chưa kịp thở! {cam=MQ021}
+- 1.0 NV04 CD004 BC43 {cam=MQ033 vai=NV04 sfx=SFX002:.7}
+NV05 CD042 BC41: Ơ, thần đã hô đâu? {cam=MQ019 fx=KX012@NV05 sfx=SFX086:.6>.8}
+
+CANH BC35 {nhac=NH026}
+V NV04 0 -2.7 0 CD005 BC43
+NV34 CD021 BC57: Chiếu hoa! {cam=MQ016 vai=NV04 sfx=SFX102:.7>.2}
+- .9 NV04 CD005 BC43 {cam=MQ033 vai=NV04 sfx=SFX002:.7}
+NV34 CD021 BC57: Chiếu đôi! {cam=MQ002 vai=NV04 sfx=SFX102:.7>.2}
+NV04 CD054 BC43: Chiếu đôi? Hai quân cùng chiếu à? Trẫm chết mất! {cam=MQ019 sfx=SFX086:.7>1.7}
+
+CANH BC35 {nhac=NH017}
+V NV19 -.8 -2.9 .4 CD018 BC38
+V NV04 .9 -2.8 -.4 CD029 BC14
+NV19 CD022 BC38: Hộ giá! Kẻ nào chiếu bệ hạ, bước ra đây! {vai=NV19+NV04 sfx=SFX077:.8}
+NV04 CD030 BC14: Ở đâu cũng có tiếng! Trước mặt, sau lưng, cả dưới gầm ghế! {cam=MQ014}
+NV19 CD035 BC56: Dưới gầm ghế, chỉ có vỏ hạt dưa thôi ạ. {cam=MQ019 sfx=SFX086:.7>1}
+
+CANH BC35 {nhac=NH010}
+V NV32 -.8 -3.1 .4 CD044 BC03
+V NV44 .9 -3.1 -.4 CD034 BC02
+KE: Khán giả thì tưởng, đây là một vở hài. {cam=MQ036 vai=NV32+NV44 sfx=SFX086:.8>.6}
+NV32 CD044 BC03: Cái ông đóng vai vua, diễn hay quá! Hoảng, y như thật! {vai=NV32+NV44}
+NV44 CD042 BC41: Mỗi tội, chạy có đúng chín chỗ. Kịch bản hơi nghèo! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC35 {nhac=NH024}
+V NV12 0 -3.0 0 CD002 BC40
+KE: Và rồi, Xe Đen thật, xuất hiện, ở cuối hàng ghế. {cam=MQ035 vai=NV12 sfx=SFX078:.7}
+NV12 CD022 BC40: Đường thẳng, trống trơn. Ở cuối đường, là vua Đỏ! {cam=MQ014 fx=KX051@0,-3.2,.03}
+NV12 CD094 BC22: Chiếu! {cam=MQ021 sfx=SFX102:1>.2 fx=KX016@0,-3,.03}
+
+CANH BC76 {nhac=NH019}
+V NV10 -.8 -3.3 .4 CD085 BC48
+V NV12 .9 -3.4 -.4 CD094 BC38
+KE: Trước đó một canh giờ, quân Đen, bàn mưu đánh úp. {cam=MQ036 vai=NV10+NV12}
+NV10 CD049 BC48: Vua Đỏ, hôm nay đi xem hát. Trong rạp, có một lối đi, thẳng tắp! {vai=NV10+NV12}
+NV12 CD094 BC22: Đường thẳng, là đường của ta! Chỉ cần hô một tiếng, hắn sẽ rụng rời! {cam=MQ014 sfx=SFX086:.5>3}
+
+CANH BC35 {nhac=NH019}
+V NV04 -.8 -2.7 .4 CD023 BC35
+V NV05 .9 -2.8 -.4 CD053 BC43
+NV04 CD023 BC35: Biết rồi. Ba đồng một cái. Trẫm không mua. {cam=MQ014}
+NV05 CD050 BC43: Bệ hạ! Lần này là thật! {cam=MQ019}
+NV04 CD041 BC17: Lần nào, chẳng bảo là thật! {cam=MQ007 sfx=SFX086:.8>.9}
+
+CANH BC35 {nhac=NH026}
+V NV12 -.8 -3.2 .4 CD028 BC41
+V NV14 .9 -3.2 -.4 CD021 BC41
+NV12 CD042 BC41: Sao hắn không chạy? Ta chiếu rồi mà? {vai=NV12+NV14}
+NV14 CD049 BC15: Hay là hắn có mai phục? {cam=MQ019}
+NV12 CD050 BC07: Ta nói lại! Chiếu! {cam=MQ014 sfx=SFX102:1>.3}
+NV34 CD021 BC58: Anh kia! Tôi bán trước mà! Đừng có cướp khách! {cam=MQ002 vai=NV12+NV14 sfx=SFX086:.8>1.6}
+
+CANH BC35 {nhac=NH005}
+V NV34 -.8 -3.2 .4 CD108 BC08
+V NV12 .9 -3.2 -.4 CD022 BC41
+NV34 CD108 BC08: Chiếu của tôi, dệt tay, có viền! Chiếu của anh, có gì? {vai=NV34+NV12}
+NV12 CD094 BC22: Chiếu của ta, làm vua mất ngủ! {cam=MQ014}
+NV34 CD028 BC12: Chiếu, mà làm người ta mất ngủ, thì ai mua! {cam=MQ019 sfx=SFX086:.8>1.5}
+
+CANH BC35 {nhac=NH006}
+V NV01 -.8 -3.1 .4 CD040 BC56
+V NV34 .9 -3.1 -.4 CD013 BC52
+NV01 CD030 BC40: A, chính là ông! Ông hô chiếu, làm vua chạy sáu vòng! {vai=NV01+NV34}
+NV34 CD028 BC13: Tôi bán chiếu cói! Bán chiếu, thì phải hô chiếu chứ! {cam=MQ019}
+NV01 CD042 BC48: Ông đổi câu khác đi. Hô là, tấm trải! {cam=MQ014}
+NV34 CD050 BC41: Trải đây! Ai trải không! Nghe, như bán bệnh ấy! {cam=MQ007 sfx=SFX086:.8>1.8}
+
+CANH BC35 {nhac=NH026}
+V NV04 -.6 -2.7 .2 CD040 BC16
+V NV05 1.1 -2.8 -.4 CD067 BC43
+NV04 CD040 BC16: Khoan. Người bán chiếu kia, sao lại, mặc giáp đen? {cam=MQ019}
+- 1.0 NV04 CD021 BC31 {cam=MQ006 vai=NV04 fx=KX083@NV04}
+NV04 CD028 BC43: Xe Đen! Chiếu thật! {cam=MQ021 fx=KX011@NV04 sfx=SFX102:1}
+
+CANH BC35 {nhac=NH026}
+V NV04 -.4 -2.7 .1 CD004 BC38
+V NV05 1.3 -2.8 -.5 CD044 BC03
+NV04 CD010 BC38: Một bước! Sang bên! Trẫm tập cả buổi rồi! {cam=MQ033 sfx=SFX107:.7>.8}
+- 1.1 NV04 CD037 BC03 {cam=MQ014 vai=NV04 fx=KX002@-.4,-2.7,.02 sfx=SFX085:.7}
+NV05 CD044 BC03: Bệ hạ né được rồi! Nhờ, tập chạy với người bán chiếu! {cam=MQ019 sfx=SFX086:.6>2}
+
+CANH BC35 {nhac=NH029}
+V NV12 -.8 -3.2 .4 CD102 BC58
+V NV14 .9 -3.2 -.4 CD055 BC41
+NV12 CD102 BC58: Ta rình ba tháng, mới có cơ hội này! {vai=NV12+NV14}
+NV14 CD042 BC02: Thôi, mình mua cái chiếu, ngồi xem hát đi ngài. {cam=MQ019}
+- 1.0 NV12 CD021 BC31 {cam=MQ006 vai=NV12}
+NV12 CD058 BC35: Cho hai cái. Loại có viền. {cam=MQ007 sfx=SFX086:.8>.7}
+
+CANH BC35 {nhac=NH010}
+V NV34 0 -3.4 0 CD078 BC57
+V NV01 1.6 -2.7 -.5 CD021 BC24
+KE: Chỗ vua vừa né ra, trống. Người bán chiếu, trải luôn chiếu xuống. {cam=MQ036 vai=NV34 sfx=SFX068:.7>1.6}
+NV34 CD078 BC57: Vé ngồi đây! Đúng chỗ vua vừa bị chiếu! Mười đồng một suất! {cam=MQ014}
+NV01 CD058 BC41: Ngồi đấy, có bị chiếu không ạ? {cam=MQ019}
+NV34 CD049 BC04: Thì đang ngồi trên chiếu, còn gì! {cam=MQ007 sfx=SFX086:.9>1}
+- 2.2 NV34 CD025 BC03 {cam=MQ005 vai=NV34}
+
+CANH BC35 {nhac=NH017}
+V NV04 -.8 -2.7 .4 CD059 BC47
+V NV05 .9 -2.8 -.4 CD076 BC41
+NV04 CD059 BC47: Truyền chỉ! Từ nay, trong thành, cấm hô chữ chiếu! {vai=NV04+NV05}
+NV05 CD042 BC41: Thế, thần đọc chiếu chỉ này, thì đọc thế nào ạ? {cam=MQ019}
+- 1.0 NV04 CD021 BC59 {cam=MQ006 vai=NV04 fx=KX083@NV04}
+NV04 CD041 BC35: Thôi, bỏ. Coi như, trẫm chưa nói gì. {cam=MQ014 sfx=SFX086:.8>1}
