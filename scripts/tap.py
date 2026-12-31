@@ -137,6 +137,8 @@ def dung(ma):
                     while x < z-.4: sfx.append(['SFX007' if e[1] in CHAY else 'SFX001', round(x, 3), .24]); x += 1.95
             for k in ('nhin', 'thoai'): (not a[k]) and a.pop(k)
         K = dict(ma=f'{ma}_{ci+1:02d}', ten=T['ten'], boi_canh=C['bc'], dai=round(math.ceil(t*FPS)/FPS, 4), vai=list(A.values()), may=may, ky_xao=fx, sfx=sfx, rung=rung, vat=vat, ke=C.get('ke', []), nhac=[C['o'].get('nhac', 'NH001'), 0])
+        if C['bc'] in ('BC48', 'BC57', 'BC05', 'BC70'): C['o'].setdefault('troi', 'ngay')  # trời chiều của các cảnh này làm nền đất quá tối
+        if C['o'].get('troi') == 'hoang_hon' and C['bc'] in ('BC48', 'BC57', 'BC05'): C['o']['troi'] = 'binh_minh'
         for k in ('troi', 'bu'): (k in C['o']) and K.__setitem__(k, C['o'][k] if k == 'troi' else float(C['o'][k]))
         may[-1]['t'][1] = K['dai']+.01; json.dump(K, open(f'{D}/{ci+1:02d}.json', 'w'), ensure_ascii=False, indent=1); tong += K['dai']
     n = sum(len(re.findall(r'\w+', x['loi'])) for c in T['canh'] for x in c['nhip'] if x['loi']); L = sum(giay(x['id']) for c in T['canh'] for x in c['nhip'] if x['loi'])

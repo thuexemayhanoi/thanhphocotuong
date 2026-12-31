@@ -873,5 +873,418 @@
   "giong": "Minh Đức",
   "khop": 0.75,
   "may_nghe": "Dạ phòng số 7, hôm qua số 3, mai là số 5."
+ },
+ "5a2a0f7487": {
+  "tap": "CT02",
+  "loi": "Binh thư dạy đánh lính đi thẳng, chứ có dạy đánh cua đâu!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Bình thư dạy đánh lính đi thẳng, chứ có dạy đánh cua đâu."
+ },
+ "a2bdc12692": {
+  "tap": "CT02",
+  "loi": "Mẹ ơi! Từ nay con đi học bằng kiểu này nhé!",
+  "giong": "Trúc Ly",
+  "khop": 1.0,
+  "may_nghe": "Mẹ ơi! Từ nay con đi học bằng kiểu này nhé!"
+ },
+ "aa576f6be4": {
+  "tap": "CT02",
+  "loi": "Anh đi qua chợ cá, đúng lúc bà con đang xếp hàng.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Anh đi qua chợ cá, đúng lúc bà con đang xếp hàng."
+ },
+ "ca79190a5b": {
+  "tap": "CT02",
+  "loi": "Này anh kia! Sao lại chen ngang?",
+  "giong": "Kim Thanh",
+  "khop": 0.86,
+  "may_nghe": "Này anh kia, sao lại trên ngang?"
+ },
+ "ae1bf45439": {
+  "tap": "CT02",
+  "loi": "Dạ, cháu có chen đâu! Cháu đi ngang thật mà!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Dạ cháu có chiến đấu, cháu đi ngang thật mà"
+ },
+ "c2a4de0dba": {
+  "tap": "CT02",
+  "loi": "Đi ngang vào đúng giữa hàng, thì gọi là chen ngang chứ gì nữa!",
+  "giong": "Mỹ Duyên",
+  "khop": 0.93,
+  "may_nghe": "Đi ngang vào đúng giữa hàng thì gọi là tre ngang chứ gì nữa."
+ },
+ "a9e39e6c6e": {
+  "tap": "CT02",
+  "loi": "Oan quá bà con ơi! Tại cái chân! Không phải tại cháu!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.83,
+  "may_nghe": "Quang của bà con ơi, tại cái chân không phải tại cháu."
+ },
+ "03a0a75cb1": {
+  "tap": "CT02",
+  "loi": "Bắt lấy nó! Đứa nào chen ngang, phạt mua hết sọt cá ươn!",
+  "giong": "Kim Thanh",
+  "khop": 0.77,
+  "may_nghe": "Bắt lấy nó, đứa nào chè ngang, phạt mua hết sọ cá ương."
+ },
+ "4726033427": {
+  "tap": "CT02",
+  "loi": "Phải ôm cái cột này mới đứng lại được!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "phải ôm cái cột này mới đứng lại được."
+ },
+ "7574888aa6": {
+  "tap": "CT02",
+  "loi": "Anh ôm cột làm gì? Cột nhà tôi mà!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Anh ôm cột làm gì? Cột nhà tôi mà!"
+ },
+ "9bbc75f32e": {
+  "tap": "CT02",
+  "loi": "Anh giữ hộ em cái chân trái! Chân phải để em tự giữ!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Anh giữ hộ em cái chân trái, chân phải để em tự giữ."
+ },
+ "964f34f661": {
+  "tap": "CT02",
+  "loi": "Hai, ba! Kéo! Ơ, sao chân tôi cũng đi theo thế này?",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Hai, ba, kéo, ở, sao chân tôi cũng đi theo thế này"
+ },
+ "b4b044f8f4": {
+  "tap": "CT02",
+  "loi": "Vậy là thành hai người đi ngang. Một Đỏ, một Đen, cùng một điệu.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Vậy là thành hai người đi ngang, một đỏ, một đen, cùng một điều."
+ },
+ "1aad238323": {
+  "tap": "CT02",
+  "loi": "Mẹ ơi! Con nhìn thấy nhà mình rồi! Mà con không về được!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Mẹ ơi, con nhìn thấy nhà mình rồi mà con không về được."
+ },
+ "6e0b6f37a8": {
+  "tap": "CT02",
+  "loi": "Thôi, đã qua sông thì phải khá. Tiến một bước, là gần Tướng địch một bước!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.94,
+  "may_nghe": "Thổi đã qua xong thì phải khá. Tiến một bước là gần tướng địch một bước."
+ },
+ "18ed13493f": {
+  "tap": "CT02",
+  "loi": "Khoan, Tướng địch ở hướng nào ấy nhỉ?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Khoan, tướng địch ở hướng nào ấy nhỉ?"
+ },
+ "2f6c1b5ff9": {
+  "tap": "CT03",
+  "loi": "Vua cờ tướng không được bước ra khỏi Cửu Cung. Cả giang sơn của ngài, đúng chín điểm.",
+  "giong": "Thiện Minh",
+  "khop": 0.83,
+  "may_nghe": "vua cờ tướng không được bất ra khỏi cựu cung, cả rang sơn của Ngài, đúng chính điểm."
+ },
+ "e6bc6fd608": {
+  "tap": "CT03",
+  "loi": "Đi đâu cũng chỉ có chín chỗ. Thì trẫm xây chín cái cung điện!",
+  "giong": "Thanh Bình",
+  "khop": 0.3,
+  "may_nghe": "Khi lâu cung trí của chuyển左, thì chẳng xây chuyển kích công điên."
+ },
+ "1a67fc8364": {
+  "tap": "CT03",
+  "loi": "Cung Mùa Xuân, cung Mùa Hạ, cung Mưa Phùn.",
+  "giong": "Thanh Bình",
+  "khop": 1.0,
+  "may_nghe": "Cũng mùa xuân. Cũng mùa hạ. Cũng mùa phun."
+ },
+ "ca3963a165": {
+  "tap": "CT03",
+  "loi": "Cung Ăn Sáng, cung Ăn Trưa, và cung Ăn Vụng!",
+  "giong": "Thanh Bình",
+  "khop": 0.9,
+  "may_nghe": "Cũng ăn sáng, cung ăn chưa và cung ăn vụng."
+ },
+ "09ba4a1d7a": {
+  "tap": "CT03",
+  "loi": "Bệ hạ anh minh! Nhưng thưa, chín điểm xây hết chín cung rồi.",
+  "giong": "Minh Đức",
+  "khop": 0.85,
+  "may_nghe": "Vệ hạ anh mình, nhưng thưa, chín điểm xây hết chín công rồi."
+ },
+ "4e289b8aa9": {
+  "tap": "CT03",
+  "loi": "Thế lính gác đứng vào đâu ạ?",
+  "giong": "Minh Đức",
+  "khop": 1.0,
+  "may_nghe": "Thế lĩnh gác đứng vào đâu ạ?"
+ },
+ "eac31de062": {
+  "tap": "CT03",
+  "loi": "Sĩ này. Cái chỗ ấy ấy, nằm ở phòng số mấy?",
+  "giong": "Thanh Bình",
+  "khop": 0.36,
+  "may_nghe": "Sỵ đầy, hẹ chúc anh ơi!  Nam bởi phòng số mấy!"
+ },
+ "ccc48d6aec": {
+  "tap": "CT03",
+  "loi": "Bệ hạ hỏi chỗ nào ạ?",
+  "giong": "Minh Đức",
+  "khop": 1.0,
+  "may_nghe": "Bệ hạ, hỏi chỗ nào ạ?"
+ },
+ "d8bee9d722": {
+  "tap": "CT03",
+  "loi": "Cái chỗ mà vua cũng phải đi một mình ấy!",
+  "giong": "Thanh Bình",
+  "khop": 1.0,
+  "may_nghe": "cái chỗ mà vua cũng phải đi một mình ấy"
+ },
+ "6691b7f517": {
+  "tap": "CT03",
+  "loi": "Chết! Thần xây chín phòng ngủ, quên xây nhà xí!",
+  "giong": "Minh Đức",
+  "khop": 0.9,
+  "may_nghe": "Chết thần xây chính phòng ngủ, quên xây nhà xí."
+ },
+ "7f7f005f9b": {
+  "tap": "CT03",
+  "loi": "Tránh đường! Trẫm đi ngang, trẫm đi dọc!",
+  "giong": "Thanh Bình",
+  "khop": 0.62,
+  "may_nghe": "Cách đường chẳng đi ngang chẳng đi dọc"
+ },
+ "2b0892540d": {
+  "tap": "CT03",
+  "loi": "Tin bay sang bên kia sông. Tướng Đen nghe xong, mất ngủ.",
+  "giong": "Thiện Minh",
+  "khop": 0.92,
+  "may_nghe": "Tìm bay sang bên kia sông, tướng đen nghe xong, mất ngủ."
+ },
+ "b193cea492": {
+  "tap": "CT03",
+  "loi": "Đại vương, bên Đỏ xây tận chín cung!",
+  "giong": "Ngọc Huyền",
+  "khop": 0.75,
+  "may_nghe": "Lại vương, bên đỏ xây tận chính cùng."
+ },
+ "5ed3058139": {
+  "tap": "CT03",
+  "loi": "Thế thì ta xây mười!",
+  "giong": "Thiền Tâm Đức",
+  "khop": 0.8,
+  "may_nghe": "Thế thì ta xây mời!"
+ },
+ "f6c622a197": {
+  "tap": "CT03",
+  "loi": "Thưa, trong cung ta cũng chỉ có chín điểm.",
+  "giong": "Ngọc Huyền",
+  "khop": 0.89,
+  "may_nghe": "Thưa, trong cùng ta cũng chỉ có 9 điểm."
+ },
+ "5612932a2d": {
+  "tap": "CT03",
+  "loi": "Vậy xây chín cung, đánh số từ hai tới mười!",
+  "giong": "Thiền Tâm Đức",
+  "khop": 0.7,
+  "may_nghe": "Vậy xây chính cùng đánh số từ 2 tới 10."
+ },
+ "cde5ba02a5": {
+  "tap": "CT03",
+  "loi": "Thế là đêm đến, cả đội cận vệ ra ngoài sân mà ngủ.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Thế là đêm đến, cả đội cần vẽ ra ngoài sân mà ngủ."
+ },
+ "261ba488cd": {
+  "tap": "CT03",
+  "loi": "Nhà ngươi là lính Tốt, sao cũng ở đây?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Nhà người là lính tốt, sao cũng ở đây."
+ },
+ "6a7ff76bfa": {
+  "tap": "CT03",
+  "loi": "Bẩm tướng quân, con được mượn sang gác đêm. Lạnh quá!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Bẩm tướng quân còn được mượn sang khắc đêm, lạnh quá!"
+ },
+ "20bce26b11": {
+  "tap": "CT03",
+  "loi": "Ta là Hổ Tướng, lừng lẫy ba quân. Giờ ta ôm con sư tử đá ngủ!",
+  "giong": "Đức Trí",
+  "khop": 0.94,
+  "may_nghe": "Ta là hổ tướng, lừng lấy ba quân, giờ ta ôm con sư tử đang ngủ."
+ },
+ "c8b528062a": {
+  "tap": "CT03",
+  "loi": "Con sư tử bên kia còn trống không ạ? Cho con ôm nhờ với!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.93,
+  "may_nghe": "Con sứ tử bên kia còn chống không ạ?  Cho con ôm nhờ với!"
+ },
+ "501a16d136": {
+  "tap": "CT03",
+  "loi": "Khò.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Kho"
+ },
+ "4f05e5e406": {
+  "tap": "CT03",
+  "loi": "Dậy! Không được ngủ trước ta!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Dạy không được ngủ trước ta"
+ },
+ "999657432a": {
+  "tap": "CT03",
+  "loi": "Muôn tâu, thần có một kế!",
+  "giong": "Minh Đức",
+  "khop": 0.83,
+  "may_nghe": "Môn tàu thần có một kế."
+ },
+ "99620a6301": {
+  "tap": "CT03",
+  "loi": "Đất thì hết, nhưng trời thì còn. Ta kê giường tầng!",
+  "giong": "Minh Đức",
+  "khop": 0.91,
+  "may_nghe": "Đất thì hết, nhưng trời thì còn, ta kê dùm tầng."
+ },
+ "f30534b8c5": {
+  "tap": "CT03",
+  "loi": "Hay! Tầng trên trẫm ngủ, tầng dưới lính nằm!",
+  "giong": "Thanh Bình",
+  "khop": 0.67,
+  "may_nghe": "Khai, tầng chơi chấm ngủ, tầng dưới lĩnh nằm."
+ },
+ "0cb0385cdf": {
+  "tap": "CT03",
+  "loi": "Mỗi điểm ba tầng, là hai mươi bảy phòng!",
+  "giong": "Minh Đức",
+  "khop": 0.62,
+  "may_nghe": "Mỗi điểm 3 tầng là 27 phòng."
+ },
+ "3b45d7815e": {
+  "tap": "CT03",
+  "loi": "Hai mươi bảy phòng. Vậy gần tháng trời, trẫm mới phải ngủ lại chỗ cũ!",
+  "giong": "Thanh Bình",
+  "khop": 0.73,
+  "may_nghe": "Ai bị bày phòng? Với gần tháng trời, chẳng mới phải ngủ lại chỗ cũ."
+ },
+ "f20bae9032": {
+  "tap": "CT03",
+  "loi": "Tức là trẫm vừa mở mang bờ cõi, mà không tốn một mũi tên!",
+  "giong": "Thanh Bình",
+  "khop": 0.93,
+  "may_nghe": "Tức là chấm vừa mở mang bờ cõi mà không tốn một mũi tên."
+ },
+ "3a08b02bde": {
+  "tap": "CT03",
+  "loi": "Giường tầng đóng xong. Đích thân nhà vua leo lên khánh thành.",
+  "giong": "Thiện Minh",
+  "khop": 0.83,
+  "may_nghe": "Giường tận đóng xong, bít thân nhà vua leo lên khánh thành."
+ },
+ "6d6bd251d5": {
+  "tap": "CT03",
+  "loi": "Một bậc. Hai bậc. Trẫm lên cao thật rồi!",
+  "giong": "Thanh Bình",
+  "khop": 0.5,
+  "may_nghe": "Hãy bật chấm lên cao thật rồi!"
+ },
+ "5fdb8a12a3": {
+  "tap": "CT03",
+  "loi": "Quan Sĩ ơi, cho con hỏi. Vua đi ngang, vua đi dọc, con biết rồi.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Quan sĩ ơi, cho con hỏi, vua đi ngang, vua đi dọc, con biết rồi."
+ },
+ "5003b706ef": {
+  "tap": "CT03",
+  "loi": "Thế đi lên trên, thì tính là nước gì ạ?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Thế đi lên trên, thì tính là nước gì ạ?"
+ },
+ "2128e5308c": {
+  "tap": "CT03",
+  "loi": "Cháo của vua nguội rồi! Ai biết hôm nay vua ngủ phòng nào?",
+  "giong": "Adam",
+  "khop": 0.77,
+  "may_nghe": "Cháu của vua ngũi rồi, ai biết hôm nay vua mũ phòng nào."
+ },
+ "31a7a9ef01": {
+  "tap": "CT03",
+  "loi": "Hôm nay ngày lẻ. Trời mưa thì cung Mưa Phùn, trời nắng thì cung Mùa Hạ.",
+  "giong": "Mỹ Duyên",
+  "khop": 0.94,
+  "may_nghe": "Hôm nay ngày lẽ, trời mưa thì cũng mưa phùng, trời nắng thì cũng mùa hà."
+ },
+ "251e2fd170": {
+  "tap": "CT03",
+  "loi": "Thế nửa mưa nửa nắng thì sao?",
+  "giong": "Adam",
+  "khop": 0.92,
+  "may_nghe": "Thế nữa mưa nắng thì sao?"
+ },
+ "e123211f50": {
+  "tap": "CT03",
+  "loi": "Cháo thì một nồi, mà cung thì chín cái!",
+  "giong": "Adam",
+  "khop": 0.78,
+  "may_nghe": "Cháu thì một nội mà cung thì chính cái."
+ },
+ "360fb5b418": {
+  "tap": "CT03",
+  "loi": "Thì chia cháo làm hai bát.",
+  "giong": "Mỹ Duyên",
+  "khop": 0.67,
+  "may_nghe": "Thì chia cháo làm 2 bác"
+ },
+ "800b445c20": {
+  "tap": "CT03",
+  "loi": "Chết rồi! Luật chỉ có ngang với dọc. Không có nước đi lên!",
+  "giong": "Minh Đức",
+  "khop": 1.0,
+  "may_nghe": "Chết rồi, luật chỉ có ngang với dọc, không có nước đi lên."
+ },
+ "cc76998cb3": {
+  "tap": "CT03",
+  "loi": "Thế trẫm đang ở đâu? Trẫm có còn trên bàn cờ không?",
+  "giong": "Thanh Bình",
+  "khop": 0.75,
+  "may_nghe": "Thế chấm đau ở đâu? Chẳng có còn trên bàn cờ không?"
+ },
+ "bbcaeadfdf": {
+  "tap": "CT03",
+  "loi": "Bệ hạ xuống mau, kẻo bên kia họ bảo là vua bỏ trốn!",
+  "giong": "Minh Đức",
+  "khop": 0.92,
+  "may_nghe": "Bệ hạ xuống mau, kẹo bên kia họ bảo là vua bỏ chuốn."
+ },
+ "80400af7f3": {
+  "tap": "CT03",
+  "loi": "Trẫm nhắm mắt lại rồi. Các khanh đừng ai nhìn lên nhé!",
+  "giong": "Thanh Bình",
+  "khop": 0.83,
+  "may_nghe": "Giấm nhắm mắt lại rồi. Các khách đừng ai nhìn lên nhé!"
+ },
+ "a713b9ee31": {
+  "tap": "CT03",
+  "loi": "Trẫm không xuống được! Leo lên thì dễ, nhìn xuống sợ quá!",
+  "giong": "Thanh Bình",
+  "khop": 0.92,
+  "may_nghe": "Cảm không xuống được, leo lên thì dễ, nhìn xuống sợ quá."
  }
 }

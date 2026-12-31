@@ -45,7 +45,7 @@ V NV39 -.7 -3.4 .5 CD010 BC03
 V NV40 .1 -4.0 0 CD010 BC03
 V NV41 .95 -3.3 -.4 CD010 BC03
 KE: Chưa đầy một tuần trà, cả làng chài cùng đi như cua. {cam=MQ002 vai=NV40 xa=1.15 sfx=SFX085:.45>.5}
-NV41 CD010 BC24: Đi ngang thế này, có được bánh không ạ? {cam=MQ005}
+NV41 CD010 BC24: Đi ngang thế này, có được bánh không ạ? {cam=MQ005 goc=.9}
 NV40 CD010 BC51: Không có bánh, nhưng mà vui! {cam=MQ030}
 NV39 CD010 BC03: Mẹ ơi! Từ nay con đi học bằng kiểu này nhé! {cam=MQ029}
 
@@ -67,7 +67,7 @@ NV01 CD067 BC39: Phải ôm cái cột này mới đứng lại được! {cam=M
 NV14 CD024 BC41: Anh ôm cột làm gì? Cột nhà tôi mà!
 NV01 CD067 BC37: Anh giữ hộ em cái chân trái! Chân phải để em tự giữ! {vai=NV01+NV14}
 NV14 CD067 BC39: Hai, ba! Kéo! Ơ, sao chân tôi cũng đi theo thế này? {cam=MQ002 sfx=SFX106:.4>1.6 fx=KX011@NV14>1.4}
-KE: Vậy là thành hai người đi ngang. Một Đỏ, một Đen, cùng một điệu. {cam=MQ002 vai=NV01+NV14 xa=1.25 NV01=CD010/BC43 NV14=CD010/BC43 sfx=SFX086:.4>1.4}
+KE: Vậy là thành hai người đi ngang. Một Đỏ, một Đen, cùng một điệu. {cam=MQ002 vai=NV01+NV14 xa=1.55 NV01=CD010/BC43 NV14=CD010/BC43 sfx=SFX086:.4>1.4}
 
 CANH BC04 {nhac=NH002}
 V NV28 .8 -4.9 -.5 CD021 BC04
@@ -112,7 +112,7 @@ NV01 CD028 BC07: Bác lái đò! Trả tiền cho cháu! {rung=0,.02 fx=KX010@NV
 
 CANH BC05 {nhac=NH037 troi=hoang_hon}
 V NV01 .3 -4.2 0 CD021 BC09
-NV01 CD031 BC09: Mẹ ơi! Con nhìn thấy nhà mình rồi! Mà con không về được! {cam=MQ031}
+NV01 CD031 BC09: Mẹ ơi! Con nhìn thấy nhà mình rồi! Mà con không về được! {cam=MQ002 goc=0}
 NV01 CD042 BC53: Thôi, đã qua sông thì phải khá. Tiến một bước, là gần Tướng địch một bước! {cam=MQ014}
 NV01 CD028 BC41: Khoan, Tướng địch ở hướng nào ấy nhỉ? {cam=MQ006 fx=KX012@NV01}
 

@@ -1,0 +1,141 @@
+TAP CT09 | Qua sông quên hành lý
+TIEUDE Tốt qua sông quên hành lý, mà không được quay về lấy! | Tiểu Tốt Giang Hồ Tập 9 #Shorts
+MOTA Tốt cờ tướng đã qua sông là không có đường về. Tiểu Tốt sang tới bờ bên kia mới nhớ ba lô, nồi và chăn còn ở nhà. Anh nhờ từng đồng đội mang hộ, và ai sang rồi cũng kẹt lại luôn.
+THE cờ tướng, luật cờ tướng, tốt qua sông, quân tốt cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA QUÊN SẠCH RỒI! {canh=1 t=2.4}
+
+CANH BC48 {nhac=NH034 troi=hoang_hon}
+V NV01 0 -3.7 0 CD058 BC41
+NV01 CD058 BC41: Ba lô đâu? Cái nồi đâu? Cái chăn đâu? {cam=MQ019}
+NV01 CD054 BC43: Ta qua sông rồi, mà để quên hết ở nhà! {cam=MQ021 fx=KX011@NV01 sfx=SFX110:.5>1}
+KE: Tốt qua sông, là không được quay về. Kể cả để lấy cái quần. {cam=MQ016 vai=NV01 sfx=SFX086:.4>2}
+
+CANH BC04 {nhac=NH012}
+V NV01 0 -5.0 3.0 CD050 BC43
+NV01 CD050 BC43: Anh em bên đó ơi! Có ai không! {cam=MQ013 vai=NV01 sfx=SFX091:.4}
+NV01 CD031 BC37 0: Mang hộ ta cái ba lô! Ở đầu giường, cạnh con gà! {cam=MQ014}
+- 1.2 NV01 CD112 BC56 {cam=MQ007 vai=NV01 sfx=SFX017:.4>.4}
+
+CANH BC13 {nhac=NH013}
+V NV41 -.9 -3.6 .5 CD021 BC24
+V NV46 .8 -3.6 -.4 CD021 BC02
+V NV42 1.9 -2.8 -.8 CD021 BC16
+KE: Bên này, có ba cậu lính mới nghe thấy. {cam=MQ002 vai=NV46 xa=1.3}
+NV46 CD037 BC38: Anh Tốt gọi! Để em mang ba lô sang cho! {cam=MQ005}
+NV41 CD024 BC41: Sang rồi, thì về kiểu gì? {vai=NV41+NV46}
+NV46 CD042 BC02: Ờ. Chắc bên đó có đường về riêng.
+NV42 CD025 BC04: Có đấy. Đường về, là đi hết vòng trái đất! {cam=MQ007 sfx=SFX086:.35>1.4}
+
+CANH BC48 {nhac=NH001}
+V NV46 -.8 -3.6 .4 CD013 BC38
+V NV01 .9 -3.7 -.4 CD037 BC03
+NV46 CD013 BC02: Báo cáo anh! Ba lô tới rồi đây! {vai=NV46+NV01 vat=DC155@-.55,-4.1,0,1.1}
+NV01 CD037 BC03: Ba lô của ta! Cảm ơn em! Giờ em về lấy hộ anh cái nồi nhé!
+NV46 CD021 BC13: Dạ. Ơ. Em về bằng đường nào ạ? {cam=MQ006 fx=KX012@NV46}
+- 1.3 NV01 CD021 BC52 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD049 BC54: Em ngồi xuống đây. Anh kể em nghe một chuyện buồn. {cam=MQ016 goc=.3 vai=NV01+NV46}
+NV46 CD102 BC10: Mẹ ơi! Con chỉ mang hộ cái ba lô thôi mà! {cam=MQ014 sfx=SFX086:.35>1}
+
+CANH BC13 {nhac=NH013}
+V NV41 -.8 -3.6 .5 CD021 BC16
+V NV42 .9 -3.6 -.5 CD021 BC16
+NV41 CD112 BC56: Họ lại gọi rồi kìa. Lần này là cái nồi. {vai=NV41+NV42}
+NV42 CD042 BC41: Thằng kia mang ba lô sang, có thấy nó về đâu?
+NV41 CD095 BC16: Đi thì có một chiều. Mà sao chẳng ai nói cho nó biết nhỉ?
+NV41 CD028 BC24: Chắc bên đó có cơm! Có nồi, là có cơm!
+NV42 CD004 BC23 .6: Thế thì tớ cũng đi! {cam=MQ002 codinh=1 xa=1.3 NV41=CD004/BC24/.3 sfx=SFX007:.5}
+
+CANH BC48 {nhac=NH002}
+V NV41 -1.0 -3.5 .5 CD013 BC24
+V NV01 0 -3.9 0 CD054 BC42
+V NV42 1.1 -3.5 -.5 CD013 BC23
+V NV46 1.9 -2.6 -.8 CD035 BC09
+NV41 CD060 BC24: Nồi đây! Cơm đâu? {vai=NV41+NV01}
+NV42 CD060 BC23: Chăn đây! Giường đâu?
+NV01 CD095 BC35: Có nồi, không có gạo. Có chăn, không có giường. Có bốn người, và không ai về được! {cam=MQ014 sfx=SFX119:.5>2}
+NV46 CD035 BC10: Em nhớ mẹ. {cam=MQ006 sfx=SFX086:.35>.7}
+
+CANH BC57 {nhac=NH006}
+V NV14 -.9 -3.4 .5 CD021 BC16
+V NV01 .9 -3.6 -.4 CD021 BC52
+V NV46 1.9 -2.8 -.8 CD021 BC15
+NV14 CD030 BC40: Này! Sao lính Đỏ các anh kéo sang đây đông thế? {vai=NV14+NV01}
+NV01 CD046 BC52: Bọn em sang mang hộ cái nồi thôi mà!
+NV14 CD095 BC16: Một cái nồi, một cái chăn, bốn người. Định đóng quân à?
+NV46 CD024 BC09: Dạ không. Bọn em đang tìm đường về ạ. {cam=MQ005}
+NV14 CD025 BC51: Tốt qua sông mà đòi về! Để tớ ghi lại, tối kể cho cả đồn nghe! {cam=MQ014 sfx=SFX086:.4>1}
+
+CANH BC48 {nhac=NH006}
+V NV01 -.8 -3.6 .4 CD042 BC48
+V NV41 .9 -3.6 -.5 CD021 BC24
+NV01 CD042 BC48: Khoan! Gạo thì có. Nằm trong cái rương gỗ của ta! {vai=NV01+NV41 fx=KX043@NV01}
+NV41 CD037 BC23: Rương đâu anh? Rương đâu?
+NV01 CD021 BC52: Ở nhà. {cam=MQ006}
+- 1.0 NV41 CD057 BC42 {cam=MQ004 vai=NV41 sfx=SFX010:.5}
+
+CANH BC04 {nhac=NH024}
+V NV07 -.8 -5.0 .5 CD013 BC22
+V NV01 .9 -5.2 -.5 CD021 BC45
+KE: May sao, anh Xe đi ngang qua. Xe thì đi đi về về, muốn mấy lần cũng được. {cam=MQ028 vai=NV07 sfx=SFX042:.5}
+NV07 CD022 BC47: Rương đây! Một nước là tới! Có rẽ đâu mà lo! {vai=NV07+NV01 vat=DC038@-.1,-5.7,0,.9}
+NV01 CD032 BC45: Anh Xe ơi, ơn này em nhớ cả đời!
+NV07 CD042 BC04: Nhớ thì trả tiền công. Một rương, hai lạng! {cam=MQ014}
+NV07 CD030 BC02: Thôi ta về, vợ gọi. À, trong rương có gì mà nó kêu chíp chíp thế? {sfx=SFX017:.5>2.4}
+
+CANH BC48 {nhac=NH027}
+V NV01 -.9 -3.6 .5 CD035 BC23
+V NV41 .9 -3.6 -.5 CD035 BC24
+V NV46 0 -2.7 0 CD021 BC12
+KE: Cả bốn người, vây quanh cái rương khóa kín. {cam=MQ016 goc=.2 vai=NV01+NV41 vat=DC038@0,-4.0,0,.9}
+NV46 CD030 BC12: Có ổ khóa! Anh Tốt, chìa đâu ạ? {cam=MQ005 vat=DC038@0,-4.0,0,.9!}
+NV01 CD058 BC41: Chìa hả? Đợi tí. Ta cất kỹ lắm. {cam=MQ019 sfx=SFX072:.3}
+NV01 CD021 BC13: Rất kỹ. Kỹ tới mức. {cam=MQ008}
+
+CANH BC13 {nhac=NH027}
+V NV14 0 -2.6 0 CD021 BC01
+KE: Kỹ tới mức, nó vẫn đang treo trên cái đinh, ở bờ bên kia. {cam=MQ020 vai=NV14 NV14=CD042/BC41 vat=DC174@.45,-3.1,.95,2.2 sfx=SFX110:.6>2}
+
+CANH BC48 {nhac=NH003}
+V NV42 -.9 -3.5 .5 CD021 BC38
+V NV41 .9 -3.5 -.5 CD021 BC38
+V NV01 0 -2.6 0 CD021 BC14
+NV42 CD022 BC38: Thì phá rương! Em có cái giáo đây! {cam=MQ014}
+NV01 CD028 BC43: Đừng! Rương của ông nội ta để lại! {cam=MQ019}
+NV41 CD094 BC39: Để em dùng sức! Hây da! {cam=MQ004 vai=NV41 fx=KX009@NV41 vat=DC038@.55,-4.1,0,.8!}
+- 1.0 NV41 CD045 BC21 {cam=MQ004 vai=NV41 sfx=SFX119:.6 vat=DC038@.55,-4.1,0,.8!}
+NV41 CD057 BC42: Em hết sức rồi. Tại vì chưa ăn cơm. {cam=MQ016 vai=NV41 vat=DC038@.55,-4.1,0,.8!}
+NV42 CD042 BC41: Muốn ăn thì phải mở rương. Muốn mở rương, thì phải ăn! {cam=MQ007 fx=KX012@NV42}
+
+CANH BC48 {nhac=NH016 troi=dem}
+V NV01 -.9 -3.6 .4 CD029 BC09
+V NV46 0 -3.2 0 CD029 BC09
+V NV41 .9 -3.6 -.4 CD036 BC19
+KE: Đêm xuống. Bốn người, đắp chung một cái chăn. {cam=MQ016 goc=.2 vai=NV01+NV41 sfx=SFX021:.5}
+NV46 CD049 BC15: Anh Tốt ơi. Mai ai mang gạo sang cho mình ạ? {vai=NV46+NV01}
+NV01 CD043 BC41: Suỵt. Đừng gọi nữa. Gọi thêm một người, là thêm một cái miệng ăn! {cam=MQ006}
+
+CANH BC48 {nhac=NH019}
+V NV01 -.8 -3.6 .4 CD054 BC43
+V NV42 .9 -3.6 -.5 CD022 BC48
+NV01 CD054 BC43: Ai cầm chìa sang bây giờ? Ai sang rồi cũng kẹt hết! {vai=NV01+NV42}
+NV42 CD042 BC48: Anh Tốt. Con gà nhà anh, nó có phải quân cờ đâu nhỉ?
+NV01 CD028 BC59: Gà! Gà thì muốn đi đâu chẳng được! {cam=MQ019 fx=KX043@NV01}
+
+CANH BC04 {nhac=NH004}
+V NV47 0 -5.4 0 GA002 BC22
+V NV01 -1.1 -4.6 .6 CD037 BC03
+V NV41 1.1 -4.6 -.6 CD044 BC45
+KE: Và Gà Hạt Tiêu, ngậm chùm chìa khóa, hiên ngang đi qua cầu. {cam=MQ005 vai=NV47 h=.42 vat=DC174@.12,-5.62,.12,.9 sfx=SFX017:.6+SFX105:.4>1}
+NV41 CD044 BC45: Anh hùng! Con gà này là anh hùng! {cam=MQ005 vai=NV41 sfx=SFX085:.5>.4}
+NV01 CD037 BC03: Mở rương! Thổi lửa! Nấu cơm! {cam=MQ014 vai=NV01}
+
+CANH BC48 {nhac=NH002 troi=hoang_hon}
+V NV01 -.9 -3.6 .4 CD021 BC13
+V NV41 .9 -3.6 -.4 CD021 BC13
+V NV47 0 -3.9 .2 GA002 BC60 {z=.42}
+- 1.4 NV01 CD028 BC13 {cam=MQ049 vai=NV01+NV41 xa=.85 vat=DC038@0,-3.9,0,.8 sfx=SFX045:.5}
+NV41 CD026 BC10: Gạo đâu hết rồi? Còn đúng một hạt! {vai=NV41 cam=MQ005}
+NV01 CD024 BC41: Hóa ra. Ba năm nay, nó ngủ cạnh đầu giường ta, là để canh cái rương này. {cam=MQ007 sfx=SFX017:.6>2.2}
+NV01 CD049 BC04: Đi đâu cũng phải kiểm hành lý trước nhé bà con. Và đừng nhờ con gà giữ gạo! {cam=MQ019 sfx=SFX086:.4>2}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}
