@@ -1,0 +1,81 @@
+# Quay phim trên máy miễn phí của GitHub. Chỉ ĐỌC repo: khung hình và phim ra dạng artifact, tự hết hạn, không ghi ngược vào repo.
+# Chạy khi san_xuat/hang.json đổi: {"tap": ["CT02"], "canh": {}, "lan": 1}
+name: Quay phim
+on:
+  push:
+    branches: [production/ky-quoc-60]
+    paths: [san_xuat/hang.json]
+permissions:
+  contents: read
+concurrency:
+  group: quay-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  chia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      canh: ${{ steps.c.outputs.canh }}
+      tap: ${{ steps.c.outputs.tap }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, glob, re
+          h = json.load(open('san_xuat/hang.json')); T = h['tap']; assert T and all(re.fullmatch(r'CT\d\d', t) for t in T)
+          L = [dict(tap=t, canh=int(f[-7:-5])) for t in T for f in sorted(glob.glob(f'san_xuat/canh/{t}/*.json'))]
+          assert 0 < len(L) <= 250, len(L)
+          print('canh=' + json.dumps(L)); print('tap=' + json.dumps(T))
+          PY
+  quay:
+    needs: chia
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        c: ${{ fromJson(needs.chia.outputs.canh) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', cache: pip, cache-dependency-path: san_xuat/requirements.txt }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6
+          pip install -q -r san_xuat/requirements.txt
+      - name: Quay
+        run: |
+          python -W ignore scripts/tap.py quay ${{ matrix.c.tap }} --canh ${{ matrix.c.canh }} --ra "$RUNNER_TEMP/k" --w 540 --h 960 --spp 8 | grep -v "^Fra\|Saved\|Time:" | tail -5
+          python - <<'PY'
+          import glob, os
+          from PIL import Image
+          L = glob.glob(os.environ['RUNNER_TEMP'] + '/k/*/*/*.png'); print(len(L), 'khung')
+          for f in L: Image.open(f).convert('RGB').save(f[:-4] + '.jpg', quality=94, subsampling=0); os.remove(f)
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: "k-${{ matrix.c.tap }}-${{ matrix.c.canh }}", path: "${{ runner.temp }}/k", retention-days: 3, compression-level: 0, if-no-files-found: error }
+  ghep:
+    needs: [chia, quay]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        tap: ${{ fromJson(needs.chia.outputs.tap) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', cache: pip, cache-dependency-path: san_xuat/requirements.txt }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libegl1 libgl1 libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libice6
+          pip install -q -r san_xuat/requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { pattern: "k-${{ matrix.tap }}-*", merge-multiple: true, path: "${{ runner.temp }}/k" }
+      - name: Bìa và ghép
+        run: |
+          python -W ignore scripts/tap.py bia ${{ matrix.tap }} --ra "$RUNNER_TEMP/k" | tail -1
+          python scripts/tap.py ghep ${{ matrix.tap }} --ra "$RUNNER_TEMP/k"
+          mkdir -p ra && cp "$RUNNER_TEMP/k/${{ matrix.tap }}/${{ matrix.tap }}.mp4" san_xuat/phim/${{ matrix.tap }}/* ra/
+      - uses: actions/upload-artifact@v4
+        with: { name: "phim-${{ matrix.tap }}", path: ra, retention-days: 7, compression-level: 0 }

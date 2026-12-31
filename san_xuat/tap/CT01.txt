@@ -1,0 +1,127 @@
+TAP CT01 | Cả thành phố cấm đi lùi
+TIEUDE Cả thành phố cấm đi lùi! Luật cờ tướng của quân Tốt | Tiểu Tốt Giang Hồ Tập 1 #Shorts
+MOTA Túi bạc rơi ngay sau gót chân, mà Tốt cờ tướng thì chỉ có tiến, không được lùi. Đúng hôm đó, quan đọc nhầm lệnh, cấm cả thành phố đi lùi. Ai sẽ là người mắc kẹt đầu tiên?
+THE cờ tướng, luật cờ tướng, quân tốt cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, cờ tướng hay, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẤM ĐI LÙI! {canh=1 t=1.0}
+
+CANH BC11 {nhac=NH005}
+V NV01 -0.7 -2.7 0.25 CD021 BC02
+V NV15 0.95 -1.7 -0.45 CD021 BC01
+NV01 CD028 BC13: Ơ! Túi bạc của ta! {cam=MQ019 fx=KX011@NV01 vat=TUI@-.75,-1.9,1.0,1~-.75,-1.9,0,.35 sfx=SFX055:.7>.3}
+NV01 CD052 BC34: Rơi ngay sau gót chân. Đúng một bước! {cam=MQ012 goc=1.2 sfx=SFX054:.5}
+NV15 CD030 BC47: Thì lùi lại một bước mà nhặt! {NV01=CD021/BC09}
+NV01 CD024 BC09: Bẩm quan, con là quân Tốt. Tốt chỉ có tiến, cả đời không được lùi! {cat=NV15}
+NV15 CD025 BC03: Vậy của rơi sau lưng, coi như hiến cho triều đình! {NV01=CD054/BC43 sfx=SFX110:.5>1.8}
+- 1.2 NV01 CD053 BC39 {cam=MQ012 vai=NV01 goc=1.2 xa=.8 lech=[0,0.35,-0.15] sfx=SFX119:.5}
+
+CANH BC11 {nhac=NH004}
+V NV01 -0.7 -2.7 0.1 CD021 BC48
+V NV47 1.0 -3.6 .9 GA002 BC16
+NV01 CD042 BC48: Chân không lùi được, nhưng tay thì với được. {vat=TUI@-.75,-1.75,0 cam=MQ003 goc=.5}
+- 1.5 NV01 CD053 BC39 {cam=MQ031 vai=NV01 sfx=SFX072:.5+SFX072:.5>.7 fx=KX009@NV01}
+NV01 CD045 BC21: Hụt rồi! Tay ngắn quá! {cam=MQ005}
+NV01 CD031 BC49: Gà Hạt Tiêu ơi! Nhặt hộ anh cái túi, anh cho hạt thóc! {cam=MQ049 vai=NV01+NV47 NV47=GA001/@1.6 sfx=SFX017:.6>1.8}
+- 1.4 NV47 GA002 BC22 {cam=MQ005 vai=NV47 h=.36 sfx=SFX017:.7}
+
+CANH BC11 {nhac=NH004}
+V NV01 -0.7 -2.7 0.1 CD052 BC34
+V NV47 -.75 -1.75 .3 GA002 BC47 {z=.30}
+KE: Con gà nghe xong, đi thẳng tới, rồi ngồi lên túi bạc ấp luôn. {cam=MQ012 goc=1.3 lech=[0,0.4,0] vai=NV01 vat=TUI@-.75,-1.75,0,1.1 NV01=CD054/BC43/@2.4 sfx=SFX017:.4>2.6}
+- 1.3 NV47 GA001 BC22 {cam=MQ005 vai=NV01 goc=1.2 xa=.62 lech=[0,0.95,-0.72] sfx=SFX018:.5}
+
+CANH BC02 {nhac=NH020}
+V NV18 0 -3.0 0 CD021 BC01
+V NV43 -2.1 -1.8 .7 CD021 BC16
+V NV44 2.1 -1.9 -.7 CD021 BC01
+NV18 CD050 BC07: Loa loa loa! Chiếu chỉ mới đây! {cam=MQ014 sfx=SFX080:.5}
+NV18 CD030 BC07: Từ giờ phút này, cấm đi lùi! Cả thành phố, không trừ một ai! {NV43=CD028/BC13/@1.4 NV44=CD028/BC12/@1.6 cat=NV44 sfx=SFX075:.4>1.2}
+NV44 CD046 BC41: Cấm lùi? Thế lỡ đi quá cửa nhà thì sao?
+NV18 CD060 BC47: Thì đi một vòng quanh thành, rồi vào lại! {NV43=CD054/BC42 NV44=CD054/BC42}
+KE: Thật ra lệnh này chỉ dành cho lính Tốt. Quan đọc sót đúng một dòng. {cam=MQ035 vai=NV18}
+
+CANH BC01 {nhac=NH007}
+V NV23 -1.9 -2.4 .8 CD021 BC02
+V NV41 0.2 -1.6 0 CD021 BC24
+V NV24 2.0 -1.0 -.6 CD021 BC01
+KE: Chưa tới trưa, cả chợ đã loạn. {cam=MQ028 vai=NV41 sfx=SFX084:.4}
+NV41 CD028 BC13: Ối! Con đi lố quầy bánh bao rồi! {sfx=SFX044:.4}
+NV23 CD031 BC03: Lùi lại đây con, dì bán cho! {NV41=CD029/BC14}
+NV41 CD026 BC10: Con không dám! Lùi là bị phạt tiền! {fx=KX020@NV41}
+NV24 CD046 BC43: Trời ơi, tôi để quên nồi canh ở nhà! Mà nhà thì ở ngay sau lưng! {fx=KX009@NV24 NV41=CD028/BC43}
+NV23 CD025 BC51: Thôi, hẹn hai người ngày mai. Đi hết một vòng thành là gặp lại! {sfx=SFX086:.4>1}
+
+CANH BC05 {nhac=NH007 troi=ngay}
+V NV28 -.72 -4.2 1.1 CD021 BC08
+V NV30 .72 -4.2 -1.1 CD023 BC08
+KE: Trên cầu, hai bác đi ngược chiều gặp nhau. Không ai được lùi. {cam=MQ049 vai=NV28+NV30}
+NV28 CD030 BC07: Bác lùi một bước cho tôi qua!
+NV30 CD046 BC07: Bác lùi trước đi! Tôi không có tiền nộp phạt!
+NV28 CD023 BC50: Thế thì đứng đây. Tôi đứng được tới tối!
+- 1.5 NV30 CD023 BC50 {vai=NV28+NV30 cam=MQ049 xa=.8 fx=KX086@NV28 sfx=SFX087:.4}
+KE: Đứng nhìn nhau đến chiều, hai bác kết nghĩa anh em luôn. {cam=MQ049 vai=NV28+NV30 NV28=CD100/BC03/.9 NV30=CD100/BC45/-.9 sfx=SFX096:.4}
+
+CANH BC12 {nhac=NH005}
+V NV15 -.75 -2.2 .6 CD021 BC47
+V NV23 .85 -2.7 -.5 CD021 BC15
+NV15 CD056 BC07: Bà kia! Vừa rồi bà lùi nửa bước! Phạt một lạng bạc! {sfx=SFX058:.6}
+NV23 CD046 BC41: Oan quá! Tôi chỉ vấp cục đá thôi mà!
+NV15 CD030 BC47: Vấp về phía trước thì tha. Vấp về phía sau, tính là lùi! {cat=NV23}
+NV23 CD022 BC06: Thế quan ngồi xuống ghế, mông đi về phía nào? {fx=KX012@NV15}
+- 1.4 NV15 CD021 BC31 {cam=MQ006 vai=NV15 fx=KX009@NV15+KX083@NV15}
+NV15 CD059 BC07: Từ nay, bản quan không ngồi nữa! {sfx=SFX086:.4>.8}
+
+CANH BC22 {nhac=NH006}
+V NV15 0 -2.6 3.0 CD016 BC47
+KE: Đến chiều, chính ông quan đi thu tiền phạt. {cam=MQ016 vai=NV15 goc=0 codinh=1}
+NV15 CD095 BC57 -.2: Hôm nay phạt được ba trăm người. Phát tài rồi! {cam=MQ005 goc=0 sfx=SFX055:.4}
+- .9 NV15 CD028 BC13 2.9 {cam=MQ022 fx=KX011@NV15}
+NV15 CD040 BC41 2.6: Khoan. Sao trước mặt lại là bức tường? {cam=MQ003 goc=-.4 fx=KX012@NV15}
+NV15 CD054 BC43 0: Ngõ cụt! Mà ta thì không được lùi! {cam=MQ023}
+NV15 CD050 BC43: Có ai không? Cứu quan với! {cam=MQ017 sfx=SFX086:.25>1}
+- 1.0 NV15 CD102 BC10 {cam=MQ020 fx=KX086@NV15}
+
+CANH BC40 {nhac=NH001 troi=ngay}
+V NV01 -.8 -2.6 .5 CD021 BC12
+V NV15 .85 -2.2 -.6 CD033 BC37
+NV15 CD033 BC37: Tiểu Tốt ơi! Mau vào đây kéo ta ra! {vai=NV15+NV01}
+NV01 CD042 BC48: Con vào thì được. Nhưng Tốt không lùi được, vào là kẹt cả hai. {fx=KX043@NV01>1.4 cat=NV15}
+NV15 CD026 BC10: Thế nhà ngươi muốn gì, ta cũng chiều!
+NV01 CD095 BC04: Thứ nhất, quan bãi cái lệnh cấm lùi cho dân. {cam=MQ007}
+NV15 CD032 BC49: Được! Ta bãi lệnh ngay lập tức!
+NV01 CD022 BC55: Thứ hai, quan trả lương tháng này cho con trước! {cam=MQ014 sfx=SFX077:.4}
+NV15 CD042 BC57: Lương nhà ngươi có năm đồng chứ mấy?
+NV01 CD095 BC48: Năm đồng tiền lương, năm đồng tiền công kéo quan. Vị chi là mười! {cam=MQ005}
+NV15 CD028 BC13: Trả kiểu gì? Ta đang đứng tít trong này!
+NV01 CD022 BC30: Quan lăn từng đồng ra đi. Con đếm! {cam=MQ019}
+
+CANH BC22 {nhac=NH005}
+V NV15 0 0.6 0 CD035 BC58
+V NV01 .75 -3.6 2.7 CD021 BC24
+- 1.3 NV15 CD051 BC39 {cam=MQ002 vai=NV15 xa=.8 vat=DC013@.05,.1,.12,3>.35~.3,-3.0,.12,1.0 sfx=SFX054:.4>.3+SFX054:.4>1.2}
+NV01 CD095 BC57 -.2: Một đồng! {cam=MQ006 sfx=SFX054:.4}
+NV15 CD051 BC58: Hai đồng! Trời ơi, đau lưng quá! {cam=MQ005 fx=KX009@NV15 vat=DC013@-.1,.1,.12,3>.3~-.3,-3.1,.12,1.1 sfx=SFX054:.5>.3}
+NV01 CD037 BC03: Ba đồng! Lăn thẳng vào, đừng lăn chéo! {cam=MQ002 xa=.8 sfx=SFX054:.5}
+KE: Lần đầu tiên trong lịch sử, lương được phát bằng cách chơi bi. {cam=MQ015 goc=.1 vai=NV15 NV15=CD051/BC45 vat=DC013@0,.1,.12,3>.3~.05,-2.6,.12,1.2+DC013@.1,.1,.12,3>1.5~-.05,-2.9,.12,1.2 sfx=SFX086:.3>1.8}
+NV15 CD045 BC21: Đồng cuối cùng rồi đấy! Giờ cứu ta ra được chưa? {fx=KX009@NV15}
+
+CANH BC40 {nhac=NH007 troi=ngay}
+V NV01 -.8 -2.6 .5 CD021 BC04
+V NV15 .85 -2.2 -.6 CD045 BC37
+NV01 CD049 BC04: Quan ơi, quan có phải là quân Tốt đâu. {vai=NV01+NV15}
+NV01 CD030 BC29: Quan cứ quay người lại, là thấy lối ra ngay trước mặt! {cam=MQ007}
+- 1.4 NV15 CD021 BC35 {cam=MQ006 vai=NV15 fx=KX083@NV15}
+NV15 CD028 BC59: Ừ nhỉ? Quay người lại, thì đâu có phải là lùi? {cam=MQ019 fx=KX043@NV15}
+NV01 CD025 BC51: Cả thành phố, đúng một mình quan là chưa nghĩ ra! {sfx=SFX086:.45>.8}
+NV15 CD027 BC07: Trả lại tiền cho ta ngay! {rung=0,.02 fx=KX010@NV15 NV01=CD028/BC05}
+NV01 CD004 BC03 .15: Tốt chỉ có tiến, tiền chỉ có vào! {cam=MQ002 goc=.2 codinh=1 xa=1.3}
+
+CANH BC05 {nhac=NH001 troi=ngay}
+V NV01 0 -4.2 0 CD021 BC60
+NV01 CD058 BC60: Đủ lương rồi. Đời lính cũng có ngày đẹp trời! {cam=MQ019 sfx=SFX055:.6}
+- .9 NV01 CD028 BC13 {cam=MQ012 goc=-1.2 lech=[0,0.35,0] fx=KX011@NV01 vat=TUI@0,-3.4,.9~0,-3.4,0,.3 sfx=SFX055:.8>.25}
+NV01 CD052 BC34: Lại rơi. Lại đúng sau gót chân. {cam=MQ003 goc=.15 sfx=SFX110:.5>1.8}
+NV01 CD033 BC10: Bà con ơi, ai đi ngang qua, nhặt hộ con với! {cam=MQ004 goc=0}
+NV01 CD042 BC53: Mà khoan. Nghe nói qua sông, là Tốt được đi ngang? {cam=MQ006 fx=KX043@NV01}
+KE: Qua sông rồi, chân Tốt sẽ biết đi ngang. Nhưng về bằng cách nào, thì tập sau mới rõ. {cam=MQ020 vai=NV01 NV01=CD031/BC03}
+- 4.6 NV01 CD031 BC30 {cam=MQ004}

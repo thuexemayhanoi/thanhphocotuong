@@ -1,0 +1,534 @@
+{
+ "2be99ed85b": {
+  "tap": "CT01",
+  "loi": "Ơ! Túi bạc của ta!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.8,
+  "may_nghe": "Ờ, tuổi bạc của ta."
+ },
+ "c660000fe0": {
+  "tap": "CT01",
+  "loi": "Rơi ngay sau gót chân. Đúng một bước!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Rồi ngay sau gót chân, đúng một bước."
+ },
+ "440cfc9ff2": {
+  "tap": "CT01",
+  "loi": "Thì lùi lại một bước mà nhặt!",
+  "giong": "Minh Triết",
+  "khop": 1.0,
+  "may_nghe": "thì lùi lại một bước mà nhặt"
+ },
+ "0906b4d760": {
+  "tap": "CT01",
+  "loi": "Bẩm quan, con là quân Tốt. Tốt chỉ có tiến, cả đời không được lùi!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.93,
+  "may_nghe": "Bận quan còn là quân tốt, tốt chỉ có tiến cả đời không được lùi."
+ },
+ "b7c3e19954": {
+  "tap": "CT01",
+  "loi": "Vậy của rơi sau lưng, coi như hiến cho triều đình!",
+  "giong": "Minh Triết",
+  "khop": 0.64,
+  "may_nghe": "Chạy cố rơi sau lưng, coi như nhiễn cho chiều đình."
+ },
+ "9efa8d0216": {
+  "tap": "CT01",
+  "loi": "Loa loa loa! Chiếu chỉ mới!",
+  "giong": "Mai Anh",
+  "khop": 0.5,
+  "may_nghe": "La la la, chiếu chỉ mới."
+ },
+ "cdea492827": {
+  "tap": "CT01",
+  "loi": "Từ giờ phút này, cấm đi lùi! Cả thành phố, không trừ một ai!",
+  "giong": "Mai Anh",
+  "khop": 0.86,
+  "may_nghe": "Từ giờ vốt này cấm đi lùi, cả thành phố không chụp một ai."
+ },
+ "2071d678a8": {
+  "tap": "CT01",
+  "loi": "Cấm lùi? Thế đi lố cửa nhà thì sao?",
+  "giong": "Thiền Tâm Đức",
+  "khop": 1.0,
+  "may_nghe": "Cấm lùi, thế đi lố cửa nhà thì sao?"
+ },
+ "5a0a6be117": {
+  "tap": "CT01",
+  "loi": "Thì đi một vòng quanh thành, rồi vào lại!",
+  "giong": "Mai Anh",
+  "khop": 0.89,
+  "may_nghe": "để đi một vòng quanh thành rồi vào lại."
+ },
+ "968850f021": {
+  "tap": "CT01",
+  "loi": "Thật ra lệnh này chỉ dành cho lính Tốt. Quan đọc sót đúng một dòng.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Thật ra lệnh này chỉ dành cho lính tốt quan đọc sót đúng một dòng."
+ },
+ "ac7de12153": {
+  "tap": "CT01",
+  "loi": "Chưa tới trưa, cả chợ đã loạn.",
+  "giong": "Thiện Minh",
+  "khop": 0.71,
+  "may_nghe": "Chưa tới chưa, cả trợ đã loạn."
+ },
+ "18492902ce": {
+  "tap": "CT01",
+  "loi": "Ối! Con đi lố quầy bánh bao rồi!",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Ôi, còn đi lỗ quẩy bánh bao rồi?"
+ },
+ "fdebcc4fa2": {
+  "tap": "CT01",
+  "loi": "Lùi lại đây con, dì bán cho!",
+  "giong": "Mỹ Duyên",
+  "khop": 0.86,
+  "may_nghe": "Lùi lại đây con, gì bán cho?"
+ },
+ "bdbec09030": {
+  "tap": "CT01",
+  "loi": "Con không dám! Lùi là bị phạt!",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Con không dám lùi là bị phạt"
+ },
+ "eff9844c40": {
+  "tap": "CT01",
+  "loi": "Tránh ra! Tôi bê nồi canh nóng, mà không quay lại được!",
+  "giong": "Adam",
+  "khop": 0.92,
+  "may_nghe": "Chánh ra, tôi bề nổi cạnh nóng mà không quay lại được."
+ },
+ "8a66b5b7ea": {
+  "tap": "CT01",
+  "loi": "Thôi, hẹn hai người ngày mai. Đi hết vòng thành là gặp lại!",
+  "giong": "Mỹ Duyên",
+  "khop": 0.92,
+  "may_nghe": "Thôi, hẹn 2 người ngày mai đi hết vòng thành là gặp lại."
+ },
+ "a3b59bcfcd": {
+  "tap": "CT01",
+  "loi": "Đến chiều, chính quan đi thu tiền phạt.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Đến chiều chỉnh quan đi thu tiền phạt."
+ },
+ "fe900b7980": {
+  "tap": "CT01",
+  "loi": "Hôm nay phạt được ba trăm người. Phát tài rồi!",
+  "giong": "Minh Triết",
+  "khop": 0.84,
+  "may_nghe": "Hôm nay phạt được 300 người phát tài rồi."
+ },
+ "98ba8a1edc": {
+  "tap": "CT01",
+  "loi": "Khoan. Sao trước mặt lại là bức tường?",
+  "giong": "Minh Triết",
+  "khop": 0.88,
+  "may_nghe": "Khoan sau trước mặt lại là bức tương."
+ },
+ "25916b08d1": {
+  "tap": "CT01",
+  "loi": "Ngõ cụt! Mà ta thì không được lùi!",
+  "giong": "Minh Triết",
+  "khop": 0.75,
+  "may_nghe": "ngon cục mà ta thì không được lùi."
+ },
+ "730cdf33c5": {
+  "tap": "CT01",
+  "loi": "Có ai không? Cứu quan với!",
+  "giong": "Minh Triết",
+  "khop": 0.67,
+  "may_nghe": "Có ai không? Tu quản dý!"
+ },
+ "2b2322b37c": {
+  "tap": "CT01",
+  "loi": "Tiểu Tốt! Mau vào đây, kéo ta ra!",
+  "giong": "Minh Triết",
+  "khop": 0.62,
+  "may_nghe": "Trường thúc nào vào đây kéo ta ra?"
+ },
+ "a14f7dd5be": {
+  "tap": "CT01",
+  "loi": "Con vào thì được. Nhưng Tốt không lùi được, vào là kẹt cả hai.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.93,
+  "may_nghe": "còn vào thì được, nhưng tốt không lùi được vào là kết cả hay."
+ },
+ "9500b57eed": {
+  "tap": "CT01",
+  "loi": "Thế nhà ngươi muốn gì, ta cũng chiều!",
+  "giong": "Minh Triết",
+  "khop": 0.88,
+  "may_nghe": "Thế nhà người muốn gì ta cũng chịu."
+ },
+ "8f5c67daca": {
+  "tap": "CT01",
+  "loi": "Thứ nhất, bãi cái lệnh cấm lùi cho dân.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Thứ nhất bãi cái lệnh cấm lủi cho dân"
+ },
+ "42ae638b52": {
+  "tap": "CT01",
+  "loi": "Bãi! Bãi ngay lập tức!",
+  "giong": "Minh Triết",
+  "khop": 0.6,
+  "may_nghe": "Bạn phải ngay lập tức."
+ },
+ "897548977f": {
+  "tap": "CT01",
+  "loi": "Thứ hai. Lương tháng này, trả trước đã!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.75,
+  "may_nghe": "Thứ 2. Lương tháng này chạy trước đã."
+ },
+ "cc1238c58a": {
+  "tap": "CT01",
+  "loi": "Trả ở đây á? Ta đứng tít trong này mà?",
+  "giong": "Minh Triết",
+  "khop": 0.74,
+  "may_nghe": "Chào ở đây, ta đứng tiếp trong này mà."
+ },
+ "742d34f10e": {
+  "tap": "CT01",
+  "loi": "Quan lăn từng đồng ra đi. Con đếm!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Quan Lan từng đồng ra đi, con đếm!"
+ },
+ "128eaf2401": {
+  "tap": "CT01",
+  "loi": "Một đồng!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Một đồng."
+ },
+ "8bb327f353": {
+  "tap": "CT01",
+  "loi": "Hai đồng! Trời ơi, đau lưng quá!",
+  "giong": "Minh Triết",
+  "khop": 0.86,
+  "may_nghe": "Hai đồng. Trời ơi, chào lưng quá."
+ },
+ "61d1ea5d42": {
+  "tap": "CT01",
+  "loi": "Ba đồng! Lăn thẳng vào, đừng lăn chéo!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ba đồng, lan thẳng vào, đừng lan chéo!"
+ },
+ "55607663fa": {
+  "tap": "CT01",
+  "loi": "Lần đầu tiên trong lịch sử, lương được phát bằng cách chơi bi.",
+  "giong": "Thiện Minh",
+  "khop": 0.92,
+  "may_nghe": "lần đầu tiên trong lịch sử lương được phát bằng cách chơi đi."
+ },
+ "a808e71e9c": {
+  "tap": "CT01",
+  "loi": "Đồng cuối cùng rồi đấy! Giờ cứu ta ra được chưa?",
+  "giong": "Minh Triết",
+  "khop": 1.0,
+  "may_nghe": "Đồng cuối cùng rồi đấy. Giờ cứu ta ra được chưa?"
+ },
+ "efe29e68b2": {
+  "tap": "CT01",
+  "loi": "Quan ơi, quan có phải quân Tốt đâu.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Quán ơi, quán có phải quân tốt đâu?"
+ },
+ "bb233080cf": {
+  "tap": "CT01",
+  "loi": "Quan cứ quay người lại, là thấy lối ra ngay trước mặt!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Quan cứ quay người lại là thấy lối ra ngay chất mặt."
+ },
+ "d4cf67d71e": {
+  "tap": "CT01",
+  "loi": "Ơ, ừ nhỉ? Quay người thì đâu phải là lùi?",
+  "giong": "Minh Triết",
+  "khop": 0.7,
+  "may_nghe": "Ừ, Ừ nghĩ. Quên người thì đâu phải là lùi."
+ },
+ "631674fb29": {
+  "tap": "CT01",
+  "loi": "Cả thành phố, đúng một mình quan là chưa nghĩ ra!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Cả thành phố đúng một mình quan là chưa nghĩ ra."
+ },
+ "4ef85e0240": {
+  "tap": "CT01",
+  "loi": "Trả tiền lại đây cho ta!",
+  "giong": "Minh Triết",
+  "khop": 0.67,
+  "may_nghe": "Rả tiền lạy đầy cho ta"
+ },
+ "e267ed4615": {
+  "tap": "CT01",
+  "loi": "Tốt chỉ có tiến, tiền chỉ có vào!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Tốt chỉ có tiến, tiền chỉ có vào."
+ },
+ "e4c2b971e9": {
+  "tap": "CT01",
+  "loi": "Đủ lương rồi. Đời lính cũng có ngày đẹp trời!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đủ lương rồi, đời lính cũng có ngày đẹp trời."
+ },
+ "2cf951d8ef": {
+  "tap": "CT01",
+  "loi": "Lại rơi. Lại đúng sau gót chân.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Lại rơi, lại đúng sau gót chân"
+ },
+ "b06e3e28a0": {
+  "tap": "CT01",
+  "loi": "Bà con ơi, ai đi ngang qua, nhặt hộ con với!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Bạn con ơi, ai đi ngang qua nhặt hộ con với?"
+ },
+ "fe9083bef6": {
+  "tap": "CT01",
+  "loi": "Mà khoan. Nghe nói qua sông, là Tốt được đi ngang?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Mà khoan, nghe nói qua sông là tốt được đi ngang."
+ },
+ "b9ff80b3dc": {
+  "tap": "CT01",
+  "loi": "Qua sông rồi, chân Tốt sẽ biết đi ngang. Nhưng về bằng cách nào thì tập sau mới rõ.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Qua sông rồi, chân tốt sẽ biết đi ngang, nhưng về bằng cách nào thì tập sau mới rõ."
+ },
+ "09b7d6562e": {
+  "tap": "CT01",
+  "loi": "Chân không lùi được, nhưng tay thì với được.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Chân không lùi được, nhưng tay thì với được."
+ },
+ "1a229d3e9f": {
+  "tap": "CT01",
+  "loi": "Hụt rồi! Tay ngắn quá!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Hụt rồi, tầy ngắn quá!"
+ },
+ "d8fe2c96a8": {
+  "tap": "CT01",
+  "loi": "Gà Hạt Tiêu ơi! Nhặt hộ anh cái túi, anh cho hạt thóc!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.85,
+  "may_nghe": "Gà Hát Tiếu ơi, nhặt hồ anh cây túi, anh cho hạt thấp"
+ },
+ "aa9e5271c8": {
+  "tap": "CT01",
+  "loi": "Con gà nghe xong, đi thẳng tới, rồi ngồi lên túi bạc ấp luôn.",
+  "giong": "Thiện Minh",
+  "khop": 0.93,
+  "may_nghe": "Còn gã nghe xong, đi thẳng tới rồi ngồi lên tuổi bạc ấp luôn."
+ },
+ "b353e91862": {
+  "tap": "CT01",
+  "loi": "Loa loa loa! Chiếu chỉ mới đây!",
+  "giong": "Mai Anh",
+  "khop": 0.71,
+  "may_nghe": "Loan loan loa, chiếu chỉ mới đây."
+ },
+ "ee82eab78d": {
+  "tap": "CT01",
+  "loi": "Cấm lùi? Thế lỡ đi quá cửa nhà thì sao?",
+  "giong": "Kim Thanh",
+  "khop": 0.9,
+  "may_nghe": "Cấm lùi, thế lợi đi quá cửa nhà thì sao?"
+ },
+ "8891910539": {
+  "tap": "CT01",
+  "loi": "Con không dám! Lùi là bị phạt tiền!",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Con không dám, lùi là bị phát tiền."
+ },
+ "1b5a069bae": {
+  "tap": "CT01",
+  "loi": "Trời ơi, tôi để quên nồi canh ở nhà! Mà nhà thì ở ngay sau lưng!",
+  "giong": "Adam",
+  "khop": 0.94,
+  "may_nghe": "Trời ơi, ơi, đế quên nội canh ở nhà, mà nhà thì ở ngay sau lưng."
+ },
+ "a796aaa643": {
+  "tap": "CT01",
+  "loi": "Thôi, hẹn hai người ngày mai. Đi hết một vòng thành là gặp lại!",
+  "giong": "Mỹ Duyên",
+  "khop": 0.86,
+  "may_nghe": "Thôi hẹn 2 người ngày mai. Đi hết 1 vòng thành là gặp lại."
+ },
+ "f7219e2b14": {
+  "tap": "CT01",
+  "loi": "Đến chiều, chính ông quan đi thu tiền phạt.",
+  "giong": "Thiện Minh",
+  "khop": 0.89,
+  "may_nghe": "Đến chiều chính âm quan đi thu tiền phạt."
+ },
+ "7140b03465": {
+  "tap": "CT01",
+  "loi": "Tiểu Tốt ơi! Mau vào đây kéo ta ra!",
+  "giong": "Minh Triết",
+  "khop": 1.0,
+  "may_nghe": "Tiểu tốt ơi, màu vào đây kéo ta ra."
+ },
+ "e1bcc052d0": {
+  "tap": "CT01",
+  "loi": "Thứ nhất, quan bãi cái lệnh cấm lùi cho dân.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Thứ nhất, quản bại cái lệnh cấm lủi cho dân."
+ },
+ "a388b47530": {
+  "tap": "CT01",
+  "loi": "Được! Ta bãi lệnh ngay lập tức!",
+  "giong": "Minh Triết",
+  "khop": 0.86,
+  "may_nghe": "Được, ta bài lệnh nghe lập tức."
+ },
+ "ceeded79fb": {
+  "tap": "CT01",
+  "loi": "Thứ hai, quan trả lương tháng này cho con trước!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.8,
+  "may_nghe": "Thứ 2, quan sản lương thắng này cho con trước."
+ },
+ "1a97fd2b45": {
+  "tap": "CT01",
+  "loi": "Trả kiểu gì? Ta đang đứng tít trong này!",
+  "giong": "Minh Triết",
+  "khop": 0.78,
+  "may_nghe": "Chà kiểu gì ta đang đứng tích trong này?"
+ },
+ "8ead6e94a8": {
+  "tap": "CT01",
+  "loi": "Quan ơi, quan có phải là quân Tốt đâu.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Quán ơi, Quán có phải là quân tốt đâu?"
+ },
+ "4c36916b25": {
+  "tap": "CT01",
+  "loi": "Ừ nhỉ? Quay người lại, thì đâu có phải là lùi?",
+  "giong": "Minh Triết",
+  "khop": 0.82,
+  "may_nghe": "ưu nhỉ, quay nhồi lại thì đâu có phải là lùi"
+ },
+ "5d89dae103": {
+  "tap": "CT01",
+  "loi": "Trả lại tiền cho ta ngay!",
+  "giong": "Minh Triết",
+  "khop": 0.67,
+  "may_nghe": "Chẳng lại tìm cho ta ngay."
+ },
+ "a8bd598099": {
+  "tap": "CT01",
+  "loi": "Qua sông rồi, chân Tốt sẽ biết đi ngang. Nhưng về bằng cách nào, thì tập sau mới rõ.",
+  "giong": "Thiện Minh",
+  "khop": 0.95,
+  "may_nghe": "Qua sộng rổi chân tốt sẽ biết đi ngang, nhưng về bằng cách nào thì tập xong mới rõ."
+ },
+ "c85bd3e2c6": {
+  "tap": "CT01",
+  "loi": "Trên cầu, hai bác đi ngược chiều gặp nhau. Không ai được lùi.",
+  "giong": "Thiện Minh",
+  "khop": 0.92,
+  "may_nghe": "trên cầu hai bác đi ngược triệu gặp nhau, không ai được lùi."
+ },
+ "ef857b5a1a": {
+  "tap": "CT01",
+  "loi": "Bác lùi một bước cho tôi qua!",
+  "giong": "Thái Sơn",
+  "khop": 0.86,
+  "may_nghe": "các lùi một bước cho tôi quá."
+ },
+ "e34c4f7551": {
+  "tap": "CT01",
+  "loi": "Bác lùi trước đi! Tôi không có tiền nộp phạt!",
+  "giong": "Thanh Bình",
+  "khop": 0.9,
+  "may_nghe": "Bác lũi trước đi, tôi không có tiền nô phát"
+ },
+ "17ef54c096": {
+  "tap": "CT01",
+  "loi": "Thế thì đứng đây. Tôi đứng được tới tối!",
+  "giong": "Thái Sơn",
+  "khop": 1.0,
+  "may_nghe": "Thế thì đứng đây, tôi đứng được tới tối"
+ },
+ "c1b1b1a9bc": {
+  "tap": "CT01",
+  "loi": "Đứng nhìn nhau đến chiều, hai bác kết nghĩa anh em luôn.",
+  "giong": "Thiện Minh",
+  "khop": 0.92,
+  "may_nghe": "Đứng nhìn nhau đến chiều, hai bác kết nghĩ anh em luôn."
+ },
+ "e9319e36e9": {
+  "tap": "CT01",
+  "loi": "Bà kia! Vừa rồi bà lùi nửa bước! Phạt một lạng bạc!",
+  "giong": "Minh Triết",
+  "khop": 0.5,
+  "may_nghe": "Bà kia vô trời bà nuôi nữ bước hoạt một lãng bạch."
+ },
+ "d911c0a69a": {
+  "tap": "CT01",
+  "loi": "Oan quá! Tôi chỉ vấp cục đá thôi mà!",
+  "giong": "Mỹ Duyên",
+  "khop": 0.89,
+  "may_nghe": "Quang quá, tôi chỉ vấp cục đá thôi mà."
+ },
+ "d806465550": {
+  "tap": "CT01",
+  "loi": "Vấp về phía trước thì tha. Vấp về phía sau, tính là lùi!",
+  "giong": "Minh Triết",
+  "khop": 0.69,
+  "may_nghe": "Giọt về phía trước thị thang, giọt về phía sau tính hà lùi."
+ },
+ "89ebd85d25": {
+  "tap": "CT01",
+  "loi": "Thế quan ngồi xuống ghế, mông đi về phía nào?",
+  "giong": "Mỹ Duyên",
+  "khop": 1.0,
+  "may_nghe": "Thế quan ngồi xuống ghế, mong đi về phía nào?"
+ },
+ "6b78699375": {
+  "tap": "CT01",
+  "loi": "Từ nay, bản quan không ngồi nữa!",
+  "giong": "Minh Triết",
+  "khop": 1.0,
+  "may_nghe": "Từ nay, bản quan không ngồi nữa."
+ },
+ "586cd379c1": {
+  "tap": "CT01",
+  "loi": "Lương nhà ngươi có năm đồng chứ mấy?",
+  "giong": "Minh Triết",
+  "khop": 1.0,
+  "may_nghe": "Lương nhà ngươi có nằm đồng chứ mấy"
+ },
+ "d7c104e3a3": {
+  "tap": "CT01",
+  "loi": "Năm đồng tiền lương, năm đồng tiền công kéo quan. Vị chi là mười!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.86,
+  "may_nghe": "Năm đồng tiền lương, năm đồng tiền công kéo quan, vị trí là 10."
+ }
+}

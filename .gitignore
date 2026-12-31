@@ -5,3 +5,4 @@ out/
 *.safetensors
 cache/
 .env
+audio/thoai/tap/wav/

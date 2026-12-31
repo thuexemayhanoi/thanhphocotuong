@@ -13,10 +13,10 @@ class Actor:
     def __init__(s, d, voices, words=None):
         s.d = d; s.c = make(d['ma']); s.key = d.get('ten', d['ma']); s.seed = sum(map(ord, s.key)); s.pos = np.array(list(d['o'])+[0]*(3-len(d['o'])), float); s.yaw = d.get('huong', 0.); s.tr = d['dien']; s.lib = MV.LIB if s.c.human else MV.QL; s.say = []; s.ride = d.get('cuoi')
         for l in d.get('thoai', []): e, f = envl(voices[l['id']]); s.say.append((l['t'], len(e)/f, EX.lips(l['loi'], e, f, 0, None)))
-        s.last = None; s.t = 0.
+        s.last = None; s.t = 0.; s.nhe_duoc = True
     def seg(s, t):
         i = max(j for j, q in enumerate(s.tr) if q[0] <= t+1e-6); return i, s.tr[i]
-    def step(s, t, dt, horse=None):
+    def step(s, t, dt, horse=None, nhe=False):
         i, q = s.seg(t); m = s.lib[q[1]]; o = q[2] if len(q) > 2 else {}; tm = (t-q[0])*o.get('toc', 1.)+o.get('lech', 0.); c = m['fn'](tm)
         if i and t-q[0] < .28: p = s.tr[i-1]; po = p[2] if len(p) > 2 else {}; c = MV.mix(s.lib[p[1]]['fn']((t-p[0])*po.get('toc', 1.)+po.get('lech', 0.)), c, MV.ez(0, .28, t-q[0]))
         if 'huong' in o: pv = s.tr[i-1][2].get('huong', s.d.get('huong', 0.)) if i and len(s.tr[i-1]) > 2 else s.d.get('huong', 0.); s.yaw = pv+(o['huong']-pv)*MV.ez(0, .45, t-q[0])
@@ -29,6 +29,7 @@ class Actor:
         L = next(((a, d, f) for a, d, f in s.say if a-.05 <= t <= a+d+.1), None); lip = (lambda q_: L[2](q_-L[0])) if L else None
         if L and s.c.human: b = math.sin((t-L[0])*7.3)*.5+math.sin((t-L[0])*11.9)*.3; h = np.asarray(c.get('head', (0, 0, 0)), float); c['head'] = tuple(h+V(.05*b, .02*b, .03*math.sin((t-L[0])*3.1)))
         if not s.c.human and L: c['jaw'] = (.55*sum(L[2](t-L[0]).values()), 0, 0)
+        if nhe and s.nhe_duoc: s.pos_nhe = True; return
         if horse is not None: hs = horse; W = hs.c.W['body']; s.yaw = hs.yaw; s.pos = hs.pos+eul(0, 0, hs.yaw)@(W[1]*hs.c.H+W[0]@V(0, .08, .34)*hs.c.H)-V(0, 0, s.c.rig.J['hips'][2]*s.c.H)+V(0, 0, .02)
         c['root'] = tuple(s.pos); c['yaw'] = s.yaw; c.setdefault('wind', tuple(eul(0, 0, -s.yaw)@V(.5+.4*math.sin(t*1.3), .5*math.sin(t*.9), 0))); s.c.pose(c, dt)
         x = [f for f in s.d.get('mat', [[0, 'BC01']]) if f[0] <= t]; fx, f0 = x[-1], (x[-2] if len(x) > 1 else x[-1]); k = MV.ez(0, .18, t-fx[0]); ex = [(f0[1], 1-k), (fx[1], k)] if fx is not f0 else [(fx[1], 1.)]; extra = {}
@@ -36,26 +37,60 @@ class Actor:
         if c.get('_can'): extra['v_a'] = .8*c['_can']
         if s.c.human: s.c.face(EX.face(ex, t, lip, s.seed, extra))
         else: s.c.face({k2: v for k2, v in EX.face(ex, t, None, s.seed).items() if k2[:2] in ('l_', 'b_', 'g_')})
+def tui(A):
+    """túi bạc vải buộc dây"""
+    from . import mat as M
+    m = M.get('cloth', '#b8893e'); A.lathe([(.01, 0), (.15, .005), (.215, .06), (.225, .14), (.185, .22), (.10, .275), (.062, .30), (.075, .33), (.125, .385), (.105, .39), (.02, .345)], m, seg=28); A.torus((0, 0, .30), .068, .018, M.get('cloth', '#a3261d'), seg=20); A.ball((0, -.215, .13), (.055, .02, .055), M.get('gloss', '#f2c94c', r=.25), seg=14)
+def vat(ma, o, rz=0., k=1.):
+    from . import arch as AR, arch2, arch3, arch4, arch5, props as PR
+    return AR.inst(ma, tuple(o), rz, k, tui if ma == 'TUI' else (AR.LIB.get(ma) or PR.LIB[ma])[2])
+def thoang(tg, loc, A):
+    """máy không được xuyên tường: bắn tia từ điểm nhìn ra máy, gặp vật cảnh thì kéo máy lại trước vật đó"""
+    from mathutils import Vector
+    dg = bpy.context.evaluated_depsgraph_get(); o = Vector(tuple(map(float, tg))); d = Vector(tuple(map(float, loc)))-o; L = d.length; d.normalize(); ng = {q.name for a in A.values() for q in getattr(a.c, 'objs', [])}; di = .0
+    for _ in range(12):
+        ok, p, n, i, ob, m = bpy.context.scene.ray_cast(dg, o+d*(di+.02), d, distance=max(L+.25-di, .01))
+        if not ok: return 1.
+        di = (p-o).length
+        if ob.name in ng or di < .55: continue
+        return max(min((di-.22)/L, 1.), .30)
+    return 1.
 def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None):
     K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
     for x in K.get('ky_xao', []): p = x.get('theo'); X.append((x, FX.L[x['ma']][3](at=x.get('o', (0, 0, 0)), t0=x['t'], yaw=x.get('huong', 0.), **x.get('ts', {})))); [setattr(q, 'k', x.get('k', 1.)) for q in (X[-1][1].a if isinstance(X[-1][1], FX.Multi) else (X[-1][1],))]
     fill = S.light('AREA', (0, -5, 2), 100, '#fff1de', 1.1)
     lt = K.get('den', []); [S.light(l[0], l[1], l[2], l[3], l[4], l[5]) for l in lt]; sub = max(1, int(round(30/fps))); dt = 1/30; N = int(K['dai']*fps); f1 = N if f1 is None else min(f1, N); os.makedirs(out, exist_ok=True); sc = bpy.context.scene; log = []
-    for fr in range(0, f1*sub):
-        t = fr/30
+    for a in A.values(): a.cao_dau = (a.c.rig.J['head'][2]*a.c.H if a.c.human else 0.)
+    DO = [(v, vat(v['ma'], v['o'], v.get('rz', 0.), v.get('k', 1.))) for v in K.get('vat', [])]
+    can = [n for n in range(f0, f1) if not (still and n not in still) and not os.path.exists(f'{out}/{n:05d}.png')]; dau = min(can)/fps-1.2 if can else 1e9; cuoi = max(can) if can else -1
+    for fr in range(0, (cuoi+1)*sub):
+        t = fr/30; nhe = t < dau or bool(still) and min(abs(n-t*fps) for n in still) > 1.2*fps  # chưa tới đoạn cần quay: chỉ cập nhật vị trí, bỏ giải xương
         for a in A.values():
             if a.ride: continue
-            a.step(t, dt)
+            a.step(t, dt, None, nhe)
         for a in A.values():
-            if a.ride: a.step(t, dt, A[a.ride])
+            if a.ride and not nhe: a.step(t, dt, A[a.ride])
         if fr % sub: continue
         n = fr//sub
         if n < f0 or (still and n not in still) or os.path.exists(f'{out}/{n:05d}.png'): continue
+        for v, ob in DO:
+            on = v['t'] <= t < v.get('het', 1e9); ob.hide_render = not on
+            if v.get('den') is not None:
+                z = min(max((t-v['t'])/v['tg'], 0), 1); p0, p1 = V(*v['o']), V(*v['den']); roi = abs(p1[2]-p0[2]) > .25; e_ = z*z if roi else 1-(1-z)**1.6; ob.location = tuple(p0+(p1-p0)*e_)
+                if not roi: ob.rotation_euler = (0, 0, 0); ob.rotation_euler = (math.radians(0), float(np.linalg.norm((p1-p0)[:2])*e_/max(p0[2], .05)), math.atan2(*(p1-p0)[:2][::-1])+0) if z < 1 else (math.pi/2*0+1.45, .1, .4); (z >= 1) and setattr(ob, 'location', (p1[0], p1[1], .03))
         c = next(q for q in K['may'] if q['t'][0] <= t < q['t'][1]+1e-6); u = (t-c['t'][0])/(c['t'][1]-c['t'][0]); P = [A[k] for k in c['vai']]; hs = np.mean([a.c.kw.get('cao', 1.) if a.c.human else c.get('h', 1.) for a in P]); p = np.mean([a.pos if not a.ride else a.pos*V(1, 1, 0) for a in P], 0)+V(*c.get('lech', (0, 0, 0)))
         if c.get('co_dinh'): 
             c.setdefault('_p', p); p = c['_p']
         loc, tg, ln, ro = CM.L[c['ma']][2](min(max(u, 0), 1), np.asarray(p, float), c.get('huong', P[0].yaw), c.get('h', hs)*c.get('xa', 1.) if c.get('xa') else c.get('h', hs)); 
         if c.get('xa'): tg = np.asarray(p, float)+(tg-p)/c['xa']*1.0; 
+        if K.get('tranh', 1):
+            tg = np.asarray(tg, float); loc = np.asarray(loc, float)
+            if len(P) == 1 and P[0].c.human and not P[0].ride and CM.L[c['ma']][1] in ('can', 'trung', 'dolly', 'hai', 'goc_thap'):
+                a = P[0]; dz = float(np.clip(a.c.world('head', (0, 0, 0))[2]-a.pos[2]-a.cao_dau, -1.0, .35)); c['_dz'] = dz if '_dz' not in c else c['_dz']+(dz-c['_dz'])*.18; dz = c['_dz']; dz = 0. if abs(dz) < .06 else dz; tg = tg+V(0, 0, dz*.9); loc = loc+V(0, 0, dz*.7); loc[2] = max(loc[2], a.pos[2]+.12)
+            if '_goc' not in c: c['_goc'] = max(((min(thoang(tg, tg+eul(0, 0, g)@(loc-tg), A), .92)-abs(g)*.05, g) for g in (0, .25, -.25, .5, -.5, .8, -.8, 1.1, -1.1)))[1]
+            loc = tg+eul(0, 0, c['_goc'])@(loc-tg); q = c.setdefault('_tr', {}); b = int(u*4)
+            if b not in q: q[b] = thoang(tg, loc, A)
+            loc = tg+(loc-tg)*min(q.values())
         for r in K.get('rung', []):
             if r[0] <= t < r[0]+r[1]: loc = loc+CM.rung(t, r[2]*(1-(t-r[0])/r[1]))
         S.look(loc, tg, ro, c.get('lens', ln)); dd = np.linalg.norm(np.asarray(loc)-tg); fill.location = tuple(np.asarray(loc)+V(0, 0, .5)); fill.rotation_euler = sc.camera.rotation_euler; fill.data.energy = min(K.get('bu', 9.)*dd*dd, 520); [x.up(t if t < i.get('het', 1e9) else -1) for i, x in X if not i.get('theo')]
