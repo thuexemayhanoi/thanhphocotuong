@@ -17001,5 +17001,1006 @@
   "giong": "Quốc Tuấn",
   "khop": 1.0,
   "may_nghe": "Em vừa cho hết vào bắt phở này rồi"
+ },
+ "3ca141a045": {
+  "tap": "CT29",
+  "loi": "Có ngòi nào ở đó không?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Có ngồi nào ở đó không?"
+ },
+ "6245d4b4b2": {
+  "tap": "CT29",
+  "loi": "Có!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.0,
+  "may_nghe": "Còn?"
+ },
+ "7c1c7624db": {
+  "tap": "CT29",
+  "loi": "Có!",
+  "giong": "Thanh Bình",
+  "khop": 0.0,
+  "may_nghe": "Đó"
+ },
+ "335c3152b5": {
+  "tap": "CT29",
+  "loi": "Có!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.0,
+  "may_nghe": "Còn..."
+ },
+ "4fe7f44537": {
+  "tap": "CT29",
+  "loi": "Gọi một ngòi, mà ba tiếng đáp? Ma à?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Gọi một ngòi mà ba tiếng đắp ma à"
+ },
+ "727cc4aade": {
+  "tap": "CT29",
+  "loi": "Buổi tập trận sáng nay, sương xuống, dày như bông.",
+  "giong": "Thiện Minh",
+  "khop": 0.9,
+  "may_nghe": "Buổi tập trận sáng ngày, sương xuống dậy như bông."
+ },
+ "632c565977": {
+  "tap": "CT29",
+  "loi": "Đích là lá cờ, bên kia sân! Pháo thủ, bắn cho ta xem!",
+  "giong": "Đức Trí",
+  "khop": 0.92,
+  "may_nghe": "Đích là lạ cơ, nguyên kia sân, pháo thủ, bắn cho ta xem."
+ },
+ "5ed82b6285": {
+  "tap": "CT29",
+  "loi": "Bẩm, bên ấy, thần chỉ thấy một màu trắng xoá!",
+  "giong": "Đức Trí",
+  "khop": 0.9,
+  "may_nghe": "Bầm, viên ấy, thân chỉ thấy một màu trắng xóa."
+ },
+ "cb8d434192": {
+  "tap": "CT29",
+  "loi": "Tướng giỏi, là tướng bắn bằng niềm tin!",
+  "giong": "Đức Trí",
+  "khop": 0.88,
+  "may_nghe": "Tưởng rồi là tướng bắn bằng niềm tin."
+ },
+ "5439af36d3": {
+  "tap": "CT29",
+  "loi": "Niềm tin thì ta có. Nhưng ngòi, thì ta phải đếm!",
+  "giong": "Đức Trí",
+  "khop": 0.91,
+  "may_nghe": "Nhiệm tin thì ta có, nhưng ngồi thì ta phải đếm."
+ },
+ "dca7818056": {
+  "tap": "CT29",
+  "loi": "Đúng một người ở giữa, thì bắn được.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đúng một người ở giữa thì bắn được"
+ },
+ "aa0f9e486d": {
+  "tap": "CT29",
+  "loi": "Hai người, thì tịt. Không có ai, thì cũng tịt!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "2 người thì tịt, không có ai thì cũng tịt."
+ },
+ "6be6440e41": {
+  "tap": "CT29",
+  "loi": "Thế, mình gọi thử xem, có mấy người đáp!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Thế mình gọi thử xem có mấy người đắp."
+ },
+ "4246160460": {
+  "tap": "CT29",
+  "loi": "Ai đang đứng giữa sân, thì lên tiếng!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ai đang đứng giữa sân thì lên tiếng."
+ },
+ "131e8463f9": {
+  "tap": "CT29",
+  "loi": "Có tôi!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.5,
+  "may_nghe": "Còn tôi?"
+ },
+ "b3125ee936": {
+  "tap": "CT29",
+  "loi": "Có tôi!",
+  "giong": "Thanh Bình",
+  "khop": 0.67,
+  "may_nghe": "Tôi."
+ },
+ "96ee71a98c": {
+  "tap": "CT29",
+  "loi": "Có tôi!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Có tối?"
+ },
+ "2362955880": {
+  "tap": "CT29",
+  "loi": "Ba người? Mà sao, cả ba cùng ngạt mũi thế?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ba người, mà sao cả ba cùng ngặt mũi thế?"
+ },
+ "3b1733f9b3": {
+  "tap": "CT29",
+  "loi": "Tướng quân, báo cáo ghi thế nào ạ? Địch ở đâu, ta ở đâu?",
+  "giong": "Minh Đức",
+  "khop": 0.93,
+  "may_nghe": "Tướng Quân, báo cáo ghi thế nào ạ?  Địch ở đâu? À, ở đâu?"
+ },
+ "595c2aed2b": {
+  "tap": "CT29",
+  "loi": "Ghi là, địch ở trong sương. Ta, cũng ở trong sương.",
+  "giong": "Đức Trí",
+  "khop": 0.91,
+  "may_nghe": "Nghi là địch ở trong sương, ta cũng ở trong sương."
+ },
+ "5c58434dbb": {
+  "tap": "CT29",
+  "loi": "Thế bao giờ thì đánh?",
+  "giong": "Minh Đức",
+  "khop": 1.0,
+  "may_nghe": "Thế bao giờ thí đánh?"
+ },
+ "437223d156": {
+  "tap": "CT29",
+  "loi": "Khi nào, nhìn thấy nhau đã!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Khi nào, nhìn thấy nhau đã."
+ },
+ "7725e0f1d4": {
+  "tap": "CT29",
+  "loi": "Ba ngòi! Thế là tịt! Ta về ngủ đây!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Ba ngồi, thế là tịt, ta về ngủ đây."
+ },
+ "0b407278e2": {
+  "tap": "CT29",
+  "loi": "Khoan. Đại ca hỏi thử một câu khó hơn xem.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Khoan, đại ca hỏi thử một câu khó hơn xem."
+ },
+ "0b336a215a": {
+  "tap": "CT29",
+  "loi": "Ba nhân bảy, bằng bao nhiêu?",
+  "giong": "Đức Trí",
+  "khop": 0.91,
+  "may_nghe": "3-7, bằng bao nhiêu?"
+ },
+ "8864441bd0": {
+  "tap": "CT29",
+  "loi": "Để em về hỏi mẹ!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Để em về hỏi mẹ."
+ },
+ "e49bf04cf4": {
+  "tap": "CT29",
+  "loi": "Để em về hỏi mẹ!",
+  "giong": "Thanh Bình",
+  "khop": 0.8,
+  "may_nghe": "Để em bị hỏi mẹ"
+ },
+ "d1082db2e9": {
+  "tap": "CT29",
+  "loi": "Ba người, mà có chung một mẹ!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ba người mà có chung một mẹ"
+ },
+ "5f1835c348": {
+  "tap": "CT29",
+  "loi": "Chắc là, anh em sinh ba.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Chắc là anh em sinh ba."
+ },
+ "ac0450738d": {
+  "tap": "CT29",
+  "loi": "Hoặc là, có một người, và hai tiếng vọng!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.89,
+  "may_nghe": "hoặc là có một người và hai kiếm vọng."
+ },
+ "031b21ed56": {
+  "tap": "CT29",
+  "loi": "Em sẽ buộc dây vào bụng, đi vào sương mà đếm!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Em sẽ được dây vào bụng, đi vào sương mà đếm."
+ },
+ "c6f83aa650": {
+  "tap": "CT29",
+  "loi": "Gặp ma, thì giật dây ba cái!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Gặp mà, thì giật dây ba cái"
+ },
+ "522c6ea3fa": {
+  "tap": "CT29",
+  "loi": "Thế gặp gái đẹp?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Thế gặp gái đẹp!"
+ },
+ "e18f918572": {
+  "tap": "CT29",
+  "loi": "Thì giật bốn cái. Ta vào thay!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Thì giật 4 cái, ta vào thay."
+ },
+ "5af84a7b43": {
+  "tap": "CT29",
+  "loi": "Anh đi từng bước. Trước mặt, không nhìn thấy cả bàn tay mình.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Anh đi từng bước, trước mặt không nhìn thấy cả bàn tay mình."
+ },
+ "6f888754b0": {
+  "tap": "CT29",
+  "loi": "Có ai không? Tôi là Tốt. Tốt bụng.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Có ai không? Tôi là tốt, tốt bụng"
+ },
+ "412a76b7c3": {
+  "tap": "CT29",
+  "loi": "Ái! Người thứ nhất, cứng đầu quá!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ai? Người thứ nhất cưng đau quá?"
+ },
+ "2c7c9c2d57": {
+  "tap": "CT29",
+  "loi": "Lạnh. Xù xì. Không thở.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Lạnh xù xì không thở"
+ },
+ "72b9b0e506": {
+  "tap": "CT29",
+  "loi": "Này anh, ba nhân bảy, bằng mấy?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Này anh, 3 Nhân 7 bằng mấy"
+ },
+ "257b849e68": {
+  "tap": "CT29",
+  "loi": "Vách núi, trả lời lại, y nguyên câu hỏi.",
+  "giong": "Thiện Minh",
+  "khop": 0.89,
+  "may_nghe": "thoát núi trả lời lại y nguyên câu hỏi."
+ },
+ "93ca7eec26": {
+  "tap": "CT29",
+  "loi": "Đây là núi! Loại một tên!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đây là núi, loại một tên."
+ },
+ "2eebd7348f": {
+  "tap": "CT29",
+  "loi": "Tiếng thứ hai, cũng là núi.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Tiếng thứ 2 cũng là núi"
+ },
+ "4973240076": {
+  "tap": "CT29",
+  "loi": "Biết là núi rồi, mà ta vẫn đâm đầu vào!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Điết là núi rồi mà ta vẫn đâm đầu vào."
+ },
+ "2183ea418c": {
+  "tap": "CT29",
+  "loi": "Vậy là còn lại, đúng một người thật!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Vậy là còn lại đúng một người thật"
+ },
+ "d139ae0d34": {
+  "tap": "CT29",
+  "loi": "Anh cầm dây câu cá đấy à?",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Anh cầm dây câu cá đấy à?"
+ },
+ "19033531d3": {
+  "tap": "CT29",
+  "loi": "Câu Tốt. Ở đầu dây bên kia, là Tiểu Tốt.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Câu tốt ở đầu dây bên kia là tiểu tốt"
+ },
+ "9bf6b8098b": {
+  "tap": "CT29",
+  "loi": "Thế nhỡ dây bị đứt?",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Thế nhỡ dây bị đứt."
+ },
+ "6607763063": {
+  "tap": "CT29",
+  "loi": "Thì tiết kiệm được, một suất cơm.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "thì tiết kiệm được một suất cơm."
+ },
+ "0ed30d574c": {
+  "tap": "CT29",
+  "loi": "Dây giật rồi! Một, hai, ba, bốn! Bốn cái!",
+  "giong": "Đức Trí",
+  "khop": 0.78,
+  "may_nghe": "Giây dật rồi, 1, 2, 3, 4, 4 cái."
+ },
+ "2a1038ea78": {
+  "tap": "CT29",
+  "loi": "Bốn cái, là gặp cái gì?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Bốn cái là gặp cái gì?"
+ },
+ "9abb3966dd": {
+  "tap": "CT29",
+  "loi": "Dạ, là, là việc quân cơ! Thần xin phép vào thay!",
+  "giong": "Đức Trí",
+  "khop": 0.91,
+  "may_nghe": "Dạp là, là việc quân cơ, thần xin phép vào thay."
+ },
+ "22fc7e4a31": {
+  "tap": "CT29",
+  "loi": "Dáng ai thướt tha, đứng ở trong sương?",
+  "giong": "Đức Trí",
+  "khop": 0.75,
+  "may_nghe": "Gián ai thước tha đứng ở trong sương."
+ },
+ "9c3a681200": {
+  "tap": "CT29",
+  "loi": "Tôi đi hái rau. Cậu gọi tôi à?",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Tôi đi hái rau, cầu gọi tôi à."
+ },
+ "f26c991bc9": {
+  "tap": "CT29",
+  "loi": "Tiểu Tốt! Ngươi lừa ta!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Tiểu tốt, người lừa ta."
+ },
+ "97bbfe3d54": {
+  "tap": "CT29",
+  "loi": "Bà Hoa ơi, nãy giờ, bà có trả lời, là có tôi không?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Bà Hoa ơi, ngãy giờ bà có trả lời là có tôi không?"
+ },
+ "b0b4925479": {
+  "tap": "CT29",
+  "loi": "Tôi đang hái rau. Ai mà rỗi hơi, đi đáp lại mấy tiếng hét!",
+  "giong": "Kim Thanh",
+  "khop": 0.93,
+  "may_nghe": "Tôi đang hái rau, ai mà rỗi hơi, vì đáp lại mấy tiếng hết."
+ },
+ "386ec9baa4": {
+  "tap": "CT29",
+  "loi": "Không phải bà? Vậy thì, còn một người nữa!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Không phải ba, vậy thì còn một người nữa."
+ },
+ "0b1f314cb4": {
+  "tap": "CT29",
+  "loi": "Bà Hoa là một. Người kia là hai.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Bà Hoa là một, người kia là hai."
+ },
+ "790102b9c9": {
+  "tap": "CT29",
+  "loi": "Hai ngòi! Lại tịt!",
+  "giong": "Đức Trí",
+  "khop": 0.75,
+  "may_nghe": "Hai ngòi, Lai tìm."
+ },
+ "8ee04279dd": {
+  "tap": "CT29",
+  "loi": "Bà ơi, bên kia đồi, rau non hơn nhiều ạ!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Bà ơi, bên kia đồi rau non hứt nhiều ạ"
+ },
+ "86ffbb62a1": {
+  "tap": "CT29",
+  "loi": "Thật à? Thế thì, tôi sang đấy!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Thật à! Thế thì tôi sang đấy!"
+ },
+ "c1bd64e421": {
+  "tap": "CT29",
+  "loi": "Hai vách núi, không tính. Bà Hoa, đi rồi. Còn đúng một ngòi!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Hai vách núi, không tính, bà Hoa, đi rồi, còn đúng một ngồi."
+ },
+ "89ea587536": {
+  "tap": "CT29",
+  "loi": "Chuẩn bị! Bắn bằng niềm tin!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "chuẩn bị bắn bằng niềm tin"
+ },
+ "75a660ecd2": {
+  "tap": "CT29",
+  "loi": "Tịt? Sao lại tịt?",
+  "giong": "Đức Trí",
+  "khop": 0.5,
+  "may_nghe": "Địt sao lại địt?"
+ },
+ "c84dd8783c": {
+  "tap": "CT29",
+  "loi": "Đúng lúc ấy, mặt trời lên. Sương tan.",
+  "giong": "Thiện Minh",
+  "khop": 0.88,
+  "may_nghe": "Đúng lúc ấy, mặt trời lên xương tan."
+ },
+ "7988895952": {
+  "tap": "CT29",
+  "loi": "Kia rồi! Người đáp lời kìa!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Kia rồi, người đáp lời kia!"
+ },
+ "fa90c989f1": {
+  "tap": "CT29",
+  "loi": "Sao hắn, lại đứng lệch sang bên thế kia?",
+  "giong": "Đức Trí",
+  "khop": 0.89,
+  "may_nghe": "Sau hẳn lại đứng lệch sang bên thế kia."
+ },
+ "f0bf9d0f15": {
+  "tap": "CT29",
+  "loi": "Ngòi kia! Sao ngươi không đứng thẳng hàng?",
+  "giong": "Đức Trí",
+  "khop": 0.88,
+  "may_nghe": "Ngoài kia, sao người không đứng thẳng hàng?"
+ },
+ "ac43c4a622": {
+  "tap": "CT29",
+  "loi": "Dạ, chỗ thẳng hàng, có vũng nước.",
+  "giong": "Phạm Tuyên",
+  "khop": 0.93,
+  "may_nghe": "Dạ, rồi chỗ thằng hàng có vũng nước."
+ },
+ "c6557f578f": {
+  "tap": "CT29",
+  "loi": "Thì sao?",
+  "giong": "Đức Trí",
+  "khop": 0.5,
+  "may_nghe": "Kì sao."
+ },
+ "5e0c3da443": {
+  "tap": "CT29",
+  "loi": "Dạ, giày em mới mua!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.8,
+  "may_nghe": "Dạ, dậy em mới mua."
+ },
+ "a6453f2e51": {
+  "tap": "CT29",
+  "loi": "Vậy là hôm nay, đếm được ba tiếng đáp, hai ngọn núi, một bà cụ. Và không có cái ngòi nào!",
+  "giong": "Đức Trí",
+  "khop": 0.95,
+  "may_nghe": "Vậy là hôm nay diễn được 3 tiếng đáp, 2 ngọn núi, 1 3 cụ và không có cái ngòi nào."
+ },
+ "b58b5d05a8": {
+  "tap": "CT29",
+  "loi": "Thần, xin về hưu sớm!",
+  "giong": "Đức Trí",
+  "khop": 0.8,
+  "may_nghe": "Thần, xin về hiểu sớm."
+ },
+ "0e5469f0e8": {
+  "tap": "CT29",
+  "loi": "Về gì! Ngày mai, tập bắn ban đêm!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Về gì ngày mai tập bắn ban đêm?"
+ },
+ "ff05ce0e96": {
+  "tap": "CT29",
+  "loi": "Có! Nhưng mà, em đi chân đất ạ!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Có, nhưng mà em đi chân đất ạ."
+ },
+ "6edcce3613": {
+  "tap": "CT29",
+  "loi": "Ngòi ơi! Ta tặng ngươi, hẳn đôi giày mới!",
+  "giong": "Đức Trí",
+  "khop": 0.89,
+  "may_nghe": "Nói ơi, ta tặng người, hẳn đôi giày mới."
+ },
+ "993fc87d85": {
+  "tap": "CT30",
+  "loi": "Tết! Hội ngòi pháo, đình công!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.83,
+  "may_nghe": "Tết hội ngoài Pháo Đình Công"
+ },
+ "7bae49ed2d": {
+  "tap": "CT30",
+  "loi": "Không tăng lương, không đứng dậy!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Không tăng lương, không đứng dậy."
+ },
+ "2daadc274a": {
+  "tap": "CT30",
+  "loi": "Đừng! Nửa canh giờ nữa, là tới lượt ta biểu diễn rồi!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Đừng nửa cành giờ nữa là tới lượt ta biểu diễn rồi."
+ },
+ "70db377748": {
+  "tap": "CT30",
+  "loi": "Hội xuân năm nay, vua tới xem bắn pháo.",
+  "giong": "Thiện Minh",
+  "khop": 0.89,
+  "may_nghe": "Hội xuân năm nay vua tử xem bán pháo."
+ },
+ "da646b4ed4": {
+  "tap": "CT30",
+  "loi": "Trẫm muốn xem Pháo, ăn được cái đích to đùng đằng kia!",
+  "giong": "Adam bựa",
+  "khop": 0.92,
+  "may_nghe": "Chẳng muốn xem pháo, ăn được cái đích to đùng đằng kia."
+ },
+ "f535f30ff4": {
+  "tap": "CT30",
+  "loi": "Bệ hạ yên tâm! Thần chuẩn bị cả năm rồi!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Bệ hạ yên tâm, thân chuẩn bị cả năm rồi."
+ },
+ "518abd6785": {
+  "tap": "CT30",
+  "loi": "Bắn trượt, thì cả năm sau, nhà ngươi quét sân!",
+  "giong": "Adam bựa",
+  "khop": 0.9,
+  "may_nghe": "Bắn trượt thì cả năm sau, nhà người quét dân."
+ },
+ "2c9ee3b555": {
+  "tap": "CT30",
+  "loi": "Các ngòi yêu quý! Có chuyện gì, thì qua Tết mình nói!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Các ngồi yêu quý, có chuyện gì thì qua tết mình nói."
+ },
+ "352e75dec3": {
+  "tap": "CT30",
+  "loi": "Yêu cầu một! Không ai được gọi chúng tôi, là đồ thừa ở giữa!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Yếu cầu 1, không ai được gọi chúng tôi là đồ thừa ở giữa."
+ },
+ "c880af343e": {
+  "tap": "CT30",
+  "loi": "Yêu cầu hai! Mỗi phát bắn, một cái bánh chưng!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.9,
+  "may_nghe": "yêu cầu 2 mỗi phát bắn 1 cái bánh trưng"
+ },
+ "7f44f8fed1": {
+  "tap": "CT30",
+  "loi": "Yêu cầu ba! Bắn nhỏ tiếng thôi!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "yêu cầu ba, bắn nhỏ tiếng thôi."
+ },
+ "70176cd78d": {
+  "tap": "CT30",
+  "loi": "Bác thợ mộc cũng đình công à? Bác có phải ngòi đâu?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Bác thợ một cũng đình công à, bác có phải ngồi đâu."
+ },
+ "97f1dba4d8": {
+  "tap": "CT30",
+  "loi": "Tôi thấy mọi người ngồi, nên tôi ngồi.",
+  "giong": "Thanh Bình",
+  "khop": 0.88,
+  "may_nghe": "Tôi thấy mọi người ngồi, nè tôi ngồi"
+ },
+ "c3b1b6f10c": {
+  "tap": "CT30",
+  "loi": "Thế bác, đòi cái gì?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.6,
+  "may_nghe": "Khi bắt đòi cái gì?"
+ },
+ "870e755ac9": {
+  "tap": "CT30",
+  "loi": "Đòi, có cái ghế. Đất lạnh quá!",
+  "giong": "Thanh Bình",
+  "khop": 0.86,
+  "may_nghe": "đòi có cái ghế, rất lành quá"
+ },
+ "a68b1ff206": {
+  "tap": "CT30",
+  "loi": "Không có ngòi, thì ta ăn đích làm sao?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Không có ngồi thì ta ăn đích làm sao?"
+ },
+ "3afa546745": {
+  "tap": "CT30",
+  "loi": "Để em đi vận động. Người Tốt, nói chuyện với người tốt!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "để em đi vận đầu. Người tốt nói chuyện với người tốt."
+ },
+ "ad094bce6f": {
+  "tap": "CT30",
+  "loi": "Mang theo cả mâm bánh này!",
+  "giong": "Đức Trí",
+  "khop": 0.83,
+  "may_nghe": "mang theo cả mơm bánh này"
+ },
+ "f622278643": {
+  "tap": "CT30",
+  "loi": "Em ơi, đứng dậy một lát, anh cho cái bánh chưng.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Em ơi, đứng dậy một lát, anh cho cái bánh trưng."
+ },
+ "71e9b45bbc": {
+  "tap": "CT30",
+  "loi": "Đứng dậy, thì được một cái. Vậy ngồi tiếp, có được hai cái không?",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Đứng dạy thì được 1 cái. Vậy ngồi tiếp có được 2 cái không?"
+ },
+ "2146ad0e09": {
+  "tap": "CT30",
+  "loi": "Ai dạy em, mặc cả kiểu đấy?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ai dạy em mặc cả kiểu đấy?"
+ },
+ "08cc98c51c": {
+  "tap": "CT30",
+  "loi": "Anh dạy. Hôm qua, ở chợ!",
+  "giong": "Đoan Trang",
+  "khop": 1.0,
+  "may_nghe": "Anh dạy hôm qua ở chợ."
+ },
+ "a86b843cf9": {
+  "tap": "CT30",
+  "loi": "Bán chiếu đình công đây! Ngồi êm, đỡ lạnh, năm đồng một chỗ!",
+  "giong": "Phạm Tuyên",
+  "khop": 0.92,
+  "may_nghe": "Bán chiếu đình công đây, ngồi em đỡ lạnh 5 giờ 1 chỗ."
+ },
+ "452727f079": {
+  "tap": "CT30",
+  "loi": "Người ta đình công, mà bác cũng bán được à?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Người ta định công mà bác có bán được à?"
+ },
+ "696566f051": {
+  "tap": "CT30",
+  "loi": "Ngồi càng lâu, tôi thu càng nhiều. Cậu đừng có khuyên họ đứng dậy!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Ngồi càng lâu tôi thu càng nhiều. Cậu đừng có khuyên họ đứng dậy."
+ },
+ "e550a5e6c3": {
+  "tap": "CT30",
+  "loi": "Bà Hoa! Bà đứng dậy, cho đại ca cháu nhờ!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Bà Hoa, bà đứng dậy cho đại ca chó nhờ."
+ },
+ "1cf2dbaf4a": {
+  "tap": "CT30",
+  "loi": "Cái gì? Thằng nào vỡ đầu?",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Cái gì? Thằng nào vỡ đầu?"
+ },
+ "753b855b98": {
+  "tap": "CT30",
+  "loi": "Đứng dậy! Đứng dậy ạ!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đứng dậy, đứng dậy ạ!"
+ },
+ "213790a777": {
+  "tap": "CT30",
+  "loi": "À, ăn dưa cải! Có, cho tôi một đĩa!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "À, ăn dưa cải có cho tôi một đĩa."
+ },
+ "fa0ee63a59": {
+  "tap": "CT30",
+  "loi": "Tiết mục tiếp theo! Pháo Đại Ca, bắn trúng đích xa!",
+  "giong": "Mai Anh",
+  "khop": 0.82,
+  "may_nghe": "Đết mục tiếp theo, phảo đại ca bản chung đích xa."
+ },
+ "e4b2de3d30": {
+  "tap": "CT30",
+  "loi": "Tới lượt rồi! Mà chưa có ai đứng!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Tới lượt rồi mà chưa có ai đứng"
+ },
+ "a69585390b": {
+  "tap": "CT30",
+  "loi": "Đại ca câu giờ đi! Hát một bài!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đại ca câu giờ đi, hát một bài."
+ },
+ "ed91c883ba": {
+  "tap": "CT30",
+  "loi": "Kính thưa bệ hạ. Trước khi bắn, thần xin kể, một câu chuyện cười.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Kính thừa bệ hạ trước khi bắn, thần xin kể một câu chuyện cười."
+ },
+ "a0b6af840c": {
+  "tap": "CT30",
+  "loi": "Ngày xưa, có một khẩu pháo.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Ngày xưa có một khẩu pháo"
+ },
+ "0b02ffb1eb": {
+  "tap": "CT30",
+  "loi": "Hết rồi ạ.",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Hết rồi ạ!"
+ },
+ "d68efa7ca1": {
+  "tap": "CT30",
+  "loi": "Thôi được! Mỗi phát, một cái bánh chưng! Đứng lên đi!",
+  "giong": "Đức Trí",
+  "khop": 0.91,
+  "may_nghe": "Thôi được mỗi phát một cái bánh trưng đứng lên đi."
+ },
+ "734432ff7e": {
+  "tap": "CT30",
+  "loi": "Muộn rồi. Bây giờ, thêm cả dưa hành!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Muộn rồi, bây giờ thêm cả dứa hành"
+ },
+ "d1cdf94fa6": {
+  "tap": "CT30",
+  "loi": "Các người, đình công hay là đi chợ thế hả?",
+  "giong": "Đức Trí",
+  "khop": 0.9,
+  "may_nghe": "Các người đình công hay là đi trợ thế hả?"
+ },
+ "bd5c598f09": {
+  "tap": "CT30",
+  "loi": "Bao giờ thì bắn? Trẫm ngồi, tê cả chân rồi!",
+  "giong": "Adam bựa",
+  "khop": 0.9,
+  "may_nghe": "Bao giờ thì bắn, chẳng ngồi, tê cả chân rồi."
+ },
+ "da2771339d": {
+  "tap": "CT30",
+  "loi": "Muôn tâu, thần đang chuẩn bị sẵn cái chổi ạ.",
+  "giong": "Minh Đức",
+  "khop": 0.9,
+  "may_nghe": "Muốn tàu, thần đang chuẩn bị sẵn cái trội ạ."
+ },
+ "12a2ae05d5": {
+  "tap": "CT30",
+  "loi": "Tiếng gì, mà như kéo gỗ thế nhỉ?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.88,
+  "may_nghe": "Tiếng gì mà nhiều kéo gỗ thế nhỉ?"
+ },
+ "a67d316471": {
+  "tap": "CT30",
+  "loi": "Giữa sân, đúng trên đường bắn, có một người đang ngủ.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Giữa sân, đúng trên đường bắn, có một người đang ngủ."
+ },
+ "de5b834b3a": {
+  "tap": "CT30",
+  "loi": "Hổ Tướng! Ăn cỗ no, lăn ra ngủ đây à!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.9,
+  "may_nghe": "Hồc tướng, ăn cổ nò lăn ra ngủ đây à?"
+ },
+ "f812f9928b": {
+  "tap": "CT30",
+  "loi": "Cô Mã ơi. Người nằm ngủ, thì có tính là ngòi không?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Cô ma ơi, người đam ngủ thì có tính là ngồi không?"
+ },
+ "34bd79eac0": {
+  "tap": "CT30",
+  "loi": "Luật chỉ hỏi, giao điểm ấy, có quân hay không.",
+  "giong": "Đoan Trang",
+  "khop": 0.9,
+  "may_nghe": "Lợt chị hỏi, giao điểm ấy có quân hay không?"
+ },
+ "4f385a7874": {
+  "tap": "CT30",
+  "loi": "Còn đứng, ngồi, hay ngáy, thì luật không quan tâm!",
+  "giong": "Đoan Trang",
+  "khop": 0.9,
+  "may_nghe": "Còn đứng, ngồi hay ngãi thì luật không quan tâm."
+ },
+ "d6839fd7a9": {
+  "tap": "CT30",
+  "loi": "Vậy là có ngòi rồi! Ngòi, đang ngáy!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Vậy là có ngồi rồi, ngồi đang ngay."
+ },
+ "b7a74d11e7": {
+  "tap": "CT30",
+  "loi": "Đại ca, bắn đi! Hổ Tướng đang làm ngòi đấy!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Đại ca bắn đi, hồ tướng đang làm ngòi đấy."
+ },
+ "66f57b306f": {
+  "tap": "CT30",
+  "loi": "Bắn ngay trên đầu Hổ Tướng? Nhỡ ông ấy dậy thì sao?",
+  "giong": "Đức Trí",
+  "khop": 0.92,
+  "may_nghe": "Bắn ngày trên đầu hồ tướng, nhưng ông ấy dậy thì sao?"
+ },
+ "b13d74bcb4": {
+  "tap": "CT30",
+  "loi": "Ông ấy dậy, thì chạy. Ông ấy không dậy, thì cũng chạy!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Ông ấy dậy thì chạy, ông ấy không dậy thì cũng chạy."
+ },
+ "97b2f1f85d": {
+  "tap": "CT30",
+  "loi": "Chúc mừng năm mới! Bắn!",
+  "giong": "Đức Trí",
+  "khop": 0.8,
+  "may_nghe": "Chúc mừng năm mới, Bánh!"
+ },
+ "0d98828816": {
+  "tap": "CT30",
+  "loi": "Đích nổ tung, thành một trời pháo giấy.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Đích nổ tung thành một trời pháo giấy."
+ },
+ "0748db1cc3": {
+  "tap": "CT30",
+  "loi": "Hay! Đẹp hơn cả năm ngoái! Thưởng một trăm lạng!",
+  "giong": "Adam bựa",
+  "khop": 0.8,
+  "may_nghe": "Hãy đẹp hơn cả năm ngoái, thử một chăm lạng."
+ },
+ "fa6e773f44": {
+  "tap": "CT30",
+  "loi": "Đội ơn bệ hạ! Cái chổi, thần xin trả lại quan Sĩ ạ!",
+  "giong": "Đức Trí",
+  "khop": 0.77,
+  "may_nghe": "Đuổi ơn bệ hạ, cái trồi, thần xin trả lại quan sĩ hạ."
+ },
+ "e02f9e60d6": {
+  "tap": "CT30",
+  "loi": "Ai vừa ho to thế?",
+  "giong": "Đức Trí",
+  "khop": 0.6,
+  "may_nghe": "Ai vừa hoa đau thế?"
+ },
+ "f47ec9d504": {
+  "tap": "CT30",
+  "loi": "Dạ, đại ca em, chúc Tết ngài ạ!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.75,
+  "may_nghe": "Dạ đại ca em, chúc tích ngày ạ!"
+ },
+ "be29c8dbd1": {
+  "tap": "CT30",
+  "loi": "Sao tóc ta, lại có mùi khét?",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Sao tóc ta lại có mùi khét?"
+ },
+ "a28ade50a5": {
+  "tap": "CT30",
+  "loi": "Dạ, là lộc đầu năm đấy ạ!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.86,
+  "may_nghe": "Dạ, là lúc đầu năm đấy ạ."
+ },
+ "d4e40fc553": {
+  "tap": "CT30",
+  "loi": "Khoan! Bọn tôi đang đình công, mà vẫn bắn được à?",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Khoan, bọn tôi đang đình công mà vẫn bắn được à?"
+ },
+ "192a40357c": {
+  "tap": "CT30",
+  "loi": "Có người làm thay rồi! Vừa làm, vừa ngủ!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Có người làm thay rồi, vừa làm, vừa ngủ."
+ },
+ "af56574124": {
+  "tap": "CT30",
+  "loi": "Trời ơi, thế này, thì ai còn cần chúng tôi nữa!",
+  "giong": "Phạm Tuyên",
+  "khop": 1.0,
+  "may_nghe": "Trời ơi, thế này thì ai còn cần chúng tôi nữa?"
+ },
+ "4fd551154b": {
+  "tap": "CT30",
+  "loi": "Khoan đã. Ngồi, thì vẫn chiếm chỗ. Vậy là, suốt buổi đình công, các anh vẫn đang làm việc!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.89,
+  "may_nghe": "Hoàn đã ngồi thì vẫn chiếm chỗ, vậy là suốt bởi đình công các anh vẫn đang làm việc."
+ },
+ "2322117662": {
+  "tap": "CT30",
+  "loi": "Ơ, đúng nhỉ?",
+  "giong": "Phạm Tuyên",
+  "khop": 0.67,
+  "may_nghe": "Ờ, đúng gì?"
+ },
+ "a332ae20b7": {
+  "tap": "CT30",
+  "loi": "Vậy phải đòi thêm, phụ cấp ngủ trưa! Em lấy hai phần thôi!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Vậy phải đòi thêm phụ cấp ngủ chưa? Em lấy 2 phần thôi."
+ },
+ "10813b1885": {
+  "tap": "CT30",
+  "loi": "Mùng hai Tết, quầy lương, nhận được một lá đơn.",
+  "giong": "Thiện Minh",
+  "khop": 0.9,
+  "may_nghe": "Một hai tết quảy lương nhận được một lá đơn."
+ },
+ "b207e0c5b3": {
+  "tap": "CT30",
+  "loi": "Hổ Tướng xin tiền công, một đêm ngủ?",
+  "giong": "Minh Triết",
+  "khop": 0.75,
+  "may_nghe": "Bảo tướng xin tình công một đêm ngủ."
+ },
+ "739622ccce": {
+  "tap": "CT30",
+  "loi": "Không phải ngủ. Ta làm ngòi, ở tư thế nằm!",
+  "giong": "Đức Trí",
+  "khop": 0.9,
+  "may_nghe": "Không phải ngủ, đã làm ngồi, ở từ thế năm."
  }
 }

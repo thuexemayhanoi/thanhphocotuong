@@ -157,7 +157,7 @@ NV21 CD095 BC01: Một, là biết mất quân, để được cái gì. Hai, l�
 CANH BC09 {nhac=NH005}
 V NV26 -.8 -1.7 .4 CD099 BC48
 V NV07 .9 -1.6 -.4 CD028 BC13
-KE: Tối ấy, Xe Đỏ, quay lại tửu quán. {cam=MQ036 vai=NV26+NV07}
+KE: Tối ấy, Xe Đỏ, quay lại tửu quán. {cam=MQ028 vai=NV26+NV07}
 NV07 CD031 BC49: Bà chủ, ta chưa chết. Hoàn lại tiền, tiệc chia tay nhé! {vai=NV07+NV26}
 NV26 CD099 BC48: Tiệc chia tay, ăn rồi, không hoàn. {cam=MQ014}
 NV26 CD095 BC57: Với lại, anh về, thì phải thêm tiệc mừng. Mười mâm nữa! {cam=MQ019 sfx=SFX086:.9>2.4}

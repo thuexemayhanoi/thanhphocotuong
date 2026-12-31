@@ -76,7 +76,7 @@ NV01 CD021 BC43: Đại ca câu giờ đi! Hát một bài! {cam=MQ016 vai=NV03+
 
 CANH BC35 {nhac=NH033}
 V NV03 0 -2.6 0 CD060 BC52
-NV03 CD060 BC52: Kính thưa bệ hạ. Trước khi bắn, thần xin kể, một câu chuyện cười. {cam=MQ014}
+NV03 CD060 BC52: Kính thưa bệ hạ. Trước khi bắn, thần xin kể, một câu chuyện cười. {cam=MQ005}
 NV03 CD042 BC41: Ngày xưa, có một khẩu pháo. {cam=MQ019}
 - 1.3 NV03 CD021 BC31 {cam=MQ006 vai=NV03 fx=KX083@NV03}
 NV03 CD041 BC52: Hết rồi ạ. {cam=MQ002 vai=NV03 fx=KX086@1.2,-2.4,2.2 sfx=SFX020:.7>.6}
@@ -154,7 +154,7 @@ NV01 CD058 BC04: Vậy phải đòi thêm, phụ cấp ngủ trưa! Em lấy hai
 CANH BC60 {nhac=NH010}
 V NV19 -.8 -3.0 .4 CD099 BC16
 V NV15 .9 -3.0 -.4 CD075 BC08
-KE: Mùng hai Tết, quầy lương, nhận được một lá đơn. {cam=MQ036 vai=NV19+NV15}
+KE: Mùng hai Tết, quầy lương, nhận được một lá đơn. {cam=MQ028 vai=NV19+NV15}
 NV15 CD028 BC13: Hổ Tướng xin tiền công, một đêm ngủ? {vai=NV15+NV19}
 NV19 CD094 BC22: Không phải ngủ. Ta làm ngòi, ở tư thế nằm! {cam=MQ014 sfx=SFX086:.7>1.4}
 - 2.6 NV15 CD057 BC42 {cam=MQ002 vai=NV15 sfx=SFX110:.5>.3}

@@ -78,7 +78,7 @@ NV10 CD092 BC20: Họ mà không đi, thì bên mình, ở lại, năm cũ mất
 CANH BC60 {nhac=NH002}
 V NV23 -.7 -3.0 .3 CD087 BC15
 V NV41 1.0 -3.0 -.4 CD015 BC24
-KE: Trong nhà, mâm cỗ, đã nguội hai lần. {cam=MQ036 vai=NV23+NV41}
+KE: Trong nhà, mâm cỗ, đã nguội hai lần. {cam=MQ028 vai=NV23+NV41}
 NV23 CD042 BC15: Chưa có ai mở hàng năm mới, thì chưa ai, được ăn! {vai=NV23+NV41}
 NV41 CD028 BC43: Vậy cháu bầu cho, người nào, đi nhanh nhất! {cam=MQ014 sfx=SFX086:.8>1.6}
 

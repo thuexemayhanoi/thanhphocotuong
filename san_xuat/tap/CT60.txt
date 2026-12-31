@@ -14,7 +14,7 @@ KE: Sáu bước chân, đi hết cả bàn cờ. Rồi đứng đấy, chìa đ
 CANH BC09 {nhac=NH010}
 V NV43 -.8 -1.7 .4 CD046 BC23
 V NV01 .9 -1.6 -.4 CD015 BC26
-KE: Chuyện là, hôm nọ, trong tửu quán. {cam=MQ036 vai=NV43+NV01}
+KE: Chuyện là, hôm nọ, trong tửu quán. {cam=MQ028 vai=NV43+NV01}
 NV43 CD046 BC23: Ở xứ cờ vua xa xôi, Tốt mà đi tới hàng cuối, thì được phong cấp! {vai=NV43+NV01}
 NV01 CD028 BC13: Phong, thành cái gì ạ? {cam=MQ014}
 NV43 CD060 BC22: Thành Hoàng hậu! Đi ngang, đi dọc, đi chéo, tha hồ! {cam=MQ019 sfx=SFX086:.7>2}

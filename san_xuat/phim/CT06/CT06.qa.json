@@ -1,0 +1,32 @@
+{
+ "ma": "CT06",
+ "ten": "Tượng nhìn người yêu lấy chồng",
+ "giay": 172.0,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.7,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.7,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 62,
+ "may_nghe_duoi_08": [
+  "Thiệp cưới? Của Lam Ngọc bên kia sông!",
+  "Không ai nhìn thấy. Ta sang có một tí thôi.",
+  "Cái gì? Thuyền à? Chim bồ câu à?",
+  "Hay! Bắn cho nàng thấy lòng ta!",
+  "Ta viết thêm một bức thư. Dài ba mươi trang.",
+  "Thư với chả từ! Sáng nay tôi chở cả đoàn rước dâu, bận lắm!",
+  "Rước dâu à? Rước đi đâu hả bác?",
+  "Bờ này? Chú rể ở bờ này á?",
+  "Chàng đọc thiệp chưa?",
+  "Đọc rồi. Đọc tới tên nàng, là nước mắt nhòe hết.",
+  "Thế lật mặt sau thiệp ra xem!",
+  "Nàng ơi! Vậy ba mươi trang thư kia, ta gửi cho ai?",
+  "Đọc cho thiếp nghe. Mỗi tối một trang!",
+  "Thì thiếp nghe ba mươi lần!"
+ ],
+ "dat_ky_thuat": true
+}
