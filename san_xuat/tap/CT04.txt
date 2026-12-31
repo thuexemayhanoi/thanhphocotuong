@@ -12,7 +12,7 @@ V NV39 0 -5.4 3.14 CD060 BC55
 - 1.0 NV02 CD061 BC38 {cam=MQ014 vai=NV48 sfx=SFX013:.6}
 NV39 CD060 BC55: Đứng lại! {cam=MQ013 vai=NV39 xa=1.15 NV48=MA005 NV02=CD062/BC13 fx=KX002@0,-3.6,0 sfx=SFX014:.6>.3 rung=.2,.04}
 NV02 CD062 BC07: Nhóc con! Muốn chết hả? Tránh ra! {cam=MQ014 vai=NV02}
-NV39 CD022 BC55 3.14: Không tránh! {cam=MQ003 goc=2.4}
+NV39 CD022 BC55 3.14: Không tránh! {cam=MQ012 goc=0 xa=.8}
 - 1.0 NV48 MA004 BC16 {cam=MQ002 vai=NV48 sfx=SFX015:.5}
 
 CANH BC02 {nhac=NH004}
@@ -23,7 +23,7 @@ V NV01 -2.2 -3.0 .8 CD021 BC12
 NV02 CD061 BC06: Ta là Mã Tiểu Thư! Ngựa của ta nhảy qua ba con phố! {cam=MQ014 vai=NV02}
 NV39 CD023 BC55: Cô có là Mã Đại Thư, cháu cũng không tránh! {cam=MQ014 goc=1.3}
 NV01 CD049 BC15: Tiểu thư ơi, không nhảy được đâu. Nó đứng đúng chỗ chân Mã rồi! {cam=MQ005 vai=NV01}
-NV02 CD061 BC16: Chân Mã là chân nào?
+NV02 CD061 BC16: Chân Mã là chân nào? {cam=MQ014 vai=NV02}
 NV01 CD042 BC02: Không phải chân ngựa đâu ạ. Là cái ô ngay trước mặt ngựa ấy.
 NV01 CD030 BC48: Mã đi chữ L. Bước đầu đi thẳng một ô, rồi mới tạt chéo. {cam=MQ007 vai=NV01 fx=KX098@.6,-3.0,.03}
 NV01 CD095 BC04: Ô thẳng mà có người đứng, là Mã chịu. Dù người đó cao có một mét! {cat=NV39}

@@ -41,6 +41,12 @@ def tui(A):
     """túi bạc vải buộc dây"""
     from . import mat as M
     m = M.get('cloth', '#b8893e'); A.lathe([(.01, 0), (.15, .005), (.215, .06), (.225, .14), (.185, .22), (.10, .275), (.062, .30), (.075, .33), (.125, .385), (.105, .39), (.02, .345)], m, seg=28); A.torus((0, 0, .30), .068, .018, M.get('cloth', '#a3261d'), seg=20); A.ball((0, -.215, .13), (.055, .02, .055), M.get('gloss', '#f2c94c', r=.25), seg=14)
+def nen_nha(bc):
+    """phòng trong nhà chỉ có sàn hẹp: thêm sàn gỗ rộng để máy lùi xa không thấy khoảng trống"""
+    from .geo import Part
+    from .arch import wood
+    if E.SETS[bc]['mood'] != 'trong_nha' and bc not in ('BC25', 'BC58', 'BC60', 'BC73', 'BC74'): return
+    A = Part('san_rong'); [A.box((0, -20+1.0*i, -.24), (40, .985, .06), wood('#4a2a1a', 'X'), b=.006) for i in range(32)]; A.make()
 def vat(ma, o, rz=0., k=1.):
     from . import arch as AR, arch2, arch3, arch4, arch5, props as PR
     return AR.inst(ma, tuple(o), rz, k, tui if ma == 'TUI' else (AR.LIB.get(ma) or PR.LIB[ma])[2])
@@ -56,7 +62,7 @@ def thoang(tg, loc, A):
         return max(min((di-.22)/L, 1.), .30)
     return 1.
 def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None):
-    K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
+    K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); nen_nha(K['boi_canh']); off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
     for x in K.get('ky_xao', []): p = x.get('theo'); X.append((x, FX.L[x['ma']][3](at=x.get('o', (0, 0, 0)), t0=x['t'], yaw=x.get('huong', 0.), **x.get('ts', {})))); [setattr(q, 'k', x.get('k', 1.)) for q in (X[-1][1].a if isinstance(X[-1][1], FX.Multi) else (X[-1][1],))]
     fill = S.light('AREA', (0, -5, 2), 100, '#fff1de', 1.1)
     lt = K.get('den', []); [S.light(l[0], l[1], l[2], l[3], l[4], l[5]) for l in lt]; sub = max(1, int(round(30/fps))); dt = 1/30; N = int(round(K['dai']*fps)); f1 = N if f1 is None else min(f1, N); os.makedirs(out, exist_ok=True); sc = bpy.context.scene; log = []

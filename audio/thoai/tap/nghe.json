@@ -2140,5 +2140,89 @@
   "giong": "Đức Trí",
   "khop": 1.0,
   "may_nghe": "Thiếu cũng không được, thừa cũng không xong."
+ },
+ "995c89f953": {
+  "tap": "CT05",
+  "loi": "Thế mới gọi là Pháo. Không ngòi thì tịt, nhiều ngòi cũng tịt!",
+  "giong": "Thục Đoan",
+  "khop": 0.85,
+  "may_nghe": "Thế mới gọi là pháo, không ngồi thì tịch, nhiều ngồi cũng tịch."
+ },
+ "78654d10ba": {
+  "tap": "CT05",
+  "loi": "Họ hàng nhà tôi, đuổi ai ra bây giờ? Đuổi ai người ấy giận!",
+  "giong": "Đức Trí",
+  "khop": 0.93,
+  "may_nghe": "Họ hàng nhà tôi, đuổi ai ra bây giờ, đuổi ai người ấy dẫn."
+ },
+ "1e1b53ebba": {
+  "tap": "CT05",
+  "loi": "Không phải đuổi. Đại ca có ngửi thấy mùi gì không?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Không phải đuổi, đại ca có người thấy mùi gì không?"
+ },
+ "0ac2fbc520": {
+  "tap": "CT05",
+  "loi": "Mùi vịt quay!",
+  "giong": "Đức Trí",
+  "khop": 1.0,
+  "may_nghe": "Mùi vịt Quay!"
+ },
+ "62f5939157": {
+  "tap": "CT05",
+  "loi": "Cả họ nhà đại ca, có ai chê vịt quay bao giờ chưa?",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Cá họ nhà đại ca có ai chê vịt quay bao giờ chưa?"
+ },
+ "fe0644fbc6": {
+  "tap": "CT05",
+  "loi": "Bà con ơi! Khai tiệc rồi! Vịt quay vừa ra lò!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.91,
+  "may_nghe": "Bà con ơi khai thiệt rồi, vít quay vừa ra lò"
+ },
+ "a184541f9f": {
+  "tap": "CT05",
+  "loi": "Chưa kịp đếm tới ba, giữa sân sạch bóng người.",
+  "giong": "Thiện Minh",
+  "khop": 0.9,
+  "may_nghe": "Chưa kịp đến tới ba, giữa sân sạch bóng người."
+ },
+ "b58c40f1b5": {
+  "tap": "CT05",
+  "loi": "Ngòi thì ngòi. Ăn cái đã rồi tính!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Ngồi thì ngồi, ăn cái đả rồi tính."
+ },
+ "7968d07634": {
+  "tap": "CT05",
+  "loi": "Ai nướng vịt mà nhạt thế này? Đưa tôi cái chảo!",
+  "giong": "Adam",
+  "khop": 0.91,
+  "may_nghe": "Ai nướng vịt mà nhạc thế này, đưa tôi cái chảo."
+ },
+ "e5a6834a9d": {
+  "tap": "CT05",
+  "loi": "Còn cái cánh nào cho cháu không ạ?",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Còn cái cánh nào cho cháu không ạ?"
+ },
+ "4dd577b73e": {
+  "tap": "CT05",
+  "loi": "Cánh để dành cho cô dâu! Mày ăn cái chân đi!",
+  "giong": "Kim Thanh",
+  "khop": 0.91,
+  "may_nghe": "Khánh để dành cho cô dâu, mày ăn cái chân đi."
+ },
+ "1ab4f34041": {
+  "tap": "CT05",
+  "loi": "Trong khi đó, sau bức rèm.",
+  "giong": "Thiện Minh",
+  "khop": 0.83,
+  "may_nghe": "trong khi đó sau bức giảm."
  }
 }

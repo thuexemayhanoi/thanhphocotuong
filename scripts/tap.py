@@ -13,6 +13,7 @@ TIENG = {'KX011': ('SFX106', .30), 'KX012': ('SFX108', .16), 'KX008': ('SFX109',
 BUOC = {'CD001', 'CD002', 'CD007', 'CD008', 'CD009', 'CD010', 'CD011', 'CD014', 'CD015', 'CD016', 'CD017', 'CD019', 'CD072'}; CHAY = {'CD004', 'CD005', 'CD018', 'CD020'}
 HAITAY = {'CD004', 'CD005', 'CD013', 'CD025', 'CD026', 'CD028', 'CD029', 'CD032', 'CD033', 'CD036', 'CD038', 'CD039', 'CD043', 'CD044', 'CD045', 'CD046', 'CD051', 'CD054', 'CD057', 'CD066', 'CD067', 'CD069', 'CD102', 'CD107', 'CD111'}
 CAM_GIAO = dict(hR=[-.55, -.35, -.25], gR=.92, aimR=[0, -.1, 1]); CAO = {'NV47': .42, 'NV48': 1.3, 'NV49': 1.3, 'NV50': 1.15}
+DOI = {'BC06': -2.6, 'BC07': -2.6}
 def ma_thoai(ai, loi): p = GIONG[ai]; return hashlib.sha1(f'{p[0]}|{p[1]}|{loi}'.encode()).hexdigest()[:10]
 def tk(s): 
     d = {}
@@ -49,12 +50,13 @@ def dung(ma):
     from kq import moves as MV, cam as CM, moves2; wavs(); T = doc(ma); D = f'{G}/san_xuat/canh/{ma}'; shutil.rmtree(D, ignore_errors=True); os.makedirs(D); tong = 0.; canh_bao = []
     LIB = {**MV.LIB, **MV.QL}; NOI = ['MQ005', 'MQ007', 'MQ004', 'MQ050', 'MQ019', 'MQ014', 'MQ006', 'MQ034']; RONG = ['MQ003', 'MQ028', 'MQ002', 'MQ020', 'MQ029', 'MQ012']; dem = [0, 0]; truoc = ['']
     for ci, C in enumerate(T['canh']):
+        dy = float(C['o'].get('doi', DOI.get(C['bc'], 0.)))  # dời cả nhóm diễn ra khỏi vật lớn giữa sân
         A = {}; t = .12 if ci == 0 else .2; may = []; fx = []; sfx = []; rung = []; vat = []; vt = {}; yaw = {}
         for v in C['vai']:
-            op = v['op']; k = op.get('ten', v['ma']); a = dict(ma=v['ma'], ten=k, o=v['o']+([float(op['z'])] if 'z' in op else []), huong=v['huong'], dien=[[0, v['cd']]], mat=[[0, v['mat']]], thoai=[], nhin=[])
+            op = v['op']; k = op.get('ten', v['ma']); a = dict(ma=v['ma'], ten=k, o=[v['o'][0], v['o'][1]+dy]+([float(op['z'])] if 'z' in op else []), huong=v['huong'], dien=[[0, v['cd']]], mat=[[0, v['mat']]], thoai=[], nhin=[])
             if 'cuoi' in op: a['cuoi'] = op['cuoi']
             if 'cao' in op: a['cao'] = json.loads(op['cao'])
-            A[k] = a; vt[k] = np.array(v['o'], float); yaw[k] = v['huong']; giao(a, a['dien'][0])
+            A[k] = a; vt[k] = np.array(a['o'][:2], float); yaw[k] = v['huong']; giao(a, a['dien'][0])
         def di(t0, t1):  # cập nhật vị trí gần đúng để chọn máy không bị che
             for k, a in A.items():
                 m = LIB.get(a['dien'][-1][1]); op = a['dien'][-1][2] if len(a['dien'][-1]) > 2 else {}
@@ -114,7 +116,7 @@ def dung(ma):
             for v in o.get('fx', []):
                 for w in v.split('+'):
                     m, _, r = w.partition('@'); r, _, tre = r.partition('>'); tf = t+(float(tre) if tre else .05); e = dict(ma=m, t=round(tf, 3))
-                    if r and re.match(r'-?[\d.]+,', r): e['o'] = [float(x) for x in r.split(',')]
+                    if r and re.match(r'-?[\d.]+,', r): e['o'] = [float(x) for x in r.split(',')]; e['o'][1] += dy
                     else: k, _, x = (r or n['ai']).partition('.'); e['theo'] = [k, x or 'head', list(DAU.get(m, (0, 0, .4)))]; e['het'] = round(t1, 3)
                     if m in ('KX016', 'KX018', 'KX021', 'KX014', 'KX073', 'KX100'): e['het'] = round(t1, 3)
                     fx.append(e); (m in TIENG) and sfx.append([TIENG[m][0], round(tf, 3), TIENG[m][1]])
@@ -122,8 +124,8 @@ def dung(ma):
                 for w in v.split('+'): m = re.match(r'(SFX\d+)(?::([\d.]+))?(?:>([\d.]+))?', w); sfx.append([m[1], round(t+float(m[3] or 0), 3), float(m[2] or .5)])
             for v in o.get('vat', []):  # vat=TUI@x,y,z[,k][>trễ][~x,y,z,giây][!]
                 for w in v.split('+'):
-                    m = re.match(r'(\w+)@([-\d.,]+)(?:>([\d.]+))?(?:~([-\d.,]+))?(!?)$', w); q = [float(x) for x in m[2].split(',')]; e = dict(ma=m[1], o=q[:3], k=q[3] if len(q) > 3 else 1., t=round(t+float(m[3] or 0), 3)); r = [float(x) for x in m[4].split(',')] if m[4] else None
-                    if r: e['den'] = r[:3]; e['tg'] = r[3]
+                    m = re.match(r'(\w+)@([-\d.,]+)(?:>([\d.]+))?(?:~([-\d.,]+))?(!?)$', w); q = [float(x) for x in m[2].split(',')]; q[1] += dy; e = dict(ma=m[1], o=q[:3], k=q[3] if len(q) > 3 else 1., t=round(t+float(m[3] or 0), 3)); r = [float(x) for x in m[4].split(',')] if m[4] else None
+                    if r: r[1] += dy; e['den'] = r[:3]; e['tg'] = r[3]
                     if m[5]: e['het'] = round(t1, 3)
                     vat.append(e)
             for v in o.get('rung', []): rung.append([round(t+float(v.split(',')[0]), 3), .45, float((v.split(',')+['.03'])[1])])
