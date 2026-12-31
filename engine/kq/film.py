@@ -59,7 +59,7 @@ def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None
     K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
     for x in K.get('ky_xao', []): p = x.get('theo'); X.append((x, FX.L[x['ma']][3](at=x.get('o', (0, 0, 0)), t0=x['t'], yaw=x.get('huong', 0.), **x.get('ts', {})))); [setattr(q, 'k', x.get('k', 1.)) for q in (X[-1][1].a if isinstance(X[-1][1], FX.Multi) else (X[-1][1],))]
     fill = S.light('AREA', (0, -5, 2), 100, '#fff1de', 1.1)
-    lt = K.get('den', []); [S.light(l[0], l[1], l[2], l[3], l[4], l[5]) for l in lt]; sub = max(1, int(round(30/fps))); dt = 1/30; N = int(K['dai']*fps); f1 = N if f1 is None else min(f1, N); os.makedirs(out, exist_ok=True); sc = bpy.context.scene; log = []
+    lt = K.get('den', []); [S.light(l[0], l[1], l[2], l[3], l[4], l[5]) for l in lt]; sub = max(1, int(round(30/fps))); dt = 1/30; N = int(round(K['dai']*fps)); f1 = N if f1 is None else min(f1, N); os.makedirs(out, exist_ok=True); sc = bpy.context.scene; log = []
     for a in A.values(): a.cao_dau = (a.c.rig.J['head'][2]*a.c.H if a.c.human else 0.)
     DO = [(v, vat(v['ma'], v['o'], v.get('rz', 0.), v.get('k', 1.))) for v in K.get('vat', [])]
     can = [n for n in range(f0, f1) if not (still and n not in still) and not os.path.exists(f'{out}/{n:05d}.png')]; dau = min(can)/fps-1.2 if can else 1e9; cuoi = max(can) if can else -1

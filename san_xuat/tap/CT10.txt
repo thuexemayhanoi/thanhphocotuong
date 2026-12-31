@@ -1,0 +1,136 @@
+TAP CT10 | Ngày hội đổi năng lực
+TIEUDE Vua đổi chân với lính để trốn họp, rồi không về được cung! | Tiểu Tốt Giang Hồ Tập 10 #Shorts
+MOTA Ngày hội phép thuật, ai cũng được đổi bước chân với người khác. Tướng đổi với Tốt để trốn buổi chầu, đi thẳng một mạch ra phố ăn mì. Tới lúc no mới nhớ: chân Tốt cờ tướng không biết lùi.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, quân tốt cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, phim hài cổ trang, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA VUA ĐỔI CHÂN! {canh=1 t=2.0}
+
+CANH BC37 {nhac=NH013}
+V NV04 -.8 -3.6 .4 CD021 BC23
+V NV01 .9 -3.6 -.4 CD021 BC12
+NV04 CD049 BC04: Này lính. Đổi chân cho trẫm một ngày đi! {vai=NV04+NV01}
+NV01 CD028 BC13: Đổi chân? Bệ hạ định tháo chân con ra ạ? {cam=MQ019 fx=KX011@NV01}
+NV04 CD043 BC35: Không phải tháo! Đổi nước đi! Hôm nay hội phép thuật, ai đổi cũng được! {cam=MQ007}
+- .8 NV01 CD021 BC31 {cam=MQ006 vai=NV01}
+
+CANH BC37 {nhac=NH038}
+V NV27 0 -3.4 0 CD078 BC04
+V NV29 -1.7 -2.6 .7 CD021 BC12
+V NV30 1.7 -2.6 -.7 CD021 BC23
+KE: Mỗi năm một lần, chợ phép mở hội đổi năng lực. {cam=MQ035 vai=NV27 sfx=SFX084:.4}
+NV27 CD078 BC04: Đổi chân đây! Tượng đổi với Mã, Xe đổi với Pháo! Hết giờ Dậu, phép tự tan! {cam=MQ014 fx=KX013@NV27.chest}
+NV27 CD049 BC48: Đổi thì được. Còn đi lạc, thì tự chịu trách nhiệm nhé! {cam=MQ019}
+
+CANH BC37 {nhac=NH022}
+V NV04 -.8 -3.6 .4 CD021 BC37
+V NV01 .9 -3.6 -.4 CD042 BC16
+NV01 CD042 BC16: Sao bệ hạ lại muốn đi chân của con? {vai=NV01+NV04}
+NV04 CD054 BC10: Tại buổi chầu! Sáng họp, trưa họp, tối họp xem mai họp cái gì!
+NV04 CD049 BC04: Đi chân Tốt, thì ra được khỏi cung. Trẫm đi ăn mì! {cam=MQ007}
+NV01 CD037 BC03: Thế còn con, con được ngồi ngai vàng ạ? {fx=KX043@NV01}
+NV04 CD060 BC22: Ngồi thoải mái! Nhớ ngồi thẳng lưng là được!
+
+CANH BC37 {nhac=NH038}
+V NV04 -.8 -3.4 .2 CD021 BC38
+V NV01 .9 -3.4 -.2 CD021 BC14
+V NV27 0 -2.2 0 CD020 BC04
+NV27 VT020 BC38: Chân ai nấy bước, nước ai nấy đi. Đổi! {cam=MQ014 vai=NV27 fx=KX014@-.8,-3.4,.02+KX014@.9,-3.4,.02 sfx=SFX100:.6>1.6}
+- 1.0 NV04 CD028 BC12 {cam=MQ009 vai=NV04 fx=KX026@-.8,-3.6,.2 NV01=CD028/BC12}
+NV04 CD037 BC03: Trẫm bước ra ngoài được rồi! Tạm biệt chín cái ô vuông! {cam=MQ014}
+
+CANH BC16 {nhac=NH001}
+V NV04 0 -2.4 0 CD002 BC03
+KE: Và lần đầu tiên trong đời, nhà vua đi dạo phố. {cam=MQ030 vai=NV04 sfx=SFX084:.3}
+NV04 CD002 BC45: Một bước! Hai bước! Ngoài này rộng quá! {cam=MQ030 xa=.75}
+NV04 CD040 BC12: Cái gì kia? Người ta trả tiền để được ăn à? {cam=MQ019}
+- .8 NV04 CD002 BC23 {cam=MQ031 vai=NV04}
+
+CANH BC10 {nhac=NH017}
+V NV01 0 -.2 0 CD034 BC52
+V NV05 -1.7 -1.5 .7 CD032 BC49
+V NV21 1.7 -1.5 -.7 CD032 BC01
+KE: Còn ở trong cung, Tiểu Tốt đội mũ vua, ngồi họp. {cam=MQ014 vai=NV01}
+NV05 CD021 BC48: Muôn tâu, việc thứ nhất trong hai trăm việc hôm nay. {cam=MQ005}
+NV01 CD028 BC43: Hai trăm việc? {cam=MQ021}
+NV21 CD095 BC01: Dạ. Đấy là chưa tính phần thảo luận. {cam=MQ007}
+NV05 CD095 BC48: Việc thứ nhất. Có nên họp để giảm bớt họp hay không ạ?
+NV01 CD049 BC37: Cho con hỏi. Vua có được đi vệ sinh không ạ? {cam=MQ006 sfx=SFX086:.35>1.4}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV04 -.8 -3.3 .4 CD021 BC24
+V NV24 .9 -2.8 -.4 CD021 BC02
+NV24 CD060 BC02: Mời khách quan! Ăn mì gì ạ? {vai=NV24+NV04}
+NV04 CD022 BC47: Trẫm ăn, à không, ta ăn tô to nhất!
+NV24 CD046 BC04: Tô to nhất, là tô Hoàng Đế! Ăn hết, được miễn phí!
+NV04 CD037 BC23: Tên tô này, nghe quen tai lắm! {cam=MQ019 sfx=SFX062:.5>1.4}
+NV24 CD042 BC02: Khách quan béo tốt thế này, chắc làm nghề bán thịt heo?
+- 1.4 NV04 CD047 BC60 {cam=MQ004 vai=NV04 vat=DC067@-.55,-3.75,.9,1.4! sfx=SFX062:.7 fx=KX001@NV04.head}
+NV04 CD060 BC60: Ngon hơn cả yến sào! Vì không có ai đứng nhìn! {cam=MQ014}
+
+CANH BC30 {nhac=NH007 troi=ngay}
+V NV04 -.6 -3.4 .2 CD021 BC60
+V NV24 1.1 -2.8 -.5 CD021 BC02
+NV04 CD092 BC18: No rồi. Về cung ngủ trưa thôi. {cam=MQ005}
+- 1.2 NV04 CD053 BC39 {cam=MQ033 vai=NV04 sfx=SFX104:.5>.3}
+NV04 CD028 BC13: Ơ. Sao chân không quay lại được? {cam=MQ019 fx=KX012@NV04}
+NV24 CD042 BC16: Khách quan đi chân gì mà lạ thế? {vai=NV24+NV04}
+NV04 CD054 BC43: Chân Tốt! Tốt chỉ có tiến! Cung điện của trẫm, nằm ngay sau lưng! {cam=MQ023 rung=0,.03}
+
+CANH BC78 {nhac=NH009 troi=ngay}
+V NV04 -.8 -3.4 .4 CD021 BC23
+V NV44 .9 -2.9 -.4 CD021 BC08
+NV04 CD040 BC12: Bà lão, con cá này giá bao nhiêu? {vai=NV04+NV44}
+NV44 CD095 BC57: Ba đồng. Mặc cả thì hai đồng rưỡi!
+NV04 CD042 BC41: Mặc cả là cái gì? Trong cung, người ta toàn bảo ba nghìn lạng một con.
+NV44 CD028 BC13: Ba nghìn lạng? Đứa nào mua cá cho nhà ông, giàu to rồi! {cam=MQ019 sfx=SFX086:.4>1.6}
+NV04 CD022 BC06: Về cung, trẫm phải hỏi tội Ngự Thiện Phòng mới được! {cam=MQ014}
+
+CANH BC10 {nhac=NH006}
+V NV01 -.8 -1.6 .4 CD092 BC18
+V NV05 .9 -1.8 -.4 CD021 BC16
+NV05 CD032 BC48: Muôn tâu, việc thứ sáu. Có nên tăng lương cho lính Tốt không ạ? {vai=NV05+NV01}
+NV01 CD028 BC23: Tăng! Tăng gấp đôi! Gấp ba! {cam=MQ019 fx=KX011@NV01}
+NV05 CD042 BC31: Sao hôm nay, bệ hạ thương lính thế ạ?
+NV01 CD059 BC47: Tại trẫm, à, tại trẫm thấy bọn nó đẹp trai! {cam=MQ007 sfx=SFX086:.4>1.3}
+
+CANH BC10 {nhac=NH027}
+V NV01 0 -1.8 0 CD067 BC39
+V NV05 1.5 -1.4 -.6 CD021 BC43
+NV01 CD067 BC39: Quan Sĩ ơi, con cũng không ra được! {cam=MQ004}
+NV05 CD054 BC43: Đương nhiên! Chân nhà ngươi bây giờ là chân vua. Chỉ quanh quẩn trong cung! {vai=NV05+NV01}
+NV01 CD026 BC10: Thả con ra! Con còn một trăm chín mươi chín việc chưa họp! {cam=MQ014 fx=KX020@NV01}
+NV05 CD004 BC43 .3: Chuẩn bị kiệu! Cả triều đi tìm vua! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX075:.5}
+
+CANH BC30 {nhac=NH017 troi=ngay}
+V NV04 0 -3.6 0 CD035 BC09
+V NV05 -1.4 -2.8 .6 CD045 BC43
+V NV21 1.4 -2.8 -.6 CD045 BC42
+NV05 CD045 BC43: Tìm thấy rồi! Muôn tâu, mời bệ hạ hồi cung! {cam=MQ005}
+NV04 CD041 BC09: Trẫm không lùi được. Hay là, các khanh khiêng cái cung tới đây? {cam=MQ019}
+- 1.4 NV21 CD021 BC31 {cam=MQ002 vai=NV04 fx=KX083@NV04 NV05=CD021/BC31}
+NV21 CD042 BC48: Khiêng cung thì không được. Nhưng khiêng buổi chầu, thì được! {cam=MQ007 fx=KX043@NV21}
+
+CANH BC30 {nhac=NH017 troi=ngay}
+V NV04 0 -3.4 0 CD034 BC35
+V NV05 -1.4 -2.8 .6 CD021 BC01
+V NV24 1.4 -2.8 -.6 CD021 BC23
+KE: Nửa canh giờ sau, quán mì đầu ngõ, trở thành chính điện. {cam=MQ036 vai=NV04 sfx=SFX075:.4>.5 vat=DC050@0,-2.6,0,1}
+NV05 CD021 BC01: Muôn tâu, việc thứ hai trong hai trăm việc. {cam=MQ005 vat=DC050@0,-2.6,0,1}
+NV04 CD054 BC10: Trẫm trốn tận ra đây, mà vẫn phải họp! {cam=MQ014 vat=DC050@0,-2.6,0,1}
+NV24 CD078 BC57: Các quan ngồi chờ, mỗi người gọi một tô nhé! Họp càng lâu, càng tốt ạ! {cam=MQ007 sfx=SFX086:.4>2 vat=DC050@0,-2.6,0,1}
+
+CANH BC37 {nhac=NH038 troi=ngay}
+V NV27 -.8 -3.5 .4 CD021 BC04
+V NV01 .9 -3.5 -.4 CD045 BC44
+KE: Hết giờ Dậu, phép tan. Chân ai về với người nấy. {cam=MQ028 vai=NV01 sfx=SFX099:.5}
+NV27 CD049 BC04: Sao rồi? Làm vua một ngày, có sướng không? {vai=NV27+NV01}
+NV01 CD095 BC42: Ngồi ngai thì êm. Nhưng ê mông! Họp hai trăm việc, chưa được hớp nước nào!
+NV27 CD025 BC51: Thế mai có đổi nữa không? Ta giảm giá cho!
+NV01 CD004 BC43 .2: Không! Cho tôi làm Tốt! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.4>.6}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV01 -.6 -3.4 .3 CD015 BC60
+V NV24 1.0 -2.8 -.5 CD021 BC02
+NV01 CD015 BC60: Đi chân mình là sướng nhất. Đói thì ăn, mệt thì ngủ. {cam=MQ005}
+NV24 CD030 BC29: Tô Hoàng Đế này, từ nay tăng giá gấp đôi. Vua ăn thật rồi mà! {cam=MQ007 sfx=SFX086:.4>1.6}
+- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

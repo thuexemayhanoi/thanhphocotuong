@@ -1,0 +1,27 @@
+{
+ "ma": "CT01",
+ "ten": "Cả thành phố cấm đi lùi",
+ "giay": 160.47,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.4,
+ "lufs": -14.1,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.1,
+ "loi_tren_sfx_db": 19.5,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 61,
+ "may_nghe_duoi_08": [
+  "Vậy của rơi sau lưng, coi như hiến cho triều đình!",
+  "Loa loa loa! Chiếu chỉ mới đây!",
+  "Chưa tới trưa, cả chợ đã loạn.",
+  "Bà kia! Vừa rồi bà lùi nửa bước! Phạt một lạng bạc!",
+  "Vấp về phía trước thì tha. Vấp về phía sau, tính là lùi!",
+  "Ngõ cụt! Mà ta thì không được lùi!",
+  "Có ai không? Cứu quan với!",
+  "Trả kiểu gì? Ta đang đứng tít trong này!",
+  "Trả lại tiền cho ta ngay!"
+ ],
+ "dat_ky_thuat": true
+}

@@ -44,6 +44,7 @@ V NV07 -.8 -3.7 .4 CD042 BC48
 V NV34 .9 -3.6 -.5 CD021 BC49
 NV07 CD042 BC48: Ta có cách! Mua hết nhà trên phố này, phá đi, thành đường thẳng tới cửa! {vai=NV07+NV34 fx=KX043@NV07}
 NV34 CD044 BC57: Anh Xe sáng suốt quá! Nhà số một, một trăm lạng ạ!
+NV07 CD022 BC47: Tiền thì ta có. Ba mươi năm có tiêu gì đâu, đứng một chỗ mà!
 NV07 CD058 BC38: Mua!
 NV34 CD095 BC57: Nhà số hai, hai trăm lạng. Vì anh đang cần gấp ạ! {cat=NV07 sfx=SFX056:.4>1}
 NV07 CD054 BC39: Mua! Mua hết! {cam=MQ019 rung=0,.03}
@@ -115,6 +116,7 @@ NV07 CD060 BC60: Ôi, nhà mình! Mùi cơm quen quá! Mình ơi, ta về rồi 
 NV44 CD022 BC08: Mình nào? Mình mẩy cái gì ở đây? {cam=MQ014 vai=NV44 sfx=SFX046:.5}
 NV07 CD028 BC13: Mẹ vợ? {cam=MQ021 fx=KX011@NV07}
 KE: Căn nhà đối diện, là nhà mẹ vợ. {cam=MQ006 vai=NV07 NV07=CD021/BC52 sfx=SFX103:.4}
+NV07 CD024 BC52: Con tưởng, con tưởng là nhà con ạ! {cam=MQ005}
 NV44 CD030 BC47: Ba mươi năm mới sang thăm mẹ một lần! Vào đây, rửa bát! {cat=NV07}
 NV07 CD032 BC52: Dạ, con chào mẹ. Con đi thẳng quá, nên hơi lâu ạ. {cam=MQ007}
 

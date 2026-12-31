@@ -17,13 +17,13 @@ def rut(x):
         while j < n and im[j] == im[i]: j += 1
         d = x[i*h:j*h]; dai = (j-i)*.01
         if im[i]:
-            giu = .03 if i == 0 else .06 if j == n else min(dai, NGHI_MAX)
-            if giu < dai: m = max(1, int(giu*SR/2)); d = np.concatenate([d[:m], d[-m:]])
+            giu = .14 if i == 0 else .06 if j == n else min(dai, NGHI_MAX)
+            if giu < dai: m = max(1, int(giu*SR/2)); d = np.concatenate([d[:m], d[-m:]]) if i else d[-2*m:]
         ra.append(d); i = j
     return np.concatenate(ra)
-def xu_ly(goc, ra, text, voice, cao):
+def xu_ly(goc, ra, text, voice, cao, cham=1.):
     with tempfile.TemporaryDirectory() as T:
-        x = rut(doc(goc, T+'/a.wav')); so = len(re.findall(r'\w+', text)); cu = so/(len(x)/SR); ti = float(np.clip(NHIP*CHAM.get(voice, 1)/cu, 1, KEO_MAX)); s = cao
+        x = rut(doc(goc, T+'/a.wav')); so = len(re.findall(r'\w+', text)); cu = so/(len(x)/SR); ti = float(np.clip(NHIP*CHAM.get(voice, 1)*cham/cu, 1, KEO_MAX*cham)); s = cao
         ghi(T+'/b.wav', x/np.abs(x).max()*.7)
         ff('-i', T+'/b.wav', '-af', f'rubberband=tempo={ti:.4f}:pitch={2**(s/12):.4f}:formant=preserved,highpass=f=75,equalizer=f=210:t=q:w=0.8:g=2.2,equalizer=f=420:t=q:w=1.2:g=-1.5,equalizer=f=3000:t=q:w=1.1:g=2.5,deesser=i=0.25,acompressor=threshold=-22dB:ratio=3:attack=8:release=120:makeup=2', '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_f32le', T+'/c.wav')
         z = wavfile.read(T+'/c.wav')[1].astype(float); z = z/np.abs(z).max()*.7; z = .7*z+.24*np.tanh(2.2*z)/np.tanh(2.2)
@@ -37,7 +37,7 @@ def lam(k, W, PIT):
     if not os.path.exists(goc): shutil.copy(ra, goc)
     ti, so = xu_ly(goc, ra, W['text'], W['voice'], PIT.get(W['voice'], 0))
     n = len(wavfile.read(ra)[1])/SR; r = dict(ma=k, nhanh=round(ti, 2), giay=round(n, 2), chu_moi_giay=round(so/n, 2), chu_moi_giay_cu=round(so/(len(wavfile.read(goc)[1])/wavfile.read(goc)[0]), 2)); print(r); return r
-if __name__ == '__main__' and sys.argv[1:2] == ['--tep']: g, r, t, v, c = sys.argv[2:7]; print(xu_ly(g, r, t, v, float(c)))
+if __name__ == '__main__' and sys.argv[1:2] == ['--tep']: g, r, t, v, c = sys.argv[2:7]; print(xu_ly(g, r, t, v, float(c), float((sys.argv[7:]+['1'])[0])))
 elif __name__ == '__main__':
     W = {l['id']: l for l in json.load(open(G+'/scripts/kichban/thoai.json'))}; PIT = {g['preset']: g['cao_do'] for g in json.load(open(G+'/audio/giong/giong.json'))}
     D = sys.argv[1:] or sorted(k for k in W if k.startswith('C') and os.path.exists(f'{G}/audio/thoai/{k}.wav')); json.dump([lam(k, W[k], PIT) for k in D], open(G+'/audio/thoai/nhip.json', 'w'), ensure_ascii=False, indent=1)

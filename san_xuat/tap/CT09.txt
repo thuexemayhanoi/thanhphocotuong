@@ -44,6 +44,7 @@ NV41 CD112 BC56: Họ lại gọi rồi kìa. Lần này là cái nồi. {vai=NV
 NV42 CD042 BC41: Thằng kia mang ba lô sang, có thấy nó về đâu?
 NV41 CD095 BC16: Đi thì có một chiều. Mà sao chẳng ai nói cho nó biết nhỉ?
 NV41 CD028 BC24: Chắc bên đó có cơm! Có nồi, là có cơm!
+NV42 CD042 BC48: Có lý. Ở đây sáng nào cũng cháo loãng, soi thấy cả mặt trăng.
 NV42 CD004 BC23 .6: Thế thì tớ cũng đi! {cam=MQ002 codinh=1 xa=1.3 NV41=CD004/BC24/.3 sfx=SFX007:.5}
 
 CANH BC48 {nhac=NH002}
@@ -55,6 +56,8 @@ NV41 CD060 BC24: Nồi đây! Cơm đâu? {vai=NV41+NV01}
 NV42 CD060 BC23: Chăn đây! Giường đâu?
 NV01 CD095 BC35: Có nồi, không có gạo. Có chăn, không có giường. Có bốn người, và không ai về được! {cam=MQ014 sfx=SFX119:.5>2}
 NV46 CD035 BC10: Em nhớ mẹ. {cam=MQ006 sfx=SFX086:.35>.7}
+NV42 CD035 BC10: Tớ nhớ cái giường. {cam=MQ006}
+NV41 CD035 BC10: Tớ nhớ bữa sáng. {cam=MQ005 sfx=SFX119:.5}
 
 CANH BC57 {nhac=NH006}
 V NV14 -.9 -3.4 .5 CD021 BC16
