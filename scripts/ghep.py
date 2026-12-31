@@ -4,7 +4,7 @@ import numpy as np
 from scipy.io import wavfile
 from scipy.signal import resample_poly
 G = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); SR = 48000
-p = argparse.ArgumentParser(); p.add_argument('ma'); p.add_argument('--khung', required=True); p.add_argument('--fps', type=int, default=15); p.add_argument('--ra', default=G+'/evidence/clip'); a = p.parse_args(); K = json.load(open(f'{G}/scripts/kichban/{a.ma}.json')); D = K['dai']; n = int(D*SR); os.makedirs(a.ra, exist_ok=True); T = '/tmp/ghep_'+a.ma; os.makedirs(T, exist_ok=True)
+p = argparse.ArgumentParser(); p.add_argument('ma'); p.add_argument('--khung', required=True); p.add_argument('--fps', type=int, default=15); p.add_argument('--ra', default=G+'/evidence/clip'); a = p.parse_args(); K = json.load(open(f'{G}/scripts/kichban/{a.ma}.json')); D = K['dai']; du = sum(f.endswith('.png') for f in os.listdir(a.khung)); assert du >= int(D*a.fps), f'thiếu khung: {du}/{int(D*a.fps)}'; n = int(D*SR); os.makedirs(a.ra, exist_ok=True); T = '/tmp/ghep_'+a.ma; os.makedirs(T, exist_ok=True)
 def ff(*q): r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-y', *q], capture_output=True, text=True); assert r.returncode == 0, r.stderr[-800:]; return r.stderr
 def rd(f):
     w = T+'/x.wav'; ff('-i', f, '-ar', str(SR), '-ac', '1', '-c:a', 'pcm_s16le', w); return wavfile.read(w)[1].astype(float)/32768

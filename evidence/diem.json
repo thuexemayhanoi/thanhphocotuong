@@ -191,7 +191,7 @@
   [
    "Bối cảnh",
    "Render góc chính từng nơi và toàn cảnh thành phố",
-   "60 nơi dựng được và nằm trên bản đồ",
+   "79 nơi và toàn cảnh thành phố dựng được, nằm trên bản đồ",
    "Mới kiểm một góc mỗi nơi, chưa đi hết 360 độ"
   ],
   [
@@ -215,8 +215,8 @@
   [
    "Clip mẫu",
    "ffprobe, đo LUFS, tìm khung đen và đứng hình, xem khung trích",
-   "Xem trang Clip mẫu",
-   "Render 414×736 ở 15 khung/giây rồi phóng lên 1080×1920 và nội suy lên 30. Đây là bản thử, chưa phải chất lượng phát hành"
+   "5/5 clip đủ khung, không khung đen, khoảng −14 LUFS",
+   "Render 414×736 ở 15 khung/giây rồi phóng lên 1080×1920 và nội suy lên 30. Đây là bản thử, chưa phải chất lượng phát hành. Clip 05 có nhịp bàn chân lún nhẹ vào mặt cầu dốc. Mới xem ảnh trích mỗi giây, chưa có người xem và nghe trọn clip"
   ]
  ]
 }

@@ -1,0 +1,7 @@
+1
+00:00:02,000 --> 00:00:03,950
+Bánh bao nóng hổi, vừa thổi vừa đi!
+
+2
+00:00:07,900 --> 00:00:10,210
+Lính nghèo thì nghèo, chứ cái bụng không được nghèo!
