@@ -9203,5 +9203,222 @@
   "giong": "Quốc Tuấn",
   "khop": 0.93,
   "may_nghe": "Khi cả đời ta chỉ biết mỗi một hướng nên không bao giờ cãi nhau."
+ },
+ "c334d6068c": {
+  "tap": "CT08",
+  "loi": "Năm mươi miệng ăn! Mình tôi nấu, mình tôi rửa!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Năm mươi miệng ăn, mình tôi nấu, mình tôi rửa."
+ },
+ "db132ff8b3": {
+  "tap": "CT08",
+  "loi": "Mẹ ơi, trong nhà mình có tất cả mọi người trong phố rồi. Chỉ thiếu mỗi bố!",
+  "giong": "Quỳnh Anh",
+  "khop": 1.0,
+  "may_nghe": "Mẹ ơi, trong nhà mình có tất cả mọi người trong phố rồi, chỉ thiếu mỗi bố."
+ },
+ "8a05fab399": {
+  "tap": "CT08",
+  "loi": "Con nói câu đó, mẹ đau lòng quá! Ra bảo bố con, nhanh nhanh cái chân lên!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Còn nói câu đó, mẹ đau lòng quá ra bão bố con nhanh nhanh cái chân lên."
+ },
+ "a9758a2939": {
+  "tap": "CT08",
+  "loi": "Đường thẳng rồi! Ba mươi năm chờ đúng ngày này!",
+  "giong": "Hải Đăng",
+  "khop": 0.78,
+  "may_nghe": "Đường Thằng Rồi 35 chờ đúng ngày này."
+ },
+ "979dead66d": {
+  "tap": "CT08",
+  "loi": "Anh Xe! Phóng đi anh!",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Anh xe, phong đi anh!"
+ },
+ "6445b7cdbd": {
+  "tap": "CT08",
+  "loi": "Mình ơi! Tôi về đây!",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Mình ơi, tôi về đây!"
+ },
+ "fff215a24f": {
+  "tap": "CT08",
+  "loi": "Lệch rồi! Cửa nhà nằm lệch sang bên một lộ!",
+  "giong": "Hải Đăng",
+  "khop": 0.8,
+  "may_nghe": "Lạch rồi, cửa nhà nằm lạch sang bên một lộ."
+ },
+ "130fc00a4b": {
+  "tap": "CT08",
+  "loi": "Anh mua mười hai căn nhà, đo đường suốt ba ngày. Chỉ quên đo cái cửa.",
+  "giong": "Thiện Minh",
+  "khop": 0.9,
+  "may_nghe": "Anh mua 12 cân nhà đo đường suốt 3 ngày, chỉ quên đó cái cửa."
+ },
+ "ab5506d9cd": {
+  "tap": "CT08",
+  "loi": "Một lộ. Có đúng một lộ! Ông trời trêu ta!",
+  "giong": "Hải Đăng",
+  "khop": 0.9,
+  "may_nghe": "Một lộ có đúng một lộ, ông trời siêu ta."
+ },
+ "836cc886c5": {
+  "tap": "CT08",
+  "loi": "Anh Xe này. Bây giờ mà rẽ, thì chẳng ai nhìn thấy đâu.",
+  "giong": "Quốc Tuấn",
+  "khop": 1.0,
+  "may_nghe": "Anh xe này, bây giờ mà rẽ thì chẳng ai nhìn thấy đâu?"
+ },
+ "1f838e6c7b": {
+  "tap": "CT08",
+  "loi": "Thật không? Không có ai thật à?",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Thật không? Không có ai thật à?"
+ },
+ "e00b51470f": {
+  "tap": "CT08",
+  "loi": "Thật. Chỉ có năm mươi người đang đứng ở cửa nhà anh thôi.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.88,
+  "may_nghe": "Thật, chỉ có 50 người đang đứng ở cửa nhà anh thôi."
+ },
+ "9955cfb6e6": {
+  "tap": "CT08",
+  "loi": "Thế thì thôi!",
+  "giong": "Hải Đăng",
+  "khop": 0.33,
+  "may_nghe": "Khi tìm thôi"
+ },
+ "e3f9fafc89": {
+  "tap": "CT08",
+  "loi": "Ba mươi năm, đợi hết nổi rồi! Bác thợ mộc đâu!",
+  "giong": "Kim Thanh",
+  "khop": 0.86,
+  "may_nghe": "30 năm, đợi hết nổi rồi, bác thở mộc đau."
+ },
+ "798886ac76": {
+  "tap": "CT08",
+  "loi": "Dạ! Chị dỡ nốt nhà này luôn ạ?",
+  "giong": "Thanh Bình",
+  "khop": 0.62,
+  "may_nghe": "Dạ! Chị sợ nụt nhà này luôn hả?"
+ },
+ "49f6651658": {
+  "tap": "CT08",
+  "loi": "Không dỡ gì hết. Bác gỡ cái biển số nhà xuống!",
+  "giong": "Kim Thanh",
+  "khop": 0.91,
+  "may_nghe": "Không giỡ gì hết, bác gỡ cái biện số nhà xuống."
+ },
+ "9a818aae98": {
+  "tap": "CT08",
+  "loi": "Gỡ biển số? Để làm gì hả chị?",
+  "giong": "Thanh Bình",
+  "khop": 0.5,
+  "may_nghe": "Lưu biệt sổ, người lâm dị hạ chi."
+ },
+ "fe6bf0bc34": {
+  "tap": "CT08",
+  "loi": "Anh ấy không về được tới nhà. Thì cho cái nhà, tới chỗ anh ấy!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Anh ấy không về được tới nhà thì cho cái nhà tới chỗ anh ấy."
+ },
+ "b74aa48f95": {
+  "tap": "CT08",
+  "loi": "Chị vác cái biển số bảy, đem treo sang căn nhà đối diện. Căn đó, nằm thẳng tắp.",
+  "giong": "Thiện Minh",
+  "khop": 0.89,
+  "may_nghe": "Chỉ vác cứ biển số 7 đem chào sang căn nhà đối diện, căn đó nằm thẳng tấp."
+ },
+ "a7c449031a": {
+  "tap": "CT08",
+  "loi": "Mình ơi! Nhà mình dọn sang đây rồi! Phóng thẳng vào đi!",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Mình ơi, nhà mình dọn sang đây rồi, phóng thẳng vào đi."
+ },
+ "d7cbd817ec": {
+  "tap": "CT08",
+  "loi": "Một nước! Đúng một nước! Ta đã về tới nhà!",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Một nước, đúng một nước, ta đã về tôi nhà."
+ },
+ "c63325b282": {
+  "tap": "CT08",
+  "loi": "Ba mươi năm! Cuối cùng anh ấy cũng về!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.82,
+  "may_nghe": "30 năm, cuối cùng anh ấy cũng về."
+ },
+ "754f3a7629": {
+  "tap": "CT08",
+  "loi": "Ôi, nhà mình! Mùi cơm quen quá! Mình ơi, ta về rồi đây!",
+  "giong": "Hải Đăng",
+  "khop": 0.92,
+  "may_nghe": "Ôi nhà mình, mùi công quen quá! Mình ơi ta về rồi đây!"
+ },
+ "7b63bbaaa3": {
+  "tap": "CT08",
+  "loi": "Mình nào? Mình mẩy cái gì ở đây?",
+  "giong": "Kim Thanh",
+  "khop": 1.0,
+  "may_nghe": "Mình nào? Mình mậy cái gì ở đây?"
+ },
+ "61e3cbb5b4": {
+  "tap": "CT08",
+  "loi": "Mẹ vợ?",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Mẹ vỡ!"
+ },
+ "beef444c6f": {
+  "tap": "CT08",
+  "loi": "Căn nhà đối diện, là nhà mẹ vợ.",
+  "giong": "Thiện Minh",
+  "khop": 1.0,
+  "may_nghe": "Căn nhà đối diện là nhà mẹ vợ."
+ },
+ "e7542d30d9": {
+  "tap": "CT08",
+  "loi": "Con tưởng, con tưởng là nhà con ạ!",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Con tưởng, con tưởng là nhà con ạ!"
+ },
+ "7124e68257": {
+  "tap": "CT08",
+  "loi": "Ba mươi năm mới sang thăm mẹ một lần! Vào đây, rửa bát!",
+  "giong": "Kim Thanh",
+  "khop": 0.88,
+  "may_nghe": "30 năm mới sang thăm mẹ một lần vào đây rửa bát."
+ },
+ "0db85bbd02": {
+  "tap": "CT08",
+  "loi": "Dạ, con chào mẹ. Con đi thẳng quá, nên hơi lâu ạ.",
+  "giong": "Hải Đăng",
+  "khop": 1.0,
+  "may_nghe": "Dạ, con chào mẹ, con đi thẳng quá nên hơi lâu à"
+ },
+ "2dd5127523": {
+  "tap": "CT08",
+  "loi": "Nhà mẹ tôi có năm mươi cái bát. Rửa xong, khắc biết rẽ!",
+  "giong": "Kim Thanh",
+  "khop": 0.88,
+  "may_nghe": "Nhà mẹ tôi có 50 cái bát, rửa xong, khắc biết rẻ."
+ },
+ "16c693aefd": {
+  "tap": "CT08",
+  "loi": "Nghe thấy chưa bà con? Đi thẳng là tốt. Nhưng về nhà, thì nên biết rẽ.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.94,
+  "may_nghe": "Nghe thấy chưa bà con, đi thẳng là tốt nhưng về nhà thì nên biết dễ."
  }
 }

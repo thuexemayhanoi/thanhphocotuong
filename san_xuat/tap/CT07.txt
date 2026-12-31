@@ -138,4 +138,4 @@ NV23 CD098 BC02: Ăn đi con. Bánh bao hôm qua, dì hấp lại cho. {vai=NV23
 NV01 CD015 BC60: Cơm vua thì phải đứng canh. Bánh dì Bao, thì ăn được ngay! {cam=MQ005 fx=KX001@NV01.head}
 NV01 CD049 BC04: Mai có phiên gác nữa, con ăn no trước rồi mới ra đứng! {cam=MQ006}
 NV23 CD025 BC04: Hai đồng. Vua cũng không được nợ! {cam=MQ007 sfx=SFX086:.4>.8}
-- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}
+- 6.4 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

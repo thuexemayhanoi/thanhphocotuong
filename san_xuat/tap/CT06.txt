@@ -56,12 +56,12 @@ NV06 CD026 BC45: Ta to thế này, mà không qua nổi con sông. Thôi thì ch
 NV03 CD048 BC10: Trời ơi. Pháo thủ mà cay mắt thế này, thì ngắm làm sao được! {fx=KX020@NV03}
 
 CANH BC57 {nhac=NH037 troi=dem}
-V NV03 -.8 -4.0 .2 VT019 BC38
-V NV06 1.0 -4.2 -.2 CD021 BC45
-V NV01 0 -3.2 0 CD021 BC23
-NV03 VT019 BC07: Lên đường nhé, tình yêu! Bắn! {cam=MQ014 vai=NV03 fx=KX003@-.5,-4.6,1.1>1.0 sfx=SFX036:.7>1.0 rung=1.0,.05}
-KE: Cả bầu trời Sở Hà, nở đúng một chùm hoa. {cam=MQ013 vai=NV01 fx=KX036@0,14,7+KX036@-3,16,8>.9 sfx=SFX083:.5>.3}
-NV01 CD044 BC45: Đẹp quá anh ơi! Bên kia chắc cũng thấy đấy! {cam=MQ005}
+V NV03 -1.0 -3.4 .2 VT019 BC38
+V NV06 1.1 -3.4 -.2 CD021 BC45
+V NV01 0 -4.0 0 CD021 BC23
+NV03 VT019 BC07: Lên đường nhé, tình yêu! Bắn! {cam=MQ014 vai=NV03 fx=KX003@-1.7,-3.4,1.9>1.0 sfx=SFX036:.7>1.0 rung=1.0,.05}
+KE: Cả bầu trời Sở Hà, nở đúng một chùm hoa. {cam=MQ002 xa=1.7 vai=NV01 fx=KX036@-.3,-1.8,-.9+KX036@.2,-1.4,-.7>.9 sfx=SFX083:.5>.3}
+NV01 CD044 BC45: Đẹp quá anh ơi! Bên kia chắc cũng thấy đấy! {cam=MQ014}
 
 CANH BC29 {nhac=NH008 troi=dem}
 V NV36 -.8 -3.2 .4 CD021 BC53

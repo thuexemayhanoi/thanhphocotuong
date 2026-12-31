@@ -62,7 +62,7 @@ V NV01 1.5 -2.7 -.6 CD021 BC14
 NV19 CD056 BC07: Cả trại, đứa nào còn lượt lùi, giơ tay! {cam=MQ014}
 NV01 CD031 BC02: Dạ con! Con để dành ạ! {vai=NV01+NV19}
 NV19 CD042 BC12: Để dành làm gì?
-NV01 CD060 BC38: Chiều nay, chung kết đá cầu! Con lùi một bước lấy đà, là sút thủng trời! {cam=MQ014 fx=KX036@0,2,3}
+NV01 CD060 BC38: Chiều nay, chung kết đá cầu! Con lùi một bước lấy đà, là sút thủng trời! {cam=MQ014 fx=KX036@0,-1.4,-.7}
 NV19 CD094 BC22: Khá lắm! Ta cược cả tháng lương vào nhà ngươi! {cam=MQ019 sfx=SFX055:.5>1.8}
 
 CANH BC30 {nhac=NH002 troi=ngay}
