@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: quay-${{ github.sha }}
+  group: quay-phim  # một lượt chạy, một lượt chờ: không chiếm hết máy của các việc khác
   cancel-in-progress: false
 jobs:
   chia:
@@ -17,6 +17,7 @@ jobs:
     outputs:
       canh: ${{ steps.c.outputs.canh }}
       tap: ${{ steps.c.outputs.tap }}
+      ghep: ${{ steps.c.outputs.ghep }}
     steps:
       - uses: actions/checkout@v4
       - id: c
@@ -24,9 +25,9 @@ jobs:
           python3 - >> "$GITHUB_OUTPUT" <<'PY'
           import json, glob, re
           h = json.load(open('san_xuat/hang.json')); T = h['tap']; assert T and all(re.fullmatch(r'CT\d\d', t) for t in T)
-          L = [dict(tap=t, canh=int(f[-7:-5])) for t in T for f in sorted(glob.glob(f'san_xuat/canh/{t}/*.json'))]
+          L = [dict(tap=t, canh=int(f[-7:-5])) for t in T for f in sorted(glob.glob(f'san_xuat/canh/{t}/*.json')) if int(f[-7:-5]) not in h.get('bo', {}).get(t, [])]
           assert 0 < len(L) <= 250, len(L)
-          print('canh=' + json.dumps(L)); print('tap=' + json.dumps(T))
+          print('canh=' + json.dumps(L)); print('tap=' + json.dumps(T)); print('ghep=' + str(bool(h.get('ghep'))).lower())
           PY
   quay:
     needs: chia
@@ -34,6 +35,7 @@ jobs:
     timeout-minutes: 150
     strategy:
       fail-fast: false
+      max-parallel: 10
       matrix:
         c: ${{ fromJson(needs.chia.outputs.canh) }}
     steps:
@@ -56,7 +58,7 @@ jobs:
         with: { name: "k-${{ matrix.c.tap }}-${{ matrix.c.canh }}", path: "${{ runner.temp }}/k", retention-days: 3, compression-level: 0, if-no-files-found: error }
   ghep:
     needs: [chia, quay]
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && needs.chia.outputs.ghep == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
