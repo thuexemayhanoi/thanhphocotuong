@@ -20,7 +20,7 @@ class Actor:
         i, q = s.seg(t); m = s.lib[q[1]]; o = q[2] if len(q) > 2 else {}; tm = (t-q[0])*o.get('toc', 1.)+o.get('lech', 0.); c = m['fn'](tm)
         if i and t-q[0] < .28: p = s.tr[i-1]; po = p[2] if len(p) > 2 else {}; c = MV.mix(s.lib[p[1]]['fn']((t-p[0])*po.get('toc', 1.)+po.get('lech', 0.)), c, MV.ez(0, .28, t-q[0]))
         if 'huong' in o: pv = s.tr[i-1][2].get('huong', s.d.get('huong', 0.)) if i and len(s.tr[i-1]) > 2 else s.d.get('huong', 0.); s.yaw = pv+(o['huong']-pv)*MV.ez(0, .45, t-q[0])
-        v = m['v']*o.get('toc', 1.)*s.c.H; ng = m.get('ngang', 0.); s.pos = s.pos+eul(0, 0, s.yaw)@V(-ng, -(1-abs(ng)), 0)*v*dt; z = 0.
+        v = m['v']*o.get('toc', 1.)*s.d.get('buoc', 1.)*s.c.H; ng = m.get('ngang', 0.); s.pos = s.pos+eul(0, 0, s.yaw)@V(-ng, -(1-abs(ng)), 0)*v*dt; z = 0.
         for a, b in s.d.get('do_cao', []): pass
         if 'cao' in s.d: hs = s.d['cao']; s.pos[2] = float(np.interp(s.pos[1], [h[0] for h in hs], [h[1] for h in hs]))
         c = dict(c); c.update({k: v for k, v in o.items() if k not in ('toc', 'lech', 'huong')})
