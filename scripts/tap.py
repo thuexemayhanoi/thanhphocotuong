@@ -13,7 +13,7 @@ TIENG = {'KX011': ('SFX106', .30), 'KX012': ('SFX108', .16), 'KX008': ('SFX109',
 BUOC = {'CD001', 'CD002', 'CD007', 'CD008', 'CD009', 'CD010', 'CD011', 'CD014', 'CD015', 'CD016', 'CD017', 'CD019', 'CD072'}; CHAY = {'CD004', 'CD005', 'CD018', 'CD020'}
 HAITAY = {'CD004', 'CD005', 'CD013', 'CD025', 'CD026', 'CD028', 'CD029', 'CD032', 'CD033', 'CD036', 'CD038', 'CD039', 'CD043', 'CD044', 'CD045', 'CD046', 'CD051', 'CD054', 'CD057', 'CD066', 'CD067', 'CD069', 'CD102', 'CD107', 'CD111'}
 CAM_GIAO = dict(hR=[-.55, -.35, -.25], gR=.92, aimR=[0, -.1, 1]); CAO = {'NV47': .42, 'NV48': 1.3, 'NV49': 1.3, 'NV50': 1.15}
-DOI = {'BC06': -2.6, 'BC07': -2.6}
+DOI = {'BC06': -2.6, 'BC07': -2.6, 'BC25': .9, 'BC26': .9, 'BC31': .9, 'BC33': .9, 'BC60': .9}  # trong nhà: đứng hẳn trên sàn
 def ma_thoai(ai, loi): p = GIONG[ai]; return hashlib.sha1(f'{p[0]}|{p[1]}|{loi}'.encode()).hexdigest()[:10]
 def tk(s): 
     d = {}

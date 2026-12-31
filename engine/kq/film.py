@@ -61,8 +61,30 @@ def thoang(tg, loc, A):
         if ob.name in ng or di < .55: continue
         return max(min((di-.22)/L, 1.), .30)
     return 1.
+def do_nen():
+    """dò mặt nền thật của bối cảnh: chân nhân vật và đạo cụ luôn đặt đúng trên nền, không lún, không bay"""
+    bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get(); nho = {}
+    def g(x, y):
+        k = (round(float(x), 2), round(float(y), 2))
+        if k not in nho:
+            h = []
+            for dx, dy in ((0, 0), (.14, 0), (-.14, 0), (0, .14), (0, -.14)):
+                ok, q, *_ = bpy.context.scene.ray_cast(dg, (k[0]+dx, k[1]+dy, .75), (0, 0, -1))
+                if ok: h.append(q[2])
+            m = float(np.median(h)) if h else 0.; nho[k] = m if -.5 < m < .55 else 0.
+        return nho[k]
+    return g
 def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None):
-    K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); nen_nha(K['boi_canh']); off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
+    K = json.load(open(js)) if isinstance(js, str) else js; S.new(); S.cam(40); E.load(K['boi_canh'], K.get('troi')); nen_nha(K['boi_canh']); K = json.loads(json.dumps(K)); g = do_nen()
+    for a in K['vai']:
+        if len(a['o']) < 3 and not a.get('cuoi'): a['o'] = [a['o'][0], a['o'][1], g(*a['o'][:2])]
+    for v in K.get('vat', []):
+        for q in ('o', 'den'):
+            if v.get(q) is not None: v[q][2] += g(*v[q][:2])
+        v['dat'] = g(*(v.get('den') or v['o'])[:2])
+    for x in K.get('ky_xao', []):
+        if not x.get('theo') and x.get('o'): x['o'] = [x['o'][0], x['o'][1], (x['o'][2] if len(x['o']) > 2 else 0.)+g(*x['o'][:2])]
+    off = V(*K.get('goc', [0, 0]), 0) if K.get('goc') else V(0, 0, 0); A = {a.get('ten', a['ma']): Actor(a, voices) for a in K['vai']}; X = []
     for x in K.get('ky_xao', []): p = x.get('theo'); X.append((x, FX.L[x['ma']][3](at=x.get('o', (0, 0, 0)), t0=x['t'], yaw=x.get('huong', 0.), **x.get('ts', {})))); [setattr(q, 'k', x.get('k', 1.)) for q in (X[-1][1].a if isinstance(X[-1][1], FX.Multi) else (X[-1][1],))]
     fill = S.light('AREA', (0, -5, 2), 100, '#fff1de', 1.1)
     lt = K.get('den', []); [S.light(l[0], l[1], l[2], l[3], l[4], l[5]) for l in lt]; sub = max(1, int(round(30/fps))); dt = 1/30; N = int(round(K['dai']*fps)); f1 = N if f1 is None else min(f1, N); os.makedirs(out, exist_ok=True); sc = bpy.context.scene; log = []
@@ -83,7 +105,7 @@ def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None
             on = v['t'] <= t < v.get('het', 1e9); ob.hide_render = not on
             if v.get('den') is not None:
                 z = min(max((t-v['t'])/v['tg'], 0), 1); p0, p1 = V(*v['o']), V(*v['den']); roi = abs(p1[2]-p0[2]) > .25; e_ = z*z if roi else 1-(1-z)**1.6; ob.location = tuple(p0+(p1-p0)*e_)
-                if not roi: ob.rotation_euler = (0, 0, 0); ob.rotation_euler = (math.radians(0), float(np.linalg.norm((p1-p0)[:2])*e_/max(p0[2], .05)), math.atan2(*(p1-p0)[:2][::-1])+0) if z < 1 else (math.pi/2*0+1.45, .1, .4); (z >= 1) and setattr(ob, 'location', (p1[0], p1[1], .03))
+                if not roi: ob.rotation_euler = (0, 0, 0); ob.rotation_euler = (math.radians(0), float(np.linalg.norm((p1-p0)[:2])*e_/max(p0[2], .05)), math.atan2(*(p1-p0)[:2][::-1])+0) if z < 1 else (math.pi/2*0+1.45, .1, .4); (z >= 1) and setattr(ob, 'location', (p1[0], p1[1], v['dat']+.03 if p1[2]-v['dat'] < .2 else p1[2]))
         c = next(q for q in K['may'] if q['t'][0] <= t < q['t'][1]+1e-6); u = (t-c['t'][0])/(c['t'][1]-c['t'][0]); P = [A[k] for k in c['vai']]; hs = np.mean([a.c.kw.get('cao', 1.) if a.c.human else c.get('h', 1.) for a in P]); p = np.mean([a.pos if not a.ride else a.pos*V(1, 1, 0) for a in P], 0)+V(*c.get('lech', (0, 0, 0)))
         if c.get('co_dinh'): 
             c.setdefault('_p', p); p = c['_p']
@@ -102,7 +124,7 @@ def run(js, out, voices, f0=0, f1=None, fps=15, w=540, h=960, spp=10, still=None
         S.look(loc, tg, ro, c.get('lens', ln)); dd = np.linalg.norm(np.asarray(loc)-tg); fill.location = tuple(np.asarray(loc)+V(0, 0, .5)); fill.rotation_euler = sc.camera.rotation_euler; fill.data.energy = min(K.get('bu', 9.)*dd*dd, 520); [x.up(t if t < i.get('het', 1e9) else -1) for i, x in X if not i.get('theo')]
         for i, x in X:
             if i.get('theo'):
-                a = A[i['theo'][0]]; at = a.c.world(i['theo'][1], i['theo'][2]); L = x.a if isinstance(x, FX.Multi) else (x,)
+                a = A[i['theo'][0]]; at = a.c.world(i['theo'][1] if i['theo'][1] in a.c.W else ('head' if 'head' in a.c.W else next(iter(a.c.W))), i['theo'][2]); L = x.a if isinstance(x, FX.Multi) else (x,)
                 for q in L: q.at = at
                 x.up(t if t < i.get('het', 1e9) else -1)
         S.shot(os.path.abspath(f'{out}/{n:05d}.png'), w, h, spp)
