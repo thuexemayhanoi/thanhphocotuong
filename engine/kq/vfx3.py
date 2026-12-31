@@ -73,7 +73,7 @@ def _(**k): return Multi(Fx(1, lambda A: (A.ball((0, 0, 0), (1, 1, .8), g('gloss
 @fx('KX088', 'Mồm nhai vụn bánh', 'hai', 1.2)
 def _(**k): return Fx(16, lambda A: A.box((0, 0, 0), (1, .8, .7), g('food', '#f0e2c4'), b=.15), lambda i, t: (lambda u, r: ((r[0]*.35*u, -.05-.25*abs(r[1])*u, .15*u-.75*u*u), .020, (t*6+i, i, 0)))(loop(t, i, 16, .6), R(i)), **k)
 @fx('KX089', 'Mùi thơm bay thành dải', 'doi', 3)
-def _(**k): return Fx(3, lambda A: A.tube([V(.10*S(q*7), 0, q*1.3) for q in np.linspace(0, 1, 16)], lambda t: .030*S(t*PI), g('sheer', '#ffe8b0', a=.45), seg=8, n=50), lambda i, t: ((-.22+.22*i, 0, .05*S(t*2+i)), (1+.5*S(t*2.4+i*2), 1, .85+.1*S(t*1.7+i)), (0, 0, .3*S(t+i))), **k)
+def _(**k): return Fx(3, lambda A: A.tube([V(.10*S(q*7), 0, q*1.3) for q in np.linspace(0, 1, 16)], lambda t: .013*S(t*PI), g('sheer', '#ffe8b0', a=.28), seg=8, n=50), lambda i, t: ((-.22+.22*i, 0, .05*S(t*2+i)), (1+.5*S(t*2.4+i*2), 1, .85+.1*S(t*1.7+i)), (0, 0, .3*S(t+i))), **k)
 @fx('KX090', 'Ruồi bay quanh', 'doi', 2)
 def _(**k): return Fx(5, lambda A: (A.ball((0, 0, 0), (.6, 1, .6), g('plain', '#1a1c20'), seg=8), [A.ball((s*.7, .1, .4), (.7, .4, .06), g('sheer', '#dfe8f0', a=.5), seg=8) for s in (-1, 1)]), lambda i, t: ((.45*S(t*5+i*1.9)+.1*S(t*23+i), .35*C(t*4+i*2.3), .2*S(t*7+i*1.3)), .022, (0, 0, t*6+i)), **k)
 @fx('KX091', 'Mạt cưa bay', 'doi', 1.4)

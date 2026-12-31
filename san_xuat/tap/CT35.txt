@@ -38,7 +38,7 @@ NV04 CD028 BC13: Một trăm đêm? Bún nguội mất! {cam=MQ019 sfx=SFX086:.6
 CANH BC19 {nhac=NH011}
 V NV30 -.8 -3.0 .4 CD079 BC39
 V NV01 .9 -2.8 -.4 CD013 BC42
-KE: Đào, đêm nào cũng đào. {cam=MQ035 vai=NV30+NV01 sfx=SFX050:.5}
+KE: Đào, đêm nào cũng đào. {cam=MQ028 vai=NV30+NV01 sfx=SFX050:.5}
 NV01 CD013 BC42: Bác ơi, con được thuê đi gác, hay là đi gánh đất thế? {vai=NV01+NV30}
 NV30 CD079 BC04: Gác đất! Đất chạy đi đâu, thì cậu gánh theo đấy! {cam=MQ014 sfx=SFX086:.6>1.6}
 
@@ -96,7 +96,7 @@ CANH BC19 {nhac=NH024}
 V NV04 -.7 -3.0 .3 CD067 BC39
 V NV30 1.0 -3.0 -.4 CD045 BC43
 NV04 CD050 BC38: Đào dài gấp mười! Đào qua khỏi tường cung cho trẫm! {vai=NV04+NV30}
-KE: Đường hầm dài thật. Chạy ra tận ngoài chợ. {cam=MQ035 vai=NV04+NV30}
+KE: Đường hầm dài thật. Chạy ra tận ngoài chợ. {cam=MQ028 vai=NV04+NV30}
 NV04 CD001 BC23: Trẫm ngửi thấy, mùi bún ốc rồi! {cam=MQ014 fx=KX089@NV04.chest}
 - 1.2 NV04 CD053 BC43 {cam=MQ033 vai=NV04 fx=KX096@0,-3.6,.03 sfx=SFX104:.8>.3}
 

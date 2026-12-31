@@ -70,7 +70,7 @@ V NV05 -.8 -3.4 .4 CD054 BC43
 V NV04 .9 -3.4 -.4 CD015 BC26
 NV05 CD053 BC43: Miếng thịt to nhất! Bệ hạ ăn mất, miếng thịt to nhất rồi! {cam=MQ014}
 NV04 CD015 BC26: Khanh đừng lo. Vẫn còn miếng mỡ. {cam=MQ019 fx=KX088@NV04.head sfx=SFX060:.7}
-- 1.0 NV05 CD057 BC10 {cam=MQ002 vai=NV05 sfx=SFX110:.6}
+- 1.0 NV05 CD057 BC10 {cam=MQ014 vai=NV05 sfx=SFX110:.6}
 
 CANH BC08 {nhac=NH018}
 V NV21 -.8 -3.4 .4 CD076 BC56

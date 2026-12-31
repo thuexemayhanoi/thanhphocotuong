@@ -143,7 +143,7 @@ NV34 CD004 BC43 -.3: Trời, tối rồi! Tôi về nhé! {cam=MQ002 codinh=1 xa
 CANH BC19 {nhac=NH026}
 V NV34 -.8 -3.0 .4 CD078 BC04
 V NV14 .9 -2.8 -.4 CD014 BC16
-KE: Tối hôm ấy, ông có một căn nhà mới. {cam=MQ035 vai=NV34+NV14 sfx=SFX041:.6}
+KE: Tối hôm ấy, ông có một căn nhà mới. {cam=MQ028 vai=NV34+NV14 sfx=SFX041:.6}
 NV34 CD078 BC04: Anh lính ơi! Căn này yên tĩnh, có người gác, tường dày! Anh có mua không? {vai=NV34+NV14}
 NV14 CD042 BC24: Bao nhiêu? {cam=MQ019 sfx=SFX086:.7>.4}
 - 2.4 NV34 CD095 BC57 {cam=MQ007 vai=NV34}

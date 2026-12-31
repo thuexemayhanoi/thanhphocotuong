@@ -163,5 +163,5 @@ V NV01 .9 -3.4 -.4 CD015 BC26
 NV03 CD042 BC09: Phí cả một phát đạn, một cân hạt tiêu, với ba ngày chờ. {vai=NV03+NV01}
 NV01 CD049 BC02: Hạt tiêu thì không phí đâu đại ca. {cam=MQ019}
 NV01 CD098 BC24: Em vừa cho hết, vào bát phở này rồi! {cam=MQ014}
-- 1.4 NV03 CD093 BC27 {cam=MQ021 vai=NV03 sfx=SFX106:.9>.7 rung=.7,.06 fx=KX067@NV03.chest>.7}
+- 1.4 NV03 CD093 BC27 {cam=MQ021 vai=NV03 sfx=SFX106:.9>.7 rung=.7,.06}
 - 4.4 NV01 CD025 BC51 {cam=MQ002 vai=NV01+NV03 sfx=SFX086:.7}

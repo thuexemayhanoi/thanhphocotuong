@@ -135,7 +135,7 @@ NV01 CD067 BC38: Để xem, ngươi là ai! {cam=MQ014 sfx=SFX074:.7>.7}
 CANH BC62 {nhac=NH018}
 V NV04 .4 -3.1 -.1 CD045 BC36
 V NV01 -1.3 -3.2 .5 CD028 BC13
-- 1.0 NV01 CD028 BC13 {cam=MQ021 vai=NV01 fx=KX026@.4,-3.3,.9 sfx=SFX100:.7}
+- 1.0 NV01 CD028 BC13 {cam=MQ014 vai=NV01 fx=KX026@.4,-3.3,.9 sfx=SFX100:.7}
 NV01 CD107 BC14: Bệ hạ! {cam=MQ016}
 NV04 CD049 BC36: Suỵt. Nhỏ tiếng thôi. Trẫm đang trốn. {cam=MQ019 sfx=SFX086:.7>1.4}
 
