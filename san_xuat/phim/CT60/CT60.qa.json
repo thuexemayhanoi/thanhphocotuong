@@ -1,0 +1,27 @@
+{
+ "ma": "CT60",
+ "ten": "Tiểu Tốt xin phong Tướng",
+ "giay": 163.0,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 87.7,
+ "lufs": -14.1,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 20.7,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 74,
+ "may_nghe_duoi_08": [
+  "Vương miện nào cơ?",
+  "Bước thứ tư. Trại quân Đen.",
+  "Ừ nhỉ. Vậy ta, chờ!",
+  "Chờ, nửa canh giờ.",
+  "Thế trẫm, được nghỉ hưu à?",
+  "Chiếu!",
+  "Tiểu Tốt! Trẫm phong khanh, làm Tướng thật! Lại đây!",
+  "Không ạ.",
+  "Nửa hôm?"
+ ],
+ "dat_ky_thuat": true
+}

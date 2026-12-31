@@ -1,0 +1,29 @@
+{
+ "ma": "CT20",
+ "ten": "Tiểu Tốt điều khiển kỳ thủ",
+ "giay": 169.33,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 90.3,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 20.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 71,
+ "may_nghe_duoi_08": [
+  "Sang trái!",
+  "Sang phải!",
+  "Thế phất hai cái?",
+  "Là đuổi muỗi.",
+  "Nước ấy, sai luật ạ.",
+  "Thế trận này, sách nào dạy?",
+  "Sách, sổ lương ạ!",
+  "Trời ơi, sao mái nhà lại có ngón tay?",
+  "Chóng mặt quá. Ta ngồi yên, mà say cả xe!",
+  "Giờ Ngọ. Nghỉ trưa!",
+  "Nghỉ trưa? Con chờ mười chín tập phim rồi!"
+ ],
+ "dat_ky_thuat": true
+}
