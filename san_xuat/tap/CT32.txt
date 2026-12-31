@@ -1,0 +1,152 @@
+TAP CT32 | Tấm thảm long bào
+TIEUDE Ai giẫm hình chữ X lên thảm của vua? Quan Sĩ kêu oan! | Tiểu Tốt Giang Hồ Tập 32 #Shorts
+MOTA Tấm thảm quý trong cung bị giẫm nát thành hình chữ X. Cả triều đình chỉ có quân Sĩ cờ tướng là đi chéo, nên quan Sĩ hết đường chối. Tiểu Tốt rắc bột để soi dấu chân, và tìm ra một dấu tích không phải của chân.
+THE cờ tướng, luật cờ tướng, quân sĩ cờ tướng, sĩ đi chéo, cửu cung cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI GIẪM THẢM VUA? {canh=1 t=2.0}
+
+CANH BC33 {nhac=NH026}
+V NV21 -.7 -3.2 .3 CD054 BC43
+V NV05 1.0 -3.0 -.4 CD028 BC13
+NV21 CD054 BC43: Tấm thảm ba nghìn lạng! Bị giẫm nát, thành hình chữ X! {cam=MQ014}
+NV21 CD030 BC40: Cả triều đình, chỉ có một người, đi chéo! {cam=MQ019}
+- 1.2 NV05 CD021 BC52 {cam=MQ021 vai=NV05 fx=KX011@NV05 sfx=SFX075:.6>.2}
+KE: Và người đó, đang đứng ngay đây. {cam=MQ002 vai=NV21+NV05 sfx=SFX086:.4>1.4}
+
+CANH BC33 {nhac=NH019}
+V NV05 -.8 -3.0 .4 CD046 BC58
+V NV21 .9 -3.0 -.4 CD076 BC16
+NV05 CD046 BC58: Oan quá! Ta quý tấm thảm ấy, hơn cả bộ râu của ta! {vai=NV05+NV21}
+NV21 CD042 BC16: Vậy ngài giải thích đi. Chữ X này, ai vẽ?
+NV05 CD042 BC41: Có thể, là hai người. Mỗi người, đi một đường! {cam=MQ019}
+NV21 CD076 BC35: Hai người, cùng đi giày của ngài? {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.6 .4 CD034 BC06
+V NV05 .9 -1.8 -.4 CD107 BC14
+NV04 CD056 BC07: Thảm ấy, trẫm để dành may long bào! {vai=NV04+NV05}
+NV05 CD107 BC10: Muôn tâu, thần xin thề, thần không giẫm! {cam=MQ016}
+NV04 CD042 BC31: Trước khi mặt trời lặn, không tìm ra kẻ khác, thì khanh, sẽ may cho trẫm! {cam=MQ014}
+NV05 CD028 BC13: Thần đâu có biết may ạ! {cam=MQ019 sfx=SFX086:.5>.9}
+
+CANH BC62 {nhac=NH001}
+V NV05 -.8 -3.0 .4 CD033 BC37
+V NV01 .9 -3.0 -.4 CD015 BC26
+NV05 CD033 BC37: Thám tử Tốt! Cứu ta với! {vai=NV05+NV01}
+NV01 CD042 BC48: Vụ cà rốt, con lấy mười củ. Vụ này, con lấy mười cái bánh! {cam=MQ014}
+NV05 CD058 BC10: Hai mươi cũng được! {cam=MQ019}
+NV01 CD094 BC22: Vậy thì, dẫn đường tới hiện trường! {cam=MQ007 sfx=SFX086:.4>1}
+
+CANH BC33 {nhac=NH006}
+V NV01 0 -3.5 0 CD035 BC56
+V NV05 1.6 -2.7 -.5 CD021 BC15
+NV01 CD035 BC56: Bốn góc, có dấu chân. Ở giữa, cũng có. {cam=MQ016 vai=NV01}
+NV01 CD042 BC41: Năm điểm. Đúng y như năm chỗ quan hay đứng. {cam=MQ019}
+NV05 CD029 BC14: Đừng nói to thế! {cam=MQ014 sfx=SFX086:.6>.6}
+
+CANH BC33 {nhac=NH013}
+V NV01 -.8 -3.3 .4 CD074 BC38
+V NV05 .9 -3.0 -.4 CD021 BC41
+NV01 CD074 BC38: Để con rắc bột mì. Ai đi qua, là hiện hình hết! {vai=NV01+NV05 fx=KX060@-.8,-3.8,.6}
+NV05 CD042 BC16: Bột mì ở đâu ra? {cam=MQ019}
+NV01 CD049 BC52: Dạ, trong túi con, lúc nào cũng có. Phòng khi, gặp được cái bánh chưa chín! {cam=MQ014 sfx=SFX086:.6>2.6}
+
+CANH BC33 {nhac=NH013}
+V NV01 -.8 -3.3 .4 CD099 BC56
+V NV05 .9 -3.0 -.4 CD094 BC22
+NV01 CD035 BC56: Quan giơ đế giày lên, con đo. {cam=MQ016 vai=NV01+NV05}
+NV05 CD106 BC52: Nhanh lên. Ta chỉ giữ thăng bằng được, ba nhịp thở. {cam=MQ014}
+NV01 CD095 BC59: Dấu trên thảm, to gấp đôi giày của quan! {cam=MQ019 fx=KX043@NV01 sfx=SFX111:.5>.4}
+NV05 CD037 BC03: Ta vô tội! Chân ta bé! {cam=MQ007 sfx=SFX010:.7>1.2+SFX086:.6>1.5}
+
+CANH BC62 {nhac=NH027}
+V NV01 -.8 -3.0 .4 CD042 BC56
+V NV21 .9 -3.0 -.4 CD076 BC16
+NV01 CD042 BC56: Vậy hung thủ, là người đi được chéo, mà chân thì to. {vai=NV01+NV21}
+NV21 CD042 BC48: Tượng cũng đi chéo. Chân, cũng to!
+NV01 CD030 BC38: Gọi Tượng! {cam=MQ014 sfx=SFX075:.5>.4}
+
+CANH BC33 {nhac=NH028}
+V NV06 -.6 -3.1 .3 CD021 BC41
+V NV01 1.1 -3.4 -.4 CD099 BC56
+NV06 CD042 BC09: Tôi đi chéo, nhưng mỗi lần, phải đi hẳn hai bước. {vai=NV06+NV01}
+NV01 CD042 BC41: Hai bước chéo, thì có bước vào giữa thảm được không?
+NV06 CD041 BC01: Không. Với lại, cửa cung bé, tôi kẹt từ ngoài cổng. {cam=MQ019 sfx=SFX086:.6>2.6}
+
+CANH BC62 {nhac=NH006}
+V NV01 -.8 -3.0 .4 CD095 BC15
+V NV05 .9 -3.0 -.4 CD028 BC13
+NV01 CD095 BC41: Mã thì nhảy chữ L. Xe thì đi thẳng. Pháo cũng đi thẳng. {vai=NV01+NV05}
+NV05 CD042 BC41: Vậy còn ai, vừa ở trong cung, chân lại to? {cam=MQ019}
+- 1.4 NV01 CD021 BC59 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD049 BC15: Quan ơi. Câu trả lời này, nguy hiểm lắm. {cam=MQ007 sfx=SFX086:.5>1.4}
+
+CANH BC33 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD085 BC01
+V NV01 .9 -3.3 -.4 CD076 BC56
+NV01 CD042 BC16: Bà Hoa giặt đồ trong cung. Bà có thấy ai lạ không? {vai=NV01+NV44}
+NV44 CD042 BC41: Người thì không. Nhưng tuần nào, cũng có một cái áo, dính toàn vụn bánh! {cam=MQ019}
+NV01 CD028 BC12: Áo màu gì ạ? {cam=MQ007}
+NV44 CD049 BC15: Màu đỏ. Thêu rồng. Tôi tưởng, là áo diễn tuồng! {cam=MQ014 sfx=SFX086:.7>1.8}
+
+CANH BC33 {nhac=NH006 troi=dem}
+V NV01 -.6 -3.4 .2 CD035 BC56
+V NV05 .9 -3.0 -.3 CD003 BC14
+KE: Hai người quay lại, soi thật kỹ chính giữa tấm thảm. {cam=MQ035 vai=NV01+NV05}
+NV01 CD035 BC12: Ở giữa, không phải dấu chân. Nó tròn. Và có hai nửa. {cam=MQ019}
+NV05 CD042 BC41: Hai cái nồi à? {cam=MQ007}
+NV01 CD041 BC52: Không ạ. Là dấu của, chỗ người ta vẫn hay ngồi. {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC33 {nhac=NH006 troi=dem}
+V NV05 -.6 -3.2 .2 CD035 BC56
+V NV01 1.0 -3.3 -.4 CD051 BC38
+NV05 CD051 BC41: Còn có cả vụn gì đây. Giòn giòn. {cam=MQ016 vai=NV05+NV01}
+NV01 CD015 BC26: Vụn bánh nướng. Nhân đậu xanh. Mới tối qua! {cam=MQ019 sfx=SFX060:.6>.3}
+NV05 CD028 BC21: Đấy là tang vật! {cam=MQ014 sfx=SFX086:.7>.4}
+
+CANH BC26 {nhac=NH010}
+V NV24 -.8 -3.0 .4 CD095 BC16
+V NV01 .9 -3.2 -.4 CD042 BC56
+NV01 CD042 BC16: Bếp Cả, bánh nướng đậu xanh, mỗi tối, đưa cho ai? {vai=NV01+NV24}
+NV24 CD049 BC15: Không đưa cho ai. Cứ nửa đêm, là tự nhiên mất hai cái. {cam=MQ019}
+NV24 CD049 BC41: Mà lạ lắm. Kẻ trộm, để lại một hạt ngọc, bằng hạt đỗ! {cam=MQ014 fx=KX013@NV24.chest}
+NV01 CD028 BC59: Ngọc, trên rèm mũ! {cam=MQ021 fx=KX011@NV01}
+
+CANH BC33 {nhac=NH006 troi=dem}
+V NV01 -.8 -3.4 .3 CD096 BC56
+V NV05 .9 -3.0 -.3 CD096 BC14
+KE: Đêm ấy, hai người nấp sau cuộn lụa, rình. {cam=MQ028 vai=NV01+NV05 sfx=SFX021:.4}
+NV05 CD049 BC14: Có tiếng chân! Bước rất nặng! {cam=MQ019 sfx=SFX008:.7>.4}
+NV01 CD049 BC15: Có cả tiếng nhai nữa! {cam=MQ007 sfx=SFX060:.7>.5}
+
+CANH BC33 {nhac=NH018 troi=dem}
+V NV04 0 -3.3 0 CD091 BC26
+KE: Giữa tấm thảm ba nghìn lạng, có một người ngồi, ăn vụng. {cam=MQ035 vai=NV04}
+NV04 CD015 BC60: Trong cung, chỗ nào cũng có người nhìn. Chỉ có chỗ này, là yên! {cam=MQ014 fx=KX088@NV04.head}
+NV01 CD050 BC13: Bệ hạ? {cam=MQ016 vai=NV04 sfx=SFX075:.7>.2}
+- 1.2 NV04 CD028 BC27 {cam=MQ021 vai=NV04 fx=KX011@NV04 sfx=SFX086:.6>.5}
+
+CANH BC33 {nhac=NH027 troi=dem}
+V NV04 -.8 -3.3 .4 CD055 BC52
+V NV05 .9 -3.0 -.4 CD054 BC58
+NV05 CD054 BC58: Bệ hạ bắt thần may long bào, mà bệ hạ lại là, là! {vai=NV05+NV04}
+NV04 CD049 BC52: Suỵt! Hoàng hậu bắt trẫm ăn kiêng! {cam=MQ019}
+NV01 CD042 BC16: Nhưng bệ hạ đi thẳng cơ mà. Sao thảm, lại có hình chữ X? {cam=MQ014 vai=NV05}
+NV04 CD042 BC36: Trẫm đi rón rén, bắt chước quan Sĩ. Để có ai thấy, thì nghĩ là khanh ấy! {cam=MQ007 sfx=SFX086:.7>3}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.6 .4 CD059 BC47
+V NV21 .9 -1.8 -.4 CD076 BC16
+NV21 CD076 BC16: Muôn tâu, vụ tấm thảm, thần ghi kết luận thế nào ạ? {vai=NV21+NV04}
+NV04 CD059 BC52: Ghi là, do gió. {cam=MQ014}
+NV21 CD028 BC12: Gió, mà có hai nửa ạ? {cam=MQ019 sfx=SFX086:.7>.7}
+NV04 CD056 BC07: Bãi triều! {cam=MQ007 sfx=SFX058:.8>.2}
+
+CANH BC62 {nhac=NH002}
+V NV05 -.8 -3.0 .4 CD045 BC44
+V NV01 .9 -3.0 -.4 CD015 BC26
+NV05 CD045 BC44: Ta được minh oan rồi. Đây, hai mươi cái bánh! {vai=NV05+NV01}
+NV01 CD015 BC26: Cảm ơn quan. Con ngồi đâu ăn được nhỉ? {cam=MQ014}
+- 1.0 NV05 CD040 BC15 {cam=MQ007 vai=NV05}
+NV05 CD050 BC43: Đừng ngồi lên thảm! {cam=MQ021 sfx=SFX086:.7>.4}
+- 2.4 NV01 CD035 BC25 {cam=MQ016 vai=NV01 fx=KX088@NV01.head}

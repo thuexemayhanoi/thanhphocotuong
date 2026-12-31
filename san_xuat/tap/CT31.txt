@@ -1,0 +1,149 @@
+TAP CT31 | Năm căn nhà của quan Sĩ
+TIEUDE Mua chín căn nhà mà chỉ mở được năm cửa! Sĩ cờ tướng | Tiểu Tốt Giang Hồ Tập 31 #Shorts
+MOTA Sĩ cờ tướng chỉ đi chéo từng bước trong Cửu Cung, nên cả đời chỉ đứng được đúng năm điểm. Cò đất không nói chuyện đó, cứ bán luôn cho quan Sĩ cả chín căn. Nhận nhà xong ông mới biết bốn căn còn lại không bao giờ tới được.
+THE cờ tướng, luật cờ tướng, quân sĩ cờ tướng, sĩ đi như thế nào, cửu cung cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA MUA 9 ĐƯỢC 5! {canh=1 t=2.0}
+
+CANH BC08 {nhac=NH019}
+V NV05 -.6 -3.5 .2 CD053 BC43
+V NV34 1.1 -3.2 -.4 CD049 BC52
+NV05 CD053 BC43: Nhà của ta, ở ngay kia! Mà sao ta không bước tới được? {cam=MQ014}
+NV34 CD049 BC52: Dạ, nhà ấy, để ngắm từ xa ạ! {cam=MQ019}
+KE: Quan Sĩ mua chín căn nhà. Và mất ngủ, vì bốn căn. {cam=MQ035 vai=NV05+NV34 sfx=SFX086:.4>2.2}
+
+CANH BC62 {nhac=NH005}
+V NV34 -.8 -3.0 .4 CD078 BC57
+V NV05 .9 -3.0 -.4 CD021 BC23
+NV34 CD078 BC57: Bẩm quan! Đất trong cung, đất vàng! Cả thiên hạ, chỉ có chín lô! {vai=NV34+NV05}
+NV05 CD028 BC23: Trong Cửu Cung? Ngay cạnh nhà vua? {cam=MQ019}
+NV34 CD095 BC04: Bước ra cửa, là gặp bệ hạ. Mở cửa sổ, cũng gặp bệ hạ! {cam=MQ014}
+NV05 CD042 BC15: Nghe, hơi thiếu riêng tư nhỉ. {cam=MQ007 sfx=SFX086:.5>1.2}
+
+CANH BC62 {nhac=NH005}
+V NV34 -.8 -3.0 .4 CD099 BC57
+V NV05 .9 -3.0 -.4 CD042 BC48
+NV34 CD099 BC57: Mua một căn, một trăm lạng. Mua cả chín căn, tám trăm lạng! {vai=NV34+NV05}
+NV05 CD095 BC48: Mua chín, thì lời một trăm lạng. {cam=MQ019}
+NV34 CD049 BC04: Quan lớn tính giỏi quá! {cam=MQ007}
+NV05 CD058 BC22: Ta lấy hết! Gói lại cả chín căn cho ta! {cam=MQ014 sfx=SFX056:.7>1.4}
+
+CANH BC16 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV05 .9 -3.3 -.4 CD060 BC47
+NV05 CD060 BC47: Từ hôm nay, ta là chủ của chín căn nhà! {vai=NV05+NV01}
+NV01 CD042 BC41: Quan ơi, quan có xem kỹ đường vào chưa ạ?
+NV05 CD023 BC17: Đường trong cung, ta đi ba mươi năm rồi! {cam=MQ019}
+NV01 CD042 BC31: Vâng. Nhưng mà, đi kiểu gì cơ ạ? {cam=MQ007 sfx=SFX086:.4>1.4}
+
+CANH BC08 {nhac=NH018}
+V NV05 0 -3.5 0 CD060 BC23
+V NV34 1.7 -2.6 -.5 CD021 BC02
+KE: Hôm nhận nhà, quan mang theo, chín cái chìa khoá. {cam=MQ036 vai=NV05 sfx=SFX048:.4>1.4}
+NV05 CD030 BC38: Căn thứ nhất, ở góc này. Bước chéo một cái! {cam=MQ014 fx=KX097@0,-3.5,.03 sfx=SFX105:.6>1.4}
+NV05 CD037 BC03: Mở được! Căn thứ hai, ở chính giữa, cũng mở được! {cam=MQ019}
+
+CANH BC08 {nhac=NH018}
+V NV05 0 -3.5 0 CD002 BC22
+NV05 CD095 BC22: Ba căn ở ba góc còn lại, chéo, chéo, chéo! {cam=MQ033 fx=KX097@0,-3.5,.03 sfx=SFX105:.6>1.2}
+NV05 CD094 BC22: Năm căn, trong một buổi sáng! Ai bảo quan văn là yếu! {cam=MQ014}
+- 1.0 NV05 CD045 BC44 {cam=MQ019 vai=NV05 fx=KX009@NV05}
+
+CANH BC08 {nhac=NH027}
+V NV05 0 -3.5 0 CD040 BC41
+V NV34 1.7 -2.6 -.5 CD003 BC31
+NV05 CD040 BC41: Còn bốn căn, nằm ở bốn cạnh. Bước chéo sang nào! {cam=MQ014}
+- 1.1 NV05 CD010 BC38 {cam=MQ033 vai=NV05 fx=KX096@.8,-3.5,.03 sfx=SFX104:.7>.4}
+NV05 CD028 BC13: Ơ. Lại về đúng căn cũ! {cam=MQ019 sfx=SFX086:.5>.8}
+
+CANH BC08 {nhac=NH009}
+V NV24 -.8 -3.2 .4 CD098 BC41
+V NV05 .9 -3.4 -.4 CD050 BC43
+KE: Khổ nhất là, đồ đạc của quan, thợ đã khiêng hết vào bốn căn kia. {cam=MQ036 vai=NV24+NV05}
+NV24 CD042 BC41: Quan ơi, cái giường của quan, nằm ở căn thứ sáu! {vai=NV24+NV05}
+NV05 CD050 BC43: Đêm nay, ta ngủ ở đâu? {cam=MQ014}
+NV24 CD030 BC31: Căn thứ hai, có cái thớt, nằm cũng được ạ! {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC08 {nhac=NH027}
+V NV05 0 -3.5 0 CD067 BC39
+KE: Ông thử bên trái. Rồi thử bên phải. Rồi thử nhắm mắt. {cam=MQ035 vai=NV05}
+NV05 CD069 BC39: Chéo một cái, rồi chéo thêm cái nữa! {cam=MQ018 sfx=SFX107:.5>1}
+NV05 CD054 BC10: Vẫn là năm căn ấy! Bốn căn kia, nhìn thấy, mà không vào được! {cam=MQ021 fx=KX020@NV05}
+
+CANH BC62 {nhac=NH013}
+V NV01 -.8 -3.0 .4 CD095 BC01
+V NV05 .9 -3.0 -.4 CD102 BC09
+NV01 CD095 BC01: Con vẽ ra, quan xem nhé. Cửu Cung, có chín điểm. {vai=NV01+NV05}
+NV01 CD030 BC01: Quan đi chéo từng bước. Nên chỉ chạm tới bốn góc, với ở giữa. {cam=MQ014 fx=KX018@0,-3.6,.03}
+NV05 CD028 BC59: Vậy là cả đời ta, chỉ có năm chỗ đứng? {cam=MQ019}
+NV01 CD032 BC54: Dạ. Đủ cho năm cái ghế ạ. {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC16 {nhac=NH003}
+V NV05 -.8 -3.3 .4 CD022 BC07
+V NV34 .9 -3.3 -.4 CD032 BC49
+NV05 CD022 BC07: Cò đất! Trả lại tiền cho ta! {vai=NV05+NV34 fx=KX010@NV05}
+NV34 CD042 BC49: Bẩm, nhà tốt, giấy tờ đủ, có dột chỗ nào đâu ạ?
+NV05 CD054 BC58: Nhà của ta, mà ta không bước vào được! {cam=MQ014}
+NV34 CD095 BC04: Thì quan sẽ không bao giờ phải quét dọn! {cam=MQ019 sfx=SFX086:.6>1.4}
+
+CANH BC16 {nhac=NH005}
+V NV05 -.8 -3.3 .4 CD023 BC48
+V NV34 .9 -3.3 -.4 CD099 BC57
+NV34 CD099 BC57: Hay là, tôi rao bán lại hộ quan, bốn căn ấy? {vai=NV34+NV05}
+NV05 CD042 BC41: Nhà không vào được, thì ai mà mua?
+NV34 CD049 BC04: Quan cứ để tôi. Nhà nào, cũng có cái hay của nó! {cam=MQ007}
+
+CANH BC18 {nhac=NH009}
+V NV34 0 -3.5 0 CD078 BC57
+V NV44 -1.6 -2.6 .5 CD021 BC12
+V NV26 1.6 -2.6 -.5 CD021 BC12
+NV34 CD078 BC57: Bán bốn căn nhà trong cung! Đặc biệt, quan Sĩ không bao giờ ghé! {cam=MQ014}
+NV44 CD028 BC13: Không bao giờ có quan ghé? {cam=MQ019}
+NV26 CD031 BC57: Tôi mua! Bao nhiêu cũng mua! {cam=MQ005 sfx=SFX084:.7>.6}
+NV34 CD050 BC04: Hai trăm lạng một căn! Giá gấp đôi! {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC08 {nhac=NH010}
+V NV26 -.8 -3.4 .4 CD060 BC03
+V NV05 .9 -3.4 -.4 CD053 BC09
+KE: Hàng xóm mới dọn tới, mở tiệc suốt ba ngày. {cam=MQ036 vai=NV26+NV05 sfx=SFX064:.6}
+NV26 CD031 BC49: Quan Sĩ, sang đây, uống chén rượu mừng tân gia! {vai=NV26+NV05}
+NV05 CD053 BC10: Ta có sang được đâu! {cam=MQ019}
+NV26 CD025 BC03: Tôi biết. Nên tôi mới mời! {cam=MQ014 sfx=SFX086:.7>.8}
+
+CANH BC62 {nhac=NH019}
+V NV05 -.8 -3.0 .4 CD026 BC58
+V NV21 .9 -3.0 -.4 CD076 BC16
+NV05 CD054 BC58: Nhà có ta, thì một trăm. Nhà không có ta, thì hai trăm! {vai=NV05+NV21}
+NV21 CD076 BC31: Để tôi ghi lại. Quan Sĩ, làm giảm giá đất một nửa. {cam=MQ019 sfx=SFX086:.7>2}
+NV05 CD043 BC10: Đừng có ghi! {cam=MQ014}
+
+CANH BC08 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD022 BC16
+V NV05 .9 -3.2 -.4 CD107 BC14
+NV04 CD042 BC16: Quan Sĩ. Trẫm nghe nói, khanh vừa mua, chín cái giao điểm của trẫm? {vai=NV04+NV05}
+NV05 CD107 BC14: Muôn tâu, thần, thần chỉ mua để giữ hộ bệ hạ ạ! {cam=MQ016}
+NV04 CD028 BC12: Thế trẫm đang đứng, là đứng trên đất của ai? {cam=MQ019}
+NV05 CD032 BC52: Dạ, bệ hạ đang đứng, trên phòng khách nhà thần ạ. {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC08 {nhac=NH005}
+V NV04 -.8 -3.4 .4 CD042 BC48
+V NV05 .9 -3.2 -.4 CD029 BC15
+NV04 CD042 BC48: Trẫm đi được cả chín điểm. Vậy thì, chín căn ấy, để trẫm ở! {vai=NV04+NV05}
+NV05 CD028 BC13: Thế còn tám trăm lạng của thần? {cam=MQ019}
+NV04 CD059 BC02: Coi như, khanh đóng tiền thuê đất, ba mươi năm qua! {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC16 {nhac=NH006}
+V NV34 0 -3.6 0 CD058 BC22
+V NV01 1.5 -2.7 -.5 CD021 BC16
+KE: Còn người bán đất, thì đang đếm bạc. {cam=MQ028 vai=NV34 sfx=SFX055:.6}
+NV34 CD095 BC22: Bán chín căn cho quan. Bán lại bốn căn cho dân. Một mảnh đất, bán hai lần! {cam=MQ019}
+NV01 CD042 BC16: Mà đất ấy, vốn là của vua mà? {cam=MQ014}
+NV34 CD004 BC43 -.3: Trời, tối rồi! Tôi về nhé! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.6>.6}
+
+CANH BC19 {nhac=NH026}
+V NV34 -.8 -3.0 .4 CD078 BC04
+V NV14 .9 -2.8 -.4 CD014 BC16
+KE: Tối hôm ấy, ông có một căn nhà mới. {cam=MQ035 vai=NV34+NV14 sfx=SFX041:.6}
+NV34 CD078 BC04: Anh lính ơi! Căn này yên tĩnh, có người gác, tường dày! Anh có mua không? {vai=NV34+NV14}
+NV14 CD042 BC24: Bao nhiêu? {cam=MQ019 sfx=SFX086:.7>.4}
+- 2.4 NV34 CD095 BC57 {cam=MQ007 vai=NV34}

@@ -141,4 +141,4 @@ V NV47 0 -3.9 .2 GA002 BC60 {z=.42}
 NV41 CD026 BC10: Gạo đâu hết rồi? Còn đúng một hạt! {vai=NV41 cam=MQ005}
 NV01 CD024 BC41: Hóa ra. Ba năm nay, nó ngủ cạnh đầu giường ta, là để canh cái rương này. {cam=MQ007 sfx=SFX017:.6>2.2}
 NV01 CD049 BC04: Đi đâu cũng phải kiểm hành lý trước nhé bà con. Và đừng nhờ con gà giữ gạo! {cam=MQ019 sfx=SFX086:.4>2}
-- 4.6 NV01 CD031 BC30 {cam=MQ004 vai=NV01}
+- 7.4 NV01 CD031 BC30 {cam=MQ004 vai=NV01}

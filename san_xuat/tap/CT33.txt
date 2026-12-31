@@ -1,0 +1,161 @@
+TAP CT33 | Bữa cơm cách một bước
+TIEUDE Bát cơm ngay cạnh mà quan Sĩ không ăn được! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 33 #Shorts
+MOTA Sĩ cờ tướng chỉ được đi chéo, nên bát cơm nằm sát ngay bên cạnh lại là thứ xa nhất đời. Đi vòng qua bốn góc cung vẫn không tới. Tiểu Tốt nghĩ ra cách xoay cái bàn, và mọi chuyện bắt đầu xoay theo.
+THE cờ tướng, luật cờ tướng, quân sĩ cờ tướng, sĩ đi chéo, cửu cung cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CƠM Ở NGAY CẠNH! {canh=1 t=2.0}
+
+CANH BC08 {nhac=NH027}
+V NV05 -.5 -3.5 .4 CD053 BC24
+V NV01 1.6 -2.6 -.5 CD021 BC12
+NV05 CD053 BC24: Bát cơm của ta. Cách có một bước, mà không với tới! {cam=MQ014 vat=DC034@.9,-3.4,0,.9+DC067@.9,-3.5,.62,.9}
+- 1.1 NV05 CD053 BC10 {cam=MQ019 vai=NV05 sfx=SFX119:.8 vat=DC034@.9,-3.4,0,.9+DC067@.9,-3.5,.62,.9}
+KE: Quan Sĩ sắp khóc, vì một bát cơm, nằm ngay bên cạnh. {cam=MQ035 vai=NV05 vat=DC034@.9,-3.4,0,.9+DC067@.9,-3.5,.62,.9 sfx=SFX086:.4>2.4}
+
+CANH BC26 {nhac=NH010}
+V NV24 -.8 -3.0 .4 CD098 BC02
+V NV05 .9 -3.0 -.4 CD021 BC24
+KE: Trưa nay, bếp có món thịt kho tàu, quan thích nhất. {cam=MQ028 vai=NV24+NV05 fx=KX089@-.8,-3.5,.8}
+NV24 CD098 BC02: Cơm quan Sĩ, tôi đặt trong cung, ngay cạnh chỗ quan đứng! {vai=NV24+NV05}
+NV05 CD037 BC23: Ngay cạnh à? Thế thì, chỉ cần một bước! {cam=MQ014 sfx=SFX086:.4>1.6}
+
+CANH BC08 {nhac=NH018}
+V NV05 -.3 -3.5 .3 CD002 BC60
+NV05 CD042 BC24: Cơm nóng, thịt kho, dưa chua. Đời làm quan, chỉ mong có thế! {cam=MQ014}
+NV05 CD001 BC23: Bước sang nào. Một bước thôi! {cam=MQ033}
+- 1.0 NV05 CD028 BC13 {cam=MQ019 vai=NV05 fx=KX096@.5,-3.5,.03 sfx=SFX104:.8}
+NV05 CD054 BC43: Chân ta! Nó chỉ chịu đi chéo! {cam=MQ021}
+
+CANH BC08 {nhac=NH019}
+V NV05 -.8 -3.5 .4 CD042 BC56
+V NV01 .9 -3.4 -.4 CD015 BC26
+NV01 CD042 BC41: Quan ơi, cơm ở bên kia. Sao quan lại đi về phía này? {vai=NV01+NV05}
+NV05 CD095 BC48: Ta đang đi vòng. Chéo lên một bước, rồi chéo xuống một bước! {cam=MQ014 fx=KX097@-.8,-3.5,.03}
+NV01 CD095 BC16: Thế thì, tới chỗ nào ạ? {cam=MQ019}
+NV05 CD028 BC41: Tới, tới đúng bên kia cái bàn! {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC08 {nhac=NH027}
+V NV05 0 -3.5 0 CD011 BC24
+KE: Ông đi hết cả bốn góc cung. Ở góc nào, cũng ngửi thấy mùi thịt kho. {cam=MQ035 vai=NV05 fx=KX089@.7,-3.4,.8}
+NV05 CD045 BC42: Góc đông, cách hai bước. Góc tây, cũng cách hai bước! {cam=MQ014}
+NV05 CD026 BC10: Đứng ở giữa, thì cách có một. Mà một bước ấy, lại là bước thẳng! {cam=MQ019 fx=KX020@NV05 sfx=SFX119:.7>1}
+
+CANH BC08 {nhac=NH009}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV05 .9 -3.4 -.4 CD053 BC24
+NV01 CD031 BC02: Hay là, quan với tay sang? {vai=NV01+NV05}
+NV05 CD053 BC39: Với rồi! Thiếu đúng một gang! {cam=MQ014}
+NV01 CD042 BC56: Thế quan nằm ra, rồi với?
+NV05 CD023 BC47: Ta là quan nhất phẩm! Ta không nằm ra đất! {cam=MQ019}
+- .9 NV05 CD021 BC31 {cam=MQ006 vai=NV05 fx=KX083@NV05 sfx=SFX119:.7}
+NV05 CD035 BC36: Có ai nhìn không? {cam=MQ007 sfx=SFX086:.6>.8}
+
+CANH BC08 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD042 BC01
+V NV05 .9 -3.4 -.4 CD045 BC09
+NV02 CD042 BC01: Quan đứng ở điểm giữa. Cơm, ở điểm cạnh. {vai=NV02+NV05}
+NV02 CD030 BC01: Hai loại điểm ấy, khác nhau. Đi chéo cả đời, cũng không gặp! {cam=MQ014 fx=KX018@0,-3.6,.03}
+NV05 CD054 BC10: Nghe, như chuyện tình buồn vậy! {cam=MQ019 fx=KX044@NV05 sfx=SFX086:.6>1}
+
+CANH BC08 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD015 BC26
+V NV05 .9 -3.4 -.4 CD032 BC24
+NV04 CD015 BC26: Quan Sĩ, sao không ăn đi? Thịt kho hôm nay, ngon lắm! {vai=NV04+NV05}
+NV05 CD032 BC37: Muôn tâu, bệ hạ đi thẳng được. Bệ hạ, bưng hộ thần bát cơm với ạ!
+NV04 CD042 BC16: Vua, mà đi bưng cơm à? {cam=MQ014}
+NV04 CD059 BC02: Thôi được. Để trẫm, ăn hộ cho nhanh! {cam=MQ019 sfx=SFX086:.7>1.4}
+
+CANH BC08 {nhac=NH003}
+V NV05 -.8 -3.4 .4 CD054 BC43
+V NV04 .9 -3.4 -.4 CD015 BC26
+NV05 CD053 BC43: Miếng thịt to nhất! Bệ hạ ăn mất, miếng thịt to nhất rồi! {cam=MQ014}
+NV04 CD015 BC26: Khanh đừng lo. Vẫn còn miếng mỡ. {cam=MQ019 fx=KX088@NV04.head sfx=SFX060:.7}
+- 1.0 NV05 CD057 BC10 {cam=MQ002 vai=NV05 sfx=SFX110:.6}
+
+CANH BC08 {nhac=NH018}
+V NV21 -.8 -3.4 .4 CD076 BC56
+V NV05 .9 -3.4 -.4 CD102 BC10
+NV21 CD076 BC16: Quan Sĩ khóc giữa sân chầu. Lý do, ghi là gì ạ? {vai=NV21+NV05}
+NV05 CD026 BC10: Ghi là, thương dân đói khổ!
+NV21 CD042 BC31: Dân nào ạ?
+NV05 CD030 BC58: Dân này! Dân ở trong bụng ta! {cam=MQ019 sfx=SFX119:.7>.6+SFX086:.6>1.6}
+
+CANH BC62 {nhac=NH019}
+V NV01 -.8 -3.0 .4 CD042 BC56
+V NV05 .9 -3.0 -.4 CD102 BC10
+NV01 CD042 BC56: Quan không tới được với cơm. {vai=NV01+NV05}
+NV01 CD049 BC59: Thì để con, xoay cái bàn! Cơm đang ở cạnh, xoay một góc, là sang góc chéo! {cam=MQ014 fx=KX043@NV01 sfx=SFX111:.5}
+NV05 CD037 BC23: Thiên tài! Xoay ngay! Xoay khi thịt còn nóng! {cam=MQ019}
+
+CANH BC08 {nhac=NH001}
+V NV01 1.0 -3.3 -.5 CD066 BC39
+V NV05 -.8 -3.5 .4 CD050 BC23
+NV05 CD050 BC23: Xoay sang trái! Nữa! Thêm tí nữa! {cam=MQ014}
+NV01 CD066 BC39: Bàn này, làm bằng gỗ gì, mà nặng như voi thế! {cam=MQ018 sfx=SFX113:.8}
+NV05 CD044 BC03: Đúng rồi! Dừng! Cơm nằm ở góc chéo rồi! {cam=MQ019}
+
+CANH BC08 {nhac=NH029}
+V NV05 0 -3.5 .3 CD002 BC60
+NV05 CD055 BC60: Bây giờ, một bước chéo. Đường đường chính chính! {cam=MQ014 fx=KX097@0,-3.5,.03}
+NV05 CD002 BC38 .5: Tới đây, bát cơm của ta! {cam=MQ033 sfx=SFX105:.7>.5}
+- 1.2 NV05 CD021 BC23 {cam=MQ019 vai=NV05 sfx=SFX086:.4>.6}
+
+CANH BC08 {nhac=NH026}
+V NV05 -.4 -3.5 .4 CD098 BC23
+V NV01 1.3 -3.0 -.5 CD067 BC43
+NV05 CD031 BC24: Giơ đũa lên. Miếng đầu tiên, dành cho dưa chua! {cam=MQ014}
+- 1.0 NV01 CD028 BC43 {cam=MQ019 vai=NV01 sfx=SFX113:.9}
+NV01 CD067 BC43: Quan ơi! Cái bàn, nó còn trớn! Nó vẫn đang xoay! {cam=MQ018}
+NV05 CD053 BC43: Dừng lại! Đừng xoay nữa! {cam=MQ021 sfx=SFX107:.7>.4}
+
+CANH BC08 {nhac=NH027}
+V NV05 -.8 -3.5 .4 CD113 BC42
+V NV01 .9 -3.3 -.4 CD045 BC42
+KE: Bàn xoay một vòng. Cơm đi qua mặt ông, bốn lần. {cam=MQ035 vai=NV05+NV01}
+NV05 CD026 BC10: Nó vẫy tay chào ta! Ta thấy, miếng thịt nó vẫy tay chào ta! {cam=MQ019 fx=KX008@NV05 sfx=SFX086:.6>1.8}
+NV01 CD041 BC54: Lại dừng, ở đúng chỗ cũ rồi ạ. {cam=MQ007 sfx=SFX110:.6>1}
+
+CANH BC08 {nhac=NH010}
+V NV24 -.8 -3.2 .4 CD022 BC16
+V NV05 .9 -3.4 -.4 CD057 BC09
+NV24 CD042 BC16: Quan chê cơm tôi nấu à? Sao nãy giờ, chưa đụng đũa? {vai=NV24+NV05}
+NV05 CD031 BC10: Bếp Cả! Lần sau, đặt chéo! Đặt chéo cho ta! {cam=MQ014}
+NV24 CD028 BC12: Có thế thôi, mà quan không nói sớm! {cam=MQ019 sfx=SFX086:.6>1.2}
+
+CANH BC26 {nhac=NH019}
+V NV24 -.8 -3.0 .4 CD095 BC16
+V NV01 .9 -3.2 -.4 CD091 BC26
+NV24 CD042 BC16: Tiểu Tốt. Sao lần nào, quan Sĩ không ăn được, thì cậu cũng no? {vai=NV24+NV01}
+NV01 CD060 BC52: Dạ, em thương quan. Em ăn, mà nước mắt cứ rơi! {cam=MQ019 fx=KX020@NV01}
+NV24 CD030 BC40: Rơi vì ớt! Cậu đang nhai ớt của tôi! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC08 {nhac=NH029}
+V NV24 -.9 -3.2 .4 CD098 BC02
+V NV05 .8 -3.5 -.4 CD037 BC03
+NV24 CD098 BC02: Đây! Cơm mới, đặt đúng góc chéo! {vai=NV24+NV05}
+NV05 CD002 BC03: Một bước. Tới rồi! Ta tới rồi! {cam=MQ033 fx=KX097@.8,-3.5,.03 sfx=SFX105:.7>.7}
+NV05 CD047 BC45: Ngon quá. Từ sáng tới giờ, ta đi mười hai nước, mới được ăn một miếng! {cam=MQ019 fx=KX042@NV05}
+
+CANH BC08 {nhac=NH026}
+V NV05 -.8 -3.5 .4 CD047 BC26
+V NV01 .9 -3.3 -.4 CD021 BC31
+NV05 CD040 BC24: Tiểu Tốt! Còn bát canh đâu? {vai=NV05+NV01}
+NV01 CD030 BC52: Dạ, Bếp Cả để kia ạ. Ngay cạnh quan. {cam=MQ014}
+- 1.2 NV05 CD021 BC59 {cam=MQ006 vai=NV05 fx=KX083@NV05}
+NV05 CD054 BC43: Ngay cạnh? Lại ngay cạnh à! {cam=MQ021 sfx=SFX086:.7>.8}
+
+CANH BC62 {nhac=NH017}
+V NV04 -.8 -3.0 .4 CD099 BC02
+V NV05 .9 -3.0 -.4 CD032 BC23
+NV04 CD099 BC02: Trẫm nghĩ rồi. Từ nay, cơm của quan Sĩ, đặt ở cả bốn góc! {vai=NV04+NV05}
+NV05 CD107 BC45: Đội ơn bệ hạ! Thần đi hướng nào, cũng có cơm! {cam=MQ014}
+NV04 CD042 BC41: Còn món tráng miệng, thì trẫm để ở cạnh. {cam=MQ019 sfx=SFX086:.7>1.2}
+NV05 CD028 BC13: Bệ hạ! {cam=MQ021}
+
+CANH BC08 {nhac=NH034}
+V NV01 -.7 -3.4 .2 CD047 BC60
+V NV05 1.0 -3.5 -.4 CD102 BC10
+NV01 CD047 BC60: Để con ăn hộ quan bát canh, cho nó khỏi nguội. {vai=NV01+NV05 sfx=SFX062:.8>1}
+NV05 CD026 BC10: Ngươi đi ngang được, là nhờ qua sông. Ngày mai, ta cũng xin qua sông! {cam=MQ019}
+NV01 CD042 BC31: Quan không ra khỏi cung được mà. {cam=MQ007 sfx=SFX086:.7>1}
+- 2.4 NV05 CD057 BC42 {cam=MQ016 vai=NV05 sfx=SFX110:.5>.3}
