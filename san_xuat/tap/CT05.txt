@@ -53,7 +53,7 @@ NV30 CD046 BC07: Tôi là bác cả! Tôi phải đứng đầu!
 NV44 CD030 BC07: Đứng đầu cái gì! Lùi ra sau cho bà!
 NV24 CD046 BC47: Xếp hàng đi! Ai nặng nhất thì đứng giữa!
 NV44 CD028 BC06: Anh bảo ai nặng nhất? {cam=MQ019 fx=KX010@NV44}
-KE: Bốn người chắn chung một đường. Đứng thẳng tắp như đũa trong ống. {cam=MQ012 goc=1.0 vai=NV44 xa=1.2 sfx=SFX084:.4}
+KE: Bốn người chắn chung một đường. Đứng thẳng tắp như đũa trong ống. {cam=MQ036 vai=NV44 sfx=SFX084:.4}
 
 CANH BC18 {nhac=NH003}
 V NV03 -.8 -3.4 .5 CD046 BC43

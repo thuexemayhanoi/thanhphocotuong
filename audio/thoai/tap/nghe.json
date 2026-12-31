@@ -2665,5 +2665,26 @@
   "giong": "Thái Sơn",
   "khop": 0.89,
   "may_nghe": "Cần giặt áo bờ bên kia, ta canh gác bờ bên này, ngay nào cũng vỡ tay 1 cái."
+ },
+ "d071a9fc3d": {
+  "tap": "CT06",
+  "loi": "Thế hai người nói chuyện kiểu gì? Sông rộng thế cơ mà?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.92,
+  "may_nghe": "Thế hai người nói chuyện kiểu gì, xong rộng thế cơ mà."
+ },
+ "90ffc5f52f": {
+  "tap": "CT06",
+  "loi": "Hét! Cả làng đều biết hết chuyện của hai ta!",
+  "giong": "Thái Sơn",
+  "khop": 0.95,
+  "may_nghe": "Cả lạng đều biết hết chuyện của hai ta."
+ },
+ "28a752ef60": {
+  "tap": "CT06",
+  "loi": "Em ngồi ngay cạnh anh mà. Hét nhỏ thôi!",
+  "giong": "Quốc Tuấn",
+  "khop": 0.89,
+  "may_nghe": "Em ngồi ngay cách anh mà, hết nhỏ thôi!"
  }
 }
