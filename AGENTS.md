@@ -9,6 +9,13 @@
 - Một mã tài sản là một thiết kế riêng. Đổi màu hay đổi tên không tính là tài sản mới.
 - Không ghi PASS khi thiếu ảnh kiểm. Âm thanh chưa có người nghe thì giữ HOLD dù số đo đạt.
 
+## Tiếng (chủ kênh yêu cầu 31/12/2026)
+- Lời luôn đứng trước, nhạc nền phải nhỏ. `scripts/ghep.py` đặt nhạc thấp hơn lời 24 dB khi có người nói và 15 dB khi nghỉ, đo ở dải tiếng nói; dưới 20 dB thì dừng, không xuất phim.
+- Giọng theo công thức kênh bi-video: khoảng 5,08 chữ mỗi giây, nghỉ trong câu tối đa 0,26 giây, −15 LUFS. Chạy `python engine/am/giong.py` sau khi có WAV mới từ TTS. Bản gốc giữ ở `audio/thoai/goc/`.
+- Tăng tốc tối đa 1,25 lần. Whisper nghe không ra lời thì đọc lại bằng seed khác, không tăng tốc thêm.
+- Đổi tốc độ lời là phải quay lại các khung có người nói để khớp môi.
+- Chỉ sửa tiếng, giữ hình: `python scripts/ghep.py CL01 --tieng 1`.
+
 ## Nơi đặt đồ
 | Thư mục | Nội dung |
 |---|---|

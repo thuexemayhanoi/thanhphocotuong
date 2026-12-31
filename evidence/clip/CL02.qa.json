@@ -4,9 +4,10 @@
  "giay": 12.0,
  "kich_thuoc": "1080x1920",
  "fps": "30/1",
- "lufs": -13.9,
- "dinh_db": -2.0,
- "loi_tren_nen_db": 11.7,
+ "lufs": -14.0,
+ "dinh_db": -3.0,
+ "loi_tren_nhac_db": 24.0,
+ "loi_tren_sfx_db": 21.6,
  "khung_den": 0,
  "dung_hinh": 0
 }

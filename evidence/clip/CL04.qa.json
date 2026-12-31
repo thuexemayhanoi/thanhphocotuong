@@ -5,8 +5,9 @@
  "kich_thuoc": "1080x1920",
  "fps": "30/1",
  "lufs": -14.0,
- "dinh_db": -1.5,
- "loi_tren_nen_db": 10.7,
+ "dinh_db": -1.6,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 20.5,
  "khung_den": 0,
  "dung_hinh": 0
 }

@@ -25,11 +25,11 @@ Sinh tự động bởi `scripts/lap_matrix.py`. Nhánh làm việc: `production
 PASS nghĩa là có ảnh kiểm trong `evidence/` và điểm từ 7 trở lên. Âm thanh, nhạc và giọng đọc đã đạt số đo nhưng chưa có người nghe nên giữ HOLD. Lý do từng món HOLD nằm ở `QA-REPORT.xlsx`.
 
 ## Clip mẫu
-- CL01 Tiểu Tốt vừa đi vừa ăn bánh bao: 11.5 giây, -14.0 LUFS, đỉnh -1.5 dB, khung đen 0
-- CL02 Mã Tiểu Thư bị gà con chặn chân: 12.0 giây, -13.9 LUFS, đỉnh -2.0 dB, khung đen 0
-- CL03 Pháo Đại Ca tìm người làm ngòi: 12.5 giây, -14.0 LUFS, đỉnh -1.4 dB, khung đen 0
-- CL04 Hai vị Tướng đối diện nhau: 12.5 giây, -14.0 LUFS, đỉnh -1.5 dB, khung đen 0
-- CL05 Tiểu Tốt vượt sông lần đầu đi ngang: 12.5 giây, -14.0 LUFS, đỉnh -1.5 dB, khung đen 0
+- CL01 Tiểu Tốt vừa đi vừa ăn bánh bao: 11.5 giây, -14.1 LUFS, đỉnh -1.8 dB, khung đen 0
+- CL02 Mã Tiểu Thư bị gà con chặn chân: 12.0 giây, -14.0 LUFS, đỉnh -3.0 dB, khung đen 0
+- CL03 Pháo Đại Ca tìm người làm ngòi: 12.5 giây, -13.9 LUFS, đỉnh -2.4 dB, khung đen 0
+- CL04 Hai vị Tướng đối diện nhau: 12.5 giây, -14.0 LUFS, đỉnh -1.6 dB, khung đen 0
+- CL05 Tiểu Tốt vượt sông lần đầu đi ngang: 12.5 giây, -14.3 LUFS, đỉnh -1.8 dB, khung đen 0
 
 ## Lệnh chạy tiếp
 ```bash

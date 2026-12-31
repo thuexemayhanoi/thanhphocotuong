@@ -1,0 +1,93 @@
+[
+ {
+  "ma": "C1a",
+  "nhanh": 1.22,
+  "giay": 1.57,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.1
+ },
+ {
+  "ma": "C1b",
+  "nhanh": 1.17,
+  "giay": 1.97,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.33
+ },
+ {
+  "ma": "C2a",
+  "nhanh": 1.25,
+  "giay": 1.68,
+  "chu_moi_giay": 4.76,
+  "chu_moi_giay_cu": 3.67
+ },
+ {
+  "ma": "C2b",
+  "nhanh": 1.25,
+  "giay": 2.98,
+  "chu_moi_giay": 4.69,
+  "chu_moi_giay_cu": 3.43
+ },
+ {
+  "ma": "C3a",
+  "nhanh": 1.25,
+  "giay": 2.63,
+  "chu_moi_giay": 4.18,
+  "chu_moi_giay_cu": 2.99
+ },
+ {
+  "ma": "C3b",
+  "nhanh": 1.08,
+  "giay": 1.77,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.33
+ },
+ {
+  "ma": "C3c",
+  "nhanh": 1.25,
+  "giay": 1.8,
+  "chu_moi_giay": 3.89,
+  "chu_moi_giay_cu": 2.71
+ },
+ {
+  "ma": "C4a",
+  "nhanh": 1.04,
+  "giay": 1.57,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.55
+ },
+ {
+  "ma": "C4b",
+  "nhanh": 1.25,
+  "giay": 1.21,
+  "chu_moi_giay": 4.14,
+  "chu_moi_giay_cu": 2.84
+ },
+ {
+  "ma": "C4c",
+  "nhanh": 1.24,
+  "giay": 1.18,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 3.41
+ },
+ {
+  "ma": "C4d",
+  "nhanh": 1.16,
+  "giay": 0.79,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.4
+ },
+ {
+  "ma": "C5a",
+  "nhanh": 1.19,
+  "giay": 1.77,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.27
+ },
+ {
+  "ma": "C5b",
+  "nhanh": 1.12,
+  "giay": 1.38,
+  "chu_moi_giay": 5.08,
+  "chu_moi_giay_cu": 4.17
+ }
+]
