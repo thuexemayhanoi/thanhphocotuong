@@ -134,7 +134,7 @@ V NV06 -.8 -3.3 .4 CD002 BC38
 V NV12 .9 -3.4 -.4 CD018 BC38
 NV12 CD018 BC38: Đứng lại! Ta tới đây! {vai=NV12+NV06}
 NV06 CD094 BC22: Mắt ta, sáng cả bốn rồi! Nhảy! {cam=MQ014 fx=KX018@-.8,-3.3,.03}
-- 1.2 NV06 CD037 BC23 {cam=MQ036 vai=NV06 sfx=SFX108:.8 rung=.15,1.0 fx=KX061@-.8,-3.3,.03}
+- 1.2 NV06 CD037 BC23 {cam=MQ036 vai=NV06 sfx=SFX108:.8 rung=.15,1.0}
 NV12 CD038 BC42: Ơ, hụt rồi! {cam=MQ019 sfx=SFX093:.8>.3}
 
 CANH BC28 {nhac=NH010}

@@ -1,0 +1,170 @@
+TAP CT56 | Ngày hai phe đổi màu áo
+TIEUDE Cả hai phe đều mặc áo đỏ thì phân biệt kiểu gì? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 56 #Shorts
+MOTA Một mẻ nhuộm nhầm khiến cả quân Đỏ lẫn quân Đen đều đỏ rực. May mà Tốt cờ tướng chỉ có một hướng tiến, không bao giờ đi lùi, nên cứ nhìn hướng chân là biết ngay ai thuộc phe nào.
+THE cờ tướng, luật cờ tướng, quân tốt cờ tướng, tốt không đi lùi, quân đỏ quân đen, hướng đi của tốt, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI LÀ PHE MÌNH? {canh=1 t=2.0}
+
+CANH BC16 {nhac=NH026}
+V NV01 -.8 -3.4 .4 CD028 BC13
+V NV14 .9 -3.4 -.4 CD028 BC13 {mau=do}
+NV01 CD028 BC13: Anh kia! Sao anh, mặc áo giống ta? {vai=NV01+NV14 sfx=SFX106:.6}
+NV14 CD028 BC13: Anh mới, mặc áo giống ta! {cam=MQ019}
+KE: Hôm nay, trong thành, không còn quân Đỏ, quân Đen. Chỉ còn, một màu đỏ choét. {cam=MQ035 vai=NV01+NV14 sfx=SFX086:.6>4.4}
+
+CANH BC43 {nhac=NH011}
+V NV29 -.8 -3.4 .4 CD051 BC02
+V NV15 .9 -3.4 -.4 CD099 BC01
+KE: Hôm qua, tại xưởng nhuộm. {cam=MQ036 vai=NV29+NV15}
+NV15 CD099 BC01: Tháng hoà bình. Áo hai phe, giặt chung một lượt, cho đỡ tiền nước! {vai=NV15+NV29}
+NV29 CD042 BC15: Áo đỏ, giặt chung áo đen? Chắc không ạ? {cam=MQ014}
+NV15 CD059 BC47: Chắc! Ta tính, bằng bàn tính rồi! {cam=MQ019 sfx=SFX115:.7>.6}
+
+CANH BC53 {nhac=NH026}
+V NV29 0 -3.2 0 CD028 BC43
+KE: Sáng ra, phơi lên sào. {cam=MQ028 vai=NV29 sfx=SFX096:.4}
+NV29 CD028 BC43: Trời đất ơi! Đỏ hết rồi! {cam=MQ021 fx=KX011@NV29}
+NV29 CD054 BC10: Áo đỏ, ra màu. Mà ra, tới tận cái áo thứ ba trăm! {cam=MQ019 sfx=SFX086:.7>2.4}
+
+CANH BC53 {nhac=NH019}
+V NV29 -.8 -3.2 .4 CD054 BC10
+V NV15 .9 -3.3 -.4 CD075 BC52
+NV29 CD054 BC10: Quan bảo, quan tính bằng bàn tính rồi mà! {vai=NV29+NV15}
+NV15 CD075 BC52: Bàn tính, thì chỉ tính được tiền. Đâu có tính, được màu! {cam=MQ014 sfx=SFX086:.9>2}
+
+CANH BC13 {nhac=NH003}
+V NV19 -.8 -3.4 .4 CD022 BC38
+V NV14 .9 -3.4 -.4 CD009 BC52 {mau=do}
+NV19 CD022 BC38: Quân số hôm nay, đông gấp đôi! Tốt lắm! {vai=NV19+NV14}
+NV14 CD049 BC41: Dạ, tôi là, quân Đen ạ. {cam=MQ019}
+NV19 CD030 BC16: Đen chỗ nào? Ngươi đỏ như trái ớt thế kia! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV24 -.7 -3.0 .4 CD087 BC16
+V NV12 1.0 -3.4 -.4 CD047 BC60 {mau=do}
+KE: Ở quán mì, quân Đỏ, được giảm nửa giá. {cam=MQ036 vai=NV24+NV12}
+NV24 CD042 BC16: Xe Đỏ, hôm nay, ăn bát thứ sáu rồi đấy! {vai=NV24+NV12}
+NV12 CD047 BC60: Ừ. Xe Đỏ, đói lắm! {cam=MQ014}
+NV07 CD028 BC13: Xe Đỏ, là tôi cơ mà! {cam=MQ002 vai=NV24+NV12 sfx=SFX086:.9>.8}
+
+CANH BC57 {nhac=NH019}
+V NV09 -.8 -3.4 .4 CD040 BC43
+V NV13 .9 -3.4 -.4 CD043 BC41 {mau=do}
+NV09 CD040 BC43: Quân Đỏ, tràn sang, đầy nhà ta rồi! Hộ giá! {vai=NV09+NV13}
+NV13 CD032 BC41: Bẩm, thần là Pháo Đen đây ạ! {cam=MQ014}
+NV09 CD029 BC14: Nó còn, bắt chước cả giọng Pháo Đen! {cam=MQ019 sfx=SFX086:.9>1.2}
+
+CANH BC16 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD108 BC07
+V NV12 .9 -3.4 -.4 CD108 BC04 {mau=do}
+NV07 CD108 BC07: Ngươi mạo danh ta! {vai=NV07+NV12}
+NV12 CD108 BC04: Áo đỏ. Xe. Vậy ta, là Xe Đỏ! {cam=MQ019}
+NV07 CD054 BC58: Thế, ta là ai? {cam=MQ014}
+NV12 CD095 BC48: Anh là, Xe Đỏ, thứ hai! {cam=MQ007 sfx=SFX086:.9>1}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.7 .4 CD040 BC43
+V NV05 .9 -1.6 -.4 CD043 BC15
+KE: Trong cung, còn loạn hơn. {cam=MQ036 vai=NV04+NV05}
+NV04 CD040 BC43: Ngoài cửa, có bao nhiêu quân ta? {vai=NV04+NV05}
+NV05 CD095 BC41: Bẩm, hoặc là tất cả. Hoặc là, không ai cả ạ. {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC59 {nhac=NH023}
+V NV01 -.8 -3.4 .4 CD014 BC16
+V NV14 .9 -3.4 -.4 CD014 BC16 {mau=do}
+KE: Giữa buổi, có lệnh tập trận. Mà không ai biết, đánh ai. {cam=MQ028 vai=NV01+NV14 sfx=SFX079:.6}
+NV14 CD049 BC16: Này, ta với anh, cùng phe, đúng không? {vai=NV14+NV01}
+NV01 CD049 BC48: Anh nói mật khẩu đi! {cam=MQ014}
+NV14 CD042 BC41: Mật khẩu, cũng giặt chung, trôi mất rồi! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH005}
+V NV34 -.8 -3.4 .4 CD078 BC57
+V NV44 .9 -3.2 -.4 CD042 BC16
+NV34 CD078 BC57: Bán thẻ nhận bạn đây! Có thẻ, là biết ngay, ai phe mình! {vai=NV34+NV44}
+NV44 CD042 BC16: Thẻ, màu gì? {cam=MQ019}
+NV34 CD043 BC52: Dạ, màu đỏ ạ. {cam=MQ014 sfx=SFX086:1>.8}
+
+CANH BC59 {nhac=NH026}
+V NV14 0 -3.4 0 CD001 BC02 {mau=do}
+KE: Rồi, có một anh lính, quay mặt, về hướng ngược lại. {cam=MQ036 vai=NV14}
+NV14 CD001 BC53: Thôi, chiều rồi. Ta đi thẳng về nhà, ăn cơm. {cam=MQ014}
+NV01 CD028 BC59: Khoan! Anh đi thẳng, về phía nào cơ? {cam=MQ002 vai=NV14 fx=KX011@NV14 sfx=SFX111:.7>.2}
+
+CANH BC59 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD104 BC59
+V NV14 .9 -3.4 -.4 CD021 BC16 {mau=do}
+NV01 CD095 BC01: Tốt, chỉ biết đi tới. Không bao giờ, đi lùi! {vai=NV01+NV14}
+NV01 CD030 BC38: Ta đi tới, là về phía bắc. Anh đi tới, là về phía nam! {cam=MQ014 fx=KX018@-.8,-3.4,.03}
+NV14 CD028 BC59: Vậy ta, là quân Đen thật! Mừng quá! {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC59 {nhac=NH019}
+V NV01 0 -3.4 0 CD050 BC38
+V NV19 1.6 -2.7 -.5 CD042 BC41
+NV01 CD050 BC38: Mọi người nghe đây! Đừng nhìn áo! Nhìn mũi giày! {cam=MQ014}
+NV19 CD042 BC41: Mũi giày ta, hướng nào, thì đúng? {cam=MQ019}
+NV01 CD030 BC31: Tướng quân, đang đi giày ngược ạ. {cam=MQ002 vai=NV01 sfx=SFX086:.9>1}
+
+CANH BC59 {nhac=NH029}
+V NV01 -1.0 -3.4 .3 CD009 BC38
+V NV14 1.0 -3.4 -.3 CD009 BC38 {mau=do}
+KE: Ai đi tới hướng bắc, đứng bên trái. Ai đi tới hướng nam, đứng bên phải. {cam=MQ035 vai=NV01+NV14 sfx=SFX009:.8}
+NV14 CD044 BC03: Đủ rồi! Quân Đen, năm Tốt! {vai=NV14+NV01}
+NV01 CD044 BC03: Quân Đỏ, cũng năm Tốt! Không lẫn, một ai! {cam=MQ014 sfx=SFX085:.7>1.4}
+
+CANH BC59 {nhac=NH013}
+V NV12 -.8 -3.4 .4 CD021 BC16 {mau=do}
+V NV01 .9 -3.4 -.4 CD042 BC56
+NV12 CD042 BC16: Lỡ Tốt qua sông rồi, biết đi ngang, thì sao? {vai=NV12+NV01}
+NV01 CD095 BC22: Ngang thì ngang. Nhưng lùi, thì cả hai phe, đều chịu! {cam=MQ014}
+NV12 CD044 BC59: Phải rồi! Cứ nhìn, xem nó không lùi, về phía nào! {cam=MQ019 sfx=SFX086:.6>2}
+
+CANH BC16 {nhac=NH013}
+V NV12 -.8 -3.4 .4 CD043 BC52 {mau=do}
+V NV24 .9 -3.2 -.4 CD099 BC57
+NV24 CD042 BC40: Còn Xe, thì đi được, cả bốn hướng! Phân biệt, kiểu gì? {vai=NV24+NV12}
+NV12 CD043 BC52: Khó nhỉ. Thôi, cứ tính, giá quân Đỏ đi. {cam=MQ019}
+NV24 CD030 BC48: Xe Đỏ thật, còn nợ ta, ba mươi bát! {cam=MQ014}
+NV12 CD005 BC43: Ta là Xe Đen! Xe Đen chính gốc! {cam=MQ033 sfx=SFX086:.9>1}
+
+CANH BC43 {nhac=NH011}
+V NV29 -.8 -3.4 .4 CD051 BC38
+V NV01 .9 -3.4 -.4 CD013 BC39
+NV29 CD051 BC38: Để tôi nhuộm lại! Áo này đen. Áo này đỏ. Áo này. {vai=NV29+NV01}
+NV29 CD042 BC41: Áo này, của ai ấy nhỉ? {cam=MQ014 fx=KX012@NV29}
+NV01 CD042 BC16: Chị phân biệt, bằng cách nào ạ? {cam=MQ019}
+NV29 CD041 BC52: Tôi, đoán. {cam=MQ007 sfx=SFX086:.9>.6}
+
+CANH BC43 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD095 BC01
+V NV29 .9 -3.4 -.4 CD042 BC42
+NV01 CD095 BC01: Dễ mà chị. Chị nhìn hướng tiến của họ, là biết! {vai=NV01+NV29}
+NV29 CD040 BC41: Tôi nhìn rồi. Áo treo trên sào, thì cái nào, cũng đi theo gió! {cam=MQ014 sfx=SFX086:.9>2.2}
+
+CANH BC16 {nhac=NH010}
+V NV07 -.8 -3.4 .4 CD023 BC08
+V NV01 .9 -3.4 -.4 CD025 BC03
+KE: Vụ hai Xe Đỏ, thì còn lâu mới xong. {cam=MQ028 vai=NV07+NV01}
+NV01 CD042 BC16: Chú Xe, sao chú đeo, tấm biển, tôi là tôi thế ạ? {vai=NV01+NV07}
+NV07 CD054 BC58: Tại chủ quán, bắt ta trả, sáu bát mì, của thằng kia! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC16 {nhac=NH029}
+V NV14 -.8 -3.4 .4 CD055 BC22
+V NV01 .9 -3.4 -.4 CD028 BC13 {mau=den}
+KE: Hôm sau, áo đã nhuộm lại xong. {cam=MQ036 vai=NV14+NV01}
+NV14 CD055 BC22: Áo ta, đen bóng! Đẹp như mới! {vai=NV14+NV01}
+NV01 CD040 BC43: Sao áo ta, cũng đen? {cam=MQ021 fx=KX011@NV01 sfx=SFX086:.8>1}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.7 .4 CD028 BC43
+V NV05 .9 -1.6 -.4 CD054 BC42
+NV04 CD028 BC43: Quan Sĩ! Sao khắp thành, toàn quân Đen? {vai=NV04+NV05}
+NV05 CD049 BC41: Bẩm, cô thợ nhuộm, xin gửi lời, thành thật xin lỗi ạ. {cam=MQ014}
+NV04 CD057 BC42: Áo của trẫm, còn đang ở, trong chậu! {cam=MQ019 sfx=SFX086:.9>1.2}
+
+CANH BC53 {nhac=NH005}
+V NV29 -.8 -3.2 .4 CD042 BC59
+V NV01 .9 -3.3 -.4 CD057 BC42 {mau=den}
+NV29 CD042 BC59: Tôi nghĩ ra rồi! Lần này, tôi nhuộm, mỗi người, nửa đỏ, nửa đen! {vai=NV29+NV01}
+NV01 CD057 BC42: Thế thì, bọn em đánh nhau, với chính mình ạ? {cam=MQ014}
+NV29 CD044 BC03: Ừ! Khỏi lo, bắt nhầm người! {cam=MQ019 sfx=SFX086:.9>1.4}
+- 2.2 NV01 CD026 BC10 {cam=MQ005 vai=NV01 sfx=SFX110:.4>.2}

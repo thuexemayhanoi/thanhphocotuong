@@ -66,7 +66,18 @@ class NT:
 def _dim(c, f):
     return (c[0] * f, c[1] * f, c[2] * f, 1)
 
+NHUOM = None  # 'do' | 'den': nhuộm lại cả bộ quần áo khi dựng nhân vật
+
+def _nhuom(kind, color):
+    import colorsys
+    if kind not in ('cloth', 'leather', 'silk') or not str(color).startswith('#'): return color
+    r, g, b = (int(color[i:i+2], 16)/255 for i in (1, 3, 5)); h, l, q = colorsys.rgb_to_hls(r, g, b)
+    if l > .52: return color  # vải sáng (viền, lót) giữ nguyên
+    x = colorsys.hls_to_rgb(.008, .20+l*.55, .66) if NHUOM == 'do' else colorsys.hls_to_rgb(.05, .06+l*.35, .10)
+    return '#' + ''.join(f'{round(v*255):02x}' for v in x)
+
 def get(kind, color='#888888', **kw):
+    if NHUOM: color = _nhuom(kind, color)
     key = (kind, str(color), tuple(sorted(kw.items())))
     if key in _cache:
         return _cache[key]

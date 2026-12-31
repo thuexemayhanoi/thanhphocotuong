@@ -35,7 +35,7 @@ NV30 CD030 BC31: Có. Cả phố không ai ngủ được, vì tôi ngáy! {cam=
 
 CANH BC46 {nhac=NH004}
 V NV01 0 -3.5 0 CD003 BC46
-- 1.2 NV01 CD011 BC46 {cam=MQ033 vai=NV01 fx=KX061@0,-3.7,.05 sfx=SFX093:.6}
+- 1.2 NV01 CD011 BC46 {cam=MQ033 vai=NV01 sfx=SFX093:.6}
 NV01 CD039 BC46: Mùi nặng thế này, chắc chắn là hang ổ của bọn trộm! {cam=MQ014 fx=KX090@NV01.head}
 KE: Đó là chuồng lợn. {cam=MQ016 vai=NV01 sfx=SFX086:.6>.7}
 NV01 CD028 BC21: Con lợn này, sao mày nhìn ta như thế? {cam=MQ019}
@@ -91,7 +91,7 @@ V NV01 -.8 -3.4 .4 CD042 BC56
 V NV50 .9 -2.8 -.4 MA004 BC16
 KE: Điểm thứ năm, có một nghi phạm, rất đáng ngờ. {cam=MQ002 xa=1.2 vai=NV01+NV50}
 NV01 CD030 BC40: Lừa kia! Trên lưng mày, là cái gì? {cam=MQ014}
-- 1.0 NV50 MA004 BC26 {cam=MQ007 vai=NV50 sfx=SFX016:.8}
+- 1.0 NV50 MA004 BC26 {cam=MQ003 vai=NV50 sfx=SFX016:.8}
 NV02 CD021 BC35: Tên nó là Cà Rốt. Nhưng lừa thì đi thẳng, chứ có nhảy được đâu! {cam=MQ019 vai=NV01 sfx=SFX086:.5>3}
 
 CANH BC32 {nhac=NH026}
@@ -162,5 +162,5 @@ V NV02 -1.5 -3.2 .5 CD070 BC45
 V NV39 1.6 -3.2 -.5 CD021 BC12
 NV39 CD042 BC12: Cô ơi, nhà cô cho ngựa ăn đủ mà, sao nó còn đi trộm? {cam=MQ014}
 NV02 CD042 BC45: Tại tôi. Tôi bảo nó, muốn nhảy cao, thì phải ăn nhiều! {cam=MQ019}
-- 1.2 NV48 MA004 BC26 {cam=MQ007 vai=NV48 sfx=SFX060:.8}
+- 1.2 NV48 MA004 BC26 {cam=MQ003 vai=NV48 sfx=SFX060:.8}
 NV39 CD025 BC03: Thế thì nó là ngựa ngoan rồi! {cam=MQ014 sfx=SFX086:.5>1}

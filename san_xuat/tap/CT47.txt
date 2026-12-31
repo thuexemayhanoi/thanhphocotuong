@@ -131,19 +131,19 @@ NV07 CD030 BC22: Bắt được rồi! {cam=MQ014 sfx=SFX085:.8>.5}
 NV27 CD105 BC21: Khoan! Khoan đã! Hai anh, có đọc cáo thị chưa? {cam=MQ019}
 NV12 CD042 BC16: Cáo thị gì? {cam=MQ014}
 
-CANH BC27 {nhac=NH019}
-V NV12 -.8 -3.4 .4 CD094 BC22
-V NV01 .9 -3.4 -.4 CD044 BC03
-NV12 CD094 BC22: Hai Xe, chia hai đường. Đối thủ, hết chỗ đứng! {vai=NV12+NV01}
-NV01 CD095 BC04: Nên trên bàn cờ, đừng bao giờ để hai Xe, đứng ngắm lưng nhau! {cam=MQ014}
-NV27 CD021 BC58: Bài học hay lắm. Giờ, thả tôi ra được chưa? {cam=MQ019 vai=NV12+NV01 sfx=SFX086:.8>1.6}
-
 CANH BC27 {nhac=NH020}
 V NV18 -.8 -3.4 .4 CD099 BC41
 V NV07 .9 -3.4 -.4 CD021 BC16
 NV18 CD099 BC41: Hội chợ đêm nay, có thi bắt trộm. Khăn đỏ, là cờ xuất phát. {vai=NV18+NV07}
 NV07 CD028 BC13: Thế hắn, không phải là trộm? {cam=MQ019}
 NV18 CD032 BC36: Dạ, hắn là diễn viên. Tôi thuê. Mà tôi, quên mất. {cam=MQ014 sfx=SFX086:.9>2.2}
+
+CANH BC27 {nhac=NH019}
+V NV12 -.8 -3.4 .4 CD094 BC22
+V NV01 .9 -3.4 -.4 CD044 BC03
+NV12 CD094 BC22: Hai Xe, chia hai đường. Đối thủ, hết chỗ đứng! {vai=NV12+NV01}
+NV01 CD095 BC04: Nên trên bàn cờ, đừng bao giờ để hai Xe, đứng ngắm lưng nhau! {cam=MQ014}
+NV27 CD021 BC58: Bài học hay lắm. Giờ, thả tôi ra được chưa? {cam=MQ019 vai=NV12+NV01 sfx=SFX086:.8>1.6}
 
 CANH BC27 {nhac=NH010}
 V NV27 0 -3.4 0 CD085 BC22

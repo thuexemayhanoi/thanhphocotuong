@@ -1,0 +1,181 @@
+TAP CT51 | Ván cờ trong quán mì
+TIEUDE Đặt đũa xuống là cả khu phố đóng băng! Cờ tướng phép thuật | Tiểu Tốt Giang Hồ Tập 51 #Shorts
+MOTA Trong cờ tướng, mỗi bên đi một nước rồi phải chờ tới lượt. Ở quán mì phép thuật này, lão kỳ thủ nhấc đũa thì mọi người mới được động đậy một lượt, mà bát mì thì đang nghiêng sắp đổ.
+THE cờ tướng, luật cờ tướng, lượt đi cờ tướng, tới lượt ai, quân tốt cờ tướng, cờ tướng phép thuật, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẢ PHỐ ĐÓNG BĂNG! {canh=1 t=2.0}
+
+CANH BC30 {nhac=NH037}
+V NV01 -.7 -3.4 .3 CD053 BC43
+V NV24 1.0 -2.8 -.4 CD028 BC13
+NV01 CD053 BC43: Bát mì! Bát mì, sắp đổ! {cam=MQ014 vat=DC067@.1,-3.6,1.2,1.4}
+KE: Cộc. Đôi đũa đặt xuống. Cả khu phố, đứng im. {cam=MQ035 vai=NV01+NV24 sfx=SFX070:1>.1 vat=DC067@.1,-3.6,1.2,1.4}
+KE: Bát mì, cũng đứng im. Lơ lửng, giữa trời. {cam=MQ019 vai=NV01 fx=KX013@.1,-3.6,1.2 vat=DC067@.1,-3.6,1.2,1.4}
+
+CANH BC30 {nhac=NH002}
+V NV24 -.7 -3.0 .4 CD098 BC03
+V NV01 1.0 -3.3 -.4 CD015 BC24
+KE: Trước đó, một chén trà. {cam=MQ036 vai=NV24+NV01}
+NV24 CD098 BC03: Mì bò, thêm trứng, thêm hành! Bát cuối cùng, của hôm nay! {vai=NV24+NV01}
+NV01 CD044 BC24: Con nhịn từ hôm qua, để chờ bát này! {cam=MQ014 fx=KX089@NV24.chest sfx=SFX119:.7>.4}
+
+CANH BC30 {nhac=NH038}
+V NV45 -.7 -3.2 .4 CD034 BC56
+V NV24 1.0 -2.9 -.4 CD021 BC16
+KE: Ở góc quán, có một ông lão, ngồi chơi cờ một mình. {cam=MQ028 vai=NV45+NV24}
+NV24 CD042 BC16: Cụ ơi, mì nguội rồi, cụ không ăn ạ? {vai=NV24+NV45}
+NV45 CD077 BC01: Suỵt. Chưa tới lượt. {cam=MQ014 sfx=SFX070:.9>.3}
+
+CANH BC30 {nhac=NH037}
+V NV24 -.7 -3.2 .4 CD069 BC43
+V NV01 1.0 -3.3 -.4 CD021 BC12
+NV24 CD069 BC43: Ối! Trơn quá! {cam=MQ034 vai=NV24+NV01 sfx=SFX010:.8 rung=.1,.1}
+NV01 CD053 BC43: Mì của con! {cam=MQ021}
+KE: Đúng lúc ấy, ông lão, đặt đũa xuống. {cam=MQ035 vai=NV24+NV01 sfx=SFX070:1>1.8 fx=KX013@.1,-3.4,1.2}
+
+CANH BC30 {nhac=NH037}
+V NV01 0 -3.4 0 CD053 BC31
+KE: Tay không nhúc nhích. Chân không nhúc nhích. Chỉ còn, hai con mắt. {cam=MQ006 vai=NV01}
+NV01 CD053 BC32: Sao ta, không động đậy được? {cam=MQ019}
+NV24 CD069 BC31: Ta cũng thế! Mà ta, đang đứng một chân! {cam=MQ002 vai=NV01 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH037}
+V NV44 -.8 -3.2 .4 CD022 BC07
+V NV30 .9 -3.4 -.4 CD029 BC31
+KE: Ngoài phố, cũng thế. {cam=MQ035 vai=NV44+NV30}
+NV44 CD022 BC31: Tôi đang mắng ông, dở câu! {vai=NV44+NV30}
+NV30 CD029 BC44: Lần đầu, trong ba mươi năm, bà mắng, mà bà phải dừng! {cam=MQ014}
+NV44 CD022 BC40: Chờ đấy! Tới lượt tôi, tôi mắng, gấp đôi! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC30 {nhac=NH038}
+V NV45 0 -3.4 0 CD077 BC01
+NV45 CD085 BC01: Trong quán này, có luật cờ. Ta nhấc đũa, các ngươi mới có, một lượt. {cam=MQ014}
+NV45 CD077 BC48: Mỗi lượt, mỗi người, một động tác. Rồi lại chờ! {cam=MQ019 fx=KX014@0,-3.4,.02 sfx=SFX099:.6}
+
+CANH BC30 {nhac=NH019}
+V NV01 -.7 -3.4 .3 CD053 BC48
+V NV24 1.0 -2.9 -.4 CD069 BC15
+NV01 CD053 BC48: Tính xem. Bước tới, một lượt. Giơ tay, một lượt. {vai=NV01+NV24}
+NV01 CD053 BC56: Đỡ bát, là ba lượt! {cam=MQ014}
+NV24 CD069 BC41: Bát mì, có chờ đủ ba lượt không? {cam=MQ019}
+KE: Bát mì, cũng có lượt. Mỗi lượt, nó đổ, thêm một chút. {cam=MQ035 vai=NV01+NV24 sfx=SFX086:.5>3 vat=DC067@.1,-3.6,1.1,1.4}
+
+CANH BC30 {nhac=NH013}
+V NV24 -.7 -3.0 .4 CD069 BC15
+V NV01 1.0 -3.4 -.4 CD053 BC41
+NV24 CD069 BC15: Hay là, ta lao ra đỡ, cho nhanh? {vai=NV24+NV01}
+NV01 CD053 BC48: Bác đứng một chân. Lượt đầu, bác phải hạ chân xuống đã! {cam=MQ019}
+NV24 CD069 BC42: Thế thì, ta hạ chân. Còn lại, nhờ cả vào cháu! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC30 {nhac=NH026}
+V NV45 -.7 -3.2 .4 CD042 BC56
+V NV01 1.0 -3.4 -.4 CD053 BC37
+NV01 CD053 BC37: Cụ ơi, cụ nhấc đũa đi ạ! {vai=NV01+NV45}
+NV45 CD042 BC42: Khoan. Để ta nghĩ. Nên đi Xe, hay nên đi Mã? {cam=MQ014}
+NV01 CD053 BC43: Đi quân nào cũng được! Mì, nở hết rồi! {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC30 {nhac=NH027}
+V NV01 0 -3.4 0 CD001 BC38
+KE: Đũa, nhấc lên. Lượt thứ nhất! {cam=MQ036 vai=NV01 sfx=SFX111:.8>.2}
+NV01 CD001 BC38: Bước tới! {cam=MQ033 fx=KX018@0,-3.4,.03 sfx=SFX002:.8}
+KE: Cộc. Đũa, đặt xuống. {cam=MQ019 vai=NV01 sfx=SFX070:1>.1}
+NV01 CD053 BC39: Xong một! {cam=MQ014}
+
+CANH BC30 {nhac=NH010}
+V NV41 -.8 -3.0 .4 CD015 BC26
+V NV25 .9 -3.2 -.4 CD031 BC57
+KE: Cả phố, cũng dùng chung một lượt. {cam=MQ028 vai=NV41+NV25}
+NV25 CD031 BC57: Lượt của tôi, tôi đòi nợ! {vai=NV25+NV41}
+NV41 CD015 BC26: Lượt của em, em nhai một miếng. {cam=MQ019}
+NV25 CD031 BC40: Đòi xong một câu, lại phải chờ. Nợ này, đòi tới Tết! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC30 {nhac=NH038}
+V NV45 -.7 -3.2 .4 CD042 BC48
+V NV46 1.0 -3.2 -.4 CD021 BC16
+NV46 CD042 BC16: Sư phụ, sao người, chơi cờ một mình? {vai=NV46+NV45}
+NV45 CD085 BC01: Vì chơi với ta, ai cũng bỏ về, trước khi ta kịp đi! {cam=MQ014}
+NV46 CD092 BC20: Dạ. Con, theo hầu người ba năm. Mới xem được, nửa ván. {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC30 {nhac=NH027}
+V NV01 0 -3.4 0 CD053 BC38
+KE: Lượt thứ hai! {cam=MQ036 vai=NV01 sfx=SFX111:.8>.2}
+NV01 CD053 BC38: Giơ tay! {cam=MQ014 vat=DC067@.35,-3.7,.95,1.4}
+KE: Cộc. {cam=MQ019 vai=NV01 sfx=SFX070:1>.1 vat=DC067@.35,-3.7,.95,1.4}
+NV01 CD053 BC43: Còn đúng, một gang tay! Một lượt nữa thôi! {cam=MQ021 vat=DC067@.35,-3.7,.95,1.4}
+
+CANH BC30 {nhac=NH019}
+V NV14 -.8 -3.3 .4 CD093 BC43
+V NV24 .9 -2.9 -.4 CD069 BC42
+NV14 CD093 BC43: Ta, đang hắt hơi dở! Ba lượt rồi, chưa hắt xong! {vai=NV14+NV24}
+NV24 CD069 BC42: Còn ta, đứng một chân, từ nãy tới giờ! {cam=MQ019}
+NV14 CD093 BC39: Cụ kia! Nhấc đũa, cho ta hắt hơi! {cam=MQ014 sfx=SFX086:.9>1.4}
+
+CANH BC16 {nhac=NH027}
+V NV27 -.8 -3.4 .4 CD003 BC48
+V NV23 .9 -3.2 -.4 CD098 BC31
+KE: Có kẻ, định lợi dụng. {cam=MQ036 vai=NV27+NV23}
+NV27 CD003 BC48: Mọi người đứng im cả. Ta, lấy một cái bánh, ai mà biết! {vai=NV27+NV23}
+NV23 CD098 BC40: Tay thì im. Nhưng mắt, tôi vẫn nhìn đấy nhé! {cam=MQ014}
+NV27 CD028 BC43: Hết lượt rồi! Tay ta, còn đang ở trong xửng! {cam=MQ019 sfx=SFX086:.9>1.6}
+
+CANH BC30 {nhac=NH038}
+V NV45 0 -3.4 0 CD042 BC56
+NV45 CD042 BC56: Nước này, khó. Đi sai, là mất Tướng. {cam=MQ014}
+NV45 CD092 BC20: Hay là, để mai, ta nghĩ tiếp? {cam=MQ019}
+NV01 CD053 BC43: Đừng! Cụ ơi, đừng để mai! {cam=MQ002 vai=NV45 sfx=SFX086:.9>1}
+
+CANH BC30 {nhac=NH019}
+V NV01 -.7 -3.4 .3 CD053 BC48
+V NV24 1.0 -2.9 -.4 CD021 BC15
+NV24 CD021 BC15: Nói chuyện, thì không tính lượt à? {vai=NV24+NV01}
+NV01 CD053 BC59: Không tính! Vậy, mình không cần chờ cụ nghĩ. Mình, chỉ cần, nói cho khéo! {cam=MQ014}
+NV24 CD021 BC16: Nói gì, để cụ phải nhấc đũa? {cam=MQ019}
+
+CANH BC30 {nhac=NH019}
+V NV01 -.7 -3.4 .3 CD053 BC59
+V NV45 1.0 -3.2 -.4 CD034 BC01
+NV01 CD053 BC59: Cụ ơi, cụ nhìn bát mì của cụ kìa! Có con ruồi, sắp đậu vào! {vai=NV01+NV45 fx=KX043@NV01}
+NV45 CD028 BC13: Đâu? Ruồi đâu? {cam=MQ014}
+KE: Ông lão, vội nhấc đũa, đuổi ruồi. {cam=MQ036 vai=NV01+NV45 sfx=SFX111:.8>.3}
+
+CANH BC30 {nhac=NH029}
+V NV01 0 -3.4 0 CD098 BC03
+NV01 CD098 BC38: Lượt thứ ba! Đỡ! {cam=MQ033 vat=DC067@.05,-3.85,.8,1.4 sfx=SFX002:.8}
+NV01 CD098 BC03: Đỡ được rồi! Không rơi, một cọng hành! {cam=MQ014 vat=DC067@.05,-3.85,.8,1.4 sfx=SFX085:.8}
+NV24 CD038 BC44: Còn ta, thì ngã được rồi! {cam=MQ002 vai=NV01 sfx=SFX010:.9>.2 vat=DC067@.05,-3.85,.8,1.4}
+
+CANH BC30 {nhac=NH013}
+V NV45 -.7 -3.2 .4 CD044 BC02
+V NV01 1.0 -3.4 -.4 CD098 BC02
+NV45 CD044 BC02: Khá lắm. Ít lượt, mà dùng lượt nào, đáng lượt ấy! {vai=NV45+NV01}
+NV45 CD095 BC01: Chơi cờ, cũng thế. Mỗi nước đi, chỉ có một. Đừng phí! {cam=MQ014}
+NV01 CD032 BC24: Dạ. Giờ, con xin dùng lượt này, để ăn ạ! {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC16 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD030 BC07
+V NV30 .9 -3.4 -.4 CD043 BC10
+KE: Phép tan. Cả phố, nhúc nhích lại. {cam=MQ028 vai=NV44+NV30 sfx=SFX084:.7}
+NV44 CD030 BC07: Tới lượt tôi! Ông nghe đây! {vai=NV44+NV30}
+NV30 CD033 BC37: Cụ kỳ thủ ơi! Đặt đũa xuống, giúp tôi! {cam=MQ014 sfx=SFX086:.9>1.2}
+
+CANH BC30 {nhac=NH037}
+V NV45 -.7 -3.2 .4 CD042 BC24
+V NV24 1.0 -2.9 -.4 CD098 BC02
+NV45 CD042 BC24: Nước dùng này, thơm quá. Có cái thìa nào không? {vai=NV45+NV24}
+NV24 CD098 BC02: Thìa đây ạ! {cam=MQ019}
+NV45 CD077 BC60: Tốt. Vậy thì, ta cất đũa đi. {cam=MQ014 sfx=SFX070:1>1.4}
+
+CANH BC30 {nhac=NH037}
+V NV01 0 -3.4 0 CD053 BC13
+NV01 CD053 BC43: Khoan! Con, mới há miệng! {cam=MQ021 sfx=SFX070:1>.1}
+KE: Sợi mì, cách miệng, đúng một đốt ngón tay. {cam=MQ019 vai=NV01 sfx=SFX110:.7>1}
+NV01 CD053 BC10: Cụ ơi. Cụ dùng đũa đi ạ. {cam=MQ006 sfx=SFX086:.9>1.4}
+
+CANH BC30 {nhac=NH038 troi=dem}
+V NV45 -.7 -3.2 .4 CD047 BC60
+V NV01 1.0 -3.4 -.4 CD053 BC10
+KE: Tới tối. {cam=MQ035 vai=NV45+NV01 sfx=SFX021:.6}
+NV45 CD047 BC60: Ngon! Cho ta, bát nữa! Vẫn dùng thìa nhé! {vai=NV45+NV01}
+NV25 CD031 BC58: Tôi vẫn đang, đòi nợ dở đấy! {cam=MQ002 vai=NV45+NV01}
+NV14 CD093 BC42: Còn ta. Hắt. Hắt. {cam=MQ014 vai=NV45+NV01 sfx=SFX086:.9>1.6}
+- 2.2 NV01 CD053 BC31 {cam=MQ006 vai=NV01}

@@ -59,6 +59,7 @@ def dung(ma):
         for v in C['vai']:
             op = v['op']; k = op.get('ten', v['ma']); a = dict(ma=v['ma'], ten=k, o=[v['o'][0], v['o'][1]+dy]+([float(op['z'])] if 'z' in op else []), huong=v['huong'], dien=[[0, v['cd']]], mat=[[0, v['mat']]], thoai=[], nhin=[])
             if 'cuoi' in op: a['cuoi'] = op['cuoi']
+            if 'mau' in op: a['mau'] = op['mau']
             if 'cao' in op: a['cao'] = json.loads(op['cao'])
             A[k] = a; vt[k] = np.array(a['o'][:2], float); yaw[k] = v['huong']; giao(a, a['dien'][0])
         def di(t0, t1):  # cập nhật vị trí gần đúng để chọn máy không bị che

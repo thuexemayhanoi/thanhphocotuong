@@ -1,0 +1,177 @@
+TAP CT52 | Phiên toà xử quân ghim
+TIEUDE Ra toà vì không chịu đi ngang, ai ngờ đang cứu vua! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 52 #Shorts
+MOTA Quân bị ghim là quân đang đứng che cho Tướng nhà, hễ bước khỏi đường ấy là Tướng bị chiếu. Tiểu Tốt bị đưa ra xử vì cãi lệnh đi ngang, bèn dựng lại thế cờ ngay tại công đường bằng mấy cái chén trà.
+THE cờ tướng, luật cờ tướng, quân bị ghim, ghim quân cờ tướng, chiếu tướng, quân tốt cờ tướng, chiến thuật cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA TIỂU TỐT RA TOÀ! {canh=1 t=2.0}
+
+CANH BC12 {nhac=NH026}
+V NV01 0 -3.0 0 CD033 BC37
+NV17 CD056 BC07: Bị cáo! Tội cãi lệnh! {cam=MQ002 vai=NV01 sfx=SFX058:1>.2}
+NV01 CD033 BC43: Oan quá! Con đứng im, là để cứu vua mà! {cam=MQ014}
+KE: Xưa nay, lính bị xử vì bỏ chạy. Đây là người đầu tiên, bị xử, vì đứng im. {cam=MQ035 vai=NV01 sfx=SFX086:.5>5}
+
+CANH BC59 {nhac=NH023}
+V NV19 -.8 -3.4 .4 CD050 BC07
+V NV01 .9 -3.4 -.4 CD014 BC38
+KE: Chuyện xảy ra, giữa trận sáng nay. {cam=MQ036 vai=NV19+NV01 sfx=SFX078:.6}
+NV19 CD050 BC07: Tiểu Tốt! Ngươi qua sông rồi! Bước sang ngang, ăn con Mã kia! {vai=NV19+NV01}
+NV01 CD067 BC38: Con không đi! {cam=MQ014}
+NV19 CD028 BC13: Ngươi, dám cãi lệnh ta? {cam=MQ021 fx=KX010@NV19}
+
+CANH BC12 {nhac=NH017}
+V NV17 -.8 -3.0 .4 CD056 BC01
+V NV19 .9 -3.0 -.4 CD030 BC58
+NV17 CD042 BC56: Hổ Tướng, trình bày! {vai=NV17+NV19}
+NV19 CD030 BC58: Bẩm quan. Con Mã béo, đứng ngay bên cạnh. Mà nó, không chịu ăn! {cam=MQ014}
+NV17 CD042 BC16: Mã béo, cỡ nào? {cam=MQ019}
+NV19 CD060 BC24: Béo cỡ này ạ! {cam=MQ007 sfx=SFX086:.8>.8}
+
+CANH BC16 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD049 BC12
+V NV30 .9 -3.4 -.4 CD021 BC16
+KE: Ngoài cổng công đường, tin đồn, chạy nhanh hơn ngựa. {cam=MQ036 vai=NV44+NV30 sfx=SFX084:.6}
+NV44 CD049 BC12: Nghe nói, thằng Tốt, dám chê thịt ngựa! {vai=NV44+NV30}
+NV30 CD028 BC13: Nó mà chê đồ ăn, thì chắc là, ốm nặng rồi! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC12 {nhac=NH013}
+V NV17 -.8 -3.0 .4 CD030 BC01
+V NV01 .9 -3.0 -.4 CD032 BC38
+NV17 CD030 BC16: Bị cáo, có gì để nói? {vai=NV17+NV01}
+NV01 CD032 BC38: Bẩm, con xin mượn, bộ ấm chén của quan ạ! {cam=MQ014}
+NV17 CD028 BC13: Ấm chén? Ngươi định pha trà, hối lộ ta à? {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC12 {nhac=NH019}
+V NV01 -.8 -3.0 .4 CD077 BC56
+V NV17 .9 -3.0 -.4 CD040 BC16
+NV01 CD077 BC56: Chén to này, là vua Đỏ. {vai=NV01+NV17 sfx=SFX070:.8>.4 vat=DC081@.05,-3.0,0,1.5}
+NV01 CD077 BC48: Chén đen kia, là Xe Đen. Đứng thẳng một đường, với vua! {cam=MQ014 sfx=SFX070:.8>.4 fx=KX051@0,-2.8,.03}
+NV01 CD077 BC38: Còn chén bé tí, ở giữa, là con! {cam=MQ019 sfx=SFX070:.8>.4}
+
+CANH BC12 {nhac=NH010}
+V NV16 -.8 -3.0 .4 CD078 BC57
+V NV17 .9 -3.0 -.4 CD056 BC35
+NV16 CD031 BC57: Khoan! Dùng ấm chén ở công đường, phải nộp, thuế uống trà! {vai=NV16+NV17}
+NV17 CD042 BC41: Đã ai uống đâu? {cam=MQ019}
+NV16 CD095 BC48: Thế thì, thuế để nguội! {cam=MQ014 sfx=SFX086:.9>.8}
+
+CANH BC12 {nhac=NH010}
+V NV04 -.8 -3.0 .4 CD034 BC47
+V NV05 .9 -3.0 -.4 CD085 BC02
+KE: Vua Đỏ, cũng tới dự toà. {cam=MQ028 vai=NV04+NV05}
+NV04 CD040 BC08: Sao chén của trẫm, lại mẻ một miếng? {vai=NV04+NV05}
+NV05 CD049 BC04: Tại hôm nọ, bệ hạ ném, vì trà nguội ạ. {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC12 {nhac=NH013}
+V NV19 -.8 -3.0 .4 CD022 BC47
+V NV01 .9 -3.0 -.4 CD021 BC38
+NV19 CD022 BC47: Ba cái chén, thì chứng minh, được gì? {vai=NV19+NV01}
+NV01 CD042 BC16: Tướng quân thử nói xem. Xe Đen, sao chưa chiếu vua? {cam=MQ014}
+NV19 CD042 BC41: Vì, vì nó lười? {cam=MQ019}
+NV01 CD094 BC22: Vì có con, đứng chắn ở giữa! {cam=MQ007 sfx=SFX086:.7>1.4}
+
+CANH BC59 {nhac=NH027}
+V NV12 -.8 -3.4 .4 CD094 BC40
+V NV01 .9 -3.4 -.4 CD014 BC15
+KE: Quay lại lúc ấy. Xe Đen, nhìn thẳng một đường, tới tận cửa cung. {cam=MQ036 vai=NV12+NV01 sfx=SFX042:.6}
+NV12 CD049 BC04: Tiểu Tốt à, sang bên cạnh, ăn Mã đi. Ngon lắm! {vai=NV12+NV01}
+NV01 CD049 BC16: Ông mời, là ta thấy, có mùi rồi! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC59 {nhac=NH027}
+V NV19 -.8 -3.4 .4 CD027 BC06
+V NV01 .9 -3.4 -.4 CD029 BC38
+NV19 CD027 BC07: Ta đếm tới ba! Một! Hai! {vai=NV19+NV01}
+NV01 CD030 BC43: Tướng quân, quay lại nhìn, đằng xa kia kìa! {cam=MQ014}
+NV19 CD023 BC47: Trò trẻ con! Ta không mắc lừa đâu! {cam=MQ019}
+NV12 CD021 BC31: May quá. Hắn không quay lại. {cam=MQ002 vai=NV19+NV01 sfx=SFX086:.8>1.4}
+
+CANH BC59 {nhac=NH010}
+V NV08 -.8 -3.4 .4 CD078 BC22
+V NV14 .9 -3.4 -.4 CD049 BC04
+KE: Còn con Mã béo, thì đứng làm mồi. {cam=MQ028 vai=NV08+NV14}
+NV14 CD049 BC04: Cô cứ đứng yên. Trông, cho nó ngon! {cam=MQ002 vai=NV14}
+NV14 CD042 BC41: Mà cô ăn gì, béo thế? {cam=MQ019 vai=NV14 sfx=SFX086:.8>1}
+
+CANH BC12 {nhac=NH019}
+V NV21 -.8 -3.0 .4 CD099 BC22
+V NV17 .9 -3.0 -.4 CD042 BC56
+NV21 CD099 BC22: Theo sách, đấy gọi là, quân bị ghim! {vai=NV21+NV17}
+NV21 CD095 BC01: Nó mà bước khỏi đường ấy, là Tướng nhà, bị chiếu ngay! {cam=MQ014 fx=KX016@0,-2.8,.03}
+NV17 CD042 BC42: Ghim, có đau không? {cam=MQ019}
+NV01 CD041 BC10: Dạ, mỏi chân lắm ạ! {cam=MQ002 vai=NV21+NV17 sfx=SFX086:.8>1}
+
+CANH BC12 {nhac=NH013}
+V NV05 -.8 -3.0 .4 CD085 BC48
+V NV04 .9 -3.0 -.4 CD034 BC15
+NV04 CD042 BC41: Vậy là, sáng nay, trẫm suýt chết, mà không ai báo trẫm? {vai=NV04+NV05}
+NV05 CD049 BC36: Dạ, thần thấy bệ hạ, đang ăn sáng, ngon miệng quá ạ. {cam=MQ014 sfx=SFX086:.9>2}
+
+CANH BC12 {nhac=NH026}
+V NV19 -.8 -3.0 .4 CD030 BC55
+V NV17 .9 -3.0 -.4 CD042 BC16
+NV19 CD030 BC55: Nói suông! Ta không tin! Thử đi ngang, xem nào! {vai=NV19+NV17}
+NV17 CD056 BC01: Hợp lý. Toà, sẽ tự tay, thử cái chén! {cam=MQ014 sfx=SFX058:.8>2}
+NV01 CD067 BC43: Đừng quan ơi! Trong chén, còn trà nóng! {cam=MQ021 vai=NV19+NV17}
+
+CANH BC12 {nhac=NH026}
+V NV17 0 -3.0 0 CD077 BC56
+KE: Quan đẩy cái chén bé, sang ngang, đúng một bước. {cam=MQ036 vai=NV17 sfx=SFX070:.8>1.6}
+NV17 CD077 BC16: Đấy. Có làm sao đâu? {cam=MQ019}
+KE: Chén đen, trượt thẳng một đường. {cam=MQ021 vai=NV17 sfx=SFX107:.8>.2 fx=KX051@0,-3.0,.03}
+NV17 CD028 BC43: Ơ! Ơ! Ơ! {cam=MQ014 sfx=SFX102:.8>.6}
+
+CANH BC12 {nhac=NH027}
+V NV04 0 -3.0 0 CD037 BC43
+NV04 CD037 BC43: Nóng! Nóng! Trẫm bị chiếu bằng trà rồi! {cam=MQ021 fx=KX001@0,-3.1,.7 sfx=SFX065:.9>.1}
+NV05 CD110 BC43: Hộ giá! Mang khăn ra đây! {cam=MQ002 vai=NV04 sfx=SFX086:.8>1.2}
+
+CANH BC12 {nhac=NH019}
+V NV21 -.8 -3.0 .4 CD095 BC22
+V NV01 .9 -3.0 -.4 CD044 BC02
+NV21 CD042 BC16: Thế, quân bị ghim, có được đi, thẳng tới trước không? {vai=NV21+NV01}
+NV01 CD095 BC22: Được ạ! Đi thẳng, thì con, vẫn che được vua! {cam=MQ014 fx=KX018@.9,-3.0,.03}
+NV21 CD044 BC03: Vẫn trên một đường, thì vẫn là tấm khiên! Giỏi! {cam=MQ019}
+
+CANH BC12 {nhac=NH029}
+V NV01 -.8 -3.0 .4 CD060 BC22
+V NV19 .9 -3.0 -.4 CD043 BC36
+NV01 CD060 BC22: Đấy! Chén con, vừa bước sang bên, là vua ướt ngay! {vai=NV01+NV19}
+NV19 CD032 BC54: Ta, hiểu rồi. Sáng nay, mà ngươi nghe lời ta. {cam=MQ014}
+NV01 CD021 BC02: Thì giờ này, ta khỏi cần xử ai nữa ạ! {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC12 {nhac=NH017}
+V NV17 -.8 -3.0 .4 CD056 BC38
+V NV01 .9 -3.0 -.4 CD021 BC23
+NV17 CD056 BC38: Toà tuyên. Bị cáo, vô tội! Có công đứng im! {vai=NV17+NV01 sfx=SFX058:1>.3}
+NV01 CD037 BC03: Có thưởng không ạ? {cam=MQ014}
+NV17 CD042 BC48: Có. Thưởng, được đứng im, thêm một tháng! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC59 {nhac=NH024}
+V NV07 0 -3.4 0 CD094 BC22
+V NV01 1.6 -2.7 -.5 CD044 BC03
+KE: Còn cách cởi ghim, thì đơn giản lắm. {cam=MQ036 vai=NV07 sfx=SFX042:.7}
+NV07 CD094 BC22: Xe Đỏ tới đây! Đuổi thằng Xe Đen, là xong! {cam=MQ014}
+NV01 CD037 BC03: Con được đi rồi! Mã béo ơi, chờ ta! {cam=MQ002 vai=NV07 sfx=SFX086:.6>1.6}
+
+CANH BC59 {nhac=NH026}
+V NV12 -.8 -3.4 .4 CD054 BC58
+V NV14 .9 -3.4 -.4 CD041 BC35
+NV12 CD054 BC58: Cả kế hoạch, hỏng, vì một thằng Tốt biết nghĩ! {vai=NV12+NV14}
+NV14 CD049 BC04: Hay mình, cũng kiện nó đi ngài. Tội, nghĩ trước! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC12 {nhac=NH005}
+V NV04 -.8 -3.0 .4 CD030 BC07
+V NV17 .9 -3.0 -.4 CD033 BC43
+NV04 CD030 BC07: Khoan bãi đường! Ai, vừa hất trà vào trẫm? {vai=NV04+NV17}
+NV17 CD043 BC36: Dạ, là cái chén ạ. {cam=MQ014}
+NV04 CD042 BC40: Ai đẩy cái chén? {cam=MQ019}
+- 1.0 NV17 CD021 BC31 {cam=MQ006 vai=NV17 fx=KX083@NV17}
+
+CANH BC12 {nhac=NH026}
+V NV17 0 -3.0 0 CD033 BC37
+V NV01 1.5 -2.6 -.4 CD056 BC47
+KE: Phiên toà thứ hai, bắt đầu ngay sau đó. {cam=MQ035 vai=NV17 sfx=SFX058:.9}
+NV01 CD056 BC47: Bị cáo, có gì để nói? {cam=MQ002 vai=NV17}
+NV17 CD033 BC37: Ta, xin mượn, bộ ấm chén! {cam=MQ014}
+NV04 CD067 BC43: Không! Đừng có đụng, vào ấm chén nữa! {cam=MQ021 vai=NV17 sfx=SFX086:.9>1.4}
+- 2.2 NV01 CD025 BC03 {cam=MQ002 vai=NV17}

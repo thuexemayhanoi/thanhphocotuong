@@ -24,8 +24,8 @@ CANH BC21 {nhac=NH005}
 V NV01 -.8 -3.4 .4 CD058 BC10
 V NV16 .9 -3.4 -.4 CD075 BC57
 KE: Khách đầu tiên, là Tiểu Tốt. {cam=MQ028 vai=NV01+NV16}
-NV16 CD075 BC57: Mỗi nước, nhà ngươi đi một bước. Tám bước, tám đồng! {vai=NV16+NV01}
-NV01 CD058 BC10: Con đi chợ, có mua hết, năm đồng thôi mà! {cam=MQ014 sfx=SFX086:.7>2}
+NV16 CD075 BC57: Mỗi nước, nhà ngươi đi một bước. Sáu bước, sáu đồng! {vai=NV16+NV01}
+NV01 CD058 BC10: Con đi chợ, có mua hết, ba đồng thôi mà! {cam=MQ014 sfx=SFX086:.7>2}
 
 CANH BC21 {nhac=NH013}
 V NV06 -.8 -3.4 .4 CD094 BC38

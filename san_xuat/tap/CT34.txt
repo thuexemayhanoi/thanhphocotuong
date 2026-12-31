@@ -102,7 +102,7 @@ V NV05 -.9 -3.2 .3 CD028 BC43
 V NV10 .9 -3.2 -.3 CD028 BC43
 - 1.2 NV05 CD028 BC43 {cam=MQ002 xa=1.2 vai=NV05+NV10 fx=KX021@0,-3,0 sfx=SFX089:.8}
 NV05 CD043 BC43: Mưa! Mái hiên ở đâu? {cam=MQ019 fx=KX021@0,-3,0}
-NV10 CD004 BC43 0: Mái hiên, ngay trước mặt! Chạy! {cam=MQ033 fx=KX021@0,-3,0+KX061@.9,-3.4,.05 sfx=SFX007:.7}
+NV10 CD004 BC43 0: Mái hiên, ngay trước mặt! Chạy! {cam=MQ033 fx=KX021@0,-3,0 sfx=SFX007:.7}
 
 CANH BC28 {nhac=NH016}
 V NV44 -.8 -3.2 .4 CD085 BC02

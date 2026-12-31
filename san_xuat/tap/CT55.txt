@@ -1,0 +1,168 @@
+TAP CT55 | Thành phố xoay chín mươi độ
+TIEUDE Cả thành phố xoay ngang mà Pháo vẫn bắn trúng! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 55 #Shorts
+MOTA Pháo cờ tướng cần quân ngòi và mục tiêu nằm trên cùng một đường thẳng. Dù bàn cờ có bị xoay ngang, ba điểm thẳng hàng thì vẫn thẳng hàng, nên phát bắn của Pháo chẳng sai chút nào.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, pháo ăn quân, ngòi pháo cờ tướng, pháo bắn ngang dọc, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẢ THÀNH BỊ XOAY NGANG! {canh=1 t=2.0}
+
+CANH BC18 {nhac=NH037}
+V NV03 0 -3.4 0 CD106 BC43
+NV03 CD106 BC43: Cả con sông, dựng đứng lên rồi! {cam=MQ018 rung=.12,.1 sfx=SFX097:.7}
+NV01 CD067 BC43: Đại ca ơi, nhà con, trôi sang bên phải rồi! {cam=MQ002 vai=NV03}
+KE: Một buổi sáng đẹp trời, cả thành phố, bị ai đó, xoay ngang. {cam=MQ035 vai=NV03 fx=KX100@0,-2.8,.03 sfx=SFX086:.5>3}
+
+CANH BC59 {nhac=NH023}
+V NV19 -.8 -3.4 .4 CD022 BC38
+V NV03 .9 -3.4 -.4 CD094 BC22
+KE: Trước đó, là buổi tập trận, lớn nhất năm. {cam=MQ036 vai=NV19+NV03}
+NV19 CD030 BC38: Bắn trúng cái chum cuối lộ, là được làm, đội trưởng! {vai=NV19+NV03}
+NV03 CD094 BC22: Ngòi đứng giữa, đích ở cuối. Thẳng như kẻ chỉ! {cam=MQ014 fx=KX052@0,-3.4,.1}
+
+CANH BC59 {nhac=NH003}
+V NV03 -.7 -3.4 .3 VT019 BC38
+V NV01 1.0 -3.4 -.4 CD043 BC15
+NV01 CD043 BC15: Con làm ngòi, đứng đây được chưa ạ? {vai=NV01+NV03}
+NV03 VT019 BC38: Được rồi! Chuẩn bị! Một! Hai! {cam=MQ014 sfx=SFX037:.6>.6}
+- 1.2 NV03 CD106 BC13 {cam=MQ018 vai=NV03+NV01 rung=.25,.1 sfx=SFX097:.9}
+
+CANH BC24 {nhac=NH037}
+V NV45 0 -3.7 0 CD066 BC56
+KE: Ở tít trên cao, có một ông lão, đang cầm hai mép bản đồ. {cam=MQ036 vai=NV45}
+NV45 CD066 BC56: Xoay thêm chút nữa. Thế. Thế này, thì dễ nhìn hơn! {cam=MQ014 sfx=SFX099:.6}
+
+CANH BC04 {nhac=NH026}
+V NV28 0 -5.0 0 CD080 BC43
+KE: Dưới sông, bác lái đò, chèo mãi, thì gặp một cái dốc. {cam=MQ036 vai=NV28 sfx=SFX092:.7}
+NV28 CD080 BC43: Từ bé tới giờ, ta chưa phải chèo thuyền, lên dốc! {cam=MQ018 sfx=SFX086:.8>2}
+
+CANH BC16 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD106 BC43
+V NV30 .9 -3.4 -.4 CD067 BC39
+NV44 CD106 BC43: Ông Mộc! Sao nhà ông, chạy sang trước cửa nhà tôi? {vai=NV44+NV30}
+NV30 CD067 BC41: Nhà tôi đứng yên! Phố nó chạy đấy chứ! {cam=MQ014}
+NV44 CD030 BC16: Thế thì, nhân tiện, trả tôi cái chảo! {cam=MQ019 sfx=SFX086:.9>1.4}
+
+CANH BC59 {nhac=NH027}
+V NV03 -.8 -3.4 .4 CD054 BC43
+V NV01 .9 -3.4 -.4 CD040 BC41
+NV03 CD054 BC43: Lộ của ta đâu? Lộ dọc, biến mất rồi! {vai=NV03+NV01}
+NV01 CD040 BC41: Nó, nằm ngang ra rồi ạ. {cam=MQ014}
+NV03 CD026 BC10: Cả đời, ta tập bắn dọc. Giờ thành ngang, thì ta, thất nghiệp à? {cam=MQ019 sfx=SFX086:.6>2.4}
+
+CANH BC30 {nhac=NH010}
+V NV24 -.7 -3.0 .4 CD106 BC43
+V NV41 1.0 -3.2 -.4 CD020 BC23
+NV24 CD106 BC43: Nước dùng, chảy sang bên trái hết rồi! {vai=NV24+NV41}
+NV41 CD020 BC23: Cháu ngồi bên trái! Hôm nay, cháu ngồi đúng chỗ! {cam=MQ014 sfx=SFX086:.9>1.6}
+
+CANH BC59 {nhac=NH026}
+V NV13 -.8 -3.4 .4 CD094 BC04
+V NV14 .9 -3.4 -.4 CD025 BC51
+KE: Pháo Đen, cũng dự thi, thì mừng lắm. {cam=MQ028 vai=NV13+NV14}
+NV13 CD094 BC04: Pháo Đỏ, chóng mặt rồi! Giải đội trưởng, là của ta! {vai=NV13+NV14}
+NV14 CD042 BC41: Ngài cũng, đang quay lưng lại đích đấy ạ! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC59 {nhac=NH013}
+V NV19 -.8 -3.4 .4 CD106 BC42
+V NV01 .9 -3.4 -.4 CD040 BC41
+NV19 CD050 BC07: Toàn quân! Bên trái, quay! {vai=NV19+NV01}
+NV01 CD042 BC41: Bẩm, bên trái cũ, hay bên trái mới ạ? {cam=MQ014}
+NV19 CD042 BC42: Thôi. Toàn quân, đứng im! {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC18 {nhac=NH013}
+V NV21 -.8 -3.4 .4 CD008 BC43
+V NV04 .9 -3.4 -.4 CD106 BC42
+NV04 CD050 BC43: Ngai của trẫm, đang trôi! Ai đỡ trẫm với! {vai=NV04+NV21}
+NV21 CD099 BC41: Bẩm, theo bản đồ, hướng bắc, giờ là hướng, nhà bếp ạ! {cam=MQ014}
+NV04 CD028 BC23: Nhà bếp? Vậy, cứ để yên thế! {cam=MQ019 sfx=SFX086:.9>1.2}
+
+CANH BC59 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD104 BC56
+V NV03 .9 -3.4 -.4 CD045 BC58
+NV01 CD042 BC56: Đại ca, để con đứng lại chỗ cũ. Đại ca nhìn xem! {vai=NV01+NV03}
+NV03 CD042 BC16: Nhìn cái gì? {cam=MQ019}
+NV01 CD095 BC01: Đại ca, con, và cái chum. Ba điểm, có còn thẳng hàng không? {cam=MQ014 fx=KX052@0,-3.4,.1}
+
+CANH BC59 {nhac=NH019}
+V NV03 0 -3.4 0 CD040 BC56
+NV03 CD040 BC56: Một mắt nhắm. Một mắt mở. Ơ, vẫn thẳng! {cam=MQ019}
+NV01 CD037 BC22: Xoay cả bàn cờ, thì cái gì, cũng xoay theo! {cam=MQ002 vai=NV03}
+NV01 CD095 BC22: Đường thẳng, thì ngang hay dọc, vẫn là đường thẳng! {cam=MQ014 vai=NV03 sfx=SFX111:.7>.3}
+
+CANH BC59 {nhac=NH006}
+V NV14 -.8 -3.4 .4 CD049 BC04
+V NV01 .9 -3.4 -.4 CD014 BC16
+NV14 CD049 BC04: Này, ngòi. Lệch sang bên nửa bước đi. Pháo Đen, cho hai cái bánh! {vai=NV14+NV01}
+NV01 CD042 BC48: Lệch nửa bước, là hết thẳng hàng. Hai cái, thì rẻ quá! {cam=MQ014}
+NV14 CD095 BC57: Ba cái? {cam=MQ019}
+NV01 CD023 BC47: Ngòi này, có danh dự! Bốn cái, cũng không! {cam=MQ007 sfx=SFX086:.8>1.6}
+
+CANH BC59 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD094 BC22
+V NV19 .9 -3.4 -.4 CD042 BC41
+NV19 CD042 BC41: Ngươi định bắn thật à? Ta còn chưa biết, mình đang đứng đâu! {vai=NV19+NV03}
+NV03 CD022 BC38: Tướng quân, chỉ cần đứng, sau lưng tôi! {cam=MQ014}
+NV19 CD040 BC16: Sau lưng ngươi, là bên nào? {cam=MQ019 sfx=SFX086:.8>.8}
+
+CANH BC59 {nhac=NH026}
+V NV03 0 -3.4 0 VT019 BC38
+NV03 VT019 BC38: Có ngòi! Có đích! Thẳng hàng! Bắn! {cam=MQ014 sfx=SFX037:.6>1.6}
+- 1.2 NV03 VT019 BC27 {cam=MQ034 vai=NV03 fx=KX003@0,-3.8,1.4 sfx=SFX036:1>.1 rung=.15,.1}
+KE: Đạn bay ngang con phố. Ngang qua bờ sông. Rồi, choang một tiếng. {cam=MQ036 vai=NV03 sfx=SFX065:1>4.2}
+NV03 CD037 BC03: Trúng rồi! Chum vỡ rồi! {cam=MQ019 sfx=SFX085:.8>.4}
+
+CANH BC59 {nhac=NH013}
+V NV13 -.8 -3.4 .4 CD094 BC38
+V NV14 .9 -3.4 -.4 CD029 BC14
+NV13 CD094 BC38: Tới ta! Ta, bắn theo hướng cũ! {vai=NV13+NV14}
+NV14 CD067 BC43: Hướng cũ, bây giờ, là nhà vệ sinh! {cam=MQ021}
+- 1.1 NV13 VT019 BC27 {cam=MQ034 vai=NV13+NV14 sfx=SFX036:.9>.1 rung=.12,.1}
+NV20 CD050 BC07: Đứa nào đấy! Ta đang ngồi! {cam=MQ014 vai=NV13+NV14 sfx=SFX086:1>1}
+
+CANH BC59 {nhac=NH026}
+V NV20 0 -3.4 0 CD001 BC07
+KE: Lão soái, bước ra. Đầu còn đội, một miếng ngói. {cam=MQ036 vai=NV20}
+NV20 CD030 BC40: Đứa nào, vừa mở, cửa sổ cho ta? {cam=MQ014}
+NV13 CD043 BC14: Dạ, gió ạ. Gió, hướng đông. Hay hướng bắc gì đó! {cam=MQ002 vai=NV20 sfx=SFX086:.9>2}
+
+CANH BC59 {nhac=NH029}
+V NV19 -.8 -3.4 .4 CD044 BC03
+V NV03 .9 -3.4 -.4 CD094 BC22
+NV19 CD044 BC03: Pháo Đại Ca! Từ nay, ngươi là đội trưởng! {vai=NV19+NV03}
+NV03 CD094 BC22: Trời xoay, đất xoay. Chỉ cần thẳng hàng, là ta trúng! {cam=MQ014 sfx=SFX085:.6>2}
+
+CANH BC24 {nhac=NH038}
+V NV01 -.8 -3.7 .4 CD050 BC58
+V NV45 .9 -3.7 -.4 CD066 BC56
+KE: Tiểu Tốt, leo lên tận nơi, để hỏi cho ra lẽ. {cam=MQ036 vai=NV01+NV45}
+NV01 CD042 BC58: Cụ ơi! Sao cụ lại xoay, cả thành phố của con? {vai=NV01+NV45}
+NV45 CD028 BC13: Thành phố nào? Ta, đang đọc thực đơn mà! {cam=MQ014 sfx=SFX086:.9>1.4}
+
+CANH BC24 {nhac=NH038}
+V NV46 -.8 -3.6 .4 CD098 BC41
+V NV45 .9 -3.7 -.4 CD040 BC16
+NV46 CD049 BC41: Sư phụ, sao người, không xoay cái đầu, mà lại xoay bản đồ? {vai=NV46+NV45}
+NV45 CD036 BC21: Cổ ta, đau từ hôm qua! {cam=MQ014 sfx=SFX086:.9>.8}
+
+CANH BC24 {nhac=NH038}
+V NV45 -.8 -3.7 .4 CD099 BC56
+V NV01 .9 -3.7 -.4 CD054 BC42
+NV45 CD099 BC56: Quán mì, in thực đơn, ở mặt sau bản đồ. Mà lại, in ngang! {vai=NV45+NV01}
+NV01 CD042 BC41: Vậy cụ đọc xong chưa ạ? Nhà con, đang nằm nghiêng! {cam=MQ014}
+NV45 CD085 BC02: Xong rồi. Ta trả lại đây! {cam=MQ019 sfx=SFX099:.7>.6}
+
+CANH BC16 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD106 BC43
+V NV30 .9 -3.4 -.4 CD069 BC43
+KE: Cả thành phố, xoay trở lại. {cam=MQ018 vai=NV44+NV30 rung=.2,.1 sfx=SFX097:.8}
+NV44 CD050 BC07: Khoan! Cái chảo của tôi! Đã lấy đâu! {cam=MQ014}
+NV30 CD031 BC04: Hẹn bà, lần xoay sau nhé! {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV45 -.7 -3.2 .4 CD034 BC24
+V NV24 1.0 -2.9 -.4 CD098 BC02
+KE: Chiều hôm ấy, ở quán mì. {cam=MQ036 vai=NV45+NV24}
+NV24 CD042 BC02: Cụ dùng, món gì ạ? {vai=NV24+NV45}
+NV45 CD042 BC56: Chữ bé quá. Để ta, lộn ngược lên xem! {cam=MQ014}
+NV01 CD067 BC43: Đừng! Cụ ơi, đừng lộn ngược! {cam=MQ021 vai=NV45+NV24 sfx=SFX086:.9>1}
+- 2.0 NV24 CD106 BC43 {cam=MQ018 vai=NV24+NV45 rung=.2,.1 sfx=SFX097:.8}

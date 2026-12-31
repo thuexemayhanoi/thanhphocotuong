@@ -1,0 +1,176 @@
+TAP CT58 | Khi kỳ thủ xin đi lại
+TIEUDE Vừa thắng đã bị tua ngược! Xin đi lại một nước có sao không? | Tiểu Tốt Giang Hồ Tập 58 #Shorts
+MOTA Hạ quân rồi thì không được đi lại, đó là phép lịch sự của cờ tướng. Nhưng lão kỳ thủ cứ xin đi lại hoài, làm cả thành phố bị tua ngược từng nước, và chỉ có Pháo Đại Ca nhớ hết mọi chuyện.
+THE cờ tướng, luật cờ tướng, xin đi lại cờ tướng, hạ thủ bất hoàn, quân pháo cờ tướng, cờ tướng phép thuật, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA ĐANG THẮNG BỊ TUA LẠI! {canh=1 t=2.0}
+
+CANH BC05 {nhac=NH039}
+V NV03 0 -4.2 0 CD037 BC03
+NV03 CD037 BC03: Thắng rồi! Ta thắng, thắng rồi! {cam=MQ014 sfx=SFX085:.8}
+- 1.2 NV03 CD072 BC13 {cam=MQ022 vai=NV03 fx=KX027@NV03.chest sfx=SFX101:1>.1}
+NV03 CD072 BC43: Ơ! Sao ta, lại đi giật lùi? {cam=MQ019}
+KE: Vừa thắng xong, thì cả trận đánh, bị cuốn ngược lại, như cuộn chỉ. {cam=MQ035 vai=NV03 sfx=SFX086:.5>4}
+
+CANH BC24 {nhac=NH038}
+V NV45 -.8 -3.7 .4 CD043 BC36
+V NV46 .9 -3.6 -.4 CD023 BC08
+KE: Ở trên trời, có người, đang năn nỉ. {cam=MQ036 vai=NV45+NV46}
+NV45 CD033 BC37: Cho ta đi lại! Một nước thôi! {vai=NV45+NV46}
+NV46 CD095 BC35: Sư phụ. Hôm nay, là lần thứ chín rồi ạ. {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC05 {nhac=NH013}
+V NV01 -.8 -4.2 .4 CD014 BC02
+V NV03 .9 -4.2 -.4 CD040 BC42
+NV01 CD014 BC02: Đại ca, sắp đánh rồi! Hôm nay, trời đẹp quá! {vai=NV01+NV03}
+NV03 CD042 BC41: Khoan. Câu này, ngươi, vừa nói rồi! {cam=MQ014}
+NV01 CD042 BC16: Con, mới gặp đại ca mà? {cam=MQ019 fx=KX012@NV01}
+
+CANH BC16 {nhac=NH039}
+V NV44 -.8 -3.2 .4 CD072 BC13
+V NV30 .9 -3.4 -.4 CD072 BC41
+KE: Trong phố, ai cũng, đi giật lùi. {cam=MQ036 vai=NV44+NV30 fx=KX027@0,-3.3,.8 sfx=SFX101:.8}
+NV44 CD072 BC41: Ông Mộc, tôi vừa quét sân xong, sao rác, lại bay về? {vai=NV44+NV30}
+NV30 CD072 BC16: Rác nào? Bà, đã quét đâu! {cam=MQ014 sfx=SFX086:.8>.8}
+
+CANH BC05 {nhac=NH039}
+V NV01 -.8 -4.2 .4 CD001 BC02
+V NV03 .9 -4.2 -.4 CD028 BC59
+KE: Cả thành, quên sạch. Chỉ có một người, nhớ hết. {cam=MQ028 vai=NV01+NV03}
+NV03 CD028 BC59: Ta nhớ rồi! Bước tới nữa, là ngươi, rơi xuống vũng bùn! {vai=NV03+NV01}
+NV01 CD025 BC03: Bùn nào? Đường khô, thế này! {cam=MQ014}
+- 1.0 NV01 CD038 BC43 {cam=MQ034 vai=NV01 sfx=SFX093:1>.1 rung=.1,.1}
+
+CANH BC05 {nhac=NH013}
+V NV01 0 -4.2 0 CD011 BC46
+NV01 CD011 BC46: Bùn, này ạ. {cam=MQ014 sfx=SFX086:.9>.3}
+NV03 CD054 BC58: Thấy chưa! Ta bảo mà, không nghe! {cam=MQ002 vai=NV01}
+- 1.1 NV01 CD072 BC42 {cam=MQ022 vai=NV01 fx=KX027@NV01.chest sfx=SFX101:1>.1}
+KE: Đi lại. Lần thứ mười. {cam=MQ035 vai=NV01}
+
+CANH BC05 {nhac=NH013}
+V NV01 -.8 -4.2 .4 CD014 BC02
+V NV03 .9 -4.2 -.4 CD022 BC38
+NV01 CD014 BC02: Đại ca, sắp đánh rồi! Hôm nay, trời đẹp quá! {vai=NV01+NV03}
+NV03 CD059 BC35: Ừ, đẹp. Đẹp, lần thứ mười! {cam=MQ014 sfx=SFX086:.9>1.2}
+NV03 CD030 BC38: Nghe đây! Đi sang trái, một bước. Đừng hỏi! {cam=MQ019}
+
+CANH BC05 {nhac=NH006}
+V NV01 -.8 -4.2 .4 CD042 BC16
+V NV03 .9 -4.2 -.4 CD054 BC42
+NV01 CD042 BC16: Vì sao, phải sang trái ạ? {vai=NV01+NV03}
+NV03 CD054 BC58: Đã bảo, đừng hỏi! {cam=MQ014}
+NV01 CD042 BC41: Vì sao, lại không được hỏi ạ? {cam=MQ019}
+- 1.0 NV01 CD072 BC42 {cam=MQ022 vai=NV01+NV03 fx=KX027@NV01.chest sfx=SFX101:1>.1+SFX086:.9>.3}
+
+CANH BC09 {nhac=NH010}
+V NV03 -.8 -1.7 .4 CD046 BC58
+V NV26 .9 -1.6 -.4 CD098 BC41
+NV03 CD046 BC58: Bà chủ, tin tôi đi! Hôm nay, đã xảy ra, mười một lần! {vai=NV03+NV26}
+NV26 CD049 BC31: Anh Pháo, mới sáng ra, mà anh đã uống rồi à? {cam=MQ019}
+NV03 CD095 BC22: Lát nữa, bà sẽ làm rơi cái vò! Ba. Hai. Một. {cam=MQ014 sfx=SFX065:1>2.8}
+NV26 CD028 BC13: Vò rượu của tôi! Anh ám tôi! {cam=MQ021 sfx=SFX086:.9>1}
+
+CANH BC24 {nhac=NH038}
+V NV46 -.8 -3.6 .4 CD095 BC08
+V NV45 .9 -3.7 -.4 CD077 BC56
+NV46 CD095 BC08: Hạ quân xuống rồi, là không được, đi lại! {vai=NV46+NV45}
+NV45 CD043 BC52: Ta, chưa buông tay mà! {cam=MQ014}
+NV46 CD030 BC16: Người buông tay, đi uống trà, rồi mới quay lại đấy ạ! {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC05 {nhac=NH039}
+V NV14 -.8 -4.2 .4 CD025 BC51
+V NV03 .9 -4.2 -.4 CD085 BC47
+KE: Lần thứ mười lăm. Pháo Đại Ca, bắt đầu, tận dụng. {cam=MQ036 vai=NV14+NV03}
+NV03 CD085 BC47: Ngươi sắp hắt hơi. Sau đó, làm rơi giáo. Sau đó, chửi thề! {vai=NV03+NV14}
+- 1.2 NV14 CD093 BC43 {cam=MQ014 vai=NV14 sfx=SFX030:.8>.7}
+NV14 CD028 BC13: Ngươi, ngươi là thầy bói à? {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC05 {nhac=NH013}
+V NV12 -.8 -4.2 .4 CD042 BC16
+V NV13 .9 -4.2 -.4 CD025 BC51
+KE: Quân Đen, thì không hiểu, sao mình cứ thua hoài. {cam=MQ028 vai=NV12+NV13}
+NV12 CD042 BC16: Pháo Đỏ, hôm nay, như có mắt sau lưng ấy! {vai=NV12+NV13}
+NV13 CD029 BC14: Hắn còn chào ta trước. Bảo là, chào người sắp ngã! {cam=MQ014}
+- 1.0 NV13 CD038 BC42 {cam=MQ034 vai=NV13 sfx=SFX010:1>.1+SFX086:.9>.4}
+
+CANH BC16 {nhac=NH005}
+V NV25 -.8 -3.4 .4 CD031 BC57
+V NV03 .9 -3.4 -.4 CD058 BC04
+NV25 CD031 BC57: Pháo Đại Ca! Trả nợ tôi, năm lạng! {vai=NV25+NV03}
+NV03 CD058 BC04: Đây. Cầm lấy. Khỏi cần, viết giấy! {cam=MQ014 sfx=SFX054:.8>.8}
+- 1.1 NV25 CD072 BC42 {cam=MQ022 vai=NV25+NV03 fx=KX027@NV25.chest sfx=SFX101:1>.1}
+NV03 CD025 BC03: Tiền, lại về túi ta rồi! Hay thật đấy! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC05 {nhac=NH034}
+V NV03 0 -4.2 0 CD102 BC10
+KE: Tới lần thứ hai mươi, thì hết vui. {cam=MQ035 vai=NV03}
+NV03 CD102 BC10: Thắng hai mươi trận. Mà chưa được ăn, một bữa tiệc mừng nào! {cam=MQ014}
+NV03 CD026 BC10: Cứ mâm cỗ bưng ra, là bị tua lại! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC24 {nhac=NH038}
+V NV45 -.8 -3.7 .4 CD042 BC56
+V NV46 .9 -3.6 -.4 CD092 BC20
+NV45 CD042 BC56: Nước này, tiếc quá. Cho ta, đi lại nhé? {vai=NV45+NV46}
+NV46 CD095 BC58: Sư phụ dạy con, chữ hối hận, viết thế nào. Con viết, hai mươi trang rồi! {cam=MQ014 sfx=SFX086:.9>2.6}
+
+CANH BC05 {nhac=NH019}
+V NV03 -.8 -4.2 .4 CD042 BC56
+V NV01 .9 -4.2 -.4 CD021 BC16
+NV03 CD042 BC56: Phải nghĩ cách, để ông ấy, khỏi xin đi lại nữa! {vai=NV03+NV01}
+NV01 CD042 BC41: Ông nào ạ? {cam=MQ019}
+NV03 CD030 BC59: Ông ấy đi lại, vì tiếc quân. Mà quân, ông ấy tiếc nhất, là ngươi! {cam=MQ014 fx=KX043@NV03 sfx=SFX111:.7>.3}
+
+CANH BC05 {nhac=NH019}
+V NV03 -.8 -4.2 .4 CD095 BC01
+V NV01 .9 -4.2 -.4 CD021 BC12
+NV03 CD095 BC01: Ngươi mà không rơi xuống bùn, thì ông ấy, khỏi tiếc! {vai=NV03+NV01}
+NV01 CD044 BC03: Vậy đại ca nói luôn, có phải nhanh không! Bùn, ở chỗ nào? {cam=MQ014}
+NV03 CD028 BC13: Ta nói, hai mươi lần rồi! {cam=MQ021 sfx=SFX086:1>1}
+
+CANH BC05 {nhac=NH026}
+V NV01 0 -4.2 0 CD003 BC56
+KE: Lần thứ hai mươi mốt. {cam=MQ030 vai=NV01}
+NV03 CD050 BC38: Sang trái! Bước! Thẳng! Dừng! {cam=MQ002 vai=NV01}
+- 1.0 NV01 CD010 BC38 {cam=MQ033 vai=NV01 sfx=SFX001:.9>.3 fx=KX018@0,-4.2,.03}
+NV01 CD037 BC03: Qua rồi! Chân con, vẫn sạch! {cam=MQ014 sfx=SFX085:.7>.5}
+
+CANH BC24 {nhac=NH038}
+V NV45 -.8 -3.7 .4 CD044 BC03
+V NV46 .9 -3.6 -.4 CD021 BC44
+NV45 CD044 BC03: Nước này hay! Khỏi cần, đi lại nữa! {vai=NV45+NV46}
+NV46 CD045 BC44: May quá. Con đói, từ lần thứ tư! {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC05 {nhac=NH029}
+V NV12 -.8 -4.2 .4 CD029 BC14
+V NV01 .9 -4.2 -.4 CD094 BC22
+KE: Tốt đứng vững. Pháo có ngòi. Cả trận, thắng gọn. {cam=MQ036 vai=NV12+NV01 sfx=SFX036:.8>1.8}
+NV12 CD054 BC10: Rút! Hôm nay, không phải, ngày của ta! {vai=NV12+NV01}
+NV01 CD042 BC02: Hôm nay, là lần thứ mấy của đại ca ấy nhỉ? {cam=MQ014 sfx=SFX086:.6>1.8}
+
+CANH BC09 {nhac=NH019}
+V NV03 -.8 -1.7 .4 CD085 BC01
+V NV01 .9 -1.6 -.4 CD015 BC26
+NV01 CD042 BC16: Đại ca, đi lại nhiều thế, có giỏi lên không ạ? {vai=NV01+NV03}
+NV03 CD095 BC01: Có. Giỏi, một việc thôi. Là trước khi bước, phải nhìn xuống đất! {cam=MQ014 sfx=SFX086:.6>2.6}
+
+CANH BC05 {nhac=NH029}
+V NV03 -.8 -4.2 .4 CD025 BC03
+V NV01 .9 -4.2 -.4 CD044 BC03
+NV03 CD025 BC03: Thoát rồi! Không ai tua lại, được ta nữa! {vai=NV03+NV01}
+NV01 CD031 BC43: Đại ca, nhìn đường kìa! {cam=MQ014}
+- 1.0 NV03 CD038 BC43 {cam=MQ034 vai=NV03 sfx=SFX093:1>.1 rung=.15,.1}
+
+CANH BC05 {nhac=NH013}
+V NV03 -.6 -4.2 .3 CD011 BC46
+V NV01 1.1 -4.2 -.4 CD025 BC51
+NV03 CD011 BC46: Bùn. {cam=MQ014 sfx=SFX086:1>.2}
+NV01 CD025 BC51: Bùn nào ạ? Con, có nhớ bùn nào đâu! {cam=MQ019}
+NV03 CD050 BC37: Kỳ thủ ơi! Đi lại đi! Một lần nữa thôi! {cam=MQ021}
+
+CANH BC24 {nhac=NH038}
+V NV46 -.8 -3.6 .4 CD042 BC16
+V NV45 .9 -3.7 -.4 CD085 BC47
+NV46 CD042 BC16: Sư phụ, hình như, có ai gọi, xin đi lại? {vai=NV46+NV45}
+NV45 CD085 BC47: Đi lại gì! Chơi cờ, là phải có, danh dự! {cam=MQ014 sfx=SFX086:1>1.4}
+- 2.2 NV46 CD041 BC35 {cam=MQ005 vai=NV46}

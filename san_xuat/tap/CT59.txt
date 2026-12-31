@@ -1,0 +1,185 @@
+TAP CT59 | Ai được đi trước vào năm mới?
+TIEUDE Nước đầu tiên của năm mới, ai cũng tranh mà Tốt lại được đi! | Tiểu Tốt Giang Hồ Tập 59 #Shorts
+MOTA Trong cờ tướng, quân Đỏ thường được đi trước. Đêm giao thừa, ai cũng muốn mở màn bằng một nước thật oai, nhưng Tiểu Tốt nhận ra chỉ cần Tốt tiến một bước là Mã phía sau hết bị cản chân.
+THE cờ tướng, luật cờ tướng, khai cuộc cờ tướng, nước đi đầu tiên cờ tướng, tốt tiến mã, cản chân mã, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI ĐI NƯỚC ĐẦU NĂM? {canh=1 t=2.0}
+
+CANH BC38 {nhac=NH026}
+V NV03 -1.0 -3.3 .4 CD108 BC07
+V NV07 1.0 -3.3 -.4 CD108 BC07
+NV03 CD108 BC07: Ta đi trước! {vai=NV03+NV07}
+NV07 CD108 BC07: Ta đi trước! {cam=MQ014}
+KE: Đêm giao thừa. Cả thành phố, nín thở, chờ một bước chân. Mà chưa ai, chịu nhường ai. {cam=MQ035 vai=NV03+NV07 sfx=SFX084:.7}
+
+CANH BC38 {nhac=NH020}
+V NV18 -.8 -3.3 .4 CD099 BC03
+V NV01 .9 -3.3 -.4 CD015 BC26
+KE: Trước đó, một canh giờ. {cam=MQ036 vai=NV18+NV01}
+NV18 CD099 BC03: Theo lệ, quân Đỏ, đi trước! Nước đầu tiên, là để lấy may, cả năm! {vai=NV18+NV01}
+NV01 CD042 BC16: Ai đi, cũng được ạ? {cam=MQ014}
+NV18 CD095 BC01: Ai cũng được. Nhưng chỉ, một người! {cam=MQ019 sfx=SFX081:.6>1}
+
+CANH BC38 {nhac=NH003}
+V NV03 0 -3.3 0 CD094 BC22
+V NV19 1.6 -2.6 -.5 CD042 BC16
+NV03 CD094 BC22: Pháo vào giữa! Đùng một phát! Cả năm, nổ như pháo! {cam=MQ014 fx=KX036@0,-1.5,-.8 sfx=SFX083:.5>1.6}
+NV19 CD042 BC16: Đầu năm, mà đã ồn thế à? {cam=MQ019 sfx=SFX086:.7>.8}
+
+CANH BC38 {nhac=NH024}
+V NV07 0 -3.3 0 CD094 BC22
+V NV44 1.6 -2.6 -.5 CD022 BC16
+NV07 CD094 BC22: Xe chạy thẳng! Cả năm, đường thông! {cam=MQ014 sfx=SFX042:.6}
+NV44 CD030 BC16: Thông cái gì! Trước mặt anh, còn nguyên, một thằng Tốt! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC38 {nhac=NH019}
+V NV05 -.8 -3.3 .4 CD085 BC47
+V NV18 .9 -3.3 -.4 CD099 BC41
+NV05 CD085 BC47: Sĩ bước chéo! Cả năm, nhà cửa kín đáo! {vai=NV05+NV18}
+NV18 CD042 BC16: Quan ở trong cung. Bước rồi, thì ai nhìn thấy ạ? {cam=MQ014}
+NV05 CD041 BC01: Thì ta, sẽ kể lại! {cam=MQ019 sfx=SFX086:.8>.8}
+
+CANH BC38 {nhac=NH028}
+V NV06 0 -3.3 0 CD094 BC22
+V NV41 1.5 -2.6 -.5 CD021 BC12
+NV06 CD094 BC22: Tượng bước ra! Cả năm, vững như voi! {cam=MQ014}
+NV41 CD042 BC41: Bác bước ra, thì che hết, pháo hoa của cháu! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC38 {nhac=NH025}
+V NV08 -.8 -3.3 .4 CD094 BC47
+V NV01 .9 -3.3 -.4 CD015 BC26
+NV08 CD094 BC47: Phải là ta! Mã nhảy ra! Cả năm, tung vó! {vai=NV08+NV01}
+- 1.0 NV08 CD106 BC43 {cam=MQ033 vai=NV08 sfx=SFX104:.9>.2 fx=KX017@-.8,-3.3,.03}
+NV08 CD028 BC41: Ơ, sao nhảy lên trước, lại kẹt? {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC38 {nhac=NH017}
+V NV04 -.8 -3.3 .4 CD034 BC20
+V NV05 .9 -3.3 -.4 CD085 BC15
+KE: Vua, ngồi chờ, tới ngủ gật. {cam=MQ028 vai=NV04+NV05}
+NV04 CD092 BC20: Đã có ai, đi chưa? {vai=NV04+NV05}
+NV05 CD095 BC41: Bẩm, đã có mười hai người đăng ký. Và chưa ai, bước! {cam=MQ014}
+NV04 CD042 BC48: Hay trẫm, đi nước đầu? {cam=MQ019}
+NV05 CD067 BC43: Bệ hạ mà ra giữa sân, là xui cả năm ạ! {cam=MQ007 sfx=SFX086:.8>1.6}
+
+CANH BC38 {nhac=NH005}
+V NV16 -.8 -3.3 .4 CD078 BC57
+V NV01 .9 -3.3 -.4 CD058 BC10
+NV16 CD099 BC57: Ai đi nước đầu, thì nộp thuế, khai xuân! Mười lạng! {vai=NV16+NV01}
+NV03 CD043 BC31: Khoan. Thế thì, mời Xe đi trước. {cam=MQ002 vai=NV16+NV01}
+NV07 CD043 BC31: Không, mời Pháo đi trước ạ. {cam=MQ014 vai=NV16+NV01 sfx=SFX086:.9>1.2}
+
+CANH BC79 {nhac=NH019 troi=dem}
+V NV09 -.8 -3.4 .4 CD023 BC08
+V NV10 .9 -3.4 -.4 CD085 BC35
+KE: Bên kia sông, quân Đen, cũng sốt ruột. {cam=MQ036 vai=NV09+NV10}
+NV09 CD050 BC07: Đỏ đi nhanh lên! Bên ta, là đi sau! {vai=NV09+NV10}
+NV10 CD092 BC20: Họ mà không đi, thì bên mình, ở lại, năm cũ mất! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC60 {nhac=NH002}
+V NV23 -.7 -3.0 .3 CD087 BC15
+V NV41 1.0 -3.0 -.4 CD015 BC24
+KE: Trong nhà, mâm cỗ, đã nguội hai lần. {cam=MQ036 vai=NV23+NV41}
+NV23 CD042 BC15: Chưa có ai mở hàng năm mới, thì chưa ai, được ăn! {vai=NV23+NV41}
+NV41 CD028 BC43: Vậy cháu bầu cho, người nào, đi nhanh nhất! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC38 {nhac=NH013}
+V NV01 -.8 -3.3 .4 CD042 BC56
+V NV08 .9 -3.3 -.4 CD045 BC58
+NV01 CD042 BC56: Anh Mã, anh nhảy lên trước, thì cái gì, cản anh? {vai=NV01+NV08}
+NV08 CD030 BC08: Có người đứng, ngay trước mũi ta! Bị cản chân rồi! {cam=MQ014}
+NV01 CD042 BC16: Người nào ạ? {cam=MQ019}
+NV08 CD030 BC40: Ngươi đấy! {cam=MQ007 sfx=SFX086:.9>.5}
+
+CANH BC38 {nhac=NH019}
+V NV01 0 -3.3 0 CD028 BC59
+NV01 CD028 BC59: Là ta à? Vậy nếu ta, bước lên một bước? {cam=MQ014 fx=KX043@NV01 sfx=SFX111:.7>.2}
+KE: Tốt tiến lên. Chỗ trước mũi Mã, trống ra. Mã, hết bị cản chân. {cam=MQ016 vai=NV01 fx=KX018@0,-3.3,.03}
+NV01 CD060 BC23: Một mình ta bước, mà mở đường, được cho cả con Mã! {cam=MQ019}
+
+CANH BC38 {nhac=NH013}
+V NV08 -.8 -3.3 .4 CD042 BC41
+V NV01 .9 -3.3 -.4 CD095 BC01
+NV08 CD042 BC41: Từ hồi vào nghề, ta cứ tưởng, là chân ta yếu! {vai=NV08+NV01}
+NV01 CD095 BC22: Không phải chân anh yếu. Tại con, đứng gần quá! {cam=MQ014}
+NV08 CD110 BC45: Bao năm qua, sao ngươi, không nói sớm! {cam=MQ019 sfx=SFX086:.8>1}
+
+CANH BC38 {nhac=NH010}
+V NV01 -.8 -3.3 .4 CD031 BC41
+V NV03 .9 -3.3 -.4 CD023 BC17
+NV01 CD031 BC41: Mọi người ơi! Để con, đi nước đầu! {vai=NV01+NV03}
+NV03 CD025 BC51: Ngươi á? Bước có một bước, thì oai cái gì! {cam=MQ014 sfx=SFX086:.8>1}
+NV07 CD050 BC03: Pháo hoa, còn chưa kịp nổ, là ngươi đã bước xong! {cam=MQ002 vai=NV01+NV03 sfx=SFX086:.8>1.8}
+
+CANH BC38 {nhac=NH019}
+V NV21 -.8 -3.3 .4 CD099 BC22
+V NV19 .9 -3.3 -.4 CD042 BC59
+NV21 CD099 BC22: Khoan. Nước này, sách có ghi! Tiến Tốt, mở đường cho Mã! {vai=NV21+NV19}
+NV19 CD042 BC59: Nước nhỏ. Mà cả đội, cùng thoáng! {cam=MQ014}
+NV19 CD030 BC38: Tiểu Tốt! Đi! {cam=MQ019 sfx=SFX078:.8>.4}
+
+CANH BC38 {nhac=NH010}
+V NV44 -.8 -3.1 .4 CD049 BC02
+V NV30 .9 -3.3 -.4 CD021 BC12
+NV30 CD042 BC12: Thằng Tốt, đi nước đầu năm à? {vai=NV30+NV44}
+NV44 CD085 BC02: Thì năm nào, người dậy sớm nhất, chẳng phải, là nó! {cam=MQ014}
+NV30 CD044 BC45: Ừ nhỉ. Nó, đi chợ hộ tôi, cả năm! {cam=MQ019}
+
+CANH BC38 {nhac=NH027}
+V NV01 0 -3.3 0 CD021 BC15
+KE: Cả thành, im phăng phắc. {cam=MQ036 vai=NV01 sfx=SFX095:.5}
+NV01 CD048 BC15: Bước một bước, mà run, như bước lên trời. {cam=MQ014}
+KE: Mười. Chín. Tám. Bảy. Sáu. {cam=MQ019 vai=NV01 sfx=SFX077:.7>.1+SFX077:.7>1.2+SFX077:.7>2.4}
+
+CANH BC38 {nhac=NH029}
+V NV01 0 -3.4 0 CD001 BC38
+- 1.2 NV01 CD001 BC38 {cam=MQ033 vai=NV01 sfx=SFX001:1>.5 fx=KX018@0,-3.4,.03}
+KE: Năm mới! {cam=MQ036 vai=NV01 fx=KX036@-1.2,-1.5,-.8+KX036@1.2,-1.5,-.6 sfx=SFX081:.9>.1+SFX083:.7>.6}
+NV01 CD037 BC03: Chúc mừng năm mới! {cam=MQ014 fx=KX037@0,-3.2,.6 sfx=SFX085:.8>.2}
+
+CANH BC38 {nhac=NH025}
+V NV08 0 -3.4 0 CD037 BC23
+NV08 CD037 BC23: Chân ta, thoáng rồi! Mã phi đây! {cam=MQ014 fx=KX098@0,-3.4,.03 sfx=SFX013:.8}
+- 1.0 NV08 CD004 BC38 {cam=MQ031 vai=NV08 sfx=SFX013:.8 fx=KX024@NV08.chest}
+NV04 CD044 BC03: Đẹp! Nước đầu năm, đẹp quá! {cam=MQ002 vai=NV08 sfx=SFX085:.8>.6}
+
+CANH BC79 {nhac=NH021 troi=dem}
+V NV10 -.8 -3.4 .4 CD085 BC48
+V NV14 .9 -3.4 -.4 CD001 BC38
+KE: Đỏ đi rồi, tới lượt Đen. {cam=MQ028 vai=NV10+NV14 fx=KX036@0,-1.5,-.8}
+NV10 CD085 BC48: Họ tiến Tốt. Vậy ta, cũng tiến Tốt! {vai=NV10+NV14}
+NV14 CD037 BC23: Ta à? Chúc mừng năm mới, Tiểu Tốt ơi! {cam=MQ014 sfx=SFX085:.6>1}
+
+CANH BC38 {nhac=NH010}
+V NV01 -.8 -3.3 .4 CD085 BC22
+V NV19 .9 -3.3 -.4 CD044 BC02
+NV19 CD044 BC02: Khá lắm! Thưởng cho ngươi, một lạng, mua bánh chưng! {vai=NV19+NV01}
+NV01 CD037 BC24: Bánh chưng! Cả ngày nay, con để dành bụng! {cam=MQ014}
+NV01 CD040 BC16: Mà khoan. Anh Mã, phi đi đâu thế ạ? {cam=MQ019 fx=KX012@NV01}
+
+CANH BC37 {nhac=NH009 troi=dem}
+V NV23 -.8 -3.3 .4 CD098 BC02
+V NV08 .9 -3.4 -.4 CD015 BC26
+KE: Thẳng một bước, chéo một bước. Đáp xuống, trước quầy bánh. {cam=MQ036 vai=NV23+NV08}
+NV23 CD098 BC02: Chiếc bánh chưng, cuối cùng của năm! Của anh đây! {vai=NV23+NV08}
+NV08 CD015 BC26: Cảm ơn Tiểu Tốt! Mở đường, đúng chỗ quá! {cam=MQ014 sfx=SFX086:.9>1.6}
+
+CANH BC37 {nhac=NH013 troi=dem}
+V NV03 -.8 -3.4 .4 CD023 BC08
+V NV07 .9 -3.4 -.4 CD025 BC03
+NV07 CD025 BC03: Pháo này, anh bảo, một bước thì có gì oai cơ mà? {vai=NV07+NV03}
+NV03 CD043 BC36: Ừ. Nhưng mà, bước ấy, tới hàng bánh! {cam=MQ014 sfx=SFX086:.9>1.2}
+
+CANH BC37 {nhac=NH026 troi=dem}
+V NV01 -.8 -3.4 .4 CD053 BC13
+V NV08 .9 -3.4 -.4 CD015 BC60
+NV01 CD053 BC43: Bánh của ta! {vai=NV01+NV08}
+NV08 CD043 BC36: Còn miếng góc. Ăn không? {cam=MQ014}
+NV01 CD026 BC10: Nước đầu năm, ta mở đường, cho người ta, ăn mất bánh! {cam=MQ019 sfx=SFX086:1>2}
+
+CANH BC60 {nhac=NH002}
+V NV23 -.7 -3.0 .3 CD098 BC02
+V NV01 1.0 -3.0 -.4 CD045 BC45
+NV23 CD098 BC02: Ngốc ạ. Phần của cháu, dì cất riêng, từ sáng rồi! {vai=NV23+NV01}
+NV01 CD037 BC45: Dì Bao! {cam=MQ014 fx=KX042@NV01}
+NV23 CD049 BC04: Hai đồng một cái. Đầu năm, dì không cho nợ! {cam=MQ019 sfx=SFX086:.9>1.6}
+- 2.2 NV01 CD058 BC03 {cam=MQ005 vai=NV01}

@@ -1,0 +1,170 @@
+TAP CT49 | Cái bẫy mang tên thí Xe
+TIEUDE Thí Xe mà đối thủ nhất quyết không ăn! Mẹo cờ tướng | Tiểu Tốt Giang Hồ Tập 49 #Shorts
+MOTA Thí Xe là chịu mất quân mạnh nhất để mở đường cho đòn quyết định. Bí quyết là phải làm như lỡ tay, thế nhưng Xe Đỏ lại đọc cả bài diễn văn từ biệt ngay giữa trận, làm đối thủ đoán ra hết.
+THE cờ tướng, luật cờ tướng, thí xe, quân xe cờ tướng, chiến thuật cờ tướng, mẹo chơi cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA MỜI ĂN MÀ KHÔNG AI ĂN! {canh=1 t=2.0}
+
+CANH BC59 {nhac=NH026}
+V NV07 0 -3.4 0 CD060 BC58
+NV07 CD060 BC58: Ăn ta đi! Ta xin các ngươi, ăn ta đi! {cam=MQ014 vat=DC038@-1.1,-3.2,0,.8}
+NV12 CD021 BC16: Không. Chúng ta, no rồi. {cam=MQ002 vai=NV07 vat=DC038@-1.1,-3.2,0,.8}
+KE: Đứng giữa trận, tay xách hành lý. Mà không ai, thèm bắt. {cam=MQ035 vai=NV07 sfx=SFX086:.5>3 vat=DC038@-1.1,-3.2,0,.8}
+
+CANH BC13 {nhac=NH019}
+V NV04 -.8 -3.4 .4 CD099 BC48
+V NV07 .9 -3.4 -.4 CD021 BC02
+KE: Tối hôm trước, trong lều. {cam=MQ036 vai=NV04+NV07}
+NV04 CD099 BC48: Kế này, gọi là, thí Xe! {vai=NV04+NV07}
+NV07 CD044 BC23: Hay quá! Thí, là gì ạ? {cam=MQ019}
+NV04 CD043 BC52: Là khanh, đi ra trước. Rồi, không về nữa. {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC13 {nhac=NH019}
+V NV21 -.8 -3.4 .4 CD095 BC56
+V NV07 .9 -3.4 -.4 CD029 BC14
+NV21 CD095 BC56: Quân Đen, tham ăn. Họ ăn Xe, là họ bỏ trống cửa. {vai=NV21+NV07}
+NV21 CD030 BC22: Cửa trống, thì Pháo của ta, bắn thẳng vào! Thắng luôn! {cam=MQ014}
+NV07 CD042 BC41: Nghe thì hay. Mà sao, người bị ăn, lại là tôi? {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC13 {nhac=NH013}
+V NV03 -.8 -3.4 .4 CD094 BC22
+V NV07 .9 -3.4 -.4 CD023 BC08
+NV03 CD094 BC22: Anh yên tâm! Tôi thắng xong, sẽ khắc tên anh, lên nòng pháo! {vai=NV03+NV07}
+NV07 CD042 BC31: Khắc, ở chỗ nào? {cam=MQ019}
+NV03 CD043 BC36: Ở chỗ, hay bị khói che ấy. {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC13 {nhac=NH019}
+V NV21 -.8 -3.4 .4 CD049 BC56
+V NV07 .9 -3.4 -.4 CD021 BC01
+NV21 CD049 BC56: Nhớ kỹ. Phải làm như, lỡ tay. Tuyệt đối, đừng để họ nghi! {vai=NV21+NV07}
+NV07 CD094 BC38: Dễ! Diễn, là nghề của tôi! {cam=MQ014 sfx=SFX086:.4>1.4}
+
+CANH BC13 {nhac=NH006}
+V NV07 0 -3.4 0 CD028 BC52
+KE: Cả đêm, Xe Đỏ, tập diễn trước gương. {cam=MQ036 vai=NV07}
+NV07 CD028 BC52: Ối! Ta trượt chân! {cam=MQ014}
+NV07 CD106 BC42: Ối! Ta, trượt bánh! {cam=MQ019}
+NV01 CD043 BC31: Chú ơi, con tưởng chú bị đau bụng! {cam=MQ002 vai=NV07 sfx=SFX086:.8>1.4}
+
+CANH BC09 {nhac=NH010}
+V NV07 -.8 -1.7 .4 CD047 BC10
+V NV26 .9 -1.6 -.4 CD098 BC02
+KE: Nhưng trước tiên, phải có tiệc chia tay. {cam=MQ028 vai=NV07+NV26}
+NV07 CD047 BC10: Mai, ta đi rồi. Cho ta mười mâm! {vai=NV07+NV26}
+NV26 CD098 BC15: Anh đi đâu, mà ăn như sắp chết thế? {cam=MQ019}
+NV07 CD049 BC58: Bí mật quân sự. Đừng nói với ai, là mai ta bị thí! {cam=MQ014 sfx=SFX086:.8>2.6}
+
+CANH BC09 {nhac=NH010}
+V NV26 -.8 -1.7 .4 CD049 BC12
+V NV14 .9 -1.6 -.4 CD047 BC16
+NV26 CD049 BC12: Này, anh Xe Đỏ, mai bị thí đấy! {vai=NV26+NV14}
+NV14 CD028 BC12: Thí à? Thí, để làm gì? {cam=MQ019}
+NV26 CD041 BC31: Bí mật. Nên tôi, chỉ kể cho mười mâm thôi! {cam=MQ014 sfx=SFX086:.9>2}
+
+CANH BC59 {nhac=NH023}
+V NV07 0 -3.4 0 CD001 BC47
+V NV03 1.6 -2.6 -.5 CD021 BC15
+KE: Sáng ra, Xe Đỏ, ra trận. Đi rất chậm. {cam=MQ030 vai=NV07 sfx=SFX078:.6}
+NV07 CD028 BC52: Ối! Ta lỡ tay, đi nhầm vào giữa trận rồi! {cam=MQ014}
+NV03 CD043 BC41: Diễn, dở quá! {cam=MQ002 vai=NV07 sfx=SFX086:.8>.6}
+
+CANH BC59 {nhac=NH026}
+V NV12 -.8 -3.4 .4 CD094 BC23
+V NV10 .9 -3.4 -.4 CD042 BC16
+NV12 CD037 BC57: Xe Đỏ, đứng ngay trước mũi! Cho thần ăn nhé? {vai=NV12+NV10}
+NV10 CD031 BC16: Khoan. Quân mạnh nhất, tự dưng dâng tới miệng. Phải xem đã! {cam=MQ019 fx=KX012@NV10}
+
+CANH BC59 {nhac=NH013}
+V NV12 -.8 -3.4 .4 CD024 BC41
+V NV14 .9 -3.4 -.4 CD021 BC24
+NV12 CD042 BC16: Ngươi thấy, trông ông ấy, có giống mồi không? {vai=NV12+NV14}
+NV14 CD095 BC48: Có hành lý. Có cơm nắm. Có cả ô che mưa. {cam=MQ019}
+NV12 CD028 BC59: Mồi, mà chuẩn bị kỹ thế, thì chắc chắn, là có bẫy! {cam=MQ014 sfx=SFX086:.8>2.2}
+
+CANH BC59 {nhac=NH034}
+V NV07 0 -3.4 0 CD099 BC10
+KE: Thấy chưa ai ăn, Xe Đỏ, bèn mở giấy ra đọc. {cam=MQ036 vai=NV07 sfx=SFX116:.7}
+NV07 CD099 BC10: Vĩnh biệt đồng đội! Vĩnh biệt con đường thẳng! {cam=MQ014}
+NV07 CD099 BC45: Ta đi, để Pháo Đại Ca, bắn vào cửa trống bên trái! {cam=MQ019 sfx=SFX110:.7>2.8}
+
+CANH BC59 {nhac=NH026}
+V NV03 -.8 -3.4 .4 CD054 BC43
+V NV21 .9 -3.4 -.4 CD057 BC42
+NV03 CD054 BC43: Ông ấy, vừa đọc luôn, cả kế hoạch! {vai=NV03+NV21}
+NV21 CD054 BC42: Ta dặn, làm như lỡ tay. Ai ngờ, lỡ cả mồm! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC59 {nhac=NH019}
+V NV10 -.8 -3.4 .4 CD085 BC22
+V NV12 .9 -3.4 -.4 CD028 BC59
+NV10 CD085 BC22: Cửa trống bên trái. Cảm ơn nhé! Che cửa bên trái lại! {vai=NV10+NV12}
+NV12 CD042 BC41: Thế Xe Đỏ, có ăn nữa không? {cam=MQ019}
+NV10 CD059 BC47: Không ai ăn cả! Quân nào động vào, ta trừ lương! {cam=MQ014 sfx=SFX086:.6>1.8}
+
+CANH BC59 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD033 BC37
+V NV14 .9 -3.4 -.4 CD014 BC17
+NV07 CD033 BC37: Anh Tốt ơi! Anh ăn tôi đi! Tôi có, tẩm ướp sẵn rồi! {vai=NV07+NV14}
+NV14 CD059 BC17: Không. Tối qua, tôi ăn mâm thứ bảy, của anh rồi! {cam=MQ014 sfx=SFX086:.9>1.4}
+
+CANH BC59 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD030 BC58
+V NV07 .9 -3.4 -.4 CD043 BC36
+NV03 CD030 BC58: Ta nạp đạn xong, từ canh năm! Giờ biết bắn vào đâu? {vai=NV03+NV07}
+NV07 CD099 BC36: Hay là, tôi đọc lại lần nữa, đổi thành cửa bên phải? {cam=MQ014}
+NV03 CD050 BC07: Đừng có đọc nữa! {cam=MQ021 sfx=SFX086:.9>.8}
+
+CANH BC59 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV07 .9 -3.4 -.4 CD102 BC10
+NV07 CD102 BC10: Ta, là quân mạnh nhất. Mà cho không, cũng chẳng ai lấy! {vai=NV07+NV01}
+NV01 CD042 BC59: Khoan đã chú. Họ sợ ăn chú, thì chú đi đâu, họ cũng phải tránh! {cam=MQ014 fx=KX043@NV01}
+- .9 NV07 CD021 BC59 {cam=MQ006 vai=NV07}
+NV07 CD022 BC04: Nghĩa là, ta, đi đâu cũng được? {cam=MQ019 sfx=SFX111:.7>.3}
+
+CANH BC59 {nhac=NH024}
+V NV07 0 -3.6 0 CD004 BC03
+KE: Thế là, Xe Đỏ, đi dạo khắp trận địa. {cam=MQ030 vai=NV07 sfx=SFX042:.8 fx=KX024@NV07.chest}
+NV07 CD004 BC03: Tránh ra! Ai chạm vào ta, là ăn phải ta đấy! {cam=MQ014}
+NV12 CD005 BC43: Đừng tới đây! Ta không ăn! Ta ăn kiêng! {cam=MQ002 vai=NV07 sfx=SFX086:.9>1.8}
+
+CANH BC59 {nhac=NH026}
+V NV14 -.8 -3.4 .4 CD014 BC29
+V NV07 .9 -3.6 -.4 CD001 BC47
+NV14 CD050 BC43: Mọi người, nằm xuống! Mồi, đang đi tới! {vai=NV14+NV07}
+NV07 CD031 BC02: Chào anh em! Cứ tự nhiên, như ở nhà! {cam=MQ014}
+NV14 CD043 BC14: Đây đúng là, nhà của chúng tôi mà! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC59 {nhac=NH026}
+V NV09 -.8 -3.4 .4 CD028 BC43
+V NV10 .9 -3.4 -.4 CD045 BC41
+NV09 CD050 BC43: Nó đứng, ngay trước cửa nhà ta rồi! Ăn nó đi! {vai=NV09+NV10}
+NV10 CD067 BC43: Đừng ăn! Bẫy đấy bệ hạ! {cam=MQ019}
+NV07 CD094 BC22: Chiếu! {cam=MQ014 vai=NV09+NV10 sfx=SFX102:1>.1 fx=KX016@0,-3.2,.03}
+
+CANH BC59 {nhac=NH029}
+V NV07 -.8 -3.4 .4 CD037 BC03
+V NV21 .9 -3.4 -.4 CD044 BC12
+NV07 CD037 BC03: Thắng rồi! Mà ta, vẫn còn nguyên! {vai=NV07+NV21 sfx=SFX085:.8}
+NV21 CD044 BC13: Đây là, ván thí Xe đầu tiên, mà không mất Xe! {cam=MQ019}
+NV03 CD023 BC58: Còn tôi thì, chưa bắn được phát nào! {cam=MQ014 vai=NV07+NV21 sfx=SFX086:.8>1.4}
+
+CANH BC13 {nhac=NH017}
+V NV21 -.8 -3.4 .4 CD099 BC01
+V NV01 .9 -3.4 -.4 CD076 BC56
+NV01 CD042 BC16: Vậy, thí quân, cần nhất là gì ạ? {vai=NV01+NV21}
+NV21 CD095 BC01: Một, là biết mất quân, để được cái gì. Hai, là đừng đọc diễn văn! {cam=MQ014 sfx=SFX086:.8>3}
+
+CANH BC09 {nhac=NH005}
+V NV26 -.8 -1.7 .4 CD099 BC48
+V NV07 .9 -1.6 -.4 CD028 BC13
+KE: Tối ấy, Xe Đỏ, quay lại tửu quán. {cam=MQ036 vai=NV26+NV07}
+NV07 CD031 BC49: Bà chủ, ta chưa chết. Hoàn lại tiền, tiệc chia tay nhé! {vai=NV07+NV26}
+NV26 CD099 BC48: Tiệc chia tay, ăn rồi, không hoàn. {cam=MQ014}
+NV26 CD095 BC57: Với lại, anh về, thì phải thêm tiệc mừng. Mười mâm nữa! {cam=MQ019 sfx=SFX086:.9>2.4}
+
+CANH BC09 {nhac=NH010}
+V NV07 0 -1.6 0 CD058 BC10
+NV07 CD058 BC10: Hai mươi mâm. Ta, hết sạch tiền rồi. {cam=MQ014}
+NV12 CD031 BC02: Xe Đỏ à! Nếu anh cần, thì bây giờ, ta ăn anh nhé? {cam=MQ002 vai=NV07}
+NV07 CD050 BC37: Ăn đi! Nhanh lên! {cam=MQ021 sfx=SFX086:.9>.4}
+- 2.2 NV07 CD033 BC37 {cam=MQ005 vai=NV07}

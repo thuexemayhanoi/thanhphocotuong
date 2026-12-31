@@ -1,0 +1,170 @@
+TAP CT57 | Ván cờ úp đầu tiên
+TIEUDE Bước một bước, lật ra hoá Xe! Cờ úp là gì? | Tiểu Tốt Giang Hồ Tập 57 #Shorts
+MOTA Trong cờ úp, các quân bị xáo và úp mặt xuống. Nước đầu tiên đi theo vị trí đang đứng, đi xong mới lật lên biết mình là quân gì. Anh Tốt Đen bước một bước thì hoá Xe, còn Tiểu Tốt lại đang ngồi đúng ghế của quan Sĩ.
+THE cờ úp, cờ úp là gì, luật cờ úp, cách chơi cờ úp, cờ tướng, luật cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #coup #cotuong #tieutotgiangho
+BIA LẬT RA HOÁ XE! {canh=1 t=3.0}
+
+CANH BC37 {nhac=NH026}
+V NV14 0 -3.4 0 CD001 BC38
+NV14 CD001 BC38: Bước một bước thôi mà. Có gì đâu! {cam=MQ014}
+- 1.0 NV14 CD028 BC13 {cam=MQ021 vai=NV14 fx=KX026@0,-3.4,.6 sfx=SFX100:.9>.1}
+NV14 CD094 BC43: Ơ! Ta, hoá thành Xe rồi! {cam=MQ019}
+KE: Hội cờ úp. Chưa bước, thì không ai biết, mình là ai. {cam=MQ035 vai=NV14 sfx=SFX085:.6}
+
+CANH BC37 {nhac=NH009}
+V NV18 -.8 -3.4 .4 CD099 BC03
+V NV01 .9 -3.4 -.4 CD021 BC23
+KE: Sáng hội xuân. Sứ giả, đọc luật chơi. {cam=MQ036 vai=NV18+NV01}
+NV18 CD099 BC03: Hôm nay, chơi cờ úp! Mọi quân, đeo mặt nạ, đổi chỗ lung tung! {vai=NV18+NV01}
+NV01 CD042 BC16: Thế, làm sao biết, mình đi kiểu gì ạ? {cam=MQ014}
+
+CANH BC37 {nhac=NH013}
+V NV18 -.8 -3.4 .4 CD095 BC01
+V NV01 .9 -3.4 -.4 CD042 BC56
+NV18 CD095 BC01: Nước đầu tiên, đi theo cái chỗ, mình đang đứng! {vai=NV18+NV01}
+NV18 CD095 BC22: Đi xong, thì lật mặt nạ. Từ đó, là quân gì, đi kiểu ấy! {cam=MQ014 fx=KX095@0,-3.2,.03}
+NV01 CD028 BC59: Đứng chỗ Tốt, chưa chắc, đã là Tốt! {cam=MQ019 fx=KX043@NV01 sfx=SFX111:.7>.2}
+
+CANH BC37 {nhac=NH010}
+V NV14 -.8 -3.4 .4 CD033 BC53
+V NV01 .9 -3.4 -.4 CD021 BC02
+NV14 CD033 BC53: Trời ơi, cho con làm Xe! Một ngày thôi, cũng được! {vai=NV14+NV01}
+NV01 CD042 BC16: Làm Xe, thì có gì vui? {cam=MQ019}
+NV14 CD060 BC23: Chạy hết con đường, không cần thở! Oai lắm! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC37 {nhac=NH013}
+V NV14 -.8 -3.4 .4 CD014 BC41
+V NV01 .9 -3.4 -.4 CD031 BC22
+KE: Xáo xong. Anh Tốt Đen, đứng vào chỗ, của Tốt. {cam=MQ028 vai=NV14+NV01 sfx=SFX071:.9}
+NV14 CD102 BC10: Ba năm làm Tốt. Đi hội, cũng vẫn làm Tốt! {vai=NV14+NV01}
+NV01 CD031 BC04: Còn ta, được đứng, chỗ quan Sĩ! Chỗ này, có ghế! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC37 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD049 BC48
+V NV14 .9 -3.4 -.4 CD042 BC16
+NV27 CD049 BC48: Muốn biết, mặt nạ của anh, giấu quân gì không? Hai lạng! {vai=NV27+NV14}
+NV14 CD042 BC41: Ông nhìn được à? {cam=MQ019}
+NV27 CD041 BC04: Không. Nhưng hai lạng, thì ta đoán, rất nhiệt tình! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC37 {nhac=NH029}
+V NV14 0 -3.4 0 CD004 BC03
+KE: Và rồi, một bước. Bùm. Xe! {cam=MQ036 vai=NV14 fx=KX026@0,-3.4,.6 sfx=SFX100:.9>1.0}
+NV14 CD004 BC03: Ta chạy được rồi! Chạy hết cả sân hội! {cam=MQ030 fx=KX024@NV14.chest sfx=SFX042:.7}
+NV14 CD037 BC22: Oai quá! Mẹ ơi, con làm Xe rồi! {cam=MQ014 sfx=SFX085:.6>.6}
+
+CANH BC37 {nhac=NH005}
+V NV15 -.8 -3.4 .4 CD099 BC57
+V NV14 .9 -3.4 -.4 CD094 BC22
+NV15 CD099 BC57: Xe à? Tốt quá! Đang thiếu, một chiếc, chở hàng! {vai=NV15+NV14}
+NV14 CD028 BC13: Chở hàng? Tôi là, Xe chiến mà! {cam=MQ014}
+NV15 CD095 BC48: Hôm nay hội. Chiến gì. Hai mươi thùng dưa, đi thẳng! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC16 {nhac=NH011}
+V NV14 -.6 -3.6 .3 CD066 BC39
+V NV30 1.2 -3.4 -.4 CD031 BC02
+KE: Chở dưa. Rồi chở gạo. Rồi, chở luôn cả bà Hoa. {cam=MQ036 vai=NV14+NV30 sfx=SFX043:.8}
+NV30 CD031 BC02: Xe ơi! Tiện đường, cho gửi cái tủ! {vai=NV30+NV14}
+NV14 CD045 BC42: Sao làm Tốt ba năm, không ai, gửi ta cái gì! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC16 {nhac=NH010}
+V NV44 0 -3.4 0 CD085 BC60
+V NV14 1.6 -2.7 -.5 CD067 BC39
+NV44 CD085 BC60: Êm đấy! Rẽ trái, cho tôi mua mớ rau! {cam=MQ014}
+NV14 CD045 BC10: Bà ơi, tôi là Xe. Muốn rẽ, là phải dừng, rồi đi nước nữa! {cam=MQ002 vai=NV44}
+NV44 CD030 BC02: Ừ, thì tôi chờ. Tôi, đâu có vội! {cam=MQ019 sfx=SFX086:.8>1}
+
+CANH BC16 {nhac=NH024}
+V NV07 -.8 -3.4 .4 CD085 BC02
+V NV14 .9 -3.4 -.4 CD011 BC10
+NV07 CD085 BC60: Xe mới à? Chào mừng, vào nghề! {vai=NV07+NV14}
+NV14 CD042 BC58: Sao anh, không nói, là mệt thế này? {cam=MQ014}
+NV07 CD049 BC04: Nói ra, thì ai, thèm làm Xe nữa! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC37 {nhac=NH026}
+V NV04 -.8 -3.4 .4 CD016 BC47
+V NV05 .9 -3.4 -.4 CD085 BC15
+KE: Nhà vua, cũng chơi. Đứng đúng chỗ vua. {cam=MQ028 vai=NV04+NV05}
+NV04 CD016 BC47: Vua, thì không cần lật. Trong cờ úp, Tướng luôn để ngửa! {vai=NV04+NV05}
+NV05 CD032 BC02: Vâng. Cả hội, chỉ có mặt bệ hạ, là không giấu được ai! {cam=MQ019 sfx=SFX086:.8>2.2}
+
+CANH BC37 {nhac=NH003}
+V NV03 0 -3.4 0 CD003 BC48
+V NV01 1.6 -2.6 -.5 CD021 BC12
+KE: Pháo Đại Ca, đứng ở chỗ của Mã. {cam=MQ036 vai=NV03}
+NV03 CD010 BC39: Đi kiểu Mã à? Thẳng một, chéo một! {cam=MQ014 fx=KX098@0,-3.4,.03}
+- 1.0 NV03 CD028 BC13 {cam=MQ021 vai=NV03 fx=KX026@0,-3.4,.6 sfx=SFX100:.9>.1}
+NV03 CD040 BC41: Lật ra, là Tượng? Ta, tự dưng, thấy thèm mía! {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC37 {nhac=NH013}
+V NV21 -.8 -3.4 .4 CD099 BC22
+V NV14 .9 -3.4 -.4 CD045 BC58
+NV14 CD042 BC37: Quân sư ơi! Lật rồi, úp lại được không? {vai=NV14+NV21}
+NV21 CD067 BC01: Không! Lật rồi, là phải sống, với cái mặt thật của mình! {cam=MQ014}
+NV14 CD102 BC10: Mặt thật của tôi, đang kéo, hai mươi thùng dưa! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC37 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD049 BC16
+V NV21 .9 -3.4 -.4 CD085 BC22
+NV01 CD042 BC16: Quân sư, vậy chơi cờ úp, thì cần tính gì ạ? {vai=NV01+NV21}
+NV21 CD095 BC01: Tính phần chắc trước. Còn may rủi, thì phải nhớ, quân nào đã lật rồi! {cam=MQ014}
+NV01 CD044 BC59: Vậy là, nhớ mặt nhau, cũng là, một tài năng! {cam=MQ019 sfx=SFX086:.6>1.8}
+
+CANH BC37 {nhac=NH006}
+V NV14 -.8 -3.4 .4 CD040 BC56
+V NV44 .9 -3.2 -.4 CD085 BC02
+KE: Anh đi khắp hội, tìm người, đổi lại việc cũ. {cam=MQ036 vai=NV14+NV44}
+NV14 CD031 BC37: Có ai, là Tốt không? Đổi với tôi đi! Tặng thêm, cái bánh xe! {vai=NV14+NV44}
+NV44 CD030 BC16: Tốt thật, hình như, đang ở trong cung ấy! {cam=MQ019}
+
+CANH BC10 {nhac=NH018}
+V NV01 -.8 -1.7 .4 CD034 BC60
+V NV15 .9 -1.6 -.4 CD098 BC41
+KE: Trong cung, có một người, ngồi ghế quan Sĩ. {cam=MQ028 vai=NV01+NV15}
+NV15 CD098 BC41: Bẩm quan, trà ạ. Lương tháng này, năm mươi lạng ạ. {vai=NV15+NV01}
+NV01 CD085 BC47: Để đấy. Hôm nay, ta mệt. Ta phải ngồi, từ sáng! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC10 {nhac=NH027}
+V NV14 -.8 -1.7 .4 CD030 BC58
+V NV01 .9 -1.6 -.4 CD034 BC49
+NV14 CD028 BC13: Tiểu Tốt! Sao anh, chưa lật mặt nạ? {vai=NV14+NV01}
+NV01 CD049 BC04: Suỵt! Đi xong một nước, mới phải lật. Ta, đã đi nước nào đâu! {cam=MQ014 sfx=SFX086:.9>2.2}
+NV14 CD054 BC58: Khôn thế! Sao ta, lại bước làm gì! {cam=MQ019}
+
+CANH BC10 {nhac=NH026}
+V NV05 -.8 -1.7 .4 CD022 BC16
+V NV01 .9 -1.6 -.4 CD029 BC52
+NV05 CD022 BC40: Ai, ngồi ghế của ta? {vai=NV05+NV01}
+NV01 CD021 BC52: Ta là Sĩ. Đang đứng chỗ Sĩ mà. {cam=MQ014}
+NV05 CD030 BC48: Sĩ, thì đi chéo một bước, xem nào! {cam=MQ019}
+- 1.0 NV01 CD010 BC15 {cam=MQ033 vai=NV01 fx=KX026@.9,-1.6,.6 sfx=SFX100:1>.5}
+NV05 CD044 BC22: Tốt! Lộ rồi nhé! {cam=MQ007 sfx=SFX086:.9>.5}
+
+CANH BC10 {nhac=NH005}
+V NV15 -.8 -1.7 .4 CD028 BC13
+V NV05 .9 -1.6 -.4 CD022 BC08
+NV15 CD028 BC13: Hai quan Sĩ? Vậy năm mươi lạng, tôi vừa trả cho ai? {vai=NV15+NV05}
+NV05 CD030 BC40: Trả cho, cái mặt nạ! {cam=MQ014 sfx=SFX086:.9>.6}
+
+CANH BC37 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD102 BC09
+V NV14 .9 -3.4 -.4 CD102 BC09
+NV01 CD102 BC09: Hết năm mươi lạng rồi. {vai=NV01+NV14}
+NV14 CD102 BC09: Hết cả lưng của ta rồi. {cam=MQ014}
+NV01 CD042 BC02: Thế, làm Tốt, có khổ không? {cam=MQ019}
+NV14 CD045 BC44: Giờ ta thấy, đi mỗi lần một bước, là cả một, nghệ thuật! {cam=MQ007 sfx=SFX086:.8>2}
+
+CANH BC37 {nhac=NH029}
+V NV18 -.8 -3.4 .4 CD099 BC03
+V NV14 .9 -3.4 -.4 CD037 BC23
+KE: Cuối ngày, xáo quân, chơi ván mới. {cam=MQ036 vai=NV18+NV14 sfx=SFX071:.9}
+NV14 CD033 BC37: Cho con làm Tốt! Cho con làm Tốt! {vai=NV14+NV18}
+- 1.0 NV14 CD001 BC15 {cam=MQ033 vai=NV14 fx=KX026@.9,-3.4,.6 sfx=SFX100:.9>.4}
+NV18 CD050 BC03: Chúc mừng! Lại là Xe! {cam=MQ014 sfx=SFX085:.8>.6}
+
+CANH BC16 {nhac=NH005}
+V NV14 -.6 -3.6 .3 CD066 BC10
+V NV15 1.2 -3.4 -.4 CD099 BC57
+NV15 CD099 BC57: Vừa hay! Còn bốn mươi thùng, dưa hấu! {vai=NV15+NV14}
+NV14 CD066 BC10: Trời ơi. Lần sau, ta ước, nhỏ thôi! {cam=MQ014 sfx=SFX086:.9>1.4}
+- 2.2 NV14 CD011 BC10 {cam=MQ005 vai=NV14 sfx=SFX110:.4>.2}

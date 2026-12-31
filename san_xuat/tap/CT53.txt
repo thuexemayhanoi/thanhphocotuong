@@ -1,0 +1,164 @@
+TAP CT53 | Cờ hoà vì ai cũng lịch sự
+TIEUDE Hai bên chỉ còn vua với cận vệ, đánh tiếp kiểu gì? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 53 #Shorts
+MOTA Khi hai bên chỉ còn Tướng và Sĩ thì không ai chiếu bí được ai, vì những quân ấy không bao giờ ra khỏi Cửu Cung. Ván cờ thành hoà, nhưng hai quân sư lại cãi nhau xem bên nào phải mở tiệc trước.
+THE cờ tướng, luật cờ tướng, cờ hoà cờ tướng, hoà cờ, quân sĩ cờ tướng, quân tướng cờ tướng, cờ tàn, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CÒN CÓ BỐN NGƯỜI! {canh=1 t=2.0}
+
+CANH BC08 {nhac=NH026}
+V NV04 -.8 -3.4 .4 CD050 BC07
+V NV05 .9 -3.4 -.4 CD022 BC38
+NV04 CD050 BC07: Tấn công! Tất cả, tấn công! {vai=NV04+NV05}
+NV05 CD040 BC41: Tất cả, là còn mỗi thần thôi ạ. {cam=MQ019}
+KE: Đánh nhau ba ngày. Cả hai nước, còn đúng, bốn người. {cam=MQ035 vai=NV04+NV05 fx=KX054@0,-1,.03 sfx=SFX086:.6>3}
+
+CANH BC59 {nhac=NH023}
+V NV20 0 -3.4 0 CD099 BC01
+KE: Ngày thứ nhất, Xe đổi Xe. Ngày thứ hai, Pháo đổi Pháo, Mã đổi Mã. {cam=MQ036 vai=NV20 sfx=SFX078:.7}
+NV20 CD099 BC09: Ngày thứ ba, Tượng với Tốt, cũng về nghỉ hết. {cam=MQ014}
+NV20 CD042 BC41: Ta đi tìm cả trận địa, nhặt được, mỗi chiếc dép! {cam=MQ019 sfx=SFX086:.6>2}
+
+CANH BC08 {nhac=NH013}
+V NV04 -.8 -3.4 .4 CD030 BC38
+V NV05 .9 -3.4 -.4 CD032 BC41
+NV04 CD030 BC38: Quan Sĩ! Khanh, sang bắt vua Đen cho trẫm! {vai=NV04+NV05}
+NV05 CD104 BC41: Bẩm, thần đi chéo, được tới mép sân. Rồi, hết cung ạ. {cam=MQ014 fx=KX097@0,-3.4,.03}
+NV04 CD042 BC16: Thế trẫm tự đi? {cam=MQ019}
+NV05 CD095 BC41: Bệ hạ, cũng hết cung ạ. {cam=MQ007 sfx=SFX086:.7>1}
+
+CANH BC08 {nhac=NH019}
+V NV09 -.8 -3.4 .4 CD022 BC40
+V NV10 .9 -3.4 -.4 CD085 BC15
+KE: Bên kia, cũng chẳng khá hơn. {cam=MQ028 vai=NV09+NV10}
+NV09 CD022 BC40: Quan Sĩ Đen! Xông lên! {vai=NV09+NV10}
+NV10 CD032 BC52: Thần xông rồi ạ. Xông, được đúng một bước. {cam=MQ019}
+NV09 CD054 BC58: Ta nuôi quân ba năm, mà còn lại, một người biết quạt! {cam=MQ014 sfx=SFX086:.8>1.8}
+
+CANH BC08 {nhac=NH021}
+V NV04 0 -3.4 0 CD050 BC55
+NV04 CD050 BC55: Lão Đen! Có giỏi, thì sang đây! {cam=MQ014}
+NV09 CD050 BC55: Lão Đỏ! Có giỏi, thì sang trước đi! {cam=MQ002 vai=NV04 sfx=SFX087:.4}
+NV04 CD050 BC47: Trẫm nhường khách! {cam=MQ019 sfx=SFX086:.8>.8}
+KE: Hai vua, hét qua hét lại. Khản cả giọng, mà không ai, bước ra khỏi cửa. {cam=MQ035 vai=NV04}
+
+CANH BC08 {nhac=NH013}
+V NV04 -.8 -3.4 .4 CD042 BC48
+V NV05 .9 -3.4 -.4 CD043 BC15
+NV04 CD042 BC48: Hay là, trẫm đứng im, chờ lão già trước? {vai=NV04+NV05}
+NV05 CD095 BC41: Bẩm, bên kia, cũng đang chờ bệ hạ, già trước ạ. {cam=MQ019 sfx=SFX086:.8>1.8}
+NV04 CD022 BC38: Thế thì, thi! {cam=MQ014}
+
+CANH BC39 {nhac=NH013}
+V NV21 -.8 -3.3 .4 CD099 BC22
+V NV22 .9 -3.3 -.4 CD085 BC16
+KE: Hai quân sư, đành gặp nhau. {cam=MQ036 vai=NV21+NV22}
+NV21 CD099 BC01: Tướng không ra khỏi cung. Sĩ, cũng không ra khỏi cung. {vai=NV21+NV22}
+NV22 CD095 BC59: Vậy là, không ai bắt được ai! {cam=MQ019}
+NV21 CD060 BC22: Theo luật, ván này, hoà! {cam=MQ014 sfx=SFX081:.7>.6}
+
+CANH BC39 {nhac=NH036}
+V NV21 -.8 -3.3 .4 CD100 BC02
+V NV22 .9 -3.3 -.4 CD100 BC02
+NV22 CD100 BC02: Hoà rồi! Phải mở tiệc ăn mừng chứ! {vai=NV22+NV21}
+NV21 CD044 BC03: Đúng! Bên ông, mời trước nhé! {cam=MQ014}
+NV22 CD028 BC52: Ấy, bên ông lớn tuổi hơn. Mời bên ông trước! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC39 {nhac=NH027}
+V NV21 -.8 -3.3 .4 CD108 BC07
+V NV22 .9 -3.3 -.4 CD108 BC07
+NV21 CD108 BC07: Quân Đỏ đi trước, trong ván cờ. Nên tiệc, quân Đen đi trước! {vai=NV21+NV22}
+NV22 CD108 BC08: Ai đi trước, thì quen rồi! Đi trước luôn, cho quen! {cam=MQ014}
+NV21 CD054 BC58: Đánh ba ngày, không mệt bằng, mời nhau ba câu! {cam=MQ019 sfx=SFX086:.8>1.8}
+
+CANH BC57 {nhac=NH034}
+V NV18 0 -3.4 0 CD050 BC41
+KE: Tin hoà bình, được loan khắp nơi. Chỉ tội, chẳng còn ai, để mà nghe. {cam=MQ036 vai=NV18}
+NV18 CD050 BC03: Loa loa loa! Hoà rồi! {cam=MQ014 sfx=SFX080:.7>1.6}
+NV18 CD040 BC41: A lô? Có ai không? {cam=MQ020 sfx=SFX020:.8>1.4}
+
+CANH BC39 {nhac=NH005}
+V NV21 -.8 -3.3 .4 CD075 BC48
+V NV22 .9 -3.3 -.4 CD095 BC48
+NV21 CD075 BC48: Hay là, tính công! Bên tôi, còn một vua, một Sĩ! {vai=NV21+NV22}
+NV22 CD095 BC48: Bên tôi, cũng một vua, một Sĩ! {cam=MQ019}
+NV21 CD042 BC56: Vua tôi, béo hơn. Tính là, một vua rưỡi! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC08 {nhac=NH010}
+V NV04 -.8 -3.4 .4 CD034 BC24
+V NV05 .9 -3.4 -.4 CD112 BC16
+NV04 CD042 BC24: Sao lâu thế? Hoà, thì có cơm chưa? {vai=NV04+NV05}
+NV05 CD112 BC56: Bẩm, hai quân sư, đang đánh nhau, vì ai trả tiền ạ. {cam=MQ014}
+NV04 CD028 BC23: Đánh nhau? Vậy, là hết hoà rồi à? {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC39 {nhac=NH013}
+V NV22 -.8 -3.3 .4 CD042 BC59
+V NV21 .9 -3.3 -.4 CD021 BC16
+NV22 CD042 BC59: Hay oẳn tù tì! Ai thua, thì trả! {vai=NV22+NV21}
+NV21 CD094 BC38: Được! Một, hai, ba! {cam=MQ019}
+KE: Hoà. {cam=MQ035 vai=NV22+NV21 sfx=SFX110:.7>.2}
+NV22 CD094 BC39: Lại! Một, hai, ba! {cam=MQ014}
+KE: Vẫn hoà. {cam=MQ028 vai=NV22+NV21 sfx=SFX086:.9>.3}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV21 -.7 -3.4 .3 CD058 BC41
+V NV22 1.0 -3.2 -.4 CD058 BC41
+KE: Cãi mãi, hai bên, ra quán mì. Ai ăn, người ấy trả. {cam=MQ028 vai=NV21+NV22}
+NV22 CD050 BC02: Chủ quán! Cho hai bàn tiệc, hoà bình! {vai=NV22+NV21}
+NV21 CD040 BC16: Khoan. Chủ quán này, trông quen quen! {cam=MQ019}
+
+CANH BC30 {nhac=NH001 troi=ngay}
+V NV01 -.7 -3.4 .3 CD098 BC03
+V NV21 1.0 -3.2 -.4 CD028 BC13
+NV01 CD098 BC03: Kính chào quý khách! Mì hoà bình, hay mì chiến tranh ạ? {vai=NV01+NV21}
+NV21 CD028 BC13: Tiểu Tốt! Ngươi bị bắt, từ nước thứ hai rồi mà! {cam=MQ014}
+NV01 CD041 BC02: Vâng. Bị bắt sớm, nên con, có ba ngày rảnh ạ! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV14 -.7 -3.2 .4 CD087 BC02
+V NV01 1.0 -3.4 -.4 CD095 BC22
+NV14 CD087 BC02: Tôi cũng bị bắt. Giờ, tôi, là bếp trưởng! {vai=NV14+NV01}
+NV01 CD095 BC22: Xe Đỏ, chở hàng. Pháo Đại Ca, nhóm lửa. Mã Tiểu Thư, giao tận nhà! {cam=MQ014}
+NV14 CD044 BC03: Ngoài kia hết quân, vì quân, ở đây cả! {cam=MQ019 sfx=SFX086:.8>1.8}
+
+CANH BC30 {nhac=NH003 troi=ngay}
+V NV03 -.7 -3.2 .4 CD085 BC38
+V NV07 1.0 -3.4 -.4 CD013 BC02
+NV07 CD013 BC02: Ở ngoài kia, ta đánh nhau. Vào đây, ta rửa bát, vui hơn hẳn! {vai=NV07+NV03}
+NV03 CD085 BC41: Chỉ tội, ta nhóm lửa, thì cứ phải có ai đứng giữa! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC30 {nhac=NH036 troi=ngay}
+V NV21 -.7 -3.4 .3 CD047 BC60
+V NV22 1.0 -3.2 -.4 CD047 BC60
+KE: Hai quân sư, ăn liền, sáu bát. {cam=MQ036 vai=NV21+NV22 sfx=SFX062:.7}
+NV22 CD047 BC60: Biết ngon thế này, thì tôi xin hoà, từ hôm đầu! {vai=NV22+NV21}
+NV21 CD044 BC02: Ván sau, mình hoà luôn, từ nước thứ nhất nhé! {cam=MQ014 sfx=SFX086:.7>1.8}
+
+CANH BC30 {nhac=NH005 troi=ngay}
+V NV01 -.7 -3.4 .3 CD099 BC57
+V NV22 1.0 -3.2 -.4 CD028 BC13
+NV01 CD099 BC57: Tiền mì, sáu lạng. Phí hoà bình, sáu lạng. Tổng, mười hai! {vai=NV01+NV22}
+NV22 CD028 BC13: Chia đôi, mỗi bên sáu lạng? {cam=MQ019}
+NV01 CD067 BC04: Dạ không. Hoà, là hai bên bằng nhau. Mỗi bên, mười hai ạ! {cam=MQ014 sfx=SFX086:.9>2.4}
+
+CANH BC30 {nhac=NH019 troi=ngay}
+V NV01 -.7 -3.4 .3 CD042 BC02
+V NV21 1.0 -3.2 -.4 CD047 BC26
+NV01 CD042 BC16: Sao mấy ông, không giữ lại, một thằng Tốt? {vai=NV01+NV21}
+NV21 CD028 BC41: Giữ Tốt, để làm gì? {cam=MQ019}
+NV01 CD094 BC22: Còn một Tốt qua sông, là còn người đi bắt vua. Khỏi hoà! {cam=MQ014}
+NV21 CD054 BC10: Ta lại đem ngươi, đổi lấy một phút, uống trà! {cam=MQ007 sfx=SFX086:.9>2}
+
+CANH BC30 {nhac=NH027 troi=ngay}
+V NV21 -.7 -3.4 .3 CD058 BC10
+V NV22 1.0 -3.2 -.4 CD058 BC10
+NV21 CD049 BC58: Hay là, mình bắt nó lại lần nữa? {vai=NV21+NV22}
+NV22 CD095 BC10: Lấy gì mà bắt? Cả hai nước, còn mỗi vua với Sĩ! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC08 {nhac=NH018}
+V NV04 -.8 -3.4 .4 CD053 BC24
+V NV01 .9 -3.2 -.4 CD098 BC02
+KE: Còn hai ông vua, thì vẫn, chưa được ăn gì. {cam=MQ035 vai=NV04+NV01}
+NV01 CD098 BC02: Mì giao tận cung ạ! Phí giao, mười lạng! {vai=NV01+NV04}
+NV04 CD028 BC13: Mười lạng? Bên vua Đen, ngươi lấy bao nhiêu? {cam=MQ014}
+NV01 CD049 BC04: Cũng mười ạ. Hoà mà! {cam=MQ019 sfx=SFX086:.9>1}
+- 2.2 NV04 CD058 BC10 {cam=MQ005 vai=NV04}

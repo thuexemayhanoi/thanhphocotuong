@@ -1,0 +1,164 @@
+TAP CT54 | Nước đi bị đánh cắp
+TIEUDE Mã đang nhảy thì bị ai đó ăn trộm mất lượt! | Tiểu Tốt Giang Hồ Tập 54 #Shorts
+MOTA Trong cờ tướng, mỗi bên chỉ có một lượt rồi tới bên kia, mất lượt là mất cơ hội. Một tay buôn phép rút trộm lượt đi của Mã đem bán cho Xe, Tiểu Tốt phải lần theo tiếng đồng hồ tới tận tháp nước để đòi lại.
+THE cờ tướng, luật cờ tướng, lượt đi cờ tướng, quân mã cờ tướng, mã đi chữ nhật, cờ tướng phép thuật, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI TRỘM MẤT LƯỢT ĐI? {canh=1 t=2.0}
+
+CANH BC18 {nhac=NH037}
+V NV08 0 -3.5 0 CD106 BC43
+NV08 CD106 BC43: Ta đang nhảy dở! Ai vừa, bấm dừng ta thế? {cam=MQ014 sfx=SFX101:.7>.1}
+NV01 CD040 BC12: Anh Mã, sao anh đứng co một chân, như con cò? {cam=MQ002 vai=NV08}
+KE: Một chân trên trời. Một chân dưới đất. Còn lượt đi, thì biến mất. {cam=MQ035 vai=NV08 fx=KX084@NV08.chest sfx=SFX086:.5>3.6}
+
+CANH BC18 {nhac=NH025}
+V NV08 -.8 -3.4 .4 CD094 BC22
+V NV01 .9 -3.4 -.4 CD021 BC02
+KE: Trước đó, một nén hương. {cam=MQ036 vai=NV08+NV01}
+NV08 CD094 BC22: Tới lượt ta rồi! Thẳng một bước, chéo một bước! {vai=NV08+NV01 fx=KX098@-.8,-3.4,.03}
+NV01 CD031 BC23: Nhảy đi anh! Bên kia, hở sườn rồi! {cam=MQ014}
+- 1.0 NV08 CD106 BC13 {cam=MQ019 vai=NV08 sfx=SFX101:.8>.1}
+
+CANH BC20 {nhac=NH006}
+V NV27 0 -3.4 0 CD003 BC04
+KE: Sau bụi tre, có một kẻ, đang nhét cái gì đó, vào túi. {cam=MQ028 vai=NV27}
+NV27 CD058 BC57: Một lượt đi, còn nóng hổi! Đêm nay, bán được giá đây! {cam=MQ014 fx=KX074@NV27.chest sfx=SFX099:.7}
+
+CANH BC18 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV08 .9 -3.4 -.4 CD106 BC10
+NV01 CD042 BC16: Anh hạ chân xuống, không được à? {vai=NV01+NV08}
+NV08 CD106 BC10: Hạ chân, là một nước. Mà ta, hết lượt rồi! {cam=MQ014}
+NV01 CD042 BC41: Thế ngứa mũi, thì sao? {cam=MQ019}
+NV08 CD106 BC58: Đừng nhắc! Ta đang quên, thì ngươi lại nhắc! {cam=MQ007 sfx=SFX086:.8>1.4}
+
+CANH BC27 {nhac=NH009 troi=dem}
+V NV27 -.8 -3.4 .4 CD078 BC57
+V NV07 .9 -3.4 -.4 CD021 BC23
+KE: Ở chợ đêm. {cam=MQ036 vai=NV27+NV07 sfx=SFX084:.5}
+NV27 CD078 BC57: Mua lượt đi không? Đi xong nước này, được đi luôn, nước nữa! {vai=NV27+NV07}
+NV07 CD037 BC23: Hai nước liền? Lấy! Bao nhiêu, cũng lấy! {cam=MQ014 sfx=SFX054:.8>1.4}
+
+CANH BC27 {nhac=NH005 troi=dem}
+V NV27 -.8 -3.4 .4 CD078 BC04
+V NV44 .9 -3.2 -.4 CD042 BC16
+NV44 CD042 BC16: Có bán, một ngày nghỉ không? {vai=NV44+NV27}
+NV27 CD095 BC57: Có! Mới lấy được của quan thuế. Còn nguyên, chưa bóc! {cam=MQ014}
+NV44 CD030 BC41: Thôi. Nghỉ kiểu quan thuế, thì lại mất tiền! {cam=MQ019 sfx=SFX086:.9>1.4}
+
+CANH BC18 {nhac=NH024}
+V NV07 0 -3.6 0 CD004 BC38
+KE: Hôm sau, Xe Đỏ, chạy một nước. Rồi, chạy luôn nước nữa. {cam=MQ030 vai=NV07 sfx=SFX042:.8 fx=KX024@NV07.chest}
+NV12 CD028 BC13: Khoan! Tới lượt ta cơ mà! {cam=MQ002 vai=NV07}
+NV07 CD059 BC47: Ta có, vé hai lượt! {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC18 {nhac=NH019}
+V NV12 -.8 -3.4 .4 CD027 BC07
+V NV01 .9 -3.4 -.4 CD042 BC56
+NV12 CD027 BC07: Mỗi bên một lượt! Luật cờ, xưa nay vẫn thế! {vai=NV12+NV01}
+NV01 CD042 BC59: Đỏ thừa một lượt. Anh Mã, thiếu một lượt. {cam=MQ014 fx=KX043@NV01}
+NV01 CD094 BC38: Có người, ăn trộm rồi! {cam=MQ019 sfx=SFX111:.7>.2}
+
+CANH BC18 {nhac=NH010}
+V NV02 -.8 -3.4 .4 CD023 BC03
+V NV08 .9 -3.4 -.4 CD106 BC58
+NV02 CD042 BC02: Đứng một chân, từ hôm qua? Tôi đo hộ, xem có kỷ lục không! {vai=NV02+NV08}
+NV08 CD106 BC58: Cô đừng cười. Mất lượt, là mất cả thế trận đấy! {cam=MQ014}
+NV02 CD041 BC31: Mất lượt, mà vẫn còn đủ sức cãi. Tốt! {cam=MQ019 sfx=SFX086:.9>1.4}
+
+CANH BC18 {nhac=NH006}
+V NV01 -.7 -3.4 .3 CD112 BC56
+V NV08 1.0 -3.4 -.4 CD106 BC42
+NV01 CD112 BC56: Suỵt! Anh Mã, có nghe thấy, tiếng gì không? {vai=NV01+NV08}
+KE: Tích tắc. Tích tắc. Tích tắc. {cam=MQ019 vai=NV01 sfx=SFX070:.7>.1+SFX070:.7>1.0+SFX070:.7>1.9}
+NV01 CD030 BC38: Tiếng đồng hồ! Từ phía tháp nước! {cam=MQ014}
+NV08 CD106 BC37: Đi nhanh nhé! Chân ta, tê tới tận tai rồi! {cam=MQ007 sfx=SFX086:.8>1.8}
+
+CANH BC34 {nhac=NH037}
+V NV01 0 -3.4 0 CD003 BC12
+KE: Tháp đồng hồ nước, chỗ lấy giờ, cho cả thành. {cam=MQ036 vai=NV01 sfx=SFX091:.4}
+NV01 CD040 BC12: Trời ơi. Toàn là, những cái lọ! {cam=MQ014 fx=KX035@0,-3,.8}
+NV01 CD099 BC56: Lọ này ghi: Mười giây, của ông thợ mộc, lúc đi tắm. {cam=MQ019 sfx=SFX086:.8>2.6}
+
+CANH BC34 {nhac=NH037}
+V NV01 -.8 -3.4 .4 CD099 BC16
+V NV30 .9 -3.4 -.4 CD028 BC59
+NV30 CD028 BC59: Hèn gì! Hôm nọ, tôi đang tắm, thì tự dưng, thấy khô! {vai=NV30+NV01}
+NV01 CD099 BC41: Còn đây: Một phút suy nghĩ, của Hổ Tướng. {cam=MQ014}
+NV30 CD041 BC31: Cái ấy, chắc mới tinh. Chưa dùng bao giờ! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC34 {nhac=NH037}
+V NV01 0 -3.4 0 CD040 BC56
+KE: Trên giá cao nhất, có một cái lọ, sáng nhất. {cam=MQ036 vai=NV01 fx=KX013@0,-3.2,1.4}
+NV01 CD053 BC39: Một lượt đi, của Mã Đỏ. Đây rồi! {cam=MQ014 sfx=SFX099:.7}
+NV27 CD050 BC40: Ai cho ngươi, sờ vào hàng của ta! {cam=MQ002 vai=NV01 sfx=SFX102:.6>.1}
+
+CANH BC34 {nhac=NH026}
+V NV27 -.8 -3.4 .4 CD028 BC43
+V NV01 .9 -3.4 -.4 CD030 BC40
+NV01 CD030 BC40: Bắt quả tang! Trả lại, lượt đi cho anh Mã! {vai=NV01+NV27}
+NV27 CD041 BC04: Lượt nào? Ta chỉ, nhặt được thời gian thừa thôi! {cam=MQ014}
+NV27 CD085 BC47: Người ta, cứ bảo, giết thời gian. Ta, là đi cứu nó về! {cam=MQ019 sfx=SFX086:.9>2.2}
+
+CANH BC34 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC16
+V NV27 .9 -3.4 -.4 CD058 BC22
+NV01 CD042 BC16: Ông lấy nhiều thế, để làm gì? {vai=NV01+NV27}
+NV27 CD060 BC22: Để dành, cho lúc trễ giờ. Mà ta, thì trễ suốt! {cam=MQ014}
+NV01 CD041 BC31: Bao nhiêu là giờ, mà vẫn trễ? {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC34 {nhac=NH039}
+V NV27 0 -3.4 0 CD078 BC22
+NV27 CD078 BC22: Muốn đòi à? Ta dùng, mười cái lượt, chạy trước đây! {cam=MQ014 fx=KX027@NV27.chest sfx=SFX101:.7}
+- 1.0 NV27 CD004 BC04 {cam=MQ033 vai=NV27 sfx=SFX007:.9 fx=KX024@NV27.chest}
+NV01 CD028 BC13: Hắn đi, mười nước liền! Ta, có mỗi một! {cam=MQ002 vai=NV27}
+
+CANH BC34 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC48
+V NV27 .9 -3.4 -.4 CD045 BC42
+NV01 CD042 BC48: Mười nước, mà chạy lung tung, thì về chỗ cũ thôi! {vai=NV01+NV27}
+NV27 CD040 BC13: Ơ? Sao ta, lại đứng, ngay trước mặt ngươi? {cam=MQ014 fx=KX012@NV27}
+NV01 CD095 BC22: Vì tháp này, tròn. Còn ta, chỉ cần đứng chờ, một nước! {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC34 {nhac=NH029}
+V NV01 -.8 -3.4 .4 CD014 BC22
+V NV27 .9 -3.4 -.4 CD033 BC37
+NV27 CD033 BC37: Ta trả! Trả hết! Đừng gọi quan! {vai=NV27+NV01 fx=KX013@.9,-3.4,.8 sfx=SFX099:.8}
+NV01 CD042 BC02: Trả cả cho bà Hoa, ba canh giờ, tìm kính nhé! {cam=MQ014}
+NV27 CD028 BC41: Cái ấy, ta không lấy. Kính, ở trên đầu bà ấy! {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC18 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD085 BC22
+V NV07 .9 -3.4 -.4 CD043 BC36
+NV07 CD043 BC36: Ta mua nhầm đồ gian. Ta xin, trả lại một lượt! {vai=NV07+NV01}
+NV01 CD095 BC01: Đánh cờ, mỗi bên một lượt. Hơn nhau, là nghĩ trước mấy nước cơ chú! {cam=MQ014}
+NV07 CD042 BC41: Nghĩ trước, có bán không? {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC18 {nhac=NH029}
+V NV08 0 -3.5 0 CD106 BC42
+KE: Mọi giây bị giấu, bay về chỗ cũ. {cam=MQ035 vai=NV08 fx=KX013@0,-3.5,1.2 sfx=SFX099:.9}
+NV08 CD094 BC23: Lượt của ta! Lượt của ta, về rồi! {cam=MQ014}
+- 1.1 NV08 CD037 BC03 {cam=MQ036 vai=NV08 sfx=SFX108:.7 fx=KX098@0,-3.5,.03}
+NV08 CD050 BC03: Hạ chân đây! {cam=MQ019 sfx=SFX085:.6>.6}
+
+CANH BC18 {nhac=NH039}
+V NV14 -.8 -3.4 .4 CD040 BC12
+V NV30 .9 -3.4 -.4 CD037 BC23
+NV30 CD037 BC23: Mười giây của tôi về rồi! Ối, sao lại ướt sũng thế này! {vai=NV30+NV14}
+NV14 CD025 BC51: Bác, tắm nốt rồi đấy! {cam=MQ014 sfx=SFX086:.9>.6}
+
+CANH BC16 {nhac=NH026}
+V NV08 -.8 -3.4 .4 CD028 BC13
+V NV25 .9 -3.3 -.4 CD031 BC57
+KE: Chữ L, được viết nốt. Và hạ xuống, đúng trước mặt một người. {cam=MQ036 vai=NV08+NV25}
+NV25 CD031 BC57: Chờ mãi! Tiền cỏ, ba tháng, chín lạng! {vai=NV25+NV08}
+NV08 CD067 BC43: Khoan! Ai cho ta, bay lại lên trời đi! {cam=MQ014 sfx=SFX086:.9>1.4}
+
+CANH BC34 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD058 BC04
+V NV08 .9 -3.4 -.4 CD033 BC37
+NV08 CD033 BC37: Anh buôn ơi! Rút lượt của tôi lại đi! Rút, ba tháng luôn! {vai=NV08+NV27}
+NV27 CD067 BC47: Ta hoàn lương rồi. Giờ, muốn dừng lại, thì phải trả tiền! {cam=MQ014}
+NV08 CD042 BC41: Bao nhiêu? {cam=MQ019}
+NV27 CD095 BC57: Chín lạng. {cam=MQ007 sfx=SFX086:.9>.8}
+- 2.2 NV08 CD054 BC10 {cam=MQ005 vai=NV08 sfx=SFX110:.4>.2}

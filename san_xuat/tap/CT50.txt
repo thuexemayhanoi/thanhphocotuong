@@ -1,0 +1,175 @@
+TAP CT50 | Tốt sang sông mở lớp đi ngang
+TIEUDE Cả lớp học đi ngang mà chân không nhúc nhích, vì sao? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 50 #Shorts
+MOTA Tốt cờ tướng chỉ được đi ngang sau khi đã qua sông. Tiểu Tốt mở lớp dạy đi ngang cho các bạn, dạy hết mọi bí quyết mà cả lớp vẫn đứng im, cho tới khi có người mở bản đồ ra xem lớp đang nằm ở bờ nào.
+THE cờ tướng, luật cờ tướng, quân tốt cờ tướng, tốt qua sông, tốt đi ngang, tốt đi như thế nào, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA LỚP DẠY ĐI NGANG! {canh=1 t=2.0}
+
+CANH BC17 {nhac=NH026}
+V NV01 0 -3.5 0 CD050 BC38
+V NV33 -1.4 -2.7 .3 CD106 BC39
+V NV39 1.4 -2.7 -.3 CD106 BC39
+NV01 CD050 BC38: Nghiêng nữa lên! Bước ngang! Nào! {cam=MQ014}
+NV33 CD106 BC39: Thầy ơi, người thì nghiêng, mà chân, nó không đi! {cam=MQ019}
+KE: Mười học trò, nghiêng như mười cây chuối gặp bão. Không ai, nhích được một phân. {cam=MQ035 vai=NV01+NV33 sfx=SFX086:.6>4}
+
+CANH BC16 {nhac=NH009}
+V NV01 -.8 -3.4 .4 CD086 BC22
+V NV34 .9 -3.4 -.4 CD021 BC57
+KE: Từ hồi biết đi ngang, Tiểu Tốt, nổi tiếng lắm. {cam=MQ036 vai=NV01+NV34}
+NV34 CD042 BC57: Tài này, mà không mở lớp, thì phí! Tôi cho thuê sân! {vai=NV34+NV01}
+NV01 CD094 BC22: Lớp dạy đi ngang! Không ngang được, không lấy tiền! {cam=MQ014 sfx=SFX086:.5>2.4}
+
+CANH BC17 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD032 BC02
+V NV33 .9 -3.4 -.4 CD032 BC23
+NV01 CD042 BC02: Các em, vì sao, muốn học đi ngang? {vai=NV01+NV33}
+NV33 CD031 BC58: Em đi thẳng, ba năm. Trước mặt em, là một vũng bùn! {cam=MQ014}
+NV41 CD031 BC24: Còn em, hàng bánh, ở ngay bên cạnh ạ! {cam=MQ019 vai=NV01+NV33 sfx=SFX086:.7>1.4}
+
+CANH BC17 {nhac=NH005}
+V NV15 -.8 -3.4 .4 CD075 BC16
+V NV01 .9 -3.4 -.4 CD085 BC22
+NV15 CD042 BC16: Lớp của ngươi, có giấy phép không? {vai=NV15+NV01}
+NV01 CD095 BC48: Dạ có. Giấy phép đi ngang, do chính con cấp! {cam=MQ019}
+NV15 CD041 BC35: Thôi được. Cho ta, một chỗ hàng đầu. {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC17 {nhac=NH015}
+V NV01 0 -3.4 0 CD010 BC47
+KE: Bài một. Bắt chước con cua. {cam=MQ028 vai=NV01}
+NV01 CD010 BC38: Hai tay giơ lên! Mắt nhìn thẳng! Bụng nghĩ tới biển! {cam=MQ014}
+NV39 CD042 BC41: Thầy ơi, em nghĩ tới biển rồi. Mà em, chỉ thấy đói! {cam=MQ002 vai=NV01 sfx=SFX086:.8>1.8}
+
+CANH BC17 {nhac=NH015}
+V NV33 -.8 -3.4 .4 CD106 BC39
+V NV39 .9 -3.3 -.4 CD106 BC43
+KE: Bài hai. Nghiêng thật mạnh. {cam=MQ036 vai=NV33+NV39}
+NV33 CD106 BC39: Tôi nghiêng, tới tai chạm đất rồi! {vai=NV33+NV39}
+- 1.0 NV33 CD038 BC21 {cam=MQ034 vai=NV33 sfx=SFX010:.9>.1 rung=.12,.2}
+NV39 CD044 BC03: Chú ấy, ngã ngang kìa! Ngã ngang, có tính không ạ? {cam=MQ019 sfx=SFX086:.9>1.6}
+
+CANH BC17 {nhac=NH010}
+V NV30 -.8 -3.4 .4 CD066 BC39
+V NV33 .9 -3.4 -.4 CD067 BC39
+KE: Bài ba. Có người đẩy. {cam=MQ028 vai=NV30+NV33}
+NV30 CD066 BC39: Tôi đẩy cột nhà, còn dễ hơn! {vai=NV30+NV33}
+NV33 CD043 BC41: Đẩy nữa đi bác! Tôi thấy, có nhích rồi! {cam=MQ014}
+NV30 CD045 BC21: Cái nhích, là lưng tôi đấy! {cam=MQ019 sfx=SFX086:.8>1}
+
+CANH BC17 {nhac=NH013}
+V NV41 -.8 -3.3 .4 CD015 BC26
+V NV01 .9 -3.4 -.4 CD042 BC56
+KE: Bài bốn. Dùng mồi nhử. {cam=MQ036 vai=NV41+NV01}
+NV01 CD031 BC04: Bánh bao, để cách em, đúng một bước ngang! Lấy đi! {vai=NV01+NV41}
+NV41 CD053 BC24: Em với, là tới rồi ạ! {cam=MQ019 sfx=SFX059:.8>.8}
+NV01 CD028 BC13: Tay dài thế! {cam=MQ014 sfx=SFX086:.8>.6}
+
+CANH BC17 {nhac=NH027}
+V NV01 0 -3.4 0 CD054 BC42
+KE: Sang ngày thứ ba. {cam=MQ035 vai=NV01}
+NV01 CD042 BC41: Ta đi, thì dễ ợt. Mà sao, dạy mãi, không ai đi được? {cam=MQ014}
+NV01 CD010 BC38: Để ta, làm mẫu lại! {cam=MQ019}
+- 1.1 NV01 CD106 BC13 {cam=MQ033 vai=NV01 sfx=SFX104:.9>.2}
+NV01 CD028 BC43: Ơ! Ta cũng, không đi ngang được nữa! {cam=MQ021 fx=KX011@NV01 sfx=SFX086:.7>1.8}
+
+CANH BC17 {nhac=NH026}
+V NV39 -.8 -3.3 .4 CD040 BC16
+V NV01 .9 -3.4 -.4 CD029 BC52
+NV39 CD042 BC16: Thầy quên bài ạ? {vai=NV39+NV01}
+NV01 CD043 BC52: Đâu có! Thầy đang dạy bài, đứng yên! {cam=MQ014}
+NV33 CD035 BC22: Bài này, thì cả lớp, giỏi sẵn rồi! {cam=MQ019 vai=NV39+NV01 sfx=SFX086:.9>1.4}
+
+CANH BC17 {nhac=NH010}
+V NV15 -.8 -3.4 .4 CD106 BC39
+V NV30 .9 -3.4 -.4 CD025 BC51
+NV30 CD025 BC51: Quan ơi, quan nghiêng kiểu gì, mà tiền trong túi, rơi hết ra kìa! {vai=NV30+NV15}
+NV15 CD051 BC43: Đừng ai nhặt! Ta đang, tập nghiêng tiền! {cam=MQ014 sfx=SFX054:.8>.3+SFX086:.8>1.4}
+
+CANH BC09 {nhac=NH034}
+V NV01 -.8 -1.7 .4 CD102 BC10
+V NV03 .9 -1.6 -.4 CD047 BC16
+NV01 CD102 BC10: Đại ca ơi, con mất tài đi ngang rồi! {vai=NV01+NV03}
+NV03 CD042 BC41: Tài, mà cũng rơi được à? Ngươi tìm trong túi chưa? {cam=MQ014}
+NV01 CD058 BC10: Trong túi, chỉ có học phí thôi. Mai, phải trả lại hết! {cam=MQ019 sfx=SFX086:.7>2.2}
+
+CANH BC17 {nhac=NH025}
+V NV02 -.8 -3.4 .4 CD099 BC16
+V NV01 .9 -3.4 -.4 CD045 BC58
+KE: Đúng lúc ấy, Mã Tiểu Thư, ghé qua. {cam=MQ036 vai=NV02+NV01 sfx=SFX011:.6}
+NV02 CD042 BC16: Lần đầu, anh đi ngang được, là ở đâu? {vai=NV02+NV01}
+NV01 CD042 BC53: Ở, bờ bên kia. Vừa bước qua sông, là chân nó, tự biết! {cam=MQ014}
+NV02 CD099 BC04: Thế, cái lớp này, đang ở bờ nào? {cam=MQ019}
+
+CANH BC17 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD023 BC02
+V NV01 .9 -3.4 -.4 CD021 BC31
+- 1.2 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD049 BC36: Bờ, bên này. {cam=MQ014 sfx=SFX110:.7>.6}
+NV02 CD095 BC01: Tốt, chưa qua sông, thì chỉ đi thẳng. Qua rồi, mới được đi ngang! {cam=MQ019 fx=KX019@0,-3.2,.03}
+NV01 CD057 BC42: Ta dạy ba ngày, nhầm cả con sông! {cam=MQ007 sfx=SFX086:.9>1.4}
+
+CANH BC04 {nhac=NH012}
+V NV01 -.8 -5.0 .4 CD050 BC38
+V NV28 .9 -5.0 -.4 CD080 BC13
+KE: Thế là, cả lớp, dời đi. {cam=MQ028 vai=NV01+NV28 sfx=SFX084:.6}
+NV28 CD028 BC13: Mười người, mà ai cũng đang đứng nghiêng! Lật thuyền tôi mất! {vai=NV28+NV01}
+NV01 CD050 BC38: Cả lớp, đứng thẳng lại! {cam=MQ014 sfx=SFX086:.8>.8}
+
+CANH BC04 {nhac=NH012}
+V NV33 -.8 -5.0 .4 CD021 BC16
+V NV01 .9 -5.0 -.4 CD085 BC02
+NV33 CD042 BC16: Thầy ơi, sang sông rồi, thì có về được không ạ? {vai=NV33+NV01}
+NV01 CD043 BC52: Chuyện ấy, để sang tới nơi, thầy tính! {cam=MQ014}
+NV33 CD049 BC15: Thầy mà nói, để tính sau, là em thấy lo lắm! {cam=MQ019 sfx=SFX086:.9>2.2}
+
+CANH BC79 {nhac=NH029}
+V NV39 0 -3.4 0 CD010 BC23
+V NV01 1.6 -2.7 -.5 CD044 BC03
+KE: Sang tới bờ kia. {cam=MQ035 vai=NV39 sfx=SFX105:.9 fx=KX019@0,-3.4,.03}
+NV39 CD010 BC23: Em đi được rồi! Ngang rồi! Thầy ơi, em là cua rồi! {cam=MQ033}
+NV01 CD037 BC03: Thấy chưa! Thầy dạy, có sai đâu! Chỉ sai, chỗ ngồi! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC79 {nhac=NH029}
+V NV41 -.8 -3.3 .4 CD010 BC24
+V NV30 .9 -3.4 -.4 CD010 BC03
+NV41 CD010 BC24: Hàng bánh, ở bên trái! Em tới đây! {vai=NV41+NV30}
+NV30 CD010 BC03: Tôi có phải quân cờ đâu, mà cũng thích đi ngang! {cam=MQ014 sfx=SFX086:.8>1.8}
+
+CANH BC79 {nhac=NH010}
+V NV09 -.8 -3.4 .4 CD028 BC43
+V NV10 .9 -3.4 -.4 CD040 BC15
+KE: Vua Đen, nhìn ra cửa sổ, thì giật mình. {cam=MQ036 vai=NV09+NV10}
+NV09 CD028 BC43: Mười Tốt Đỏ, đã qua sông! Đang dàn hàng ngang! {vai=NV09+NV10}
+NV10 CD049 BC41: Bẩm, họ đang, tập thể dục ạ. {cam=MQ014}
+NV09 CD029 BC14: Tập mà dàn hàng ngang, thì ta, càng sợ! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC79 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD060 BC22
+V NV39 .9 -3.3 -.4 CD042 BC16
+NV01 CD060 BC22: Tốt nghiệp! Giờ, cả lớp, về nhà! {vai=NV01+NV39}
+NV39 CD042 BC16: Về, thì đi lùi thế nào ạ? {cam=MQ019}
+- 1.2 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD049 BC52: Bài đi lùi, là khoá sau. Thầy, cũng chưa học. {cam=MQ014 sfx=SFX086:.9>1.6}
+
+CANH BC79 {nhac=NH019}
+V NV02 -.8 -3.4 .4 CD023 BC02
+V NV01 .9 -3.4 -.4 CD085 BC22
+NV02 CD042 BC04: Vậy bí quyết, đi ngang, là gì thế thầy? {vai=NV02+NV01}
+NV01 CD095 BC01: Bí quyết, là phải tiến lên trước đã. Hai bước, là qua sông! {cam=MQ014}
+NV02 CD044 BC03: Câu này, mà nói từ đầu, thì khỏi cần, ba ngày làm cua! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC04 {nhac=NH012}
+V NV28 -.8 -5.0 .4 CD080 BC57
+V NV01 .9 -5.0 -.4 CD058 BC10
+NV28 CD031 BC57: Thuyền về, giá gấp ba! Ai đi không? {vai=NV28+NV01}
+NV01 CD042 BC58: Sao lúc sang, bác lấy rẻ thế? {cam=MQ014}
+NV28 CD049 BC04: Vì tôi biết, Tốt nào sang, cũng phải cần về! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC79 {nhac=NH005}
+V NV33 -.8 -3.4 .4 CD010 BC57
+V NV01 .9 -3.4 -.4 CD028 BC13
+KE: Còn học viên giỏi nhất, thì đi ngang, thẳng tới quầy thu tiền. {cam=MQ036 vai=NV33+NV01}
+NV33 CD031 BC57: Thầy trả lại học phí cho tôi! {vai=NV33+NV01}
+NV01 CD042 BC41: Anh đi ngang được rồi mà? {cam=MQ019}
+NV33 CD095 BC04: Được. Nhưng ba ngày đầu, là tôi học, làm cây chuối! {cam=MQ014 sfx=SFX086:.9>2}
+- 2.2 NV01 CD058 BC10 {cam=MQ005 vai=NV01 sfx=SFX110:.4>.2}

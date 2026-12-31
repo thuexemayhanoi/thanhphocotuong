@@ -1,0 +1,167 @@
+TAP CT60 | Tiểu Tốt xin phong Tướng
+TIEUDE Tốt đi tới hàng cuối thì được phong gì? Luật cờ tướng khác cờ vua! | Tiểu Tốt Giang Hồ Tập 60 #Shorts
+MOTA Ở cờ vua, Tốt đi tới hàng cuối được phong cấp. Còn Tốt cờ tướng tới hàng cuối thì vẫn là Tốt, chỉ còn đi ngang được. Tiểu Tốt không biết điều ấy nên đã chìa sẵn đầu chờ vương miện.
+THE cờ tướng, luật cờ tướng, tốt cờ tướng có được phong không, phong cấp cờ vua, quân tốt cờ tướng, tốt xuống đáy, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA ĐỘI VƯƠNG MIỆN CHO TA! {canh=1 t=2.0}
+
+CANH BC07 {nhac=NH026}
+V NV01 0 -3.4 0 CD032 BC23
+NV01 CD032 BC23: Tới hàng cuối rồi! Nào, đội vương miện, cho ta đi! {cam=MQ014}
+NV10 CD028 BC41: Vương miện nào cơ? {cam=MQ002 vai=NV01 sfx=SFX086:.8>1}
+KE: Sáu bước chân, đi hết cả bàn cờ. Rồi đứng đấy, chìa đầu ra, chờ được làm Tướng. {cam=MQ035 vai=NV01 fx=KX073@NV01.chest}
+
+CANH BC09 {nhac=NH010}
+V NV43 -.8 -1.7 .4 CD046 BC23
+V NV01 .9 -1.6 -.4 CD015 BC26
+KE: Chuyện là, hôm nọ, trong tửu quán. {cam=MQ036 vai=NV43+NV01}
+NV43 CD046 BC23: Ở xứ cờ vua xa xôi, Tốt mà đi tới hàng cuối, thì được phong cấp! {vai=NV43+NV01}
+NV01 CD028 BC13: Phong, thành cái gì ạ? {cam=MQ014}
+NV43 CD060 BC22: Thành Hoàng hậu! Đi ngang, đi dọc, đi chéo, tha hồ! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC09 {nhac=NH010}
+V NV01 -.8 -1.7 .4 CD042 BC53
+V NV43 .9 -1.6 -.4 CD047 BC60
+NV01 CD042 BC41: Làm Hoàng hậu, thì con hơi ngại. Làm Tướng, có được không? {vai=NV01+NV43}
+NV43 CD041 BC02: Chuyện ở xứ người ta. Xứ mình, thì ta, chưa thấy ai thử! {cam=MQ014}
+NV01 CD094 BC38: Thế thì, con, sẽ là người đầu tiên! {cam=MQ019 sfx=SFX111:.7>.3}
+
+CANH BC13 {nhac=NH001}
+V NV01 -.8 -3.4 .4 CD014 BC38
+V NV03 .9 -3.4 -.4 CD042 BC16
+NV01 CD014 BC38: Đại ca, con đi làm Tướng đây! {vai=NV01+NV03}
+NV03 CD042 BC16: Đi bao lâu? {cam=MQ014}
+NV01 CD095 BC48: Sáu bước. Mỗi lượt, một bước. Chắc, tới Tết! {cam=MQ019}
+NV03 CD058 BC45: Cầm lấy cái bánh. Làm Tướng rồi, nhớ trả ta, hai cái! {cam=MQ007 sfx=SFX086:.8>1.8}
+
+CANH BC13 {nhac=NH019}
+V NV19 -.8 -3.4 .4 CD042 BC16
+V NV01 .9 -3.4 -.4 CD094 BC38
+NV19 CD042 BC16: Ngươi làm Tướng, thì ta, gọi ngươi là gì? {vai=NV19+NV01}
+NV01 CD085 BC47: Cứ gọi là, bệ hạ Tốt! {cam=MQ014}
+NV19 CD025 BC51: Nghe, như bệ hạ, đang khoẻ ấy! {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC79 {nhac=NH025}
+V NV01 0 -3.6 0 CD001 BC38
+KE: Bước thứ hai, qua sông. {cam=MQ030 vai=NV01 sfx=SFX105:.8 fx=KX019@0,-3.6,.03}
+NV01 CD001 BC38: Không rẽ ngang! Không la cà! Đi thẳng! {cam=MQ014}
+NV28 CD031 BC02: Cậu Tốt! Bên phải, có hàng kẹo mạch nha kìa! {cam=MQ002 vai=NV01}
+NV01 CD067 BC39: Ta, không, nhìn! {cam=MQ019 sfx=SFX086:.8>1}
+
+CANH BC76 {nhac=NH006}
+V NV14 -.8 -3.4 .4 CD014 BC16
+V NV01 .9 -3.4 -.4 CD001 BC38
+KE: Bước thứ tư. Trại quân Đen. {cam=MQ036 vai=NV14+NV01}
+NV14 CD050 BC16: Tiểu Tốt! Đi đâu, vào tận nhà ta thế? {vai=NV14+NV01}
+NV01 CD094 BC22: Ta đi, lên chức! {cam=MQ014}
+NV14 CD028 BC23: Đi tới cuối đường, thì được lên chức à? Thế, bên này, ta đi với! {cam=MQ019 sfx=SFX086:.7>2.4}
+
+CANH BC76 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD067 BC41
+V NV14 .9 -3.4 -.4 CD001 BC38
+NV01 CD067 BC41: Anh nhầm rồi! Hàng cuối của anh, là ở phía nhà ta! {vai=NV01+NV14}
+NV14 CD042 BC41: Xa thế? Vậy ta, về đi, từ đầu! {cam=MQ014}
+NV01 CD049 BC52: Anh, không đi lùi được đâu! {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC07 {nhac=NH026}
+V NV12 -.8 -3.4 .4 CD094 BC40
+V NV01 .9 -3.4 -.4 CD014 BC38
+KE: Bước thứ năm. Gặp Xe Đen. {cam=MQ028 vai=NV12+NV01}
+NV12 CD094 BC40: Đứng lại! Ta ăn ngươi, bây giờ! {vai=NV12+NV01}
+NV01 CD049 BC04: Ăn Tốt bây giờ, no được mấy? Chờ ta, thành Tướng, rồi hẵng ăn! {cam=MQ014}
+NV12 CD042 BC59: Ừ nhỉ. Vậy ta, chờ! {cam=MQ019 sfx=SFX086:.9>1}
+
+CANH BC57 {nhac=NH006}
+V NV13 -.8 -3.4 .4 CD040 BC16
+V NV01 .9 -3.4 -.4 CD003 BC56
+NV13 CD042 BC41: Thằng Tốt kia, sao đi một mình, mà mặt vui thế? {vai=NV13+NV01}
+NV01 CD032 BC02: Chào anh! Mai mốt, ta làm Tướng, ta nhớ mặt anh! {cam=MQ014}
+NV13 CD029 BC14: Ta, chưa làm gì cả nhé! {cam=MQ019 sfx=SFX086:.8>1}
+
+CANH BC07 {nhac=NH029}
+V NV01 0 -3.4 0 CD037 BC03
+KE: Bước thứ sáu. Hàng cuối cùng. {cam=MQ036 vai=NV01 fx=KX018@0,-3.4,.03 sfx=SFX081:.7}
+NV01 CD037 BC03: Tới rồi! Hết bàn cờ rồi! Mẹ ơi, con sắp làm Tướng! {cam=MQ014 fx=KX037@0,-3.2,.6}
+NV01 CD032 BC23: Giờ thì, cúi đầu. Chờ. {cam=MQ019}
+
+CANH BC07 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD032 BC02
+V NV10 .9 -3.4 -.4 CD040 BC16
+KE: Chờ, nửa canh giờ. {cam=MQ035 vai=NV01+NV10 fx=KX084@NV01.chest}
+NV10 CD042 BC16: Tiểu Tốt, ngươi đánh rơi cái gì à? {vai=NV10+NV01}
+NV01 CD032 BC02: Không ạ. Con chờ, đội vương miện. {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC07 {nhac=NH019}
+V NV10 -.8 -3.4 .4 CD099 BC01
+V NV01 .9 -3.4 -.4 CD028 BC13
+NV10 CD099 BC01: Đấy là luật, bên cờ vua. Ở cờ tướng, Tốt tới đâu, vẫn là Tốt! {vai=NV10+NV01}
+NV01 CD028 BC13: Vẫn, là Tốt? {cam=MQ021 sfx=SFX110:.7>.3}
+NV10 CD095 BC15: Mà tới hàng cuối, thì hết đường thẳng. Lùi, thì không được! {cam=MQ014}
+
+CANH BC08 {nhac=NH013}
+V NV04 -.8 -3.4 .4 CD043 BC15
+V NV05 .9 -3.4 -.4 CD099 BC41
+KE: Tin đồn, bay về tới cung Đỏ. {cam=MQ036 vai=NV04+NV05}
+NV05 CD099 BC41: Bẩm, Tiểu Tốt, đang xin làm Tướng ạ. {vai=NV05+NV04}
+NV04 CD028 BC23: Thế trẫm, được nghỉ hưu à? {cam=MQ014}
+NV05 CD054 BC58: Bệ hạ, đừng có mừng! {cam=MQ019 sfx=SFX086:.9>.8}
+
+CANH BC07 {nhac=NH034}
+V NV01 0 -3.4 0 CD102 BC10
+NV01 CD102 BC10: Đi sáu bước, để đứng, trong góc nhà người ta? {cam=MQ014}
+NV01 CD058 BC09: Bánh, cũng ăn hết, từ bước thứ ba rồi. {cam=MQ019 sfx=SFX119:.8>.6}
+NV10 CD042 BC45: Khoan. Ngươi, vẫn còn, đi ngang được mà! {cam=MQ002 vai=NV01}
+- 1.0 NV01 CD021 BC59 {cam=MQ006 vai=NV01 sfx=SFX111:.7>.3}
+
+CANH BC07 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD010 BC16
+V NV10 .9 -3.4 -.4 CD028 BC43
+NV01 CD010 BC48: Đi ngang, thì dọc hàng này, có những ai? {vai=NV01+NV10}
+NV10 CD095 BC41: Xe, Mã, Tượng, ta, rồi tới, vua Đen. {cam=MQ014}
+- 1.0 NV10 CD021 BC31 {cam=MQ006 vai=NV10 fx=KX083@NV10}
+NV10 CD050 BC43: Bệ hạ! Có Tốt, trong nhà! {cam=MQ021 sfx=SFX102:.7>.1}
+
+CANH BC07 {nhac=NH026}
+V NV09 -.8 -3.4 .4 CD019 BC14
+V NV01 .9 -3.4 -.4 CD010 BC22
+NV09 CD019 BC14: Nó, bước ngang, tới gần trẫm kìa! {vai=NV09+NV01}
+NV01 CD010 BC22: Chiếu! {cam=MQ014 sfx=SFX102:1>.1 fx=KX016@0,-3.2,.03}
+NV09 CD029 BC43: Đừng! Ngươi muốn gì, cũng được! {cam=MQ019}
+NV01 CD042 BC23: Vương miện của ngài, có vừa đầu con không ạ? {cam=MQ007 sfx=SFX086:.9>1.4}
+
+CANH BC06 {nhac=NH029}
+V NV04 -.8 -3.4 .4 CD060 BC03
+V NV01 .9 -3.4 -.4 CD032 BC02
+KE: Trận ấy, quân Đỏ, thắng nhờ một con Tốt. {cam=MQ036 vai=NV04+NV01 sfx=SFX085:.9}
+NV04 CD060 BC03: Tiểu Tốt! Trẫm phong khanh, làm Tướng thật! Lại đây! {vai=NV04+NV01}
+NV01 CD037 BC23: Con, thành Tướng rồi! {cam=MQ014 fx=KX013@NV01.chest}
+
+CANH BC06 {nhac=NH018}
+V NV05 -.8 -3.4 .4 CD099 BC01
+V NV01 .9 -3.4 -.4 CD021 BC02
+NV05 CD099 BC01: Làm Tướng, có mấy điều. Một, cả đời, chỉ ở trong chín điểm. {vai=NV05+NV01}
+NV05 CD099 BC01: Hai, không được qua sông. Ba, không được, ra quán bánh bao! {cam=MQ019}
+- 1.1 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD042 BC41: Không, được, ăn bánh bao? {cam=MQ014 sfx=SFX110:.7>.6}
+
+CANH BC06 {nhac=NH029}
+V NV01 0 -3.4 0 CD010 BC38
+NV01 CD010 BC38: Con xin phép, đi ngang! {cam=MQ033 sfx=SFX107:.7>.6}
+NV04 CD031 BC43: Ơ! Khanh đi đâu đấy? {cam=MQ002 vai=NV01}
+NV01 CD037 BC03: Con đi làm Tốt! Làm Tốt, thì đi tới đâu, cũng được đi tiếp! {cam=MQ014 sfx=SFX085:.7>2.6}
+
+CANH BC06 {nhac=NH034}
+V NV04 -.8 -3.4 .4 CD021 BC53
+V NV05 .9 -3.4 -.4 CD085 BC02
+KE: Nhà vua, nhìn theo, rất lâu. {cam=MQ035 vai=NV04+NV05}
+NV04 CD049 BC48: Này. Trẫm, xin làm Tốt, một hôm, có được không? {vai=NV04+NV05}
+NV05 CD067 BC01: Không ạ. {cam=MQ014}
+NV04 CD049 BC37: Nửa hôm? {cam=MQ019 sfx=SFX086:.9>.6}
+
+CANH BC01 {nhac=NH001}
+V NV23 -.8 -3.4 .4 CD098 BC02
+V NV01 .9 -3.4 -.4 CD015 BC26
+NV23 CD042 BC02: Nghe nói, cháu từ chối, làm Tướng à? {vai=NV23+NV01}
+NV01 CD015 BC26: Vâng. Làm Tướng, thì oai. Làm Tốt, thì no! {cam=MQ014 sfx=SFX086:.7>2}
+KE: Tiểu Tốt, vẫn là Tiểu Tốt. Mỗi ngày, tiến một bước. {cam=MQ036 vai=NV23+NV01}
+- 2.2 NV01 CD002 BC03 {cam=MQ030 vai=NV01}
