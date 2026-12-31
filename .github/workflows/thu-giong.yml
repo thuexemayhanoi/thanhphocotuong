@@ -1,0 +1,61 @@
+# Thu giọng trên máy miễn phí của GitHub, giọng máy VieNeu-TTS chạy ngoại tuyến. Chỉ ĐỌC repo: file lời ra dạng artifact, tự hết hạn.
+# Chạy khi san_xuat/giong.json đổi: {"tap": ["CT11", "CT12"], "lan": 1}
+name: Thu giọng
+on:
+  push:
+    branches: [production/ky-quoc-60]
+    paths: [san_xuat/giong.json]
+permissions:
+  contents: read
+concurrency:
+  group: giong-${{ github.sha }}
+  cancel-in-progress: false
+jobs:
+  chia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      tap: ${{ steps.c.outputs.tap }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import json, re
+          T = json.load(open('san_xuat/giong.json'))['tap']; assert T and all(re.fullmatch(r'CT\d\d', t) for t in T)
+          print('tap=' + json.dumps(T))
+          PY
+  thu:
+    needs: chia
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        tap: ${{ fromJson(needs.chia.outputs.tap) }}
+    env:
+      VIENEU_HOME: ${{ github.workspace }}/../vieneu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: scripts/giong/*.txt }
+      - uses: actions/cache@v4
+        with: { path: "${{ github.workspace }}/../vieneu", key: "vieneu-${{ hashFiles('scripts/giong/models.pin.json') }}" }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q -r scripts/giong/requirements-core.txt -c scripts/giong/constraints.txt
+          pip install -q --no-deps vieneu==3.8.7
+          pip install -q -r scripts/giong/requirements-qa.txt scipy
+          python scripts/giong/fetch_models.py --qa
+      - name: Thu
+        env: { TAP: "${{ matrix.tap }}" }
+        run: |
+          B3D=$(which python) python scripts/tap_giong.py "$TAP"
+          mkdir -p "$RUNNER_TEMP/g" && git ls-files --others --exclude-standard audio/thoai/tap | grep '\.ogg$' | xargs -r cp -t "$RUNNER_TEMP/g"
+          python - <<'PY'
+          import json, os
+          N = json.load(open('audio/thoai/tap/nghe.json')); json.dump({k: v for k, v in N.items() if v['tap'] == os.environ['TAP']}, open(os.environ['RUNNER_TEMP'] + '/g/nghe.json', 'w'), ensure_ascii=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        with: { name: "g-${{ matrix.tap }}", path: "${{ runner.temp }}/g", retention-days: 3, compression-level: 0, if-no-files-found: error }

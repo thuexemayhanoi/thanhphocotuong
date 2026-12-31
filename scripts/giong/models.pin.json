@@ -1,0 +1,22 @@
+{
+ "_about": "Exact Hugging Face revisions this skill was audited and tested with (2026-12-09). Changing a revision means re-checking its licence and re-running QA.",
+ "core": {
+  "pnnbao-ump/VieNeu-TTS-v3-Turbo": {
+   "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+   "license": "apache-2.0",
+   "files": ["config.json", "onnx_update/*", "onnx_int8/*", "speaker_encoder.onnx", "denoiser.onnx", "LICENSE", "NOTICE", "README.md"]
+  },
+  "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX": {
+   "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+   "license": "apache-2.0",
+   "files": ["moss_audio_tokenizer_decode_full.onnx", "moss_audio_tokenizer_decode_shared.data", "moss_audio_tokenizer_decode_step.onnx", "moss_audio_tokenizer_encode.onnx", "moss_audio_tokenizer_encode.data", "codec_browser_onnx_meta.json", "README.md"]
+  }
+ },
+ "qa": {
+  "Systran/faster-whisper-small": {
+   "revision": "536b0662742c02347bc0e980a01041f333bce120",
+   "license": "mit",
+   "files": ["config.json", "model.bin", "tokenizer.json", "vocabulary.txt", "README.md"]
+  }
+ }
+}

@@ -1,0 +1,172 @@
+TAP CT21 | Con gà giữ ải
+TIEUDE Gà con chặn cả đội kỵ binh! Luật cản chân Mã cờ tướng | Tiểu Tốt Giang Hồ Tập 21 #Shorts
+MOTA Mã cờ tướng đi chữ L, nhưng nếu có quân đứng sát bên thì bị cản chân. Lần này kẻ cản là một chú gà con nhỏ bằng nắm tay. Đổi ba hướng, gà vẫn chạy theo, vì nó tưởng chùm tua vàng là mẹ.
+THE cờ tướng, luật cờ tướng, cản chân mã, mã bị cản, quân mã cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA GÀ CON CHẶN MÃ! {canh=1 t=2.2}
+
+CANH BC02 {nhac=NH004}
+V NV47 0 -3.9 0 GA001 BC55
+V NV48 0 -1.6 0 MA005 BC13
+V NV02 0 -1.8 0 CD062 BC13 {cuoi=NV48}
+- 1.4 NV47 GA001 BC55 {cam=MQ014 vai=NV47 sfx=SFX018:.8}
+NV02 CD062 BC13: Dừng! Có cái gì, vàng vàng ở dưới chân! {cam=MQ014 vai=NV48 fx=KX011@NV47 sfx=SFX014:.6}
+KE: Một con gà con. Chặn đứng, cả một đội kỵ binh. {cam=MQ002 vai=NV48 xa=1.1 sfx=SFX086:.4>2}
+
+CANH BC02 {nhac=NH027}
+V NV02 -.8 -3.5 .4 CD022 BC08
+V NV01 .9 -3.5 -.4 CD021 BC12
+NV02 CD022 BC08: Ngựa của ta, nhảy qua được cả hào sâu ba trượng! {vai=NV02+NV01}
+NV01 CD042 BC41: Thế sao không nhảy qua con gà?
+NV02 CD095 BC01: Vì Mã đi chữ L. Có ai đứng sát ngay trước chân, là hết nhảy! {cam=MQ019}
+NV01 CD028 BC13: Kể cả, ai đó chỉ cao bằng cái bánh bao? {cam=MQ014 sfx=SFX086:.5>1.8}
+NV02 CD030 BC38: Luật không ghi chiều cao! {cam=MQ007}
+
+CANH BC02 {nhac=NH004}
+V NV01 -.6 -3.6 .2 CD035 BC02
+V NV47 .5 -3.8 -.3 GA001 BC55
+NV01 CD035 BC02: Bé gà ơi, tránh ra cho cô chú đi đánh giặc nào! {cam=MQ005}
+- 1.2 NV47 GA001 BC55 {cam=MQ019 vai=NV47 sfx=SFX018:.8}
+NV01 CD028 BC21: Ái! Nó mổ ta! {cam=MQ021 fx=KX007@NV01.chest sfx=SFX059:.6}
+KE: Lính Tốt, thua trận đầu tiên, trước một con gà. {cam=MQ016 vai=NV01+NV47 sfx=SFX110:.5>1.6}
+
+CANH BC02 {nhac=NH025}
+V NV48 0 -1.6 -.7 MA002 BC38
+V NV02 0 -1.8 -.7 CD061 BC38 {cuoi=NV48}
+V NV47 -1.6 -3.8 .4 GA002 BC16
+NV02 CD030 BC38: Không đi thẳng được, thì ta vòng sang trái! {cam=MQ014 vai=NV48}
+- 1.4 NV47 GA001 BC13 {cam=MQ033 vai=NV47 sfx=SFX017:.8}
+NV02 CD062 BC43: Nó chạy theo! Nó chạy theo rồi! {cam=MQ002 vai=NV48 NV48=MA005/BC13 sfx=SFX104:.6>.6}
+
+CANH BC02 {nhac=NH025}
+V NV48 0 -1.6 .7 MA002 BC38
+V NV02 0 -1.8 .7 CD061 BC38 {cuoi=NV48}
+V NV47 1.6 -3.8 -.4 GA002 BC16
+NV02 CD061 BC39: Thế thì sang phải! Nhanh lên, Bạch Phong! {cam=MQ014 vai=NV48}
+- 1.2 NV47 GA001 BC55 {cam=MQ041 vai=NV47 sfx=SFX018:.7}
+NV02 CD062 BC10: Lại là nó! Nó có mấy cái chân thế hả trời? {cam=MQ002 vai=NV48 NV48=MA005/BC13 sfx=SFX104:.6>.3}
+
+CANH BC02 {nhac=NH013}
+V NV02 -.8 -3.5 .4 CD076 BC56
+V NV01 .9 -3.5 -.4 CD021 BC23
+NV02 CD095 BC56: Mã có tám ô để nhảy. Nó chỉ chặn được hai ô. {vai=NV02+NV01}
+NV01 CD042 BC41: Vậy là, còn tới sáu ô? {cam=MQ019}
+NV02 CD030 BC35: Ừ. Nhưng nó chạy theo tôi, nên ô nào, cũng thành ô bị chặn! {cam=MQ014}
+NV01 CD044 BC12: Gà con, mà biết đánh cờ cao tay quá! {cam=MQ007 sfx=SFX086:.5>1.6}
+
+CANH BC02 {nhac=NH003}
+V NV19 -.8 -3.4 .4 CD022 BC07
+V NV02 .9 -3.5 -.4 CD032 BC54
+NV19 CD022 BC07: Giờ này, mà kỵ binh còn đứng ở cổng? Giặc đông lắm à? {vai=NV19+NV02}
+NV02 CD032 BC54: Bẩm, có một tên thôi ạ.
+NV19 CD042 BC56: Một tên? Vũ khí gì? {cam=MQ019}
+NV02 CD049 BC36: Dạ, có mỏ. {cam=MQ007 sfx=SFX086:.6>.7}
+
+CANH BC02 {nhac=NH023}
+V NV19 -.6 -3.5 .3 CD094 BC47
+V NV47 .8 -3.8 -.4 GA002 BC16
+NV19 CD094 BC47: Để ta! Tay này, từng bắt hổ! {cam=MQ014}
+- 1.3 NV47 GA001 BC55 {cam=MQ019 vai=NV47 fx=KX080@NV47 sfx=SFX018:.9}
+NV19 CD029 BC14: Khoan. Ánh mắt của nó, không bình thường! {cam=MQ019 fx=KX009@NV19}
+NV19 CD019 BC52: Hổ thì ta bắt. Còn gà, để hôm khác! {cam=MQ002 sfx=SFX086:.5>1.4}
+
+CANH BC02 {nhac=NH017}
+V NV05 -.8 -3.4 .4 CD085 BC47
+V NV19 .9 -3.4 -.4 CD045 BC52
+NV05 CD085 BC47: Đường đường là kỵ binh, mà thua một con gà! Để ta đọc chiếu chỉ cho nó nghe! {vai=NV05+NV19}
+NV19 CD042 BC16: Nó có biết chữ đâu?
+NV05 CD099 BC01: Thừa lệnh hoàng đế, truyền cho gà, lập tức tránh đường! {cam=MQ014 sfx=SFX068:.6}
+- 1.2 NV05 CD028 BC13 {cam=MQ019 vai=NV05 sfx=SFX018:.9 fx=KX040@NV05.chest}
+NV05 CD054 BC58: Nó, nó đi bậy lên chiếu chỉ của ta rồi! {cam=MQ021 sfx=SFX086:.6>1.6}
+
+CANH BC01 {nhac=NH009}
+V NV23 -.8 -3.2 .4 CD078 BC04
+V NV01 .9 -3.4 -.4 CD058 BC37
+NV01 CD058 BC37: Dì Bao, bán cho con nắm thóc! Để hối lộ! {vai=NV01+NV23}
+NV23 CD028 BC16: Hối lộ ai? {cam=MQ019}
+NV01 CD049 BC15: Một vị tướng. Rất dữ. Cao chừng này này. {cam=MQ007}
+NV23 CD025 BC51: Tướng gì mà bé bằng quả trứng thế! {cam=MQ014 sfx=SFX086:.5>1}
+
+CANH BC02 {nhac=NH006}
+V NV01 -.6 -3.6 .2 CD051 BC04
+V NV47 .6 -3.8 -.3 GA002 BC24
+NV01 CD031 BC04: Thóc đây! Đi theo thóc nào! Ra kia, ra kia! {cam=MQ005}
+- 1.2 NV47 GA002 BC25 {cam=MQ019 vai=NV47 sfx=SFX017:.7}
+NV01 CD054 BC43: Nó ăn hết, rồi đứng im! Nó ăn cả hối lộ, mà không làm việc! {cam=MQ014 fx=KX044@NV01}
+NV02 CD021 BC35: Y như quan thuế. {cam=MQ002 vai=NV01+NV47 sfx=SFX086:.6>.6}
+
+CANH BC57 {nhac=NH021}
+V NV12 -.8 -3.4 .4 CD023 BC16
+V NV14 .9 -3.4 -.4 CD069 BC12
+KE: Bên kia, quân Đen ngồi chờ đánh nhau, chờ từ sáng. {cam=MQ036 vai=NV12+NV14}
+NV12 CD023 BC16: Sao kỵ binh Đỏ, mãi chưa tới? Chúng nó bày mưu gì? {vai=NV12+NV14}
+NV14 CD049 BC15: Do thám về báo. Chúng có một vị tướng mới. Lông vàng, mỏ nhọn! {cam=MQ019}
+NV12 CD029 BC14: Lông vàng, mỏ nhọn? Là phượng hoàng à? {cam=MQ014}
+NV14 CD042 BC31: Nghe đâu, mới nở được ba hôm. {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC02 {nhac=NH019}
+V NV02 -.8 -3.5 .4 CD042 BC56
+V NV39 .9 -3.6 -.4 CD035 BC02
+NV39 CD035 BC02: Cô ơi, nó không chặn cô đâu. Nó nhìn cái tua vàng, trên ngực ngựa kìa! {vai=NV39+NV02}
+NV02 CD040 BC12: Cái tua vàng? Thì sao? {cam=MQ019}
+NV39 CD030 BC45: Nó tưởng đấy là mẹ nó. {cam=MQ007}
+- 1.0 NV02 CD021 BC45 {cam=MQ006 vai=NV02 fx=KX042@NV02}
+
+CANH BC02 {nhac=NH034}
+V NV48 0 -1.8 0 MA004 BC45
+V NV47 -.2 -3.9 2.9 GA002 BC45
+KE: Hoá ra, ba lần đổi hướng, là ba lần, chú gà chạy theo mẹ. {cam=MQ002 vai=NV48 xa=1.1}
+- 1.6 NV47 GA002 BC45 {cam=MQ016 vai=NV47 sfx=SFX017:.7 fx=KX042@NV47}
+NV01 CD021 BC10: Trời ơi, cảm động quá! Ta tha cho vết mổ rồi! {cam=MQ014 vai=NV48 sfx=SFX086:.4>1.7}
+
+CANH BC02 {nhac=NH002}
+V NV02 -.6 -3.6 .3 CD035 BC02
+V NV47 .7 -3.8 -.4 GA002 BC45
+NV02 CD035 BC02: Cho em này. Đêm lạnh, thì chui vào đây mà ngủ nhé. {cam=MQ005 vat=DC021@.2,-4.0,0,1.4}
+- 1.2 NV47 GA002 BC60 {cam=MQ019 vai=NV47 sfx=SFX017:.6 vat=DC021@.2,-4.0,0,1.4}
+NV02 CD050 BC38: Xong rồi! Toàn đội, xuất phát! {cam=MQ014 sfx=SFX079:.6>.9}
+
+CANH BC02 {nhac=NH019}
+V NV02 -.8 -3.5 .4 CD042 BC45
+V NV01 .9 -3.5 -.4 CD095 BC04
+NV01 CD095 BC41: Thế bây giờ, làm gì? Mang nó theo ra trận à? {vai=NV01+NV02}
+NV02 CD042 BC09: Ngoài trận, nguy hiểm lắm. Nó còn chưa mọc hết lông.
+NV02 CD042 BC59: Nó cần cái tua, chứ có cần con ngựa đâu! {cam=MQ019 fx=KX043@NV02}
+NV01 CD028 BC13: Tháo tua vàng à? Cái đó, vua ban cho cô mà! {cam=MQ007}
+NV02 CD055 BC02: Vua ban cho ta để đẹp. Còn nó, cần để ngủ. {cam=MQ014}
+
+CANH BC02 {nhac=NH025}
+V NV48 0 -.2 0 MA003 BC38
+V NV02 0 -.4 0 CD061 BC03 {cuoi=NV48}
+NV02 CD061 BC03: Đường thông rồi! Bay lên nào, Bạch Phong! {cam=MQ030 vai=NV48 sfx=SFX013:.6}
+- 1.2 NV48 MA003 BC03 {cam=MQ014 vai=NV48 fx=KX024@NV48.chest sfx=SFX013:.7}
+KE: Lần đầu tiên trong ngày, chữ L, được viết trọn vẹn. {cam=MQ002 vai=NV48 xa=1.2 fx=KX098@0,-3,.03}
+
+CANH BC02 {nhac=NH027}
+V NV19 -.8 -3.4 .4 CD040 BC16
+V NV01 .9 -3.5 -.4 CD095 BC41
+NV19 CD095 BC16: Lúc đi, có mười con ngựa. Sao bây giờ, còn có chín? {vai=NV19+NV01}
+NV01 CD040 BC41: Con thứ mười, là con ngựa con. Nó đâu rồi nhỉ? {cam=MQ019 fx=KX012@NV01}
+NV19 CD030 BC13: Kia kìa! Nó nằm cạnh con gà! {cam=MQ021 sfx=SFX110:.5>1}
+
+CANH BC02 {nhac=NH034}
+V NV50 .3 -2.6 -.2 MA004 BC45
+V NV47 -.7 -3.8 .3 GA001 BC55
+V NV02 -1.7 -3.0 .6 CD021 BC12
+NV02 CD028 BC12: Nó cũng tưởng, cái tua vàng, là mẹ nó! {cam=MQ019}
+- 1.4 NV47 GA001 BC55 {cam=MQ014 vai=NV47 sfx=SFX018:.7}
+NV02 CD041 BC35: Thế là bây giờ, ta có hai đứa, cản một cái chân! {cam=MQ002 vai=NV50+NV47 xa=1.3 sfx=SFX086:.6>2}
+
+CANH BC57 {nhac=NH025}
+V NV12 -.8 -3.4 .4 CD028 BC13
+V NV02 .9 -3.5 -.4 CD061 BC55
+NV12 CD040 BC15: Tới rồi à? Thế, vị tướng lông vàng đâu? {vai=NV12+NV02}
+NV02 CD022 BC47: Ở nhà giữ cổng. Ngươi muốn gặp không? {cam=MQ014}
+NV12 CD019 BC52: Thôi. Hôm nay ta mệt. Mình hoà nhé! {cam=MQ019 sfx=SFX086:.6>1.2}
+
+CANH BC02 {nhac=NH004}
+V NV01 -.9 -3.5 .3 CD014 BC47
+V NV47 .5 -3.8 -.2 GA002 BC47
+KE: Từ đó, cổng thành có thêm một chức quan. {cam=MQ036 vai=NV01+NV47}
+NV01 CD050 BC47: Quan Trấn Ải Gà Con! Ai qua cổng, nộp một nắm thóc! {cam=MQ014 sfx=SFX080:.5}
+- 2.8 NV47 GA001 BC55 {cam=MQ019 vai=NV47 sfx=SFX018:.9}

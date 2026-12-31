@@ -1,0 +1,164 @@
+TAP CT20 | Tiểu Tốt điều khiển kỳ thủ
+TIEUDE Quân cờ điều khiển ngược lại người chơi cờ tướng! | Tiểu Tốt Giang Hồ Tập 20 #Shorts
+MOTA Tiểu Tốt vẫy tay, bàn tay trên trời vẫy lại. Thế là anh học cách chỉ lối cho kỳ thủ, xin từng nước đi hợp lệ để quay lại quầy lĩnh lương. Bàn tay chiều lòng, bê nguyên cái quầy đặt trước mặt anh.
+THE cờ tướng, luật cờ tướng, nước đi cờ tướng, quân tốt cờ tướng, tốt không đi lùi, đánh cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA TỐT SAI KHIẾN TRỜI! {canh=1 t=2.6}
+
+CANH BC18 {nhac=NH037}
+V NV01 0 -3.5 0 CD031 BC02
+NV01 CD031 BC02: Chào ông trời! {cam=MQ002 xa=1.5 vat=DC182@.2,-2.0,2.3,.75}
+- 1.4 NV01 CD028 BC13 {cam=MQ002 xa=1.5 vai=NV01 vat=DC182@.2,-2.0,2.3,.75~.9,-2.0,2.3,.4 sfx=SFX072:.5}
+NV01 CD037 BC13: Nó vẫy lại! Bàn tay trên trời, vừa vẫy lại ta! {cam=MQ019 fx=KX011@NV01}
+
+CANH BC18 {nhac=NH006}
+V NV01 0 -3.5 0 CD021 BC16
+KE: Tiểu Tốt thử thêm lần nữa, cho chắc. {cam=MQ028 vai=NV01}
+NV01 CD030 BC56: Sang trái! {cam=MQ002 xa=1.5 vat=DC182@.4,-2.0,2.3,.75>.5~-.9,-2.0,2.3,.5 sfx=SFX108:.5>.5}
+NV01 CD030 BC13: Sang phải! {cam=MQ002 xa=1.5 vat=DC182@-.9,-2.0,2.3,.75>.5~.9,-2.0,2.3,.5 sfx=SFX107:.5>.5}
+NV01 CD094 BC22: Hoá ra bấy lâu nay, ta mới là người chơi cờ! {cam=MQ014 fx=KX073@NV01.chest sfx=SFX086:.4>2}
+
+CANH BC13 {nhac=NH013}
+V NV14 -.8 -3.4 .4 CD023 BC17
+V NV01 .9 -3.4 -.4 CD060 BC47
+NV14 CD023 BC17: Ngươi mà sai được ông trời? {vai=NV14+NV01}
+NV01 CD060 BC47: Muốn xem không? Ông ơi, thả cho cháu cái ghế! {cam=MQ019}
+- 1.4 NV14 CD028 BC13 {cam=MQ002 xa=1.3 vai=NV14+NV01 vat=DC035@.1,-3.0,3.6,1>.1~.1,-3.0,0,.6 sfx=SFX010:.7>.7}
+NV14 CD032 BC49: Thầy ơi! Dạy em với! {cam=MQ005 sfx=SFX086:.5>.7}
+
+CANH BC16 {nhac=NH002}
+V NV01 -.8 -3.4 .4 CD022 BC47
+V NV23 .9 -3.2 -.4 CD021 BC16
+NV23 CD042 BC16: Tiểu Tốt, nghe nói cậu nói chuyện được với trời? {vai=NV23+NV01}
+NV01 CD094 BC47: Vâng. Dì cần mưa, hay là cần nắng?
+NV23 CD095 BC48: Tôi cần cậu trả nợ, mười bảy cái bánh. {cam=MQ019}
+NV01 CD050 BC52: Ông ơi! Cho xin tí gió, thổi bay cuốn sổ! {cam=MQ014 fx=KX032@NV01.chest sfx=SFX088:.6>1.2}
+NV23 CD025 BC04: Sổ tôi khắc vào đá rồi! {cam=MQ007 sfx=SFX086:.6>.8}
+
+CANH BC13 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD022 BC38
+V NV14 .9 -3.4 -.4 CD076 BC23
+NV01 CD030 BC38: Bài một. Phất cờ một cái, là tiến một bước. {vai=NV01+NV14}
+NV14 CD095 BC41: Thế phất hai cái?
+NV01 CD042 BC31: Là đuổi muỗi. {cam=MQ019 sfx=SFX086:.5>.5}
+NV01 CD030 BC38: Quan trọng nhất, chỉ được xin nước hợp lệ. Xin bậy, ông ấy giận! {cam=MQ014}
+
+CANH BC16 {nhac=NH034}
+V NV01 -.7 -3.5 .3 CD034 BC45
+V NV02 1.0 -3.4 -.4 CD021 BC16
+NV02 CD042 BC16: Sai được cả ông trời, anh định xin cái gì? {vai=NV02+NV01}
+NV01 CD042 BC45: Tháng lương đầu tiên của ta. Hôm ấy, ta đi quá quầy một bước. {cam=MQ019}
+NV02 CD028 BC12: Chuyện ấy, từ hồi tập một cơ mà! {cam=MQ007 sfx=SFX086:.5>1.4}
+NV01 CD094 BC38: Tốt không quên. Nhất là, không quên tiền! {cam=MQ014}
+
+CANH BC24 {nhac=NH019}
+V NV01 0 -3.7 0 CD042 BC56 {z=.42}
+KE: Anh trèo lên cao, tính đường về. {cam=MQ035 vai=NV01}
+NV01 CD030 BC56: Quầy lương, nằm ở phía sau. Tốt không lùi, thì phải làm cách nào? {cam=MQ014}
+NV01 CD042 BC59: Ta không tới được với quầy. Vậy thì, để quầy tới với ta! {cam=MQ019 fx=KX043@NV01}
+
+CANH BC06 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD021 BC16
+V NV01 .9 -3.4 -.4 CD032 BC49
+NV04 CD042 BC57: Nghe nói, nhà ngươi nhờ được ông trời? {vai=NV04+NV01}
+NV01 CD032 BC49: Dạ, chỉ nhờ được việc nhỏ thôi ạ.
+NV04 CD049 BC23: Nhờ ông ấy, nhấc hộ trẫm ra khỏi cung một bữa! {cam=MQ019}
+NV01 CD042 BC52: Nước ấy, sai luật ạ. {cam=MQ007}
+NV04 CD027 BC08: Luật, luật! Lúc nào cũng luật! {cam=MQ014 fx=KX010@NV04 sfx=SFX086:.4>1}
+
+CANH BC53 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD078 BC49
+V NV01 .9 -3.4 -.4 CD021 BC41
+NV44 CD049 BC49: Cậu nhờ ông trời, bê hộ tôi cái chum tương vào bóng râm. {vai=NV44+NV01}
+NV01 CD042 BC35: Bà ơi, ông trời chơi cờ, chứ có phải khuân vác đâu!
+NV44 CD022 BC08: Thế còn thằng con rể tôi, dời nó sang tỉnh khác, được không? {cam=MQ019}
+NV01 CD030 BC31: Cái ấy, phải xếp hàng. Trước bà, còn bốn mươi bà mẹ vợ! {cam=MQ014 sfx=SFX086:.6>2.4}
+
+CANH BC18 {nhac=NH001}
+V NV01 -.7 -3.5 .3 CD050 BC38
+V NV14 1.0 -3.4 -.4 CD078 BC23
+NV01 CD050 BC38: Ông ơi! Nước thứ nhất! Pháo lên trước một bước! {cam=MQ014 sfx=SFX080:.4}
+- 1.2 NV14 CD044 BC13 {cam=MQ016 vai=NV01+NV14 sfx=SFX070:.8>.3}
+NV14 CD044 BC23: Đi thật! Ông ấy nghe thật! {cam=MQ005}
+NV01 CD095 BC22: Dọn đường đấy. Còn hai nước nữa thôi! {cam=MQ019}
+
+CANH BC59 {nhac=NH003}
+V NV03 0 -3.5 0 CD028 BC13
+- 1.1 NV03 CD004 BC13 {cam=MQ033 vai=NV03 sfx=SFX107:.5}
+NV03 CD054 BC43: Ta đang ăn cơm! Đứa nào đẩy ta lên đây? {cam=MQ019}
+NV01 CD050 BC52: Xin lỗi đại ca! Đại ca đứng chắn cái quầy! {cam=MQ002 vai=NV03}
+NV03 CD022 BC07: Bát cơm của ta, còn ở chỗ cũ kia kìa! {cam=MQ014 fx=KX010@NV03 sfx=SFX086:.5>1.6}
+
+CANH BC13 {nhac=NH027}
+V NV19 -.8 -3.4 .4 CD022 BC08
+V NV01 .9 -3.4 -.4 CD030 BC38
+NV19 CD042 BC16: Sao hôm nay, quân ta đi nước nào, cũng dạt ra xung quanh cái quầy lương thế? {vai=NV19+NV01}
+NV01 CD042 BC52: Dạ, đấy là thế trận, bao vây tiền công! {cam=MQ019}
+NV19 CD042 BC56: Thế trận này, sách nào dạy?
+NV01 CD058 BC04: Sách, sổ lương ạ! {cam=MQ007 sfx=SFX086:.5>.8}
+
+CANH BC18 {nhac=NH013}
+V NV01 -.7 -3.5 .3 CD030 BC38
+V NV10 1.0 -3.3 -.4 CD085 BC48
+NV10 CD085 BC48: Tiểu Tốt. Bên ta trả gấp đôi. Bảo ông trời, thua ván này đi. {vai=NV10+NV01}
+NV01 CD042 BC16: Gấp đôi của bao nhiêu? {cam=MQ019}
+NV10 CD049 BC04: Gấp đôi lương của ngươi.
+NV01 CD025 BC51: Hai lần số không, vẫn là số không mà! {cam=MQ014 sfx=SFX086:.6>1.4}
+
+CANH BC18 {nhac=NH026}
+V NV01 -.7 -3.5 .3 CD050 BC38
+V NV14 1.0 -3.4 -.4 CD037 BC23
+NV01 CD050 BC38: Nước thứ hai! Tượng tránh sang bên, cho thoáng đường! {cam=MQ014 sfx=SFX080:.4}
+NV06 CD021 BC12: Ơ, sao tôi lại nhảy? Tôi đang ngắm hoa mà! {cam=MQ016 vai=NV01+NV14 sfx=SFX070:.8}
+NV14 CD095 BC23: Trúng luôn! Còn đúng một nước nữa! {cam=MQ005}
+NV01 CD042 BC56: Nước cuối cùng, là nước quan trọng nhất đời ta. {cam=MQ019}
+
+CANH BC11 {nhac=NH005}
+V NV15 0 -2.8 0 CD075 BC08
+KE: Ở quầy lương, viên quan vẫn ngồi gảy bàn tính. {cam=MQ028 vai=NV15 sfx=SFX057:.5}
+NV15 CD075 BC08: Tháng này, lại có đứa đi quá quầy. Đỡ được một suất! {cam=MQ005}
+- 1.2 NV15 CD040 BC33 {cam=MQ002 xa=1.4 vai=NV15 sfx=SFX112:.8 rung=.1,.04}
+NV15 CD029 BC14: Trời ơi, sao mái nhà lại có ngón tay? {cam=MQ019 fx=KX011@NV15}
+
+CANH BC11 {nhac=NH037}
+V NV15 0 -2.8 0 CD067 BC43
+NV15 CD067 BC43: Đừng nhấc! Trong này có tiền công quỹ! {cam=MQ018 rung=.05,.08 sfx=SFX097:.6}
+NV15 CD005 BC43: Có cả hộp cơm của ta nữa! {cam=MQ034 rung=.05,.08 sfx=SFX086:.4>1.2}
+
+CANH BC18 {nhac=NH029}
+V NV01 -.9 -3.6 .4 CD037 BC23
+V NV15 1.0 -2.6 -.3 CD045 BC42
+KE: Bàn tay, bê nguyên cả quầy, đặt ngay trước mặt anh. {cam=MQ002 xa=1.4 vai=NV01+NV15 vat=DC034@1.0,-3.1,2.6,1>.4~1.0,-3.1,0,.9+DC073@1.0,-3.1,3.4,.7>.4~1.0,-3.1,.8,.9 sfx=SFX010:.8>1.3 rung=1.3,.05}
+NV01 CD037 BC03: Tới rồi! Lương của ta, tự đi tới rồi! {cam=MQ014}
+NV15 CD045 BC42: Chóng mặt quá. Ta ngồi yên, mà say cả xe! {cam=MQ019 fx=KX008@NV15}
+
+CANH BC18 {nhac=NH005}
+V NV01 -.8 -3.5 .4 CD031 BC24
+V NV15 1.0 -2.6 -.3 CD021 BC50
+NV01 CD031 BC24: Quan ơi! Con không đi quá đâu nhé! Phát lương cho con đi! {vai=NV01+NV15 vat=DC034@1.0,-3.1,0,1}
+NV15 CD040 BC33: Ừ. Để ta xem, mấy giờ rồi. {cam=MQ007 vat=DC034@1.0,-3.1,0,1}
+- 1.0 NV01 CD021 BC23 {cam=MQ006 vai=NV01}
+NV15 CD086 BC01: Giờ Ngọ. Nghỉ trưa! {cam=MQ019 sfx=SFX051:.7>.6 vat=DC034@1.0,-3.1,0,1}
+
+CANH BC18 {nhac=NH027}
+V NV01 -.8 -3.5 .4 CD054 BC43
+V NV15 1.0 -2.6 -.3 CD015 BC26
+NV01 CD054 BC43: Nghỉ trưa? Con chờ mười chín tập phim rồi! {cam=MQ014 fx=KX044@NV01 sfx=SFX110:.5>1.4}
+NV15 CD015 BC26: Thì chờ thêm, một hộp cơm! {cam=MQ007 vat=DC034@1.0,-3.1,0,1}
+NV01 CD050 BC37: Ông trời ơi! Đẩy giờ Ngọ đi, giúp cháu với! {cam=MQ019}
+
+CANH BC18 {nhac=NH019}
+V NV02 -.8 -3.4 .4 CD021 BC16
+V NV01 .9 -3.5 -.4 CD034 BC09
+NV02 CD042 BC02: Anh nhấc được cả cái quầy. Sao không nhấc luôn cái túi tiền? {vai=NV02+NV01}
+- .9 NV01 CD021 BC31 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV01 CD054 BC59: Sao bây giờ, cô mới nói! {cam=MQ014 fx=KX011@NV01 sfx=SFX086:.6>1.1}
+NV02 CD041 BC04: Tại anh có hỏi đâu! {cam=MQ019}
+
+CANH BC18 {nhac=NH037}
+V NV01 -.6 -3.5 .3 CD037 BC23
+V NV14 1.1 -3.3 -.4 CD040 BC33
+NV45 CD021 BC02: Thôi, trưa rồi. Ông cũng nghỉ ăn cơm đã! {cam=MQ016 vai=NV01+NV14 sfx=SFX112:.5}
+- .9 NV01 CD021 BC59 {cam=MQ006 vai=NV01 fx=KX083@NV01}
+NV14 CD041 BC31: Sai được ông trời. Mà không sai được giờ cơm! {cam=MQ005 sfx=SFX086:.6>1.6}
+- 2.8 NV01 CD102 BC10 {cam=MQ016 vai=NV01 NV14=CD025/BC03 sfx=SFX110:.4>.4}

@@ -1,0 +1,4 @@
+# QA tier: Whisper speech check (faster-whisper on CTranslate2, no torch). Model: Systran/faster-whisper-small (MIT).
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+av==18.1.1   # av 19 removed an option faster-whisper 1.2 passes (TypeError: metadata_errors)

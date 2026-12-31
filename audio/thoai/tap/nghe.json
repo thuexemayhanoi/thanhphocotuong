@@ -2686,5 +2686,103 @@
   "giong": "Quốc Tuấn",
   "khop": 0.89,
   "may_nghe": "Em ngồi ngay cách anh mà, hết nhỏ thôi!"
+ },
+ "3029494f17": {
+  "tap": "CT06",
+  "loi": "Ta viết thêm một bức thư. Dài ba mươi trang.",
+  "giong": "Thái Sơn",
+  "khop": 0.74,
+  "may_nghe": "À, viết thêm một bức thư dài 30 trang."
+ },
+ "ce74361c43": {
+  "tap": "CT06",
+  "loi": "Ba mươi trang viết những gì thế ạ?",
+  "giong": "Quốc Tuấn",
+  "khop": 0.88,
+  "may_nghe": "Bà Mây Trang viết những gì thế à?"
+ },
+ "6113b70e3d": {
+  "tap": "CT06",
+  "loi": "Trang một, ta nhớ nàng. Trang hai, ta nhớ nàng lắm.",
+  "giong": "Thái Sơn",
+  "khop": 0.91,
+  "may_nghe": "Đang 1 ta nhớ nàng. Trang 2 ta nhớ nàng lắm."
+ },
+ "d4ea6c2426": {
+  "tap": "CT06",
+  "loi": "Thôi, em đoán được hai mươi tám trang còn lại rồi.",
+  "giong": "Quốc Tuấn",
+  "khop": 0.8,
+  "may_nghe": "Thôi, em đoán được 28 trang còn lại rồi."
+ },
+ "4610d9824e": {
+  "tap": "CT06",
+  "loi": "Thư với chả từ! Sáng nay tôi chở cả đoàn rước dâu, bận lắm!",
+  "giong": "Thái Sơn",
+  "khop": 0.79,
+  "may_nghe": "Từ với trả tự, sáng nay tôi cho ca đoàn nước dâu, bận lắm."
+ },
+ "cc09461633": {
+  "tap": "CT06",
+  "loi": "Rước dâu à? Rước đi đâu hả bác?",
+  "giong": "Thái Sơn",
+  "khop": 0.75,
+  "may_nghe": "Đứt dâu à, dứt đi đâu hả bác?"
+ },
+ "6ad13d9619": {
+  "tap": "CT06",
+  "loi": "Thì rước sang bờ này chứ đi đâu! Kìa, sắp cập bến rồi kia!",
+  "giong": "Thái Sơn",
+  "khop": 0.93,
+  "may_nghe": "Ý rước sang bờ này chứ đi đâu kìa, sắp cặp bến rồi kia."
+ },
+ "b703583a78": {
+  "tap": "CT06",
+  "loi": "Mà cô dâu khỏe lắm nhé. Đòi chèo thuyền giúp tôi, vì sốt ruột!",
+  "giong": "Thái Sơn",
+  "khop": 0.96,
+  "may_nghe": "Cô dâu khỏe lắm nhé, đòi chèo thuyền giúp tôi vì sốt ruột."
+ },
+ "2a0fcaed97": {
+  "tap": "CT06",
+  "loi": "Bờ này? Chú rể ở bờ này á?",
+  "giong": "Thái Sơn",
+  "khop": 0.75,
+  "may_nghe": "Bà này, chú rẻ ở bà này á"
+ },
+ "8bd11b03e8": {
+  "tap": "CT06",
+  "loi": "Thằng nào! Thằng nào bên bờ ta mà dám!",
+  "giong": "Thái Sơn",
+  "khop": 0.89,
+  "may_nghe": "Thang nào? Thang nào bên bờ ta mà giám?"
+ },
+ "0b28dd6a6b": {
+  "tap": "CT06",
+  "loi": "Chúc mừng nàng. Chú rể đâu? Cho ta nhìn mặt một cái.",
+  "giong": "Thái Sơn",
+  "khop": 0.92,
+  "may_nghe": "Chúc mừng ngàn, chú rể đâu, cho ta nhìn mặt một cái."
+ },
+ "c937daef86": {
+  "tap": "CT06",
+  "loi": "Chàng đọc thiệp chưa?",
+  "giong": "Ngọc Linh",
+  "khop": 0.75,
+  "may_nghe": "Chẳng đọc thấy chưa?"
+ },
+ "319c359bef": {
+  "tap": "CT06",
+  "loi": "Đọc rồi. Đọc tới tên nàng, là nước mắt nhòe hết.",
+  "giong": "Thái Sơn",
+  "khop": 0.73,
+  "may_nghe": "Đọc đôi, đọc tới tần nàng, là nước mắt nghe hết."
+ },
+ "fe6c1df800": {
+  "tap": "CT06",
+  "loi": "Thế lật mặt sau thiệp ra xem!",
+  "giong": "Ngọc Linh",
+  "khop": 0.71,
+  "may_nghe": "Để nhận mặt sâu thiệp ra xem."
  }
 }

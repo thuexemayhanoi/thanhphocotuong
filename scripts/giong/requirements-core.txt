@@ -1,0 +1,12 @@
+# VieNeu-TTS v3 Turbo, CPU/ONNX, torch-free. Audited set (pip-audit: no known vulnerabilities, 2026-12-09).
+# vieneu itself is installed with --no-deps so gradio, librosa and their ~50 dependencies stay out:
+# the CPU v3 Turbo path never imports them (verified). See ../references/audit.md.
+sea-g2p==0.11.0
+onnxruntime==1.32.0
+numpy==2.5.5
+soundfile==0.14.0
+soxr==1.2.0
+kaldi-native-fbank==1.23.3
+tokenizers==0.23.3
+huggingface_hub==2.6.0
+PyYAML==6.0.4
