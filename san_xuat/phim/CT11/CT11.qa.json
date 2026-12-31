@@ -1,0 +1,29 @@
+{
+ "ma": "CT11",
+ "ten": "Hoàng đế đi du lịch",
+ "giay": 169.13,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 88.4,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Cái góc kia, trẫm đi nghỉ mát mười bốn lần rồi đấy!",
+  "Dạ, núi lửa ạ.",
+  "Bây giờ, trẫm muốn đi rừng!",
+  "Cúc cu! Cúc cu! Gâu gâu!",
+  "Nhìn gần, thì giống cái bánh bao mốc.",
+  "Sóng nhỏ! Hắt!",
+  "Dừng lại. Trẫm say sóng rồi!",
+  "Trẫm say sóng, ngay giữa sân nhà trẫm!",
+  "Tuyết thì ai làm?",
+  "Nhà ngươi có sẵn gàu trên đầu không?",
+  "Ba nghìn dặm! Núi, rừng, biển, đủ cả!"
+ ],
+ "dat_ky_thuat": true
+}

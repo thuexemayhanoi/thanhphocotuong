@@ -1,0 +1,23 @@
+{
+ "ma": "CT12",
+ "ten": "Một ngày Tốt được lùi",
+ "giay": 163.6,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.2,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Ối! Phân ngựa!",
+  "Kia rồi! Anh nợ tôi mười lạng, từ hồi năm ngoái!",
+  "Thế thì tôi xin nhé!",
+  "Cả ngày nhịn mì! Nhịn để làm cái này đây!",
+  "Mì miễn phí, hết từ trưa rồi."
+ ],
+ "dat_ky_thuat": true
+}

@@ -1,0 +1,27 @@
+{
+ "ma": "CT07",
+ "ten": "Hai vua suýt chạm mặt",
+ "giay": 160.27,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 84.8,
+ "lufs": -14.0,
+ "dinh_db": -1.8,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 23.3,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 62,
+ "may_nghe_duoi_08": [
+  "Phụ cấp đứng yên. Ba lạng bạc. Ký vào đây!",
+  "Bên Đen thấy thế, cuống cả lên.",
+  "Muôn tâu, bên Đen trả năm lạng!",
+  "Mười lạng! Thêm đệm lông ngỗng!",
+  "Bẩm, họ trả mười hai lạng, kèm gối ôm!",
+  "Thế cho tớ xin cái cánh gà thôi! Lính với nhau cả mà!",
+  "Ghi vào sổ! Hai lạng, tiền nhịn!",
+  "Hai vua hết chung cột. Từ giờ, nhà ngươi hết phụ cấp!",
+  "Thu lại ghế, đệm, gối ôm. Cả cái quạt!"
+ ],
+ "dat_ky_thuat": true
+}

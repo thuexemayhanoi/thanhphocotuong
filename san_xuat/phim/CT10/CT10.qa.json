@@ -1,0 +1,25 @@
+{
+ "ma": "CT10",
+ "ten": "Ngày hội đổi năng lực",
+ "giay": 163.93,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.4,
+ "lufs": -14.0,
+ "dinh_db": -2.3,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 59,
+ "may_nghe_duoi_08": [
+  "Tại buổi chầu! Sáng họp, trưa họp, tối họp xem mai họp cái gì!",
+  "Hai trăm việc?",
+  "Sao hôm nay, bệ hạ thương lính thế ạ?",
+  "Thả con ra! Con còn một trăm chín mươi chín việc chưa họp!",
+  "Trẫm không lùi được. Hay là, các khanh khiêng cái cung tới đây?",
+  "Hết giờ Dậu, phép tan. Chân ai về với người nấy.",
+  "Ngồi ngai thì êm. Nhưng ê mông! Họp hai trăm việc, chưa được hớp nước nào!"
+ ],
+ "dat_ky_thuat": true
+}

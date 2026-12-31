@@ -1,0 +1,25 @@
+{
+ "ma": "CT08",
+ "ten": "Ba mươi năm chưa rẽ",
+ "giay": 166.73,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.6,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.5,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 61,
+ "may_nghe_duoi_08": [
+  "Anh Xe sáng suốt quá! Nhà số một, một trăm lạng ạ!",
+  "Nhà số hai, hai trăm lạng. Vì anh đang cần gấp ạ!",
+  "Ở tạm nhà anh Xe. Vợ anh ấy đang nấu cơm cho năm mươi người!",
+  "Đường thẳng rồi! Ba mươi năm chờ đúng ngày này!",
+  "Thế thì thôi!",
+  "Dạ! Chị dỡ nốt nhà này luôn ạ?",
+  "Gỡ biển số? Để làm gì hả chị?"
+ ],
+ "dat_ky_thuat": true
+}

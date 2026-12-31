@@ -43,8 +43,6 @@ V NV19 -.8 -3.4 .4 CD092 BC20
 V NV21 .9 -3.2 -.4 CD076 BC56
 NV21 CD076 BC56: Tướng quân, báo cáo ghi thế nào ạ? Địch ở đâu, ta ở đâu? {vai=NV21+NV19}
 NV19 CD042 BC41: Ghi là, địch ở trong sương. Ta, cũng ở trong sương. {cam=MQ014}
-NV21 CD028 BC12: Thế bao giờ thì đánh?
-NV19 CD041 BC35: Khi nào, nhìn thấy nhau đã! {cam=MQ019 sfx=SFX086:.6>1.2}
 
 CANH BC21 {nhac=NH019 troi=binh_minh}
 V NV01 -.8 -3.4 .4 CD042 BC56

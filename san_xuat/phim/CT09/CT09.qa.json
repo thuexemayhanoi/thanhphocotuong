@@ -1,0 +1,30 @@
+{
+ "ma": "CT09",
+ "ten": "Qua sông quên hành lý",
+ "giay": 160.2,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 87.7,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 19.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 62,
+ "may_nghe_duoi_08": [
+  "Sang rồi, thì về kiểu gì?",
+  "Thế thì tớ cũng đi!",
+  "Nồi đây! Cơm đâu?",
+  "Chăn đây! Giường đâu?",
+  "Em nhớ mẹ.",
+  "Tớ nhớ cái giường.",
+  "Rương đâu anh? Rương đâu?",
+  "Ở nhà.",
+  "Nhớ thì trả tiền công. Một rương, hai lạng!",
+  "Có ổ khóa! Anh Tốt, chìa đâu ạ?",
+  "Chìa hả? Đợi tí. Ta cất kỹ lắm.",
+  "Thì phá rương! Em có cái giáo đây!"
+ ],
+ "dat_ky_thuat": true
+}

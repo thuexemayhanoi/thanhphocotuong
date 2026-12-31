@@ -33,9 +33,9 @@ NV04 CD060 BC22: Ngồi thoải mái! Nhớ ngồi thẳng lưng là được!
 CANH BC37 {nhac=NH038}
 V NV04 -.8 -3.4 .2 CD021 BC38
 V NV01 .9 -3.4 -.2 CD021 BC14
-V NV27 0 -2.2 0 CD020 BC04
-NV27 VT020 BC38: Chân ai nấy bước, nước ai nấy đi. Đổi! {cam=MQ014 vai=NV27 fx=KX014@-.8,-3.4,.02+KX014@.9,-3.4,.02 sfx=SFX100:.6>1.6}
-- 1.0 NV04 CD028 BC12 {cam=MQ009 vai=NV04 fx=KX026@-.8,-3.6,.2 NV01=CD028/BC12}
+V NV27 0 -2.6 0 CD020 BC04
+NV27 VT020 BC38: Chân ai nấy bước, nước ai nấy đi. Đổi! {cam=MQ002 xa=1.15 vai=NV27 fx=KX014@-.8,-3.4,.02+KX014@.9,-3.4,.02 sfx=SFX100:.6>1.6}
+- 1.0 NV04 CD028 BC12 {cam=MQ002 vai=NV04+NV01 fx=KX026@-.8,-3.2,.2 NV01=CD028/BC12}
 NV04 CD037 BC03: Trẫm bước ra ngoài được rồi! Tạm biệt chín cái ô vuông! {cam=MQ014}
 
 CANH BC16 {nhac=NH001}

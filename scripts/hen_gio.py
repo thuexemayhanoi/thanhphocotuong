@@ -10,7 +10,11 @@ when = datetime.fromisoformat(L['gio']); assert when > datetime.now(timezone.utc
 git = lambda *c, d=a.repo: subprocess.run(['git', *c], cwd=d, check=True, capture_output=True, text=True).stdout.strip()
 git('fetch', '-q', 'origin', 'yt-test'); git('checkout', '-q', 'yt-test'); git('merge', '-q', '--ff-only', 'origin/yt-test'); assert not git('status', '--porcelain'), 'bản sao còn thay đổi chưa lưu'
 B = f'tt-{a.ma.lower()}'; url = git('remote', 'get-url', 'origin')
+co_san = bool(git('ls-remote', '--heads', 'origin', B))  # lần trước đã đưa tệp tạm lên thì dùng lại, không ghi đè
 with tempfile.TemporaryDirectory() as T:
-    git('init', '-q', '-b', B, d=T); shutil.copy(a.mp4, f'{T}/{a.ma}.mp4'); shutil.copy(f'{D}/{a.ma}.jpg', f'{T}/{a.ma}.jpg'); git('add', '-A', d=T); git('-c', f"user.name={git('config', 'user.name')}", '-c', f"user.email={git('config', 'user.email')}", 'commit', '-qm', f'Tệp tạm để đăng {a.ma} Tiểu Tốt Giang Hồ', d=T); git('push', '-q', url, f'{B}:refs/heads/{B}', d=T)
+    git('init', '-q', '-b', B, d=T); shutil.copy(a.mp4, f'{T}/{a.ma}.mp4'); shutil.copy(f'{D}/{a.ma}.jpg', f'{T}/{a.ma}.jpg'); git('add', '-A', d=T); git('-c', f"user.name={git('config', 'user.name')}", '-c', f"user.email={git('config', 'user.email')}", 'commit', '-qm', f'Tệp tạm để đăng {a.ma} Tiểu Tốt Giang Hồ', d=T); co_san or git('push', '-q', url, f'{B}:refs/heads/{B}', d=T)
 R = dict(action='upload', channel='@kydaiphongvan', files_branch=B, items=[dict(clip=a.ma+'.mp4', thumbnail=a.ma+'.jpg', title=S['title'], description=S['description'], category=S['categoryId'], publishAt=L['gio'], tags=S['tags'], language='vi')])
-json.dump(R, open(a.repo+'/yt_test/request.json', 'w'), ensure_ascii=False, indent=1); git('add', 'yt_test/request.json'); git('commit', '-qm', f"Kỳ Đài Phong Vân: đăng và hẹn {when:%H:%M %d/%m} Tiểu Tốt Giang Hồ {a.ma} (chủ kênh yêu cầu 31/12)"); git('push', '-q', 'origin', 'yt-test'); print('Đã gửi lệnh đăng', a.ma, L['gio'], git('rev-parse', 'HEAD'))
+json.dump(R, open(a.repo+'/yt_test/request.json', 'w'), ensure_ascii=False, indent=1); git('add', 'yt_test/request.json'); git('commit', '-qm', f"Kỳ Đài Phong Vân: đăng và hẹn {when:%H:%M %d/%m} Tiểu Tốt Giang Hồ {a.ma} (chủ kênh yêu cầu 31/12)"); 
+try: git('push', '-q', 'origin', 'yt-test')
+except subprocess.CalledProcessError: git('reset', '-q', '--hard', 'origin/yt-test'); print('Phiên khác vừa gửi lệnh trước, chờ rồi thử lại'); sys.exit(3)  # chỉ bỏ lệnh của mình, chưa lên mạng
+print('Đã gửi lệnh đăng', a.ma, L['gio'], git('rev-parse', 'HEAD'))
