@@ -1,0 +1,28 @@
+{
+ "ma": "CT15",
+ "ten": "Bàn tay khổng lồ nhấc mất vua",
+ "giay": 163.53,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.1,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Thả trẫm xuống! Trẫm là vua đấy nhé!",
+  "Bị bốc.",
+  "Thế ngày về?",
+  "Bưng lên mây!",
+  "Anh Tốt, may cờ tang làm gì? Vua mới mất có nửa canh giờ!",
+  "Nhỡ vua về thì sao?",
+  "Ừ. Thôi, trả về chỗ cũ vậy.",
+  "Tới lượt tôi! Tôi số bốn mươi hai!",
+  "Ở trên cao, trẫm nhìn thấy hết. Bốn mươi hai người!",
+  "Thật ạ?"
+ ],
+ "dat_ky_thuat": true
+}

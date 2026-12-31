@@ -1,0 +1,29 @@
+{
+ "ma": "CT17",
+ "ten": "Ngày kỳ thủ lật bàn",
+ "giay": 167.67,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 90.8,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.0,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 65,
+ "may_nghe_duoi_08": [
+  "Trên trời, có người vừa thua cờ.",
+  "Muôn tâu, ông trời chơi xấu ạ!",
+  "Trẫm trượt! Trẫm đang trượt!",
+  "Kệ sổ! Giữ lấy cái ngai cho trẫm!",
+  "Bám vào cột! Nhà nghiêng rồi, bà con ơi!",
+  "Sao lại không nhúc nhích?",
+  "Chum cũng được. Miễn là chum đầy bạc!",
+  "Đông đủ cả nhỉ! Tiện quá, tôi thu nợ luôn thể!",
+  "Trời sập, thì càng phải thu nhanh!",
+  "Sao trẫm lại đứng ở giữa chợ thế này?",
+  "Bẩm, bệ hạ rơi nhầm ô ạ."
+ ],
+ "dat_ky_thuat": true
+}

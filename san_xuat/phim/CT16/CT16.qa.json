@@ -1,0 +1,23 @@
+{
+ "ma": "CT16",
+ "ten": "Hai nước chỉ là một ván cờ",
+ "giay": 161.0,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.8,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 63,
+ "may_nghe_duoi_08": [
+  "Trẫm mà tròn á?",
+  "Ơ, tiếng ai nhỏ như con muỗi thế?",
+  "Muỗi ơi, muỗi giỏi lắm! Hôm nay, ông thưởng to nhé!",
+  "Quái lạ. Sao hôm nay, quân hai bên dính vào nhau thế này?",
+  "Tại nước chấm ạ!"
+ ],
+ "dat_ky_thuat": true
+}
