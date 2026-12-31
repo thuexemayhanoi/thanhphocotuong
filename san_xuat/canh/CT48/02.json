@@ -1,0 +1,113 @@
+{
+ "ma": "CT48_02",
+ "ten": "Hai Xe nhường nhau",
+ "boi_canh": "BC79",
+ "dai": 8.6,
+ "vai": [
+  {
+   "ma": "NV18",
+   "ten": "NV18",
+   "o": [
+    0.0,
+    -3.4
+   ],
+   "huong": 0.0,
+   "dien": [
+    [
+     0,
+     "CD099"
+    ],
+    [
+     2.602,
+     "CD099"
+    ],
+    [
+     5.622,
+     "CD099"
+    ]
+   ],
+   "mat": [
+    [
+     0,
+     "BC01"
+    ],
+    [
+     2.552,
+     "BC01"
+    ],
+    [
+     5.572,
+     "BC38"
+    ]
+   ],
+   "thoai": [
+    {
+     "id": "0ea7ec95aa",
+     "t": 2.602,
+     "loi": "Loa loa loa! Trong tháng này, hai nước, coi nhau như quân nhà!"
+    },
+    {
+     "id": "9b8a4ee823",
+     "t": 5.622,
+     "loi": "Mà quân nhà, thì không ăn nhau. Gặp nhau, phải lịch sự!"
+    }
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": [
+    0.0,
+    2.602
+   ],
+   "ma": "MQ036",
+   "vai": [
+    "NV18"
+   ],
+   "huong": 0.0
+  },
+  {
+   "t": [
+    2.602,
+    5.622
+   ],
+   "ma": "MQ014",
+   "vai": [
+    "NV18"
+   ],
+   "huong": 0.0
+  },
+  {
+   "t": [
+    5.622,
+    8.61
+   ],
+   "ma": "MQ019",
+   "vai": [
+    "NV18"
+   ],
+   "huong": 0.0
+  }
+ ],
+ "ky_xao": [],
+ "sfx": [
+  [
+   "SFX080",
+   0.2,
+   0.6
+  ]
+ ],
+ "rung": [],
+ "vat": [],
+ "ke": [
+  {
+   "id": "50863af7a5",
+   "t": 0.2,
+   "loi": "Hôm ấy, là ngày đầu tiên, của tháng hoà bình."
+  }
+ ],
+ "nhac": [
+  "NH020",
+  0
+ ]
+}

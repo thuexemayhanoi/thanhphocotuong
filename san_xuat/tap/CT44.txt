@@ -1,0 +1,169 @@
+TAP CT44 | Chú voi và chiếc ô bé xíu
+TIEUDE Bốn chiếc ô bé xíu nhốt được cả một con voi! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 44 #Shorts
+MOTA Tượng cờ tướng đứng giữa sân nhà có bốn đường chéo để đi, nhưng mỗi đường đều có một điểm giữa gọi là mắt Tượng. Hôm ấy trời mưa, bốn người trú mưa đứng đúng bốn mắt Tượng, thế là bác Tượng hết đường.
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, cản mắt tượng, mắt tượng, tượng đi chéo hai bước, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA VOI KẸT GIỮA BỐN CHIẾC Ô! {canh=1 t=2.0}
+
+CANH BC28 {nhac=NH016}
+V NV06 0 -2.9 0 CD054 BC43
+V NV44 -1.3 -3.7 .3 CD097 BC02
+V NV23 1.3 -3.7 -.3 CD097 BC02
+NV06 CD054 BC43: Cho ta ra! Ta bị nhốt rồi! {cam=MQ014 sfx=SFX089:.4}
+NV44 CD021 BC16: Ai nhốt ông? Chúng tôi, đứng trú mưa thôi mà! {cam=MQ019}
+KE: Bốn chiếc ô, nhẹ như lá. Vây chặt, một con voi. {cam=MQ035 vai=NV06 sfx=SFX086:.5>3.4}
+
+CANH BC28 {nhac=NH016}
+V NV06 0 -3.3 0 CD021 BC53
+KE: Một canh giờ trước. Phố vắng, trời vừa đổ mưa. {cam=MQ036 vai=NV06 sfx=SFX090:.6}
+NV06 CD021 BC53: Mưa, thì mặc mưa. Áo giáp ta, chính là cái mái nhà. {cam=MQ014}
+NV06 CD095 BC02: Đứng giữa sân nhà, bốn đường chéo, đường nào cũng thoáng! {cam=MQ016 fx=KX018@0,-3.3,.03}
+
+CANH BC28 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD004 BC41
+V NV06 .9 -3.3 -.4 CD021 BC02
+KE: Người thứ nhất, chạy tới. {cam=MQ028 vai=NV44+NV06 sfx=SFX061:.5}
+NV44 CD085 BC02: Ông Tượng, cho tôi đứng nhờ, chỗ này nhé! {vai=NV44+NV06}
+NV06 CD031 BC02: Bà cứ tự nhiên! Ta còn, ba đường nữa! {cam=MQ014 sfx=SFX086:.4>1.6}
+
+CANH BC28 {nhac=NH010}
+V NV23 -.8 -3.2 .4 CD098 BC41
+V NV06 .9 -3.3 -.4 CD021 BC02
+KE: Người thứ hai, bưng cả một xửng bánh. {cam=MQ036 vai=NV23+NV06}
+NV23 CD098 BC41: Bánh ướt là hỏng! Tôi đứng góc này nhé! {vai=NV23+NV06}
+NV06 CD021 BC24: Cô cứ đứng. Bánh, cứ để gần ta. {cam=MQ014 fx=KX089@NV23.chest sfx=SFX086:.6>1.6}
+
+CANH BC28 {nhac=NH010}
+V NV30 -.8 -3.2 .4 CD013 BC39
+V NV06 .9 -3.3 -.4 CD021 BC16
+KE: Người thứ ba, vác theo cả cái tủ. {cam=MQ028 vai=NV30+NV06}
+NV30 CD013 BC39: Tủ mới đóng! Mưa vào, là cong cánh! {vai=NV30+NV06}
+NV06 CD095 BC41: Một, hai, ba. Ta vẫn còn, một đường. Chắc, không sao đâu. {cam=MQ019 sfx=SFX086:.6>2.4}
+
+CANH BC28 {nhac=NH026}
+V NV41 -.8 -3.2 .4 CD020 BC23
+V NV06 .9 -3.3 -.4 CD028 BC13
+KE: Người thứ tư, thì bé nhất. {cam=MQ036 vai=NV41+NV06}
+NV41 CD020 BC23: Bác Tượng! Cháu đứng đây, xem mưa nhé! {vai=NV41+NV06}
+NV06 CD031 BC43: Khoan! Cháu bé! Đừng đứng chỗ ấy! {cam=MQ021}
+- 1.0 NV41 CD035 BC26 {cam=MQ019 vai=NV41 fx=KX053@NV41 sfx=SFX104:.9>.2}
+NV41 CD021 BC31: Chỗ nào cơ ạ? {cam=MQ007}
+
+CANH BC28 {nhac=NH027}
+V NV06 0 -3.2 0 CD106 BC42
+NV06 CD106 BC42: Chéo trái, có người. Chéo phải, có người! {cam=MQ014 sfx=SFX104:.8>.3}
+NV06 CD040 BC43: Phía sau, có tủ. Phía kia, có trẻ con! {cam=MQ019}
+NV06 CD102 BC10: Hết đường rồi! Bốn cái mắt của ta, bị che hết rồi! {cam=MQ021 sfx=SFX086:.6>2.4}
+
+CANH BC57 {nhac=NH019}
+V NV09 -.8 -3.4 .4 CD042 BC16
+V NV10 .9 -3.4 -.4 CD099 BC22
+KE: Bên kia sông, vua Đen, đang bàn cách bắt voi. {cam=MQ036 vai=NV09+NV10}
+NV10 CD099 BC22: Muốn vây Tượng, phải có bốn tướng giỏi, đứng ở bốn điểm giữa! {vai=NV10+NV09}
+NV09 CD058 BC10: Ta có mỗi hai tướng. Mà một ông, đang đau lưng! {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC28 {nhac=NH013}
+V NV44 -.8 -3.2 .4 CD042 BC16
+V NV23 .9 -3.2 -.4 CD021 BC41
+NV44 CD042 BC16: Che mắt ông ấy, hồi nào? Tôi thấy, mắt ông ấy vẫn mở mà? {vai=NV44+NV23}
+NV23 CD049 BC15: Hay là, ông ấy, có thêm bốn cái mắt nữa? {cam=MQ019}
+NV44 CD028 BC46: Eo ôi! Thế thì, khóc, tốn nước lắm! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC28 {nhac=NH019}
+V NV01 -.8 -3.3 .4 CD004 BC16
+V NV06 .9 -3.3 -.4 CD033 BC37
+NV01 CD042 BC16: Bác Tượng, bác đứng giữa phố, làm tượng đá à? {vai=NV01+NV06}
+NV06 CD033 BC37: Tiểu Tốt, cứu ta! Họ đứng, đúng điểm giữa, bốn đường chéo của ta! {cam=MQ014}
+NV01 CD095 BC59: À! Tượng bị cản mắt! Bốn mắt, bị cản cả bốn! {cam=MQ019 fx=KX053@0,-3.1,.1}
+
+CANH BC28 {nhac=NH019}
+V NV01 -.8 -3.3 .4 CD031 BC02
+V NV44 .9 -3.2 -.4 CD023 BC08
+NV01 CD031 BC02: Bà Hoa ơi, bà nhích sang bên, một tí được không ạ? {vai=NV01+NV44}
+NV44 CD023 BC08: Nhích ra, là ướt cái búi tóc! Búi này, làm mất cả buổi sáng! {cam=MQ014}
+NV01 CD042 BC41: Thế, bác thợ mộc? {cam=MQ002 vai=NV01+NV44}
+NV30 CD021 BC07: Tủ này, ba lạng! Ướt, thì ông Tượng đền nhé! {cam=MQ019 vai=NV01+NV44 sfx=SFX086:.8>1.6}
+
+CANH BC28 {nhac=NH010}
+V NV01 -.8 -3.3 .4 CD035 BC02
+V NV41 .9 -3.2 -.4 CD015 BC26
+NV01 CD035 BC02: Em bé, em ra chỗ mái hiên kia, đứng nhé? {vai=NV01+NV41}
+NV41 CD042 BC48: Mái hiên, có bánh không ạ? {cam=MQ019}
+NV01 CD041 BC52: Không.
+NV41 CD023 BC47: Ở đây, có dì Bao. Em không đi! {cam=MQ014 sfx=SFX086:.8>1}
+
+CANH BC28 {nhac=NH026}
+V NV14 -.8 -3.4 .4 CD014 BC22
+V NV12 .9 -3.4 -.4 CD025 BC51
+KE: Quân Đen, đi tuần ngang qua. {cam=MQ036 vai=NV14+NV12}
+NV14 CD030 BC12: Xe Đen! Tượng Đỏ, bị vây rồi! Ai làm mà hay thế? {vai=NV14+NV12}
+NV12 CD042 BC16: Một bà già, một bà bán bánh, một ông thợ mộc, và một đứa trẻ. {cam=MQ014}
+NV14 CD032 BC45: Cao thủ, toàn ở trong dân gian! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC28 {nhac=NH013}
+V NV01 -.8 -3.3 .4 CD104 BC56
+V NV06 .9 -3.3 -.4 CD034 BC09
+NV01 CD042 BC56: Hay là, bác nhảy qua đầu họ? {vai=NV01+NV06}
+NV06 CD041 BC10: Ta là Tượng. Ta đâu phải Pháo! Có người ngồi giữa, là chân ta, cứng như cột! {cam=MQ014 sfx=SFX104:.7>2}
+NV01 CD042 BC41: Bác to thế này, mà vướng có, một bà cụ búi tóc! {cam=MQ019 sfx=SFX086:.7>1.4}
+
+CANH BC28 {nhac=NH026}
+V NV06 -.8 -3.3 .4 CD106 BC43
+V NV12 .9 -3.4 -.4 CD094 BC22
+NV12 CD094 BC22: Tượng Đỏ! Hôm nay, ngươi hết đường chạy! {vai=NV12+NV06}
+NV06 CD050 BC43: Tiểu Tốt! Nghĩ nhanh lên! {cam=MQ019}
+NV01 CD042 BC59: Họ cần chỗ khô. Bác, thì cần chỗ trống. Vậy, thì mình đổi! {cam=MQ002 vai=NV06+NV12 fx=KX043@NV06}
+
+CANH BC28 {nhac=NH029}
+V NV01 0 -3.4 0 CD050 BC38
+V NV06 1.4 -2.8 -.4 CD060 BC23
+NV01 CD050 BC38: Bà con ơi! Bỏ bốn cái ô nhỏ, vào đây, có một cái ô to! {cam=MQ014}
+NV41 CD040 BC16: Ô to nào ạ? {cam=MQ002 vai=NV01+NV06}
+NV01 CD060 BC22: Bác Tượng! Che được cả bốn, mà không cần gấp! {cam=MQ019 sfx=SFX085:.5>2}
+
+CANH BC28 {nhac=NH029}
+V NV06 0 -3.1 0 CD060 BC41
+V NV41 -.75 -3.7 .2 CD037 BC23
+V NV23 .8 -3.7 -.2 CD098 BC02
+KE: Bốn người, chui cả vào, dưới áo giáp. {cam=MQ036 vai=NV06 sfx=SFX084:.6}
+NV41 CD044 BC03: Ấm quá! Có mùi mía! {cam=MQ019}
+NV06 CD021 BC41: Đừng ai, cù nách ta đấy! {cam=MQ014 sfx=SFX086:.8>1.2}
+
+CANH BC28 {nhac=NH024}
+V NV06 -.8 -3.3 .4 CD002 BC38
+V NV12 .9 -3.4 -.4 CD018 BC38
+NV12 CD018 BC38: Đứng lại! Ta tới đây! {vai=NV12+NV06}
+NV06 CD094 BC22: Mắt ta, sáng cả bốn rồi! Nhảy! {cam=MQ014 fx=KX018@-.8,-3.3,.03}
+- 1.2 NV06 CD037 BC23 {cam=MQ036 vai=NV06 sfx=SFX108:.8 rung=.15,1.0 fx=KX061@-.8,-3.3,.03}
+NV12 CD038 BC42: Ơ, hụt rồi! {cam=MQ019 sfx=SFX093:.8>.3}
+
+CANH BC28 {nhac=NH010}
+V NV12 -.8 -3.4 .4 CD045 BC42
+V NV14 .9 -3.4 -.4 CD040 BC12
+NV12 CD045 BC42: Vừa rồi, có phải, ông ấy kêu, bằng năm giọng khác nhau? {vai=NV12+NV14}
+NV14 CD095 BC41: Có tiếng bà già. Có tiếng trẻ con. Có cả, tiếng cánh tủ! {cam=MQ019}
+NV12 CD029 BC14: Voi này, có ma! {cam=MQ014 sfx=SFX086:.9>.8}
+
+CANH BC28 {nhac=NH029}
+V NV06 -.8 -3.3 .4 CD045 BC44
+V NV01 .9 -3.3 -.4 CD044 BC03
+NV06 CD045 BC44: Thoát rồi! Mà sao, nặng thế này? {vai=NV06+NV01}
+NV01 CD095 BC04: Bốn người. Một cái tủ. Với, sáu mươi cái bánh bao ạ. {cam=MQ014}
+NV06 CD028 BC13: Tạnh mưa rồi! Mọi người, xuống đi chứ! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC16 {nhac=NH008}
+V NV44 -.8 -3.3 .4 CD030 BC02
+V NV06 .9 -3.3 -.4 CD011 BC42
+NV44 CD030 BC02: Nhà tôi, rẽ trái. Tiện đường, ông cho tôi về luôn! {vai=NV44+NV06}
+NV30 CD021 BC23: Tôi ở cuối phố! Cẩn thận, cái tủ nhé! {cam=MQ014 vai=NV44+NV06}
+NV41 CD021 BC23: Cháu, chưa muốn về! Đi thêm vòng nữa! {cam=MQ019 vai=NV44+NV06}
+NV06 CD054 BC58: Ta là quân cờ! Ta, không phải là xe khách! {cam=MQ021 sfx=SFX086:.9>1.8}
+
+CANH BC16 {nhac=NH005}
+V NV01 -.8 -3.3 .4 CD099 BC48
+V NV06 .9 -3.3 -.4 CD021 BC16
+KE: Hôm sau, cả phố, xếp hàng chờ mưa. {cam=MQ028 vai=NV01+NV06 sfx=SFX084:.6}
+NV01 CD099 BC48: Ô voi! Hai đồng một chuyến! Trẻ con, một đồng! {vai=NV01+NV06}
+NV06 CD042 BC16: Thế ta, được mấy đồng? {cam=MQ014}
+NV01 CD049 BC04: Bác thì, được che miễn phí ạ! {cam=MQ019 sfx=SFX086:.9>1.4}
+- 2.2 NV06 CD021 BC35 {cam=MQ005 vai=NV06}

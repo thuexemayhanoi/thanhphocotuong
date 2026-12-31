@@ -1,0 +1,183 @@
+TAP CT39 | Bốn bức tường vô hình
+TIEUDE Cửa cung mở toang mà vua không bước ra nổi! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 39 #Shorts
+MOTA Tướng cờ tướng đứng ở góc Cửu Cung thì chỉ còn đúng hai lối đi. Hai cận vệ trung thành quá mức, mỗi người đứng chắn một lối để bảo vệ, thế là nhà vua bị chính quân mình nhốt ở góc sân.
+THE cờ tướng, luật cờ tướng, quân tướng cờ tướng, cửu cung cờ tướng, tướng đi một bước, tướng bị vây, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA VUA BỊ NHỐT NGOÀI TRỜI! {canh=1 t=2.0}
+
+CANH BC08 {nhac=NH018}
+V NV04 0 -3.5 0 CD054 BC43
+V NV19 -1.5 -2.7 .3 CD014 BC38
+V NV07 1.5 -2.7 -.3 CD023 BC38
+NV04 CD054 BC43: Cứu trẫm! Trẫm bị nhốt rồi! {cam=MQ014}
+NV19 CD040 BC41: Nhốt ở đâu ạ? Cửa cung, đang mở toang mà? {cam=MQ019}
+KE: Không khoá, không tường, không song sắt. Vậy mà vua, đứng yên một góc từ sáng. {cam=MQ035 vai=NV04 fx=KX054@0,-1,.03 sfx=SFX086:.5>4}
+
+CANH BC10 {nhac=NH017}
+V NV04 -.8 -1.7 .4 CD092 BC20
+V NV05 .9 -1.6 -.4 CD099 BC15
+KE: Hồi đầu giờ Mão, có tin mật báo. {cam=MQ036 vai=NV04+NV05}
+NV05 CD099 BC15: Bệ hạ, quân Đen, định bắt cóc bệ hạ! {vai=NV05+NV04}
+NV04 CD028 BC23: Bắt cóc? Thế có được, đi ra ngoài không? {cam=MQ019}
+NV05 CD054 BC41: Bệ hạ mừng, thì thần biết báo cho ai! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC08 {nhac=NH029}
+V NV19 -.8 -3.4 .4 CD022 BC38
+V NV07 .9 -3.4 -.4 CD094 BC38
+NV19 CD094 BC38: Thần xin bảo vệ, cánh trái của bệ hạ! {vai=NV19+NV07}
+NV07 CD094 BC47: Thần xin bảo vệ, cánh phải! Đã đứng, là không nhúc nhích! {cam=MQ014}
+NV04 CD044 BC03: Tốt lắm! Hai khanh, đúng là hai bức tường! {cam=MQ016 vai=NV19+NV07 sfx=SFX086:.5>2}
+
+CANH BC08 {nhac=NH013}
+V NV04 -.8 -3.4 .4 CD002 BC47
+V NV05 .9 -3.4 -.4 CD095 BC48
+NV05 CD095 BC48: Mời bệ hạ, ra đứng góc sân. Góc sân, là chỗ kín nhất! {vai=NV05+NV04}
+NV04 CD042 BC16: Sao góc, lại kín nhất?
+NV05 CD104 BC56: Vì hai mặt, là hết cung rồi. Chỉ còn hai lối ra vào thôi ạ. {cam=MQ014 fx=KX054@0,-1,.03}
+NV04 CD037 BC23: Hay! Trẫm ra góc! {cam=MQ019 sfx=SFX086:.4>1.2}
+
+CANH BC08 {nhac=NH003}
+V NV04 0 -3.4 0 CD021 BC02
+V NV19 -1.4 -2.8 .3 CD009 BC38
+V NV07 1.4 -2.8 -.3 CD009 BC38
+NV19 CD021 BC38: Lối bên trái, thần đứng! {cam=MQ002 vai=NV04 sfx=SFX029:.8>1.2 rung=.05,1.3}
+NV07 CD021 BC38: Lối phía trước, thần đứng! {cam=MQ014 vai=NV07 sfx=SFX029:.8>1.3 rung=.05,1.4}
+NV04 CD023 BC60: Kín quá! Ruồi cũng không lọt! {cam=MQ019 fx=KX054@0,-1,.03}
+
+CANH BC08 {nhac=NH006}
+V NV04 0 -3.5 0 CD021 BC23
+KE: Kín tới mức, một canh giờ sau, thì vua nhận ra. {cam=MQ028 vai=NV04}
+NV04 CD092 BC24: Tới giờ ăn rồi. Trẫm đi ăn đây! {cam=MQ014}
+- 1.0 NV04 CD106 BC42 {cam=MQ033 vai=NV04 sfx=SFX104:.8>.3}
+NV04 CD042 BC41: Trái, có người. Phía trước, có người. {cam=MQ019}
+NV04 CD040 BC13: Phải, thì hết cung. Đằng sau, cũng hết cung! {cam=MQ021 fx=KX011@NV04 sfx=SFX086:.6>2.6}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.8 -3.4 .4 CD030 BC07
+V NV19 .9 -3.3 -.4 CD014 BC38
+NV04 CD030 BC07: Hổ Tướng! Tránh ra, cho trẫm đi ăn! {vai=NV04+NV19}
+NV19 CD049 BC16: Khẩu lệnh? {cam=MQ019}
+NV04 CD022 BC40: Khẩu lệnh cái gì! Trẫm là vua!
+NV19 CD094 BC38: Kẻ gian, thì ai chẳng bảo thế ạ! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC62 {nhac=NH006}
+V NV01 -.8 -3.0 .4 CD014 BC02
+V NV05 .9 -3.0 -.4 CD085 BC22
+NV01 CD042 BC16: Quan Sĩ, sao vua cứ hét ngoài sân thế ạ? {vai=NV01+NV05}
+NV05 CD085 BC22: Đấy là, tiếng hét của người đang rất an toàn. {cam=MQ014}
+NV01 CD042 BC41: Con tưởng, an toàn thì phải im chứ? {cam=MQ019}
+NV05 CD041 BC01: Im, thì mới đáng lo. {cam=MQ007 sfx=SFX086:.7>1.2}
+
+CANH BC08 {nhac=NH027}
+V NV04 -.8 -3.4 .4 CD033 BC37
+V NV07 .9 -3.3 -.4 CD023 BC38
+NV04 CD033 BC37: Xe à, khanh hiền hơn. Nhường trẫm một bước thôi! {vai=NV04+NV07}
+NV07 CD059 BC47: Bệ hạ dặn, dù ai năn nỉ, cũng không được tránh. {cam=MQ014}
+NV04 CD042 BC41: Trẫm dặn thế, lúc nào? {cam=MQ019}
+NV07 CD095 BC01: Sáng nay ạ. Lúc bệ hạ, còn no. {cam=MQ007 sfx=SFX086:.7>1.8}
+
+CANH BC54 {nhac=NH009}
+V NV24 -.8 -3.2 .4 CD098 BC02
+V NV01 .9 -3.3 -.4 CD021 BC24
+NV24 CD098 BC02: Tiểu Tốt, bưng cơm ra góc sân cho vua! Vịt quay, còn nóng! {vai=NV24+NV01}
+NV01 CD001 BC24: Từ đây ra đó, xa không bác? {cam=MQ019}
+NV24 CD030 BC16: Không xa. Nhưng tới nơi, phải còn đủ hai cái đùi! {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC08 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD098 BC41
+V NV19 .9 -3.3 -.4 CD014 BC38
+NV01 CD098 BC02: Cho con vào, đưa cơm cho vua! {vai=NV01+NV19}
+NV19 CD030 BC40: Không ai được vào! Cơm, cũng không được vào! {cam=MQ014}
+NV01 CD042 BC41: Thế vua ăn bằng gì? {cam=MQ019}
+NV19 CD085 BC38: Ăn bằng, sự trung thành của ta! {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC08 {nhac=NH010}
+V NV04 -.8 -3.4 .4 CD050 BC23
+V NV01 .9 -3.2 -.4 CD098 BC23
+NV04 CD050 BC23: Tiểu Tốt! Ném vào đây! Trẫm đỡ! {vai=NV04+NV01}
+NV01 CD098 BC41: Ném cơm vua, thì con bị tội gì ạ? {cam=MQ019}
+NV04 CD030 BC38: Không ném, thì mới bị tội! {cam=MQ014}
+- 1.0 NV19 CD028 BC43 {cam=MQ002 vai=NV04+NV01 sfx=SFX031:.8>.3}
+NV19 CD050 BC38: Có ám khí! Thần đỡ được rồi! Ám khí, thơm quá! {cam=MQ002 vai=NV04+NV01 sfx=SFX086:.8>2}
+
+CANH BC08 {nhac=NH034}
+V NV04 0 -3.4 0 CD053 BC24
+NV04 CD053 BC24: Mùi vịt quay! Cách trẫm, có đúng hai bước! {cam=MQ014 fx=KX089@NV04.chest}
+- 1.0 NV04 CD106 BC43 {cam=MQ033 vai=NV04 sfx=SFX106:.7>.2}
+NV04 CD102 BC10: Quân địch, trẫm không sợ. Trẫm sợ, quân mình bảo vệ trẫm! {cam=MQ019 sfx=SFX119:.8>.4}
+
+CANH BC57 {nhac=NH019}
+V NV09 -.8 -3.4 .4 CD025 BC51
+V NV10 .9 -3.4 -.4 CD069 BC48
+KE: Bên kia sông, vua Đen, thu quân về ngủ. {cam=MQ036 vai=NV09+NV10}
+NV10 CD042 BC16: Bệ hạ, mình không bắt vua Đỏ nữa ạ? {vai=NV10+NV09}
+NV09 CD025 BC51: Bắt làm gì! Quân của lão, bắt lão hộ ta rồi! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC08 {nhac=NH019}
+V NV05 -.8 -3.4 .4 CD042 BC56
+V NV04 .9 -3.4 -.4 CD045 BC58
+NV05 CD104 BC56: Quân cùng phe, thì không ăn nhau, cũng không giẫm lên nhau được. {vai=NV05+NV04}
+NV05 CD095 BC48: Muốn bệ hạ đi, thì phải có một người, chịu đi trước! {cam=MQ014}
+NV04 CD028 BC59: Vậy, trẫm cho một người nghỉ phép! {cam=MQ019 fx=KX043@NV04 sfx=SFX111:.7>.3}
+
+CANH BC08 {nhac=NH005}
+V NV04 0 -3.4 0 CD030 BC02
+V NV19 -1.4 -2.8 .3 CD021 BC12
+V NV07 1.4 -2.8 -.3 CD021 BC12
+NV04 CD030 BC02: Ai muốn nghỉ phép, một ngày? {cam=MQ014}
+NV19 CD021 BC38: Thần không mệt! {cam=MQ002 vai=NV04}
+NV07 CD021 BC47: Thần, còn không biết, mệt là gì! {cam=MQ019}
+NV04 CD049 BC04: Nghỉ có lương. {cam=MQ007 sfx=SFX054:.8>.7}
+
+CANH BC08 {nhac=NH005}
+V NV19 -.8 -3.4 .4 CD099 BC49
+V NV07 .9 -3.4 -.4 CD099 BC49
+NV19 CD099 BC49: Đơn của thần đây! Xin nghỉ cả năm! {vai=NV19+NV07 sfx=SFX116:.7}
+NV07 CD099 BC49: Thần viết đơn, từ năm ngoái rồi ạ! {cam=MQ019 sfx=SFX116:.7}
+NV04 CD028 BC13: Trẫm hỏi một người! Một ngày! {cam=MQ016 vai=NV19+NV07 sfx=SFX086:.7>1.4}
+
+CANH BC08 {nhac=NH027}
+V NV19 -.8 -3.4 .4 CD108 BC07
+V NV07 .9 -3.4 -.4 CD108 BC07
+NV19 CD108 BC07: Tôi có mẹ già! {vai=NV19+NV07}
+NV07 CD108 BC08: Tôi có, bốn cái bánh xe phải thay! {cam=MQ014}
+NV19 CD094 BC40: Tôi chưa thấy biển bao giờ!
+NV07 CD026 BC10: Tôi còn, chưa biết rẽ! {cam=MQ019 sfx=SFX086:.7>1}
+
+CANH BC08 {nhac=NH026}
+V NV04 -.6 -3.4 .3 CD054 BC42
+V NV01 1.2 -3.0 -.4 CD098 BC41
+NV04 CD057 BC42: Cãi nhau xong, thì trẫm, thành vua khô mất. {cam=MQ014 vai=NV04+NV01}
+NV01 CD042 BC59: Bệ hạ, cứ ký cả hai đi ạ! {cam=MQ019 fx=KX043@NV01}
+NV04 CD076 BC38: Ký! Nghỉ hết! Đi luôn cho trẫm nhờ! {cam=MQ007 sfx=SFX120:.8>.4}
+
+CANH BC08 {nhac=NH029}
+V NV04 0 -3.4 0 CD037 BC03
+KE: Hai bức tường, chạy mất dép. {cam=MQ035 vai=NV04 fx=KX002@-1.4,-2.8,.02+KX002@1.4,-2.8,.02 sfx=SFX007:.8}
+NV04 CD010 BC03: Một bước! Trẫm đi được rồi! Vịt quay đâu! {cam=MQ014 fx=KX018@0,-3.4,.03}
+NV01 CD015 BC26: Dạ, đùi thứ nhất, nó nguội. Đùi thứ hai, thì con sợ nó nguội. {cam=MQ002 vai=NV04 sfx=SFX060:.7}
+
+CANH BC08 {nhac=NH026}
+V NV04 -.7 -3.4 .3 CD021 BC58
+V NV05 1.1 -3.2 -.4 CD028 BC43
+NV05 CD028 BC43: Bệ hạ! Quân Đen quay lại rồi! Cận vệ đâu? {vai=NV05+NV04}
+NV04 CD041 BC52: Nghỉ phép rồi. Có lương. {cam=MQ019}
+NV05 CD054 BC43: Ai ký? {cam=MQ014}
+NV04 CD043 BC31: Khanh đừng hỏi, những câu như thế. {cam=MQ007 sfx=SFX086:.8>1.4}
+
+CANH BC08 {nhac=NH013}
+V NV04 0 -3.4 0 CD021 BC48
+V NV05 1.5 -2.7 -.5 CD021 BC15
+NV04 CD042 BC48: Không cận vệ, thì trẫm có, đủ bốn lối đi. Trẫm lại thấy, an toàn hơn! {cam=MQ014 fx=KX054@0,-1,.03}
+NV05 CD044 BC59: Đúng rồi! Quân nhà đứng xa một bước, che từ ngoài, mới là bảo vệ! {cam=MQ019}
+NV04 CD049 BC16: Khanh nghĩ ra, từ bao giờ?
+NV05 CD043 BC36: Dạ, từ sáng. Mà thần sợ, bệ hạ đang bận hét. {cam=MQ007 sfx=SFX086:.8>1.8}
+
+CANH BC48 {nhac=NH012}
+V NV19 -.8 -3.6 .4 CD085 BC60
+V NV07 .9 -3.6 -.4 CD023 BC60
+KE: Còn ở bãi biển, có hai người, đứng cạnh nhau. {cam=MQ036 vai=NV19+NV07 sfx=SFX091:.6}
+NV19 CD021 BC02: Đẹp thật. Nhưng sao, ngứa ngáy chân tay. {vai=NV19+NV07}
+NV07 CD042 BC41: Hay là, mình tìm cái góc nào, đứng chắn đi? {cam=MQ014}
+NV19 CD037 BC03: Đi! {cam=MQ019 sfx=SFX086:.8>.5}
+- 2.2 NV07 CD009 BC38 {cam=MQ005 vai=NV07}

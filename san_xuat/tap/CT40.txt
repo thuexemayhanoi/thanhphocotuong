@@ -1,0 +1,180 @@
+TAP CT40 | Tượng mất mắt ở đâu?
+TIEUDE Tượng đeo ba lớp kính vẫn không đi được, vì sao? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 40 #Shorts
+MOTA Tượng cờ tướng đi chéo hai bước, nhưng nếu có quân nào ngồi đúng điểm giữa đường chéo thì bị cản, gọi là cản mắt Tượng. Tượng Đỏ tưởng mình hỏng mắt, đi khám khắp thành, đeo tới ba lớp kính.
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, cản mắt tượng, mắt tượng là gì, tượng đi chéo hai bước, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI LẤY MẤT MẮT TƯỢNG? {canh=1 t=2.0}
+
+CANH BC16 {nhac=NH026}
+V NV06 0 -3.4 0 CD040 BC56
+NV06 CD040 BC43: Mắt ta đâu? Ai lấy mất mắt ta rồi? {cam=MQ014}
+NV01 CD021 BC12: Bác Tượng, mắt bác, vẫn ở trên mặt đấy ạ! {cam=MQ002 vai=NV06}
+KE: Đeo ba lớp kính, nhìn rõ cả con kiến. Vậy mà, không đi nổi một bước. {cam=MQ035 vai=NV06 sfx=SFX086:.5>4}
+
+CANH BC18 {nhac=NH028}
+V NV06 -.8 -3.4 .4 CD106 BC42
+V NV01 .9 -3.4 -.4 CD021 BC16
+KE: Chuyện là, sáng nay, Tượng Đỏ, đi làm như mọi ngày. {cam=MQ036 vai=NV06+NV01}
+NV06 CD002 BC38: Một, hai, nhảy! {vai=NV06+NV01}
+- 1.0 NV06 CD106 BC13 {cam=MQ033 vai=NV06 fx=KX053@NV06 sfx=SFX104:.9>.3}
+NV06 CD028 BC41: Ơ, chân ta, sao cứ dính xuống đất? {cam=MQ019 sfx=SFX086:.4>1.4}
+
+CANH BC18 {nhac=NH013}
+V NV06 -.8 -3.4 .4 CD042 BC15
+V NV21 .9 -3.4 -.4 CD099 BC56
+NV21 CD099 BC56: Theo sách, thì ngài, bị cản mắt! {vai=NV21+NV06}
+NV06 CD054 BC43: Mắt! Trời ơi, ta hỏng mắt rồi! {cam=MQ014}
+NV21 CD031 BC41: Khoan, ngài nghe hết câu đã! {cam=MQ019}
+- 1.0 NV06 CD005 BC43 {cam=MQ033 vai=NV06 sfx=SFX007:.8}
+
+CANH BC63 {nhac=NH009}
+V NV31 -.8 -3.2 .4 CD042 BC56
+V NV06 .9 -3.2 -.4 CD034 BC15
+NV31 CD030 BC56: Ngài nhìn lên bảng. Chữ gì đây? {vai=NV31+NV06}
+NV06 CD021 BC56: Chữ, tiền! {cam=MQ019}
+NV31 CD042 BC41: Thế chữ này?
+NV06 CD021 BC56: Cũng chữ, tiền! {cam=MQ014}
+NV31 CD044 BC03: Mắt tốt đấy! Đây là, bảng giá của tôi! {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC63 {nhac=NH005}
+V NV31 -.8 -3.2 .4 CD078 BC57
+V NV06 .9 -3.2 -.4 CD021 BC37
+NV06 CD033 BC37: Mắt tốt, sao ta không đi được? {vai=NV06+NV31}
+NV31 CD049 BC48: Chắc là, mắt nhìn gần tốt, mắt nhìn chéo, thì kém! {cam=MQ014}
+NV31 CD078 BC57: Mua một lớp kính. Hai lớp, thì giảm giá. Ba lớp, tặng khăn lau! {cam=MQ019 sfx=SFX086:.7>3}
+
+CANH BC16 {nhac=NH013}
+V NV06 -.8 -3.4 .4 CD021 BC23
+V NV31 .9 -3.3 -.4 CD031 BC02
+KE: Đeo lớp thứ nhất. {cam=MQ028 vai=NV06+NV31}
+NV06 CD037 BC23: Rõ quá! Ta nhìn thấy cả bờ sông! {vai=NV06+NV31}
+NV31 CD031 BC02: Ngài nhảy thử đi! {cam=MQ019}
+- 1.1 NV06 CD106 BC43 {cam=MQ033 vai=NV06 fx=KX053@NV06 sfx=SFX104:.9>.3}
+NV06 CD102 BC10: Rõ thì rõ. Mà kẹt, thì vẫn kẹt! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC16 {nhac=NH013}
+V NV31 -.8 -3.3 .4 CD095 BC48
+V NV06 .9 -3.4 -.4 CD021 BC56
+KE: Đeo lớp thứ hai. {cam=MQ036 vai=NV31+NV06}
+NV06 CD028 BC13: Thầy ơi, ta nhìn thấy, con ruồi ở bên kia thành! {vai=NV06+NV31}
+NV31 CD042 BC16: Con ruồi ấy, đực hay cái?
+NV06 CD021 BC56: Đực. Nó đang cãi nhau với vợ. {cam=MQ019 sfx=SFX086:.7>1.6}
+NV31 CD044 BC03: Tuyệt vời! Kính này, đúng là tiền nào của nấy! {cam=MQ014}
+
+CANH BC09 {nhac=NH010}
+V NV26 -.8 -1.7 .4 CD042 BC16
+V NV31 .9 -1.6 -.4 CD047 BC60
+NV26 CD042 BC16: Thầy kính này, ông Tượng, cận thật à? {vai=NV26+NV31}
+NV31 CD049 BC04: Tôi không biết. Nhưng tiền của ông ấy, thì nhìn rõ lắm! {cam=MQ014 sfx=SFX054:.7>1.8}
+NV26 CD025 BC03: Thế thầy có khám, cho cái ví của tôi không? Nó cũng mờ dần rồi! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC16 {nhac=NH026}
+V NV06 -.8 -3.4 .4 CD106 BC42
+V NV44 .9 -3.2 -.4 CD022 BC16
+KE: Đeo lớp thứ ba. {cam=MQ028 vai=NV06+NV44}
+NV06 CD032 BC02: Chào hai bà! {vai=NV06+NV44}
+NV44 CD040 BC16: Tôi có một mình! {cam=MQ019}
+NV06 CD028 BC41: Thế ba bà đi cùng nhau, là ai? {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV01 -.7 -3.4 .3 CD015 BC26
+V NV24 1.0 -2.8 -.5 CD021 BC02
+NV01 CD042 BC41: Bác Bếp, sao hôm nay, không ai đến ăn mì? {vai=NV01+NV24}
+NV24 CD030 BC15: Tại bác Tượng, đứng kẹt giữa ngã tư. Không ai qua được! {cam=MQ019}
+NV01 CD028 BC59: Kẹt à? Kẹt, thì phải đi xem cái đường. Sao lại đi xem mắt? {cam=MQ014 fx=KX043@NV01 sfx=SFX111:.7>2.6}
+
+CANH BC18 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC16
+V NV06 .9 -3.4 -.4 CD045 BC58
+NV01 CD042 BC16: Bác Tượng, bác đi thế nào, kể con nghe? {vai=NV01+NV06}
+NV06 CD095 BC01: Ta đi chéo. Mỗi lần, hai bước. {cam=MQ014}
+NV01 CD104 BC56: Hai bước. Vậy ở giữa, có một cái điểm, bác phải đi ngang qua! {cam=MQ019}
+NV06 CD041 BC01: Có. Nhưng ta to thế này, ai thèm để ý cái giữa! {cam=MQ007 sfx=SFX086:.6>2}
+
+CANH BC18 {nhac=NH026}
+V NV06 -.8 -3.4 .4 CD106 BC42
+V NV07 .9 -3.4 -.4 CD028 BC12
+NV07 CD050 BC16: Anh Tượng! Quân Đen sắp tới! Sao anh, còn đứng tập múa? {vai=NV07+NV06}
+NV06 CD026 BC10: Ta đang kẹt! Ta có thấy đường đâu! {cam=MQ014}
+NV07 CD021 BC31: Anh đeo tới ba cái kính, thì thấy cả đường về quê rồi còn gì! {cam=MQ019 sfx=SFX086:.7>2.2}
+
+CANH BC18 {nhac=NH006}
+V NV01 0 -3.6 0 CD104 BC56
+KE: Tiểu Tốt, lần theo đường chéo, đếm từng bước. {cam=MQ030 vai=NV01 fx=KX018@0,-3.6,.03}
+NV01 CD104 BC56: Một bước. Dừng lại, xem nào. {cam=MQ014}
+- 1.0 NV01 CD028 BC13 {cam=MQ021 vai=NV01 fx=KX011@NV01 sfx=SFX106:.7>.1}
+
+CANH BC18 {nhac=NH010}
+V NV14 -.6 -3.4 .3 CD035 BC26
+V NV01 1.0 -3.4 -.4 CD022 BC12
+NV01 CD022 BC12: Anh Tốt Đen! Anh ngồi đây, từ bao giờ? {vai=NV01+NV14}
+NV14 CD035 BC26: Từ sáng. Chỗ này mát, lại có gió. {cam=MQ019 sfx=SFX060:.6}
+NV01 CD030 BC38: Anh đang ngồi, đúng cái mắt của bác Tượng! {cam=MQ014 fx=KX053@NV14}
+NV14 CD028 BC46: Eo! Ta ngồi lên mắt người ta à? {cam=MQ007 sfx=SFX086:.8>1.4}
+
+CANH BC18 {nhac=NH013}
+V NV21 -.8 -3.4 .4 CD099 BC22
+V NV01 .9 -3.4 -.4 CD044 BC03
+NV21 CD099 BC22: Đấy! Điểm giữa đường chéo, gọi là mắt Tượng! {vai=NV21+NV01}
+NV21 CD095 BC01: Có ai ngồi đấy, dù bạn hay thù, là Tượng đứng im! {cam=MQ014 fx=KX053@0,-3.2,.1}
+NV01 CD042 BC41: Sao ông không nói từ sáng? {cam=MQ019}
+NV21 CD027 BC58: Ta mới nói một nửa, thì ông ấy, chạy đi mua kính! {cam=MQ007 sfx=SFX086:.7>1.8}
+
+CANH BC18 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD033 BC37
+V NV14 .9 -3.4 -.4 CD035 BC22
+NV01 CD031 BC02: Anh đứng dậy đi, cho bác ấy đi! {vai=NV01+NV14}
+NV14 CD023 BC47: Ta ngồi đây, là làm nhiệm vụ! Vua Đen, trả công hẳn hoi! {cam=MQ014}
+NV01 CD049 BC04: Quán mì đang vắng. Bát đầu tiên, tặng thêm trứng! {cam=MQ019}
+- 1.0 NV14 CD004 BC24 {cam=MQ033 vai=NV14 sfx=SFX007:.8 fx=KX002@.9,-3.4,.02}
+
+CANH BC18 {nhac=NH029}
+V NV06 0 -3.6 0 CD094 BC38
+V NV01 1.6 -2.7 -.5 CD044 BC03
+NV01 CD050 BC38: Bác Tượng! Nhảy! {cam=MQ014}
+- 1.2 NV06 CD037 BC23 {cam=MQ036 vai=NV06 sfx=SFX108:.7 rung=.12,1.0}
+NV06 CD060 BC03: Đi được rồi! Mắt ta, sáng lại rồi! {cam=MQ019 fx=KX036@0,-1.5,-.8 sfx=SFX085:.6}
+
+CANH BC18 {nhac=NH019}
+V NV14 -.8 -3.4 .4 CD049 BC04
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV14 CD049 BC04: Mà này. Nếu có người ngồi vào mắt Mã, thì sao? {vai=NV14+NV01}
+NV01 CD095 BC01: Thì Mã cũng kẹt. Mã bị cản chân, còn Tượng, bị cản mắt! {cam=MQ014}
+NV14 CD094 BC22: Vậy là ta, chỉ cần ngồi, cũng thắng được cả voi lẫn ngựa! {cam=MQ019 sfx=SFX086:.7>2.4}
+
+CANH BC18 {nhac=NH029}
+V NV31 -.8 -3.3 .4 CD094 BC22
+V NV01 .9 -3.4 -.4 CD023 BC17
+NV31 CD094 BC22: Thấy chưa! Ba lớp kính của tôi, hiệu nghiệm! {vai=NV31+NV01}
+NV01 CD042 BC17: Hiệu nghiệm, là nhờ bát mì của con! {cam=MQ019}
+NV31 CD049 BC04: Thế thì, cháu tính tiền kính, tôi tính tiền mì! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC16 {nhac=NH026}
+V NV06 0 -3.3 0 CD040 BC41
+V NV31 1.6 -2.6 -.5 CD021 BC02
+NV06 CD040 BC41: Khoan. Sao ở đây, có tới sáu thầy kính? {cam=MQ014 fx=KX008@NV06}
+NV31 CD028 BC41: Có mình tôi thôi mà! {cam=MQ019}
+NV06 CD058 BC15: Sáu thầy, mỗi thầy đòi ba lạng! Ta lấy đâu ra, mười tám lạng! {cam=MQ021 sfx=SFX086:.8>2.6}
+
+CANH BC16 {nhac=NH005}
+V NV31 -.8 -3.3 .4 CD057 BC57
+V NV06 .9 -3.3 -.4 CD058 BC09
+NV31 CD049 BC57: Dạ vâng. Sáu thầy, thì mười tám lạng ạ! {vai=NV31+NV06}
+NV01 CD030 BC40: Thầy kính! {cam=MQ002 vai=NV31+NV06 sfx=SFX075:.6>.2}
+NV31 CD041 BC52: Dạ, ba lạng. Năm thầy kia, làm việc thiện! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC18 {nhac=NH019}
+V NV06 -.8 -3.4 .4 CD055 BC44
+V NV01 .9 -3.4 -.4 CD021 BC02
+NV06 CD055 BC44: Tháo kính ra, nhẹ cả đầu. Cảm ơn cháu! {vai=NV06+NV01}
+NV06 CD002 BC47: Từ giờ, cứ kẹt, là ta nhìn xuống đất trước! {cam=MQ014}
+- 1.0 NV06 CD106 BC13 {cam=MQ033 vai=NV06 fx=KX053@NV06 sfx=SFX104:.9>.3}
+NV06 CD034 BC41: Lại kẹt! Lần này, ai? {cam=MQ019}
+
+CANH BC18 {nhac=NH010}
+V NV14 -.7 -3.4 .3 CD035 BC60
+V NV01 .9 -3.4 -.4 CD054 BC58
+NV14 CD035 BC60: Mì ngon thật. Ta bưng ra đây, ngồi ăn cho mát! {vai=NV14+NV01 sfx=SFX060:.6}
+NV01 CD054 BC58: Sao lại, đúng chỗ ấy nữa! {cam=MQ014}
+NV14 CD049 BC04: Tại bát thứ hai, chưa có trứng! {cam=MQ019 sfx=SFX086:.9>1.2}
+- 2.2 NV01 CD026 BC10 {cam=MQ005 vai=NV01 sfx=SFX110:.4>.2}

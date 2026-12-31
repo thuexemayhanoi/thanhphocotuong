@@ -131,7 +131,6 @@ V NV33 0 -3.5 0 CD051 BC41
 V NV25 1.5 -2.7 -.5 CD021 BC31
 KE: Ở tận đầu phố, chú rể, vẫn đang bò đi tìm. {cam=MQ035 vai=NV33}
 NV33 CD039 BC10: Giày của nàng, rơi ở đâu rồi? Một chiếc trên cây, một chiếc trong nồi phở! {cam=MQ016}
-NV25 CD042 BC57: Tìm giày cưới à? Tôi có dịch vụ. Mỗi chiếc, năm đồng! {cam=MQ007 sfx=SFX086:.5>2}
 
 CANH BC53 {nhac=NH019}
 V NV32 -.8 -3.2 .4 CD054 BC41

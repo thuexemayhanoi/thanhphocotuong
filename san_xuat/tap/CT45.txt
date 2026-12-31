@@ -1,0 +1,177 @@
+TAP CT45 | Xe chuyển nhà trong một nước
+TIEUDE Xe chở nguyên căn nhà, tắc đường vì đúng một người! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 45 #Shorts
+MOTA Xe cờ tướng đi thẳng bao xa cũng được, nhưng gặp quân cùng phe đứng giữa đường thì phải dừng, không nhảy qua cũng không ăn được. Xe Đỏ nhận chở cả một căn nhà, tháo mái, hạ tường mà vẫn không qua nổi một người.
+THE cờ tướng, luật cờ tướng, quân xe cờ tướng, xe đi thẳng, xe bị chặn đường, quân cùng phe, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CHỞ NGUYÊN CĂN NHÀ! {canh=1 t=2.0}
+
+CANH BC16 {nhac=NH024}
+V NV07 -.6 -3.6 .3 CD066 BC39
+V NV30 1.2 -3.2 -.4 CD054 BC43
+NV07 CD066 BC39: Tránh ra! Nhà tới đây! {cam=MQ014 sfx=SFX042:.7 vat=DC022@-1.4,-2.7,0,2.2}
+NV30 CD050 BC43: Phanh! Phanh lại! Có người đứng giữa đường! {cam=MQ019 sfx=SFX044:.8>1.6 vat=DC022@-1.4,-2.7,0,2.2}
+KE: Cả một căn nhà, có mái, có cửa, có cả nồi cơm đang sôi. Tắc đường, vì đúng một người. {cam=MQ035 vai=NV07+NV30 vat=DC022@-1.4,-2.7,0,2.2 sfx=SFX086:.5>5}
+
+CANH BC16 {nhac=NH011}
+V NV30 -.8 -3.4 .4 CD079 BC38
+V NV07 .9 -3.4 -.4 CD022 BC47
+KE: Sáng nay, ở phố thợ mộc. {cam=MQ036 vai=NV30+NV07 sfx=SFX051:.6}
+NV30 CD042 BC15: Khách đặt một căn nhà. Giao tận nơi, trước bữa trưa! {vai=NV30+NV07}
+NV07 CD059 BC47: Một nước đi, ta chạy hết cả con đường. Đặt nhà lên lưng ta! {cam=MQ014 sfx=SFX042:.5>2}
+
+CANH BC16 {nhac=NH013}
+V NV30 -.8 -3.4 .4 CD104 BC56
+V NV07 .9 -3.4 -.4 CD021 BC02
+NV30 CD042 BC16: Đường tới đó, có phải rẽ không? {vai=NV30+NV07}
+NV07 CD095 BC22: Thẳng tắp! Tám điểm! Không một khúc cua! {cam=MQ014 fx=KX051@0,-3.2,.03}
+NV30 CD044 BC44: May quá. Rẽ, là đổ hết bát đĩa! {cam=MQ019 sfx=SFX086:.5>1.2}
+
+CANH BC16 {nhac=NH010}
+V NV01 -.8 -3.4 .4 CD021 BC12
+V NV30 .9 -3.4 -.4 CD067 BC39
+NV01 CD028 BC12: Bác Mộc! Bác chở nhà, mà không dọn đồ ra ạ? {vai=NV01+NV30}
+NV30 CD041 BC02: Dọn ra, rồi lại dọn vào, mất công! {cam=MQ019}
+NV44 CD050 BC07: Này! Tôi đang ngủ trong này đấy nhé! {cam=MQ002 vai=NV01+NV30}
+NV01 CD028 BC13: Bác ơi, có cả bà Hoa! {cam=MQ014 sfx=SFX086:.8>1}
+
+CANH BC16 {nhac=NH024}
+V NV07 0 -3.6 0 CD004 BC38
+KE: Và Xe Đỏ, lên đường. {cam=MQ030 vai=NV07 sfx=SFX042:.8 fx=KX024@NV07.chest}
+NV07 CD004 BC38: Một điểm! Hai điểm! Ba điểm! Bốn điểm! {cam=MQ014 fx=KX018@0,-3.6,.03}
+- 1.0 NV07 CD038 BC43 {cam=MQ034 vai=NV07 sfx=SFX044:.9 rung=.15,.2}
+NV07 CD028 BC13: Ai đứng kia? {cam=MQ019}
+
+CANH BC16 {nhac=NH026}
+V NV20 0 -3.4 0 CD023 BC01
+V NV07 1.5 -2.6 -.5 CD045 BC42
+KE: Giữa đường, có một ông lão. Tay khoanh, mắt nhắm. {cam=MQ036 vai=NV20}
+NV07 CD050 BC41: Lão soái! Cháu xin đường! {cam=MQ002 vai=NV20}
+NV20 CD021 BC01: Ta đang chờ người. {cam=MQ014}
+NV07 CD042 BC16: Cụ chờ ở lề đường, có được không ạ? {cam=MQ019}
+NV20 CD059 BC08: Không. Họ dặn, đứng đúng chỗ này! {cam=MQ007 sfx=SFX086:.7>1.4}
+
+CANH BC16 {nhac=NH019}
+V NV07 -.8 -3.4 .4 CD042 BC41
+V NV30 .9 -3.4 -.4 CD045 BC15
+NV30 CD042 BC16: Sao ngài không, đi vòng qua? {vai=NV30+NV07}
+NV07 CD095 BC01: Đi vòng, là phải rẽ. Rẽ, là đổ bát đĩa. {cam=MQ019}
+NV30 CD042 BC41: Thế, tông thẳng qua? {cam=MQ014}
+NV07 CD028 BC46: Quân nhà mình, ai lại ăn! Mà cụ, dai lắm! {cam=MQ007 sfx=SFX086:.8>1.8}
+
+CANH BC16 {nhac=NH013}
+V NV07 -.8 -3.4 .4 CD042 BC59
+V NV30 .9 -3.4 -.4 CD021 BC16
+NV07 CD042 BC59: Hay là, tại nhà cao quá? Tháo mái ra, thử xem! {vai=NV07+NV30 fx=KX043@NV07}
+KE: Tháo mái. {cam=MQ028 vai=NV07+NV30 sfx=SFX052:.8}
+- 1.0 NV07 CD066 BC39 {cam=MQ033 vai=NV07 sfx=SFX104:.8>.4}
+NV07 CD041 BC41: Vẫn không qua! {cam=MQ014 sfx=SFX086:.6>.6}
+
+CANH BC16 {nhac=NH013}
+V NV30 -.8 -3.4 .4 CD079 BC58
+V NV07 .9 -3.4 -.4 CD021 BC56
+NV07 CD030 BC56: Chắc tại, tường rộng quá. Hạ tường xuống! {vai=NV07+NV30}
+KE: Hạ tường. {cam=MQ036 vai=NV30+NV07 sfx=SFX097:.7}
+- 1.0 NV07 CD066 BC39 {cam=MQ033 vai=NV07 sfx=SFX104:.8>.4}
+NV30 CD026 BC10: Tôi đóng căn nhà này, mất ba tháng! {cam=MQ019 sfx=SFX086:.6>1.4}
+
+CANH BC16 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD092 BC20
+V NV30 .9 -3.4 -.4 CD043 BC36
+NV44 CD092 BC20: Sao tự dưng, lạnh thế này? Ủa, tường nhà đâu? {vai=NV44+NV30}
+NV30 CD041 BC52: Dạ, đang, mở rộng tầm nhìn ạ. {cam=MQ019}
+NV44 CD030 BC40: Mai ông trả lại, từng viên ngói cho tôi! {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH009}
+V NV34 -.8 -3.4 .4 CD078 BC57
+V NV07 .9 -3.4 -.4 CD045 BC42
+NV34 CD078 BC57: Nhà không mái, không tường! Tầm nhìn bốn phía! Ai mua không? {vai=NV34+NV07}
+NV07 CD030 BC07: Nhà có chủ rồi! {cam=MQ014}
+NV34 CD049 BC04: Thế, cho tôi thuê, cái nồi cơm đang sôi kia? {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC16
+V NV07 .9 -3.4 -.4 CD045 BC42
+NV01 CD042 BC16: Chú Xe, nhà còn mỗi cái nền, sao chú vẫn, chưa qua? {vai=NV01+NV07}
+NV07 CD054 BC58: Ta cũng, đâu có biết! Ta nhẹ, như xe không rồi! {cam=MQ014}
+NV01 CD095 BC59: Không phải tại nhà to! Tại có người đứng, là chú phải dừng! {cam=MQ019}
+NV01 CD095 BC01: Một căn nhà, hay một cọng rơm, thì cũng vậy thôi ạ! {cam=MQ007 sfx=SFX086:.6>2.6}
+
+CANH BC16 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD094 BC22
+V NV07 .9 -3.4 -.4 CD028 BC15
+NV03 CD094 BC22: Để ta! Ta nhảy qua đầu cụ, dễ như chơi! {vai=NV03+NV07}
+NV07 CD042 BC16: Anh nhảy, thì ai, bê cái nhà? {cam=MQ019}
+NV03 CD095 BC48: Mà ta nhảy qua, là phải ăn một quân. Bên kia, có ai không? {cam=MQ014}
+NV01 CD028 BC43: Bên kia, có người bán kẹo! Đừng! {cam=MQ002 vai=NV03+NV07 sfx=SFX086:.8>1.4}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV24 -.7 -3.0 .4 CD021 BC16
+V NV01 1.0 -3.2 -.4 CD015 BC24
+NV24 CD042 BC16: Ngoài kia, sao đông thế? {vai=NV24+NV01}
+NV01 CD095 BC26: Tắc nhà ạ. Không phải tắc đường, mà là tắc nhà! {cam=MQ014}
+NV24 CD044 BC57: Tắc bao lâu nữa? Để ta, nấu thêm nồi nước dùng! {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC16 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD033 BC37
+V NV20 .9 -3.3 -.4 CD021 BC08
+NV07 CD033 BC37: Cụ ơi, cháu xin cụ! Cháu còn phải, giao nhà! {vai=NV07+NV20}
+NV20 CD042 BC16: Ta cũng đang bực đây! Ta đặt nhà, từ sáng, mà chưa thấy tới! {cam=MQ014}
+- 1.0 NV07 CD021 BC31 {cam=MQ006 vai=NV07 fx=KX083@NV07}
+
+CANH BC16 {nhac=NH026}
+V NV07 -.8 -3.4 .4 CD028 BC59
+V NV20 .9 -3.3 -.4 CD099 BC56
+NV07 CD049 BC59: Cụ, đặt nhà? Giao, tới đâu ạ? {vai=NV07+NV20}
+NV20 CD030 BC01: Đây! Ngay chỗ ta đứng! Đặt đây thôi mà! {cam=MQ014 sfx=SFX029:.8>.4}
+NV07 CD057 BC42: Tôi, tới nơi, từ hai canh giờ trước. {cam=MQ019 sfx=SFX086:.9>1.6}
+
+CANH BC16 {nhac=NH005}
+V NV20 -.8 -3.3 .4 CD040 BC16
+V NV30 .9 -3.4 -.4 CD043 BC36
+NV20 CD040 BC16: Thế, nhà đâu? {vai=NV20+NV30}
+NV30 CD060 BC52: Dạ, đây là nền. Kia là tường. Mái, thì ở đầu phố ạ. {cam=MQ019}
+NV20 CD042 BC41: Ta đặt nhà. Đâu có đặt, một đống củi! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC16 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV20 .9 -3.3 -.4 CD085 BC01
+NV01 CD042 BC41: Sao lúc đầu, cụ không nói, cụ là người đặt nhà? {vai=NV01+NV20}
+NV20 CD085 BC01: Có ai hỏi đâu. Nó chỉ hỏi, cụ tránh ra được không! {cam=MQ014}
+NV01 CD054 BC58: Hỏi thêm một câu, thì đỡ phải, tháo một căn nhà! {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC16 {nhac=NH011}
+V NV30 -.8 -3.4 .4 CD079 BC39
+V NV07 .9 -3.4 -.4 CD013 BC39
+KE: Hai người, dựng lại cả căn nhà. Từ trưa, tới tối. {cam=MQ036 vai=NV30+NV07 sfx=SFX051:.7}
+NV30 CD050 BC07: Bê cái cột kia lại đây! {vai=NV30+NV07}
+NV07 CD013 BC42: Nó nằm bên trái. Tôi muốn sang, là phải rẽ đấy! {cam=MQ014}
+NV30 CD054 BC58: Thì rẽ đi! {cam=MQ019 sfx=SFX086:.7>.6}
+
+CANH BC13 {nhac=NH019}
+V NV15 -.8 -3.4 .4 CD075 BC48
+V NV07 .9 -3.4 -.4 CD045 BC42
+NV15 CD075 BC48: Một chuyến hàng. Đi bốn điểm. Tắc đường, hai canh giờ. {vai=NV15+NV07}
+NV07 CD026 BC10: Tại quân nhà mình, chặn quân nhà mình! {cam=MQ019}
+NV15 CD095 BC04: Vậy, trừ lương cả người chạy, lẫn người đứng! {cam=MQ014 sfx=SFX086:.8>1.6}
+
+CANH BC16 {nhac=NH029 troi=hoang_hon}
+V NV20 -.8 -3.3 .4 CD034 BC60
+V NV30 .9 -3.4 -.4 CD048 BC44
+NV20 CD044 BC60: Nhà đẹp! Vững chãi! Có cả người, nấu cơm sẵn! {vai=NV20+NV30 vat=DC022@-1.7,-2.4,0,2.2}
+NV30 CD042 BC41: Người nào ạ? {cam=MQ019 vat=DC022@-1.7,-2.4,0,2.2}
+NV44 CD050 BC07: Tôi! Mà ai, dám dọn nhà tôi, ra tận đây! {cam=MQ014 vai=NV20+NV30 vat=DC022@-1.7,-2.4,0,2.2 sfx=SFX086:.9>1.8}
+
+CANH BC16 {nhac=NH026 troi=hoang_hon}
+V NV30 -.8 -3.4 .4 CD029 BC14
+V NV44 .9 -3.2 -.4 CD022 BC07
+NV30 CD029 BC14: Chết rồi! Tôi khiêng nhầm nhà! {vai=NV30+NV44}
+NV44 CD030 BC40: Sáng, tôi ngủ ở đầu phố! Chiều, tôi dậy ở cuối phố! {cam=MQ014}
+NV30 CD050 BC43: Xe Đỏ ơi! Chở về, chở về! {cam=MQ021 sfx=SFX086:.9>1.2}
+
+CANH BC16 {nhac=NH024 troi=hoang_hon}
+V NV07 -.6 -3.5 .3 CD066 BC39
+V NV01 1.2 -3.2 -.4 CD025 BC03
+NV07 CD066 BC38: Đường về, thẳng tắp! Lần này, thì thoáng rồi! {cam=MQ014 vat=DC022@-1.4,-2.7,0,2.2 sfx=SFX042:.7}
+- 1.0 NV07 CD038 BC43 {cam=MQ034 vai=NV07 sfx=SFX044:.9 rung=.15,.2}
+NV20 CD021 BC01: Khoan. Ta đứng đây, chờ căn nhà thật! {cam=MQ002 vai=NV07+NV01 sfx=SFX086:.9>2}
+- 2.2 NV07 CD026 BC10 {cam=MQ005 vai=NV07 sfx=SFX110:.4>.2}

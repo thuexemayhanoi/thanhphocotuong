@@ -1,0 +1,169 @@
+TAP CT43 | Đại hội nhảy xa
+TIEUDE Voi nhảy qua cả giải nhất rồi vẫn thua! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 43 #Shorts
+MOTA Tượng cờ tướng lần nào cũng đi đúng hai bước chéo, không ngắn hơn được. Sĩ thì đi đúng một bước chéo nhưng không được rời Cửu Cung. Thế nên khi đại hội nhảy xa vẽ vạch đích ở một bước chéo, chẳng ai đoạt nổi giải nhất.
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, quân sĩ cờ tướng, tượng đi chéo hai bước, sĩ không ra khỏi cung, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA NHẢY QUA CẢ GIẢI NHẤT! {canh=1 t=3.0}
+
+CANH BC37 {nhac=NH029}
+V NV06 0 -3.4 0 CD094 BC38
+NV06 CD094 BC38: Nhảy! {cam=MQ014 sfx=SFX078:.7}
+- 1.2 NV06 CD037 BC23 {cam=MQ036 vai=NV06 sfx=SFX108:.8 rung=.2,1.0 fx=KX002@0,-3.4,.02}
+NV06 CD040 BC41: Ơ, vạch đích đâu? Giải nhất đâu? {cam=MQ019}
+NV18 CD050 BC43: Ngài nhảy qua rồi! Giải nhất, ở sau lưng ngài! {cam=MQ002 vai=NV06 sfx=SFX086:.8>2}
+
+CANH BC37 {nhac=NH009}
+V NV18 -.8 -3.4 .4 CD099 BC03
+V NV32 .9 -3.2 -.4 CD085 BC02
+KE: Hội xuân năm ấy, có môn mới. Nhảy xa. {cam=MQ036 vai=NV18+NV32 sfx=SFX085:.5}
+NV18 CD099 BC03: Ai đáp đúng vạch đích, thì được một con lợn quay! {vai=NV18+NV32}
+NV32 CD095 BC57: Vạch đích, cách đúng một bước chéo. Dễ thế, ai chẳng làm được! {cam=MQ019 sfx=SFX086:.5>2.4}
+
+CANH BC37 {nhac=NH029}
+V NV06 -.8 -3.4 .4 CD094 BC22
+V NV01 .9 -3.3 -.4 CD021 BC23
+NV06 CD094 BC22: Một bước chéo? Ta nhảy, gấp đôi thế ấy chứ! {vai=NV06+NV01}
+NV01 CD042 BC41: Bác ơi, thi là phải đáp đúng vạch cơ mà? {cam=MQ019}
+NV06 CD059 BC47: Nhảy xa hơn, thì phải giải to hơn! {cam=MQ014 sfx=SFX086:.6>1.4}
+
+CANH BC37 {nhac=NH013}
+V NV18 -.8 -3.4 .4 CD104 BC56
+V NV06 .9 -3.4 -.4 CD022 BC16
+KE: Lượt hai, bác Tượng, nhảy nhẹ hơn. {cam=MQ028 vai=NV18+NV06}
+- 1.1 NV06 CD037 BC38 {cam=MQ033 vai=NV06 sfx=SFX108:.6 rung=.15,.9}
+NV18 CD104 BC56: Hai bước! Lại quá vạch! {vai=NV18+NV06}
+NV06 CD028 BC41: Ta mới nhảy, có một nửa sức thôi mà! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC37 {nhac=NH013}
+V NV06 0 -3.4 0 CD003 BC56
+KE: Lượt ba, bác nhảy, bằng đầu ngón chân. {cam=MQ030 vai=NV06 sfx=SFX008:.6}
+NV06 CD049 BC56: Khẽ thôi. Khẽ thôi nào. {cam=MQ014}
+- 1.1 NV06 CD037 BC13 {cam=MQ036 vai=NV06 sfx=SFX108:.5 rung=.15,.9}
+NV18 CD050 BC41: Hai bước! {cam=MQ002 vai=NV06}
+NV06 CD026 BC10: Chân ta, không có số lẻ! {cam=MQ019 sfx=SFX086:.8>1.2}
+
+CANH BC37 {nhac=NH019}
+V NV21 -.8 -3.4 .4 CD099 BC22
+V NV01 .9 -3.3 -.4 CD021 BC16
+NV21 CD099 BC22: Tượng, đi một nước, là đúng hai bước chéo. Không hơn, không kém! {vai=NV21+NV01}
+NV01 CD042 BC16: Vậy ai, đi được đúng một bước chéo ạ? {cam=MQ019}
+NV21 CD085 BC47: Trên đời, chỉ có một người. Quan Sĩ! {cam=MQ014 fx=KX097@0,-3.2,.03}
+
+CANH BC08 {nhac=NH018}
+V NV05 -.8 -3.4 .4 CD085 BC47
+V NV01 .9 -3.4 -.4 CD004 BC23
+NV01 CD031 BC23: Quan Sĩ! Ra dự thi nhảy đi ạ! Giải là, một con lợn quay! {vai=NV01+NV05}
+NV05 CD021 BC24: Lợn quay? Một bước chéo, thì ta nhảy, từ hồi còn bú sữa! {cam=MQ014}
+NV01 CD031 BC02: Thế thì đi, con dẫn đường! {cam=MQ019}
+
+CANH BC08 {nhac=NH027}
+V NV05 0 -3.4 0 CD002 BC47
+KE: Quan Sĩ, đi tới mép sân cung. Rồi đứng lại. {cam=MQ030 vai=NV05 fx=KX054@0,-1,.03}
+NV05 CD106 BC42: Khoan. Hội xuân, tổ chức ở đâu? {cam=MQ019 sfx=SFX104:.8>.2}
+NV01 CD021 BC31: Ở ngoài kia ạ. {cam=MQ002 vai=NV05}
+NV05 CD102 BC10: Sĩ, thì cả đời, không ra khỏi cung! Trời ơi, lợn của ta! {cam=MQ014 sfx=SFX086:.7>2.4}
+
+CANH BC08 {nhac=NH005}
+V NV05 -.8 -3.4 .4 CD049 BC48
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV05 CD049 BC48: Hay là, ngươi thi hộ ta? Thắng, chia nhau mỗi người nửa con! {vai=NV05+NV01}
+NV01 CD041 BC10: Con chỉ biết đi thẳng thôi. Con mà nhảy chéo, là ngã! {cam=MQ014}
+NV05 CD054 BC58: Người biết chéo, thì không ra được. Người ra được, thì không biết chéo! {cam=MQ019 sfx=SFX086:.7>2.8}
+
+CANH BC37 {nhac=NH010}
+V NV08 -.8 -3.4 .4 CD094 BC23
+V NV18 .9 -3.4 -.4 CD099 BC56
+KE: Người khác, cũng thử. {cam=MQ036 vai=NV08+NV18}
+NV08 CD037 BC38: Mã đây! Nhảy! {vai=NV08+NV18 rung=.08,.8}
+NV18 CD095 BC41: Một bước thẳng, một bước chéo. Lệch sang hàng kẹo hồ lô rồi! {cam=MQ014}
+NV08 CD015 BC26: Không sao. Lệch chỗ này, tôi chịu được! {cam=MQ019 sfx=SFX060:.7}
+
+CANH BC37 {nhac=NH010}
+V NV07 -.8 -3.4 .4 CD094 BC38
+V NV18 .9 -3.4 -.4 CD021 BC15
+NV07 CD094 BC38: Tới lượt Xe! Ta chưa nhảy bao giờ, nhưng ta chạy! {vai=NV07+NV18}
+- 1.0 NV07 CD004 BC38 {cam=MQ031 vai=NV07 sfx=SFX042:.8 fx=KX024@NV07.chest}
+NV18 CD050 BC43: Ngài ơi! Sân hết rồi! Phanh lại! {cam=MQ014 sfx=SFX044:.7>1}
+NV07 CD021 BC31: Ta tới tận chợ rồi! Có ai cần mua gì không? {cam=MQ002 vai=NV18 sfx=SFX086:.8>2}
+
+CANH BC37 {nhac=NH005}
+V NV32 -.8 -3.2 .4 CD085 BC15
+V NV18 .9 -3.4 -.4 CD045 BC42
+NV32 CD095 BC15: Trưa rồi. Mà con lợn quay, vẫn chưa có chủ. {vai=NV32+NV18}
+NV18 CD048 BC42: Không ai đáp đúng vạch cả! Người thì thừa, người thì lệch! {cam=MQ019}
+NV32 CD049 BC24: Hay là, ban tổ chức, tự đáp đi! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC37 {nhac=NH019}
+V NV01 -.8 -3.3 .4 CD042 BC59
+V NV18 .9 -3.4 -.4 CD021 BC16
+NV01 CD042 BC59: Người nhảy được, thì không ra được đây. Vậy mình, mang sân vào cho họ! {vai=NV01+NV18 fx=KX043@NV01}
+NV18 CD028 BC13: Khiêng cả sân, vào cung? {cam=MQ019}
+NV01 CD049 BC04: Có cái vạch thôi mà. Với lại, con lợn. {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC62 {nhac=NH011}
+V NV01 -.8 -3.0 .4 CD013 BC39
+V NV18 .9 -3.0 -.4 CD013 BC42
+KE: Cả đoàn, khiêng vạch vào cung. {cam=MQ028 vai=NV01+NV18}
+NV18 CD013 BC42: Cẩn thận! Vạch mà cong, là phải thi lại từ đầu! {vai=NV18+NV01}
+NV01 CD040 BC41: Mà sao, con lợn quay, nhẹ thế nhỉ? {cam=MQ014}
+NV18 CD021 BC31: Chắc nó, cũng hồi hộp. {cam=MQ019 sfx=SFX086:.8>.8}
+
+CANH BC08 {nhac=NH029}
+V NV18 -.8 -3.4 .4 CD050 BC03
+V NV04 .9 -3.4 -.4 CD034 BC24
+NV18 CD050 BC03: Chung kết nhảy xa, xin phép, tổ chức tại sân cung! {vai=NV18+NV04 sfx=SFX075:.7}
+NV04 CD034 BC24: Trẫm cho phép. Con lợn kia, để gần trẫm một chút! {cam=MQ014}
+NV18 CD028 BC15: Bệ hạ, đấy là giải thưởng ạ. {cam=MQ019}
+NV04 CD041 BC31: Trẫm, chỉ trông hộ. {cam=MQ007 sfx=SFX086:.8>.8}
+
+CANH BC08 {nhac=NH026}
+V NV05 -.8 -3.4 .4 CD055 BC47
+V NV06 .9 -3.4 -.4 CD045 BC58
+NV06 CD030 BC58: Không công bằng! Ông ấy, nhảy ngay trong nhà mình! {vai=NV06+NV05}
+NV05 CD085 BC22: Ngài cứ nhảy, ngoài đồng của ngài đi. {cam=MQ014}
+NV06 CD023 BC47: Ta nhảy qua đầu ông, cả sân này, có hai bước! {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC08 {nhac=NH026}
+V NV05 0 -3.4 0 CD021 BC56
+KE: Cả sân, nín thở. {cam=MQ028 vai=NV05 sfx=SFX078:.7}
+NV05 CD042 BC56: Từ góc sân, về chính giữa. Một bước chéo. {cam=MQ014 fx=KX097@0,-3.4,.03}
+- 1.2 NV05 CD002 BC47 {cam=MQ033 vai=NV05 sfx=SFX001:.9>.5}
+NV18 CD050 BC03: Đúng vạch! Trúng giữa vạch! {cam=MQ019 vai=NV05 sfx=SFX085:.9>.4 fx=KX037@0,-3.2,.6}
+
+CANH BC08 {nhac=NH029}
+V NV05 -.8 -3.4 .4 CD060 BC22
+V NV18 .9 -3.4 -.4 CD044 BC41
+NV05 CD060 BC22: Thắng rồi! Lợn quay, về tay ta! {vai=NV05+NV18}
+NV18 CD042 BC41: Nhưng mà, quan có nhảy đâu? Quan vừa mới, đi bộ mà! {cam=MQ014}
+NV05 CD059 BC47: Vạch ở một bước. Bước tới, là xong. Việc gì phải nhảy! {cam=MQ019 sfx=SFX086:.9>2.2}
+
+CANH BC08 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD025 BC03
+V NV06 .9 -3.4 -.4 CD042 BC59
+NV06 CD028 BC59: Hoá ra, cả buổi, ta toát mồ hôi, vì một bước chân! {vai=NV06+NV01}
+NV01 CD042 BC02: Mỗi quân, mỗi kiểu chân mà bác. Bác hợp, với đường dài! {cam=MQ014}
+NV06 CD094 BC22: Vậy sang năm, vẽ vạch ở hai bước! Ta nhảy, chấp cả thành! {cam=MQ019 sfx=SFX086:.6>2.4}
+
+CANH BC37 {nhac=NH019}
+V NV14 -.8 -3.3 .4 CD104 BC38
+V NV18 .9 -3.4 -.4 CD021 BC16
+NV14 CD050 BC38: Còn tôi nữa! Tôi cũng đi một bước! {vai=NV14+NV18}
+NV18 CD042 BC16: Anh Tốt đi thẳng. Vạch này, thì chéo! {cam=MQ014}
+NV14 CD030 BC48: Thế quay cái vạch lại, cho nó thẳng, là xong! {cam=MQ019}
+NV18 CD054 BC43: Đừng có ai, đụng vào cái vạch nữa! {cam=MQ021 sfx=SFX086:.8>1.4}
+
+CANH BC08 {nhac=NH005}
+V NV05 -.8 -3.4 .4 CD040 BC13
+V NV04 .9 -3.4 -.4 CD021 BC60
+NV05 CD040 BC13: Khoan. Lợn quay của thần đâu? {vai=NV05+NV04}
+NV04 CD043 BC60: Trẫm trông hộ, nó nguội. Nên trẫm, trông vào bụng cho ấm. {cam=MQ014 sfx=SFX086:.9>3}
+NV05 CD026 BC10: Bệ hạ, còn cái đuôi! {cam=MQ019}
+NV04 CD041 BC02: Đấy. Phần thưởng, của quán quân! {cam=MQ007 sfx=SFX086:.8>1.4}
+
+CANH BC37 {nhac=NH029 troi=hoang_hon}
+V NV06 -.7 -3.4 .3 CD094 BC22
+V NV01 1.0 -3.2 -.4 CD044 BC03
+KE: Chiều hôm ấy, có thêm một giải phụ. Giải, nhảy qua đích xa nhất. {cam=MQ036 vai=NV06+NV01}
+NV06 CD060 BC23: Của ta! Giải gì thế? {cam=MQ014}
+NV01 CD031 BC04: Dọn sân ạ. Vì sân lõm, sáu cái hố chân voi! {cam=MQ019 sfx=SFX086:.9>2.2}
+- 2.2 NV06 CD073 BC10 {cam=MQ005 vai=NV06 sfx=SFX110:.4>.2}

@@ -87,7 +87,6 @@ V NV14 .9 -3.4 -.4 CD021 BC16
 NV01 CD031 BC02: Tuyển bốn người đứng yên! Không cần kinh nghiệm! {vai=NV01+NV14 sfx=SFX082:.5}
 NV14 CD042 BC16: Đứng yên, mà cũng được trả lương à? {cam=MQ019}
 NV01 CD095 BC57: Có. Đứng càng gần ngựa, lương càng cao! {cam=MQ014}
-NV14 CD028 BC41: Ngựa ấy, có đá không? {cam=MQ007 sfx=SFX086:.5>.7}
 
 CANH BC18 {nhac=NH039}
 V NV08 0 -3.5 0 CD092 BC02

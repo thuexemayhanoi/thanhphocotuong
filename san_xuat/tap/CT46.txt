@@ -1,0 +1,170 @@
+TAP CT46 | Trạm thu phí cuối lộ
+TIEUDE Chạy hết con đường mà chỉ nộp đúng một đồng! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 46 #Shorts
+MOTA Xe cờ tướng đi thẳng bao xa cũng chỉ tính là một nước, miễn là đường trống. Trạm thu phí tính tiền theo nước đi nên lỗ nặng, quan thuế bèn cho lính đứng chắn giữa đường để ép Xe phải rẽ.
+THE cờ tướng, luật cờ tướng, quân xe cờ tướng, xe đi thẳng, xe đi bao nhiêu ô, một nước đi cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CHẠY CẢ LỘ, MẤT MỘT ĐỒNG! {canh=1 t=2.0}
+
+CANH BC21 {nhac=NH026}
+V NV16 -.8 -3.4 .4 CD028 BC13
+V NV07 .9 -3.4 -.4 CD022 BC47
+NV16 CD028 BC13: Một đồng? Ngươi chạy hết cả con đường, mà trả một đồng? {vai=NV16+NV07}
+NV07 CD059 BC47: Bảng giá ghi, một nước đi, một đồng. Ta đi, đúng một nước! {cam=MQ014 sfx=SFX054:.8>2.4}
+KE: Trạm thu phí, mở được ba ngày. Lỗ, đủ ba ngày. {cam=MQ035 vai=NV16+NV07 sfx=SFX086:.5>3}
+
+CANH BC16 {nhac=NH005}
+V NV16 -.8 -3.4 .4 CD086 BC22
+V NV15 .9 -3.4 -.4 CD075 BC16
+KE: Ba hôm trước, quan thuế, nghĩ ra cách kiếm tiền mới. {cam=MQ036 vai=NV16+NV15}
+NV16 CD086 BC22: Lập trạm! Ai đi qua, nộp mỗi nước, một đồng! {vai=NV16+NV15}
+NV15 CD042 BC16: Sao không tính, theo bước chân? {cam=MQ019}
+NV16 CD095 BC47: Đếm nước đi, cho nó sang! {cam=MQ014 sfx=SFX086:.6>1.2}
+
+CANH BC21 {nhac=NH005}
+V NV01 -.8 -3.4 .4 CD058 BC10
+V NV16 .9 -3.4 -.4 CD075 BC57
+KE: Khách đầu tiên, là Tiểu Tốt. {cam=MQ028 vai=NV01+NV16}
+NV16 CD075 BC57: Mỗi nước, nhà ngươi đi một bước. Tám bước, tám đồng! {vai=NV16+NV01}
+NV01 CD058 BC10: Con đi chợ, có mua hết, năm đồng thôi mà! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC21 {nhac=NH013}
+V NV06 -.8 -3.4 .4 CD094 BC38
+V NV16 .9 -3.4 -.4 CD075 BC57
+KE: Khách thứ hai, là bác Tượng. {cam=MQ036 vai=NV06+NV16}
+NV06 CD095 BC41: Hai bước, một nước. Nhưng ta, nhảy lệch mất trạm rồi! {vai=NV06+NV16}
+NV16 CD031 BC43: Quay lại! Quay lại nộp tiền! {cam=MQ014}
+NV06 CD031 BC02: Quay lại, thì ta, lại lệch sang bên kia! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC21 {nhac=NH024}
+V NV07 0 -3.6 0 CD004 BC38
+KE: Khách thứ ba, thì nhanh như gió. {cam=MQ030 vai=NV07 sfx=SFX042:.9 fx=KX024@NV07.chest}
+NV07 CD004 BC38: Thẳng! Thẳng! Thẳng! {cam=MQ014 fx=KX051@0,-3.4,.03}
+- 1.0 NV07 CD021 BC02 {cam=MQ034 vai=NV07 sfx=SFX044:.8}
+NV07 CD049 BC04: Chín bước chân. Một nước đi. Đây, một đồng! {cam=MQ019 sfx=SFX054:.8>2.6}
+
+CANH BC21 {nhac=NH025}
+V NV08 -.8 -3.4 .4 CD094 BC22
+V NV16 .9 -3.4 -.4 CD075 BC41
+KE: Rồi tới Mã Đỏ. {cam=MQ028 vai=NV08+NV16}
+NV08 CD095 BC04: Một bước thẳng, một bước chéo. Đi có một nước, mà hai kiểu! {vai=NV08+NV16}
+NV16 CD042 BC42: Thế, tính vé thẳng, hay vé chéo? {cam=MQ019}
+NV08 CD037 BC03: Vé khứ hồi nhé! Nhảy đây! {cam=MQ033 sfx=SFX106:.7>.8}
+NV16 CD054 BC58: Hắn nhảy qua, luôn cái hòm tiền! {cam=MQ014 sfx=SFX086:.7>1}
+
+CANH BC31 {nhac=NH005}
+V NV15 -.8 -3.0 .4 CD075 BC08
+V NV16 .9 -3.0 -.4 CD048 BC15
+NV15 CD075 BC08: Hôm nay, Xe Đỏ, đi bốn mươi chuyến. Thu được, bốn mươi đồng. {vai=NV15+NV16}
+NV15 CD095 BC16: Còn tiền sửa đường, vì Xe chạy, là bốn trăm! {cam=MQ014}
+NV16 CD054 BC43: Lỗ rồi! Lỗ, tới tận chân tường! {cam=MQ019 sfx=SFX110:.6>1.4}
+
+CANH BC21 {nhac=NH019}
+V NV16 -.8 -3.4 .4 CD042 BC48
+V NV14 .9 -3.4 -.4 CD021 BC16
+NV16 CD042 BC48: Muốn hắn trả nhiều, thì phải bắt hắn, rẽ nhiều! {vai=NV16+NV14}
+NV14 CD042 BC41: Đường thẳng tắp, ai mà rẽ? {cam=MQ019}
+NV16 CD049 BC04: Có người đứng giữa đường, là phải rẽ! Mỗi lần rẽ, thêm một nước! {cam=MQ014 fx=KX043@NV16 sfx=SFX111:.6>.3}
+
+CANH BC21 {nhac=NH006}
+V NV16 -.8 -3.4 .4 CD031 BC48
+V NV14 .9 -3.4 -.4 CD014 BC41
+NV16 CD030 BC48: Ngươi, đứng giữa lộ này. Đứng cho nghiêm! {vai=NV16+NV14}
+NV14 CD028 BC15: Bẩm, chặn đường Xe, thì hay bị, ăn lắm ạ! {cam=MQ014}
+NV16 CD059 BC47: Đứng ở trạm của ta, là người nhà nước. Hắn, không dám ăn đâu! {cam=MQ019 sfx=SFX086:.6>2.4}
+
+CANH BC21 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD038 BC42
+V NV14 .9 -3.3 -.4 CD029 BC14
+- 1.0 NV07 CD038 BC43 {cam=MQ034 vai=NV07 sfx=SFX044:.9 rung=.12,.1}
+NV07 CD030 BC07: Ai đứng giữa đường đấy! {vai=NV07+NV14}
+NV14 CD029 BC14: Tôi là, người nhà nước! Xin đừng ăn! {cam=MQ019}
+NV07 CD042 BC08: Thôi được. Ta đi vòng. {cam=MQ014 sfx=SFX086:.6>1.2}
+
+CANH BC21 {nhac=NH005}
+V NV16 -.8 -3.4 .4 CD075 BC57
+V NV07 .9 -3.4 -.4 CD045 BC42
+NV16 CD075 BC57: Rẽ phải, một nước. Đi thẳng, một nước. Rẽ trái, một nước! {vai=NV16+NV07}
+NV16 CD095 BC22: Đi tiếp, một nước nữa. Bốn đồng! {cam=MQ014 sfx=SFX056:.6>1.6}
+NV07 CD058 BC58: Hôm qua một đồng. Hôm nay, bốn đồng! {cam=MQ019}
+
+CANH BC21 {nhac=NH010}
+V NV16 -.8 -3.4 .4 CD037 BC57
+V NV14 .9 -3.4 -.4 CD014 BC41
+NV16 CD037 BC57: Trúng rồi! Gọi thêm người! Cứ hai bước, đứng một người! {vai=NV16+NV14}
+NV14 CD042 BC16: Lương của tụi tôi, ai trả ạ? {cam=MQ019}
+NV16 CD059 BC22: Lấy, từ tiền phí! {cam=MQ014 sfx=SFX086:.6>.8}
+
+CANH BC21 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD068 BC08
+V NV14 .9 -3.4 -.4 CD014 BC52
+NV44 CD042 BC16: Anh lính, đứng giữa đường làm gì? {vai=NV44+NV14}
+NV14 CD049 BC52: Dạ, tôi làm, ngã rẽ ạ. {cam=MQ019}
+NV44 CD028 BC12: Xưa nay, tôi thấy người ta đào đường. Chứ chưa thấy ai, trồng người! {cam=MQ014 sfx=SFX086:.8>2.2}
+
+CANH BC21 {nhac=NH027}
+V NV07 0 -3.4 0 CD040 BC43
+KE: Hôm sau, con đường thẳng nhất nước, thành một cái mê cung. {cam=MQ035 vai=NV07}
+NV07 CD067 BC39: Rẽ! Rồi lại rẽ! Ta sinh ra, để chạy thẳng cơ mà! {cam=MQ014}
+NV07 CD113 BC42: Ta, chóng mặt quá! {cam=MQ018 fx=KX008@NV07 sfx=SFX086:.7>1}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV07 -.7 -3.2 .4 CD102 BC10
+V NV01 1.0 -3.2 -.4 CD015 BC26
+NV07 CD102 BC10: Mười hai đồng, một chuyến. Ta, sắp phải bán bánh xe rồi! {vai=NV07+NV01}
+NV01 CD042 BC16: Chú Xe, mấy người đứng chắn, là quân nào ạ? {cam=MQ019}
+NV07 CD021 BC31: Quân Đen. Quan thuế, thuê cho rẻ. {cam=MQ014}
+NV01 CD028 BC59: Quân Đen, thì chú, đâu cần phải rẽ! {cam=MQ007 fx=KX043@NV01 sfx=SFX111:.6>.4}
+
+CANH BC21 {nhac=NH026}
+V NV07 -.8 -3.4 .4 CD094 BC22
+V NV14 .9 -3.3 -.4 CD029 BC14
+NV07 CD094 BC22: Này anh bạn. Ta vừa nhớ ra, ta, ăn được anh! {vai=NV07+NV14}
+NV14 CD028 BC43: Nhưng tôi là người nhà nước! {cam=MQ019}
+NV07 CD042 BC16: Nhà nước nào?
+NV14 CD043 BC36: Dạ, nước bên kia. {cam=MQ014 sfx=SFX086:.9>.8}
+
+CANH BC21 {nhac=NH029}
+V NV14 0 -3.4 0 CD005 BC43
+KE: Không ai phải ăn ai cả. Người ta, tự chạy. {cam=MQ036 vai=NV14 sfx=SFX007:.8 fx=KX002@0,-3.4,.02}
+NV14 CD005 BC43: Anh em ơi, về nhà! Lương không đủ, mua cái mũ mới đâu! {cam=MQ014}
+NV16 CD031 BC43: Đứng lại! Hợp đồng, còn ba ngày nữa! {cam=MQ002 vai=NV14 sfx=SFX086:.7>1.8}
+
+CANH BC21 {nhac=NH024}
+V NV07 -.8 -3.4 .4 CD022 BC47
+V NV16 .9 -3.4 -.4 CD102 BC10
+NV16 CD102 BC10: Trạm đóng cửa. Ta, hết tiền, về nhà rồi! {vai=NV16+NV07}
+NV07 CD042 BC16: Nhà quan, ở đâu? {cam=MQ019}
+NV16 CD030 BC09: Cuối con đường này. Đi bộ, mất nửa ngày. {cam=MQ014}
+NV07 CD031 BC02: Lên đây! Thẳng đường, ta chở! {cam=MQ007 sfx=SFX042:.6>.8}
+
+CANH BC21 {nhac=NH019}
+V NV07 -.8 -3.4 .4 CD085 BC02
+V NV16 .9 -3.4 -.4 CD042 BC15
+NV16 CD042 BC41: Ngươi không giận ta à? {vai=NV16+NV07}
+NV07 CD041 BC01: Giận gì. Nhờ quan, ta mới biết, rẽ cũng không tới nỗi chết! {cam=MQ014}
+NV16 CD028 BC23: Vậy mai, ta lại dựng trạm nhé? {cam=MQ019}
+NV07 CD030 BC40: Quan xuống xe. {cam=MQ007 sfx=SFX086:.9>.6}
+
+CANH BC21 {nhac=NH024}
+V NV07 -.5 -3.6 .2 CD004 BC38
+V NV16 .9 -3.6 -.2 CD067 BC43
+NV16 CD005 BC43: Nhanh quá! Mũ của ta! {cam=MQ014 vai=NV07+NV16 fx=KX024@NV07.chest sfx=SFX088:.6}
+NV07 CD004 BC03: Một nước thôi! Chín điểm liền! {cam=MQ019 fx=KX051@0,-3.4,.03}
+NV16 CD037 BC23: Ơ, tới nhà rồi? Sướng thế này, mà ta lại đi bắt họ rẽ! {cam=MQ007 sfx=SFX086:.7>3}
+
+CANH BC16 {nhac=NH009}
+V NV07 -.8 -3.4 .4 CD078 BC03
+V NV16 .9 -3.4 -.4 CD099 BC22
+KE: Từ đó, con đường, có tuyến xe khách đầu tiên. {cam=MQ036 vai=NV07+NV16 sfx=SFX085:.5}
+NV16 CD099 BC22: Đi thẳng, một đồng! Trẻ con, nửa đồng! {vai=NV16+NV07}
+NV01 CD031 BC23: Cho con một vé, ra chợ! {cam=MQ014 vai=NV07+NV16}
+NV07 CD041 BC02: Chợ, thì phải rẽ. Cháu xuống giữa đường, đi bộ nhé! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC16 {nhac=NH005}
+V NV15 -.8 -3.4 .4 CD075 BC16
+V NV16 .9 -3.4 -.4 CD085 BC60
+NV15 CD075 BC12: Tháng này, trạm lãi, ba trăm lạng? Thu phí gì, mà lắm thế? {vai=NV15+NV16}
+NV16 CD049 BC04: Phí đi đường, có một đồng thôi. {cam=MQ014}
+NV15 CD042 BC16: Thế, còn lại?
+NV16 CD095 BC57: Phí phanh. Xe chạy thẳng, thì nhanh lắm. Ai muốn dừng, nộp mười đồng! {cam=MQ019 sfx=SFX086:.9>3}
+- 2.2 NV15 CD044 BC03 {cam=MQ005 vai=NV15}

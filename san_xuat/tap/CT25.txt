@@ -81,14 +81,6 @@ NV44 CD022 BC40: Tôi xếp hàng từ sáng! Tôi tránh ra, là mất lượt 
 NV03 CD033 BC37: Còn mỗi một suất thôi bà ơi! {cam=MQ014}
 NV44 CD030 BC40: Thế thì bảo sáu đứa kia tránh! {cam=MQ007 sfx=SFX086:.5>1.4}
 
-CANH BC59 {nhac=NH027}
-V NV30 -.8 -3.4 .4 CD108 BC07
-V NV34 .9 -3.4 -.4 CD108 BC07
-NV30 CD108 BC07: Tôi tới trước! {vai=NV30+NV34}
-NV34 CD108 BC08: Tôi đẹp trai hơn!
-NV30 CD094 BC47: Tôi đứng chắc hơn! Ba mươi năm làm mộc, chưa đổ lần nào! {cam=MQ014}
-NV34 CD095 BC57: Tôi có kèm theo ba căn nhà! {cam=MQ019 sfx=SFX086:.6>1}
-
 CANH BC57 {nhac=NH021}
 V NV13 -.8 -3.4 .4 CD040 BC56
 V NV12 .9 -3.4 -.4 CD021 BC16
@@ -127,14 +119,6 @@ KE: Từng người một. Cứ một ngòi, là một phát trúng. {cam=MQ036 
 NV44 CD021 BC16: Xong chưa? Bắn đi chứ! {cam=MQ019}
 NV01 CD050 BC43: Bắn rồi bà ơi! Vừa bắn xong đấy ạ! {cam=MQ014}
 NV44 CD042 BC02: Thế à? Tôi lại tưởng, ai hắt hơi. {cam=MQ007 sfx=SFX086:.7>1.2}
-
-CANH BC59 {nhac=NH006}
-V NV34 -.8 -3.4 .4 CD049 BC04
-V NV41 .9 -3.2 -.4 CD021 BC24
-NV34 CD049 BC04: Em bé, số của em là số hai à? Đổi cho anh, anh cho hai cái kẹo! {vai=NV34+NV41}
-NV41 CD042 BC48: Số hai, là đứng trước họng pháo. Hai cái kẹo, thì rẻ quá! {cam=MQ019}
-NV34 CD095 BC57: Thế ba cái? Kèm theo mảnh đất!
-NV41 CD023 BC47: Đất trước họng pháo, ai mà mua! {cam=MQ007 sfx=SFX086:.6>1.2}
 
 CANH BC13 {nhac=NH017}
 V NV03 -.8 -3.4 .4 CD094 BC22

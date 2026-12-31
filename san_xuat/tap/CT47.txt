@@ -1,0 +1,182 @@
+TAP CT47 | Kẻ trộm chạy qua ngã tư
+TIEUDE Hai chiến xa đuổi một tên trộm, sao mãi không bắt được? Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 47 #Shorts
+MOTA Hai Xe cờ tướng nối đuôi nhau trên cùng một lộ thì chiếc sau luôn bị chiếc trước chắn mất đường. Tiểu Tốt chia hai Xe ra hai đường vuông góc, thế là tên trộm hết lối ở ngay ngã tư.
+THE cờ tướng, luật cờ tướng, quân xe cờ tướng, hai xe phối hợp, xe đi thẳng, chiến thuật cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA HAI XE ĐUỔI MỘT TRỘM! {canh=1 t=2.0}
+
+CANH BC27 {nhac=NH026}
+V NV27 0 -3.4 0 CD037 BC04
+NV27 CD037 BC04: Lêu lêu! Hai xe, mà không đuổi kịp ta! {cam=MQ014}
+NV07 CD050 BC07: Đứng lại! Tên trộm kia! {cam=MQ002 vai=NV27 sfx=SFX042:.8}
+- 1.0 NV27 CD004 BC03 {cam=MQ033 vai=NV27 sfx=SFX007:.8 fx=KX002@0,-3.4,.02}
+KE: Hai chiến xa, nhanh nhất hai nước. Đuổi cả đêm, một anh trộm đi dép. {cam=MQ035 vai=NV27 sfx=SFX086:.5>4}
+
+CANH BC27 {nhac=NH009}
+V NV18 -.8 -3.4 .4 CD099 BC01
+V NV01 .9 -3.4 -.4 CD015 BC26
+KE: Đầu buổi tối. Chợ đèn, vừa lên đèn. {cam=MQ036 vai=NV18+NV01 sfx=SFX084:.5}
+NV01 CD042 BC16: Chị Sứ Giả, cái khăn đỏ kia, treo để làm gì thế? {vai=NV01+NV18}
+NV18 CD028 BC13: Khăn nào? Ơ, khăn đâu mất rồi? {cam=MQ014}
+NV18 CD050 BC43: Trộm! Có trộm! {cam=MQ021 sfx=SFX075:.8>.4}
+
+CANH BC27 {nhac=NH024}
+V NV07 -.8 -3.4 .4 CD094 BC38
+V NV12 .9 -3.4 -.4 CD094 BC38
+KE: Đêm chợ phiên, hai nước, đi tuần chung. {cam=MQ028 vai=NV07+NV12}
+NV07 CD094 BC22: Xe Đỏ có mặt! {vai=NV07+NV12}
+NV12 CD094 BC22: Xe Đen có mặt! {cam=MQ014}
+NV07 CD030 BC38: Hắn chạy thẳng đường này! Đuổi! {cam=MQ019 sfx=SFX042:.7>1}
+
+CANH BC27 {nhac=NH024}
+V NV07 0 -3.8 0 CD004 BC38
+V NV12 .5 -2.4 0 CD004 BC39
+KE: Xe Đỏ, chạy trước. Xe Đen, chạy ngay đằng sau. {cam=MQ030 vai=NV07 fx=KX024@NV07.chest sfx=SFX042:.9}
+NV12 CD050 BC07: Nhanh lên! Anh chắn hết đường của tôi rồi! {cam=MQ016 vai=NV07+NV12}
+NV07 CD004 BC58: Có mỗi một làn, tôi tránh đi đâu! {cam=MQ014 sfx=SFX086:.6>1.4}
+
+CANH BC27 {nhac=NH010}
+V NV44 -.8 -3.2 .4 CD022 BC16
+V NV12 .9 -3.4 -.4 CD045 BC42
+NV44 CD042 BC16: Hai cỗ xe to thế, sao đuổi mãi, không được một người? {vai=NV44+NV12}
+NV12 CD094 BC58: Tại Xe Đỏ, to quá. Tôi có nhìn thấy trộm đâu! {cam=MQ019}
+NV44 CD042 BC41: Thế từ nãy, anh đuổi ai?
+NV12 CD021 BC31: Tôi đuổi, Xe Đỏ. {cam=MQ007 sfx=SFX086:.9>.8}
+
+CANH BC27 {nhac=NH026}
+V NV27 0 -3.4 0 CD040 BC04
+NV27 CD010 BC04: Hắn chạy thẳng, thì ta, bước sang ngang! {cam=MQ033 sfx=SFX107:.6>.6}
+- 1.0 NV27 CD025 BC03 {cam=MQ014 vai=NV27}
+NV27 CD031 BC04: Chào hai anh! Phanh ở cuối phố nhé! {cam=MQ019 sfx=SFX044:.8>1.4}
+
+CANH BC27 {nhac=NH010}
+V NV07 -.8 -3.4 .4 CD038 BC42
+V NV12 .9 -3.4 -.4 CD038 BC42
+- 1.0 NV07 CD038 BC43 {cam=MQ034 vai=NV07+NV12 sfx=SFX109:.8>.2 rung=.15,.1}
+NV07 CD030 BC07: Ai cho anh, tông vào đuôi tôi? {vai=NV07+NV12}
+NV12 CD030 BC08: Ai cho anh, phanh trước mũi tôi? {cam=MQ014}
+NV27 CD021 BC31: Hai anh cứ cãi đi. Tôi, đi mua kẹo. {cam=MQ002 vai=NV07+NV12 sfx=SFX086:.8>1.6}
+
+CANH BC27 {nhac=NH013}
+V NV12 -.8 -3.4 .4 CD094 BC47
+V NV07 .9 -3.4 -.4 CD023 BC08
+NV12 CD094 BC47: Lần này, tôi chạy trước! {vai=NV12+NV07}
+NV07 CD041 BC31: Được. Để tôi xem, tài của anh! {cam=MQ019}
+KE: Lần này, Xe Đen, chắn đường Xe Đỏ. {cam=MQ035 vai=NV12+NV07 sfx=SFX042:.7}
+NV07 CD050 BC58: Thấy chưa! Ngồi sau, tức lắm chứ! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC27 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD042 BC48
+V NV34 .9 -3.4 -.4 CD078 BC57
+NV34 CD078 BC57: Anh trộm ơi! Mua nhà không? Có hai cửa sau, tiện chạy trốn! {vai=NV34+NV27}
+NV27 CD042 BC48: Có mấy lối ra? {cam=MQ019}
+NV34 CD095 BC52: Bốn. Nhưng cả bốn, đều ra đồn lính ạ! {cam=MQ014 sfx=SFX086:.8>1.8}
+
+CANH BC30 {nhac=NH002}
+V NV24 -.7 -3.0 .4 CD098 BC13
+V NV27 1.0 -3.2 -.4 CD047 BC60
+KE: Trộm thì, còn kịp, ghé ăn bát mì. {cam=MQ036 vai=NV24+NV27}
+NV27 CD047 BC60: Tính tiền đi bác! {vai=NV27+NV24}
+NV24 CD042 BC16: Ăn trộm, mà cũng trả tiền à? {cam=MQ019}
+NV27 CD060 BC47: Ta ăn trộm, có mỗi cái khăn. Ta, có đạo đức chứ! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC27 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV07 .9 -3.4 -.4 CD045 BC42
+NV01 CD042 BC56: Hai chú, sao cứ chạy chung, một con đường? {vai=NV01+NV07}
+NV07 CD094 BC41: Thì trộm, ở đường ấy mà! {cam=MQ014}
+NV01 CD095 BC01: Hai xe, một đường, thì chỉ bằng một xe. Xe sau, đi ngắm cái lưng! {cam=MQ019 sfx=SFX086:.7>3}
+
+CANH BC27 {nhac=NH019}
+V NV01 0 -3.5 0 CD104 BC38
+V NV12 1.6 -2.7 -.5 CD021 BC16
+NV01 CD104 BC56: Trộm bước sang ngang, vì đường ngang, không có ai canh! {cam=MQ014 fx=KX100@0,-2.8,.03}
+NV01 CD060 BC38: Một chú, giữ đường dọc. Một chú, giữ đường ngang! {cam=MQ016}
+NV12 CD044 BC59: Hai đường cắt nhau, là ngã tư! {cam=MQ019 fx=KX043@NV12 sfx=SFX111:.6>.3}
+
+CANH BC27 {nhac=NH013}
+V NV07 -.8 -3.4 .4 CD042 BC41
+V NV01 .9 -3.4 -.4 CD095 BC22
+NV07 CD042 BC41: Nhỡ hắn, bước chéo, thì sao? {vai=NV07+NV01}
+NV01 CD095 BC22: Chéo, là phải thuê quan Sĩ. Mà quan Sĩ, đắt lắm! {cam=MQ014 sfx=SFX086:.7>2}
+NV07 CD044 BC03: Vậy, yên tâm rồi! {cam=MQ019}
+
+CANH BC27 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD100 BC41
+V NV12 .9 -3.4 -.4 CD100 BC41
+NV07 CD042 BC16: Vậy, ai đi dọc, ai đi ngang? {vai=NV07+NV12}
+NV12 CD094 BC47: Tôi đi dọc! Dọc, oai hơn! {cam=MQ019}
+NV07 CD094 BC47: Tôi cũng, đi dọc!
+NV01 CD054 BC43: Trộm nó, về nhà ngủ rồi đấy ạ! {cam=MQ014 vai=NV07+NV12 sfx=SFX086:.8>1.6}
+
+CANH BC27 {nhac=NH006}
+V NV27 0 -3.4 0 CD078 BC22
+KE: Tên trộm, quay lại ngã tư, múa khăn đỏ. {cam=MQ028 vai=NV27}
+NV27 CD078 BC22: Hai anh đâu rồi! Ra đây, đua tiếp nào! {cam=MQ014}
+- 1.0 NV27 CD040 BC16 {cam=MQ019 vai=NV27 fx=KX012@NV27}
+NV27 CD040 BC16: Sao im thế nhỉ? {cam=MQ007}
+
+CANH BC27 {nhac=NH026}
+V NV27 0 -3.4 0 CD028 BC13
+NV07 CD094 BC38: Dọc, có ta! {cam=MQ016 vai=NV27 fx=KX051@0,-3.4,.03 sfx=SFX042:.9}
+NV27 CD010 BC04: Thì ta, sang ngang! {cam=MQ033 sfx=SFX107:.6>.4}
+NV12 CD094 BC38: Ngang, có ta! {cam=MQ002 vai=NV27 fx=KX016@0,-3.4,.03 sfx=SFX042:.9}
+NV27 CD054 BC43: Ối! Hết cả hai đường! {cam=MQ021 fx=KX011@NV27 sfx=SFX102:.7>.1}
+
+CANH BC27 {nhac=NH029}
+V NV07 -1.2 -3.0 .5 CD023 BC22
+V NV27 0 -3.6 0 CD105 BC10
+V NV12 1.2 -3.0 -.5 CD023 BC22
+NV07 CD030 BC22: Bắt được rồi! {cam=MQ014 sfx=SFX085:.8>.5}
+NV27 CD105 BC21: Khoan! Khoan đã! Hai anh, có đọc cáo thị chưa? {cam=MQ019}
+NV12 CD042 BC16: Cáo thị gì? {cam=MQ014}
+
+CANH BC27 {nhac=NH019}
+V NV12 -.8 -3.4 .4 CD094 BC22
+V NV01 .9 -3.4 -.4 CD044 BC03
+NV12 CD094 BC22: Hai Xe, chia hai đường. Đối thủ, hết chỗ đứng! {vai=NV12+NV01}
+NV01 CD095 BC04: Nên trên bàn cờ, đừng bao giờ để hai Xe, đứng ngắm lưng nhau! {cam=MQ014}
+NV27 CD021 BC58: Bài học hay lắm. Giờ, thả tôi ra được chưa? {cam=MQ019 vai=NV12+NV01 sfx=SFX086:.8>1.6}
+
+CANH BC27 {nhac=NH020}
+V NV18 -.8 -3.4 .4 CD099 BC41
+V NV07 .9 -3.4 -.4 CD021 BC16
+NV18 CD099 BC41: Hội chợ đêm nay, có thi bắt trộm. Khăn đỏ, là cờ xuất phát. {vai=NV18+NV07}
+NV07 CD028 BC13: Thế hắn, không phải là trộm? {cam=MQ019}
+NV18 CD032 BC36: Dạ, hắn là diễn viên. Tôi thuê. Mà tôi, quên mất. {cam=MQ014 sfx=SFX086:.9>2.2}
+
+CANH BC27 {nhac=NH010}
+V NV27 0 -3.4 0 CD085 BC22
+V NV39 1.5 -2.7 -.5 CD020 BC23
+NV39 CD042 BC23: Chú ơi, chạy trốn giỏi thế, chú học ở đâu ạ? {cam=MQ002 vai=NV27}
+NV27 CD085 BC22: Chú học ở nhà. Vợ chú, còn nhanh hơn cả hai Xe! {cam=MQ014 sfx=SFX086:.9>1.8}
+
+CANH BC27 {nhac=NH005}
+V NV27 -.8 -3.4 .4 CD055 BC58
+V NV18 .9 -3.4 -.4 CD058 BC41
+NV27 CD095 BC58: Thuê ta chạy, một nén hương. Ta chạy, suốt cả đêm! {vai=NV27+NV18}
+NV27 CD031 BC57: Thêm giờ, tính gấp ba! {cam=MQ014}
+NV18 CD028 BC13: Ngài là trộm giả, mà lấy tiền, như trộm thật! {cam=MQ019 sfx=SFX086:.9>2}
+
+CANH BC27 {nhac=NH029}
+V NV07 -.8 -3.4 .4 CD100 BC47
+V NV12 .9 -3.4 -.4 CD100 BC47
+NV07 CD094 BC22: Vậy là chúng ta, thắng cuộc thi! {vai=NV07+NV12}
+NV12 CD042 BC57: Giải nhất, là gì? {cam=MQ019}
+NV18 CD060 BC02: Một cỗ xe đẩy hàng, còn mới tinh ạ! {cam=MQ014 vai=NV07+NV12}
+NV07 CD041 BC35: Chúng ta, là xe. Mà được thưởng, thêm xe? {cam=MQ007 sfx=SFX086:.9>1.8}
+
+CANH BC27 {nhac=NH010}
+V NV01 -.8 -3.4 .4 CD066 BC23
+V NV12 .9 -3.4 -.4 CD021 BC02
+NV01 CD066 BC23: Hai chú không lấy, thì cho con! Con đẩy bánh bao, đi bán! {vai=NV01+NV12}
+NV12 CD044 BC02: Cho cháu đấy. Công cháu, nghĩ ra cái ngã tư! {cam=MQ014 sfx=SFX086:.4>2}
+
+CANH BC27 {nhac=NH026}
+V NV18 -.8 -3.4 .4 CD040 BC13
+V NV01 .9 -3.4 -.4 CD066 BC02
+NV18 CD040 BC13: Ơ, còn cái hòm tiền, bán vé hội chợ, đâu rồi? {vai=NV18+NV01}
+NV01 CD042 BC41: Lúc nãy, có một người đi dép, vừa vác đi ạ. {cam=MQ019}
+NV18 CD028 BC43: Diễn viên của tôi! {cam=MQ021 fx=KX011@NV18 sfx=SFX102:.6>.2}
+NV27 CD021 BC04: Diễn, thì phải diễn cho trót! {cam=MQ002 vai=NV18+NV01 sfx=SFX086:.9>1.4}
+- 2.0 NV18 CD018 BC07 {cam=MQ033 vai=NV18 sfx=SFX007:.8}

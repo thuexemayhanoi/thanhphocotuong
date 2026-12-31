@@ -1,0 +1,173 @@
+TAP CT48 | Hai Xe nhường nhau
+TIEUDE Hai chiến xa nhường nhau tới mức mạng nhện giăng đầy bánh! | Tiểu Tốt Giang Hồ Tập 48 #Shorts
+MOTA Xe cờ tướng không vượt được qua quân cùng phe, nhưng Xe có một tài mà Tốt không có: được đi lùi. Hai chiến xa gặp nhau trong hẻm độc đạo, cúi chào nhường nhau tới tối mà quên mất mình biết lùi.
+THE cờ tướng, luật cờ tướng, quân xe cờ tướng, xe được đi lùi, quân cùng phe không ăn nhau, xe đi thẳng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA NHƯỜNG NHAU ĐẾN MỌC RÊU! {canh=1 t=2.0}
+
+CANH BC40 {nhac=NH026}
+V NV07 -.8 -3.4 .4 CD032 BC02
+V NV12 .9 -3.4 -.4 CD032 BC02
+NV07 CD032 BC02: Mời anh đi trước ạ. {vai=NV07+NV12}
+NV12 CD032 BC02: Không, mời anh đi trước ạ. {cam=MQ019}
+KE: Câu này, họ nói, từ sáng. Lúc này, nhện đã giăng tơ, kín cả bánh xe. {cam=MQ035 vai=NV07+NV12 sfx=SFX021:.6}
+
+CANH BC79 {nhac=NH020}
+V NV18 0 -3.4 0 CD099 BC01
+KE: Hôm ấy, là ngày đầu tiên, của tháng hoà bình. {cam=MQ036 vai=NV18 sfx=SFX080:.6}
+NV18 CD099 BC01: Loa loa loa! Trong tháng này, hai nước, coi nhau như quân nhà! {cam=MQ014}
+NV18 CD099 BC38: Mà quân nhà, thì không ăn nhau. Gặp nhau, phải lịch sự! {cam=MQ019}
+
+CANH BC40 {nhac=NH024}
+V NV07 0 -3.6 0 CD004 BC38
+KE: Xe Đỏ, chạy vào hẻm, từ phía nam. {cam=MQ030 vai=NV07 sfx=SFX042:.8}
+NV07 CD004 BC22: Hẻm này thẳng! Hợp với ta! {cam=MQ014 fx=KX051@0,-3.4,.03}
+KE: Xe Đen, chạy vào hẻm, từ phía bắc. {cam=MQ035 vai=NV07 sfx=SFX042:.9}
+- 1.0 NV07 CD038 BC43 {cam=MQ034 vai=NV07 sfx=SFX044:.9 rung=.12,.1}
+
+CANH BC40 {nhac=NH013}
+V NV07 -.8 -3.4 .4 CD094 BC40
+V NV12 .9 -3.4 -.4 CD094 BC40
+NV07 CD094 BC40: Ngày thường, là ta ăn anh rồi! {vai=NV07+NV12}
+NV12 CD094 BC40: Ngày thường, là ta ăn anh trước! {cam=MQ014}
+- .9 NV07 CD021 BC31 {cam=MQ006 vai=NV07}
+NV07 CD032 BC52: Nhưng hôm nay, là quân nhà. Mời anh! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC40 {nhac=NH010}
+V NV07 -.8 -3.4 .4 CD032 BC02
+V NV12 .9 -3.4 -.4 CD032 BC02
+NV12 CD032 BC02: Anh có việc gấp, mời anh trước! {vai=NV12+NV07}
+NV07 CD032 BC02: Việc tôi không gấp. Anh, mới gấp! {cam=MQ019}
+NV12 CD032 BC49: Tôi mà gấp, thì đã lo gì, tới giờ này! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC40 {nhac=NH013}
+V NV12 -.8 -3.4 .4 CD042 BC41
+V NV07 .9 -3.4 -.4 CD042 BC41
+NV12 CD042 BC41: Mà, nếu tôi đi trước, thì tôi đi, qua chỗ nào? {vai=NV12+NV07}
+NV07 CD040 BC41: Qua chỗ tôi. {cam=MQ019}
+NV12 CD104 BC56: Chỗ anh, thì có anh. Xe, đâu có nhảy qua đầu nhau được! {cam=MQ014 fx=KX096@0,-3.2,.03}
+NV07 CD041 BC02: Vậy nên, tôi mới mời! {cam=MQ007 sfx=SFX086:.7>.8}
+
+CANH BC40 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD068 BC08
+V NV07 .9 -3.4 -.4 CD032 BC02
+KE: Tới trưa, hẻm, bắt đầu tắc. {cam=MQ028 vai=NV44+NV07}
+NV44 CD050 BC07: Hai ông kia! Tránh ra, cho tôi gánh rau! {vai=NV44+NV07}
+NV07 CD032 BC41: Bà thông cảm. Chúng tôi, đang lịch sự ạ. {cam=MQ014}
+NV44 CD030 BC40: Lịch sự kiểu gì, mà rau tôi héo hết rồi! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC40 {nhac=NH027}
+V NV12 -.8 -3.4 .4 CD042 BC59
+V NV07 .9 -3.4 -.4 CD021 BC16
+NV12 CD042 BC59: Hay là, anh nép sát vào tường? {vai=NV12+NV07}
+NV07 CD010 BC39: Tôi đang nép đây! Bánh xe, dính cả vào tường rồi! {cam=MQ014 sfx=SFX043:.8}
+NV12 CD040 BC41: Vẫn còn thiếu, đúng một cái xe nữa! {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC40 {nhac=NH010}
+V NV30 -.8 -3.4 .4 CD013 BC42
+V NV23 .9 -3.2 -.4 CD098 BC15
+NV30 CD013 BC42: Tôi giao cái giường cưới! Tối nay, người ta động phòng rồi! {vai=NV30+NV23}
+NV23 CD098 BC15: Còn bánh của tôi, từ nóng, thành nguội. Từ nguội, sắp thành đá! {cam=MQ019}
+NV30 CD035 BC24: Thôi, cô bán luôn ở đây đi. Tôi lấy hai cái! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC40 {nhac=NH009}
+V NV34 0 -3.4 0 CD078 BC57
+KE: Quá trưa, trong hẻm, mọc lên một cái chợ. {cam=MQ036 vai=NV34 sfx=SFX084:.7}
+NV34 CD078 BC57: Chỗ đứng xem hai xe lịch sự đây! Ba đồng một chỗ! {cam=MQ014}
+NV44 CD050 BC02: Rau héo, bán rẻ đây! {cam=MQ002 vai=NV34 sfx=SFX086:.7>1.2}
+
+CANH BC40 {nhac=NH027}
+V NV07 -.8 -3.4 .4 CD045 BC52
+V NV12 .9 -3.4 -.4 CD045 BC52
+NV07 CD045 BC52: Anh có mỏi lưng không? {vai=NV07+NV12}
+NV12 CD032 BC52: Không ạ. Cúi chào, là môn thể thao, tôi thích nhất! {cam=MQ019}
+NV07 CD048 BC42: Tôi cũng thế. Tôi, cúi được, tới mai! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC40 {nhac=NH014 troi=hoang_hon}
+V NV39 -.7 -3.2 .3 CD040 BC12
+V NV07 .9 -3.4 -.4 CD032 BC19
+KE: Chiều xuống. {cam=MQ035 vai=NV39+NV07 sfx=SFX020:.6}
+NV39 CD040 BC12: Chú Xe ơi. Có con nhện, đang làm nhà, ở bánh xe chú! {vai=NV39+NV07}
+NV07 CD049 BC15: Suỵt. Nó xây sắp xong rồi. Đừng làm nó giật mình! {cam=MQ014 sfx=SFX086:.8>2}
+
+CANH BC79 {nhac=NH017 troi=hoang_hon}
+V NV09 -.8 -3.4 .4 CD042 BC16
+V NV10 .9 -3.4 -.4 CD099 BC15
+NV09 CD042 BC16: Xe Đen của ta, đi mua dưa, từ sáng. Sao chưa về? {vai=NV09+NV10}
+NV10 CD099 BC15: Bẩm, đang bận, nhường đường ạ. {cam=MQ019}
+NV09 CD028 BC12: Hoà bình kiểu này, thì ta, chết đói! {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC40 {nhac=NH019 troi=hoang_hon}
+V NV01 -.8 -3.4 .4 CD013 BC16
+V NV07 .9 -3.4 -.4 CD032 BC42
+NV01 CD042 BC16: Chú Xe, sao chú, đứng ở đây từ sáng? {vai=NV01+NV07}
+NV07 CD041 BC42: Tiến, thì có người. Rẽ, thì có tường. {cam=MQ014}
+NV01 CD042 BC41: Thế còn, đằng sau? {cam=MQ019}
+- 1.2 NV07 CD052 BC31 {cam=MQ006 vai=NV07 fx=KX083@NV07}
+NV07 CD042 BC41: Đằng sau, thì sao? {cam=MQ007}
+
+CANH BC40 {nhac=NH019 troi=hoang_hon}
+V NV01 -.8 -3.4 .4 CD054 BC58
+V NV07 .9 -3.4 -.4 CD028 BC13
+NV01 CD054 BC58: Con là Tốt, cả đời không được lùi. Còn chú, chú lùi được mà! {vai=NV01+NV07}
+NV07 CD028 BC59: Ta, lùi được? {cam=MQ021 fx=KX011@NV07}
+NV01 CD095 BC01: Xe đi tới, đi lui, sang trái, sang phải, bao xa cũng được! {cam=MQ014 fx=KX018@.9,-3.4,.03}
+NV07 CD057 BC42: Ta, quên mất. {cam=MQ019 sfx=SFX086:.9>.8}
+
+CANH BC40 {nhac=NH027 troi=hoang_hon}
+V NV01 -.8 -3.4 .4 CD026 BC10
+V NV12 .9 -3.4 -.4 CD043 BC36
+NV01 CD042 BC16: Còn chú Xe Đen? Chú cũng quên ạ? {vai=NV01+NV12}
+NV12 CD043 BC36: Ta nhớ. Nhưng ta sợ, lùi trước, là mất lịch sự. {cam=MQ014}
+NV01 CD026 BC10: Trời ơi! Có được phép lùi, mà lại để dành! {cam=MQ019 sfx=SFX086:.8>2}
+
+CANH BC40 {nhac=NH026 troi=hoang_hon}
+V NV07 -.8 -3.4 .4 CD032 BC02
+V NV12 .9 -3.4 -.4 CD032 BC02
+NV07 CD032 BC02: Vậy, để tôi lùi trước ạ! {vai=NV07+NV12}
+NV12 CD032 BC02: Không, để tôi lùi trước ạ! {cam=MQ019}
+NV07 CD032 BC49: Anh lùi, thì tôi áy náy!
+NV01 CD050 BC07: Một chú lùi thôi! Bốc thăm đi! {cam=MQ021 vai=NV07+NV12 sfx=SFX086:.9>1.4}
+
+CANH BC40 {nhac=NH029 troi=hoang_hon}
+V NV07 0 -3.4 0 CD072 BC38
+KE: Xe Đỏ, bốc được que ngắn. {cam=MQ036 vai=NV07}
+NV07 CD072 BC38: Lùi đây! Tránh ra, tránh ra! {cam=MQ033 sfx=SFX043:.8 fx=KX024@NV07.chest}
+NV07 CD021 BC44: Ra khỏi hẻm rồi! Mời anh đi! {cam=MQ014 sfx=SFX085:.6>1}
+
+CANH BC40 {nhac=NH026 troi=dem}
+V NV07 -.8 -3.4 .4 CD031 BC02
+V NV12 .9 -3.4 -.4 CD032 BC45
+NV12 CD032 BC45: Anh lịch sự quá. Tôi mà đi luôn, thì còn ra gì nữa! {vai=NV12+NV07}
+NV12 CD072 BC02: Vậy nên, tôi cũng xin lùi! {cam=MQ033 sfx=SFX043:.8}
+NV07 CD028 BC13: Ơ! Anh lùi làm gì? Đường trống rồi mà! {cam=MQ019 sfx=SFX086:.9>1.8}
+
+CANH BC40 {nhac=NH013 troi=dem}
+V NV44 -.8 -3.2 .4 CD054 BC58
+V NV01 .9 -3.4 -.4 CD041 BC35
+KE: Cả hai, lùi về đúng chỗ xuất phát. Cách nhau, một con hẻm trống. {cam=MQ035 vai=NV44+NV01}
+NV44 CD042 BC16: Thế từ sáng tới giờ, hai ông ấy, đi được mấy bước? {vai=NV44+NV01}
+NV01 CD095 BC01: Không bước nào ạ. Nhưng, chào nhau, được tám trăm lần! {cam=MQ014 sfx=SFX086:.9>2.6}
+
+CANH BC40 {nhac=NH010 troi=dem}
+V NV34 -.8 -3.4 .4 CD026 BC10
+V NV30 .9 -3.4 -.4 CD013 BC44
+NV30 CD013 BC44: Hẻm thông rồi! Tôi đi giao giường đây! {vai=NV30+NV34}
+NV34 CD026 BC10: Đừng thông! Tôi vừa thuê, cả hẻm này, mở chợ! {cam=MQ014 sfx=SFX086:.8>1.8}
+
+CANH BC13 {nhac=NH017 troi=binh_minh}
+V NV19 -.8 -3.4 .4 CD022 BC07
+V NV07 .9 -3.4 -.4 CD032 BC52
+KE: Sáng hôm sau, ở doanh trại. {cam=MQ036 vai=NV19+NV07}
+NV19 CD030 BC07: Lá thư khẩn, ngươi giao tới đâu rồi? {vai=NV19+NV07}
+NV07 CD099 BC36: Bẩm, chưa giao ạ. Để thần đọc: Gửi Xe Đen, hôm nay, xin đừng vào hẻm. {cam=MQ019}
+- 1.0 NV19 CD021 BC31 {cam=MQ006 vai=NV19 fx=KX083@NV19}
+NV19 CD054 BC58: Đi ngay! Giao cho kịp! {cam=MQ014 sfx=SFX086:.9>.8}
+
+CANH BC40 {nhac=NH026 troi=ngay}
+V NV07 -.8 -3.4 .4 CD032 BC02
+V NV12 .9 -3.4 -.4 CD032 BC02
+NV12 CD032 BC02: Ơ, chào anh! Mời anh đi trước! {vai=NV12+NV07}
+NV07 CD032 BC02: Không, mời anh ạ! {cam=MQ019}
+NV01 CD050 BC43: Lùi đi! Hai chú, lùi đi! {cam=MQ014 vai=NV07+NV12 sfx=SFX086:.9>1}
+- 2.2 NV07 CD032 BC52 {cam=MQ005 vai=NV07+NV12}

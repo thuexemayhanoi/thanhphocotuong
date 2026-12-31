@@ -1,0 +1,171 @@
+TAP CT42 | Bóng Tượng qua sông
+TIEUDE Lính gác bắt giữ một cái bóng vì tội qua sông! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 42 #Shorts
+MOTA Tượng cờ tướng không bao giờ được qua sông. Nhưng chiều tà, cái bóng của Tượng lại đổ dài sang tận bờ bên kia, và quan gác sông thì quyết thu bằng được phí vượt biên của cái bóng ấy.
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, tượng không qua sông, sở hà hán giới, tượng đi chéo hai bước, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA BẮT GIAM CÁI BÓNG! {canh=1 t=2.0}
+
+CANH BC57 {nhac=NH026 troi=hoang_hon}
+V NV16 -.8 -3.4 .4 CD050 BC07
+V NV06 .9 -3.4 -.4 CD028 BC13
+NV16 CD050 BC07: Đứng lại! Vượt biên trái phép! {cam=MQ014 vai=NV16+NV06 sfx=SFX079:.6}
+NV06 CD028 BC13: Ta vẫn đứng ở nhà mà! {cam=MQ019}
+NV16 CD030 BC40: Ta không bắt ông. Ta bắt, cái bóng của ông! {cam=MQ007 sfx=SFX086:.7>2.4}
+
+CANH BC04 {nhac=NH028 troi=hoang_hon}
+V NV06 0 -5.0 0 CD021 BC53
+KE: Chiều nào cũng thế. Mặt trời xuống thấp, bóng Tượng, lại dài ra. {cam=MQ036 vai=NV06 sfx=SFX091:.5}
+NV06 CD021 BC53: Ta không được qua sông. Nhưng ngắm, thì ai cấm. {cam=MQ014}
+KE: Bóng dài qua bến. Dài qua thuyền. Rồi, dài sang tận bờ bên kia. {cam=MQ016 vai=NV06}
+
+CANH BC57 {nhac=NH019 troi=hoang_hon}
+V NV16 -.8 -3.4 .4 CD099 BC56
+V NV14 .9 -3.4 -.4 CD014 BC41
+NV14 CD014 BC41: Bẩm quan, có cái gì đen thui, bò sang sông! {vai=NV14+NV16}
+NV16 CD040 BC56: To bằng này, có vòi, có ngà. Là voi! {cam=MQ019}
+NV14 CD042 BC16: Nhưng nó, dẹt lép ạ!
+NV16 CD094 BC22: Voi dẹt, thì vẫn là voi! Phạt! {cam=MQ014 sfx=SFX120:.7>1.6}
+
+CANH BC57 {nhac=NH005 troi=hoang_hon}
+V NV16 -.8 -3.4 .4 CD099 BC57
+V NV06 .9 -3.4 -.4 CD042 BC41
+NV16 CD099 BC57: Phí qua sông, mười lạng. Phạt không khai báo, mười lạng nữa! {vai=NV16+NV06}
+NV06 CD022 BC08: Chân ta, chưa ướt một ngón! {cam=MQ014}
+NV16 CD075 BC48: Bóng, là của ông. Ông đi đâu, nó đi đấy. Vậy, nó đi đâu, là ông đi đấy! {cam=MQ019}
+NV06 CD042 BC42: Nghe, cũng có lý. Mà sao, tức thế! {cam=MQ007 sfx=SFX086:.7>1.8}
+
+CANH BC04 {nhac=NH013 troi=hoang_hon}
+V NV06 0 -5.0 0 CD042 BC59
+NV06 CD042 BC59: Đơn giản! Ta nhảy lùi lại, thì bóng, cũng lùi theo! {cam=MQ014 fx=KX043@NV06}
+- 1.2 NV06 CD037 BC38 {cam=MQ033 vai=NV06 sfx=SFX107:.6 rung=.12,.9}
+NV06 CD040 BC13: Ơ, sao nó, lại dài hơn? {cam=MQ019 sfx=SFX086:.7>1.2}
+KE: Mặt trời, có chờ ai đâu. {cam=MQ035 vai=NV06}
+
+CANH BC57 {nhac=NH019 troi=hoang_hon}
+V NV14 -.8 -3.4 .4 CD042 BC16
+V NV12 .9 -3.4 -.4 CD022 BC38
+NV14 CD042 BC16: Xe Đen này, bóng, thì có ăn được quân không? {vai=NV14+NV12}
+NV12 CD094 BC22: Để ta tông thử! {cam=MQ014}
+- 1.1 NV12 CD038 BC42 {cam=MQ034 vai=NV12 sfx=SFX109:.8>.2 rung=.12,.1}
+NV12 CD036 BC21: Nó né giỏi lắm. Ta tông, trúng cái cột! {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC57 {nhac=NH010 troi=hoang_hon}
+V NV14 -.8 -3.4 .4 CD018 BC38
+V NV16 .9 -3.4 -.4 CD030 BC07
+NV16 CD030 BC07: Bắt lấy nó! Trói lại! {vai=NV16+NV14}
+NV14 CD051 BC41: Bẩm, thần trói rồi. Mà dây thừng, nằm dưới đất! {cam=MQ014}
+NV16 CD050 BC07: Thì giẫm lên! Giẫm lên đầu nó! {cam=MQ019}
+NV14 CD101 BC38: Thần đang giẫm đây! Nó, không kêu ạ! {cam=MQ033 sfx=SFX086:.8>1.6}
+
+CANH BC04 {nhac=NH010 troi=hoang_hon}
+V NV01 -.8 -5.0 .4 CD021 BC16
+V NV06 .9 -5.0 -.4 CD037 BC42
+NV01 CD042 BC16: Bác Tượng, bác nhảy múa à? {vai=NV01+NV06}
+NV06 CD037 BC42: Ta đang né! Nhảy chéo bên này, nhảy chéo bên kia! {cam=MQ014 rung=.1,.6}
+NV01 CD042 BC41: Bóng bác, cũng nhảy theo kìa. Trông, vui hơn bác! {cam=MQ019 sfx=SFX086:.7>1.8}
+
+CANH BC13 {nhac=NH013 troi=hoang_hon}
+V NV19 -.8 -3.4 .4 CD042 BC56
+V NV06 .9 -3.4 -.4 CD102 BC58
+NV06 CD102 BC58: Tướng quân, họ đòi giam, cái bóng của tôi! {vai=NV06+NV19}
+NV19 CD042 BC16: Giam bóng, thì ngươi có bị giam theo không? {cam=MQ014}
+NV06 CD028 BC41: Tôi không biết. Nó đi đâu, tôi phải đứng đấy mà! {cam=MQ019 sfx=SFX086:.7>2}
+
+CANH BC12 {nhac=NH017}
+V NV17 -.8 -3.0 .4 CD056 BC38
+V NV16 .9 -3.0 -.4 CD030 BC47
+KE: Vụ án, được đưa lên công đường, ngay trong chiều. {cam=MQ036 vai=NV17+NV16 sfx=SFX058:.8}
+NV17 CD056 BC38: Bị cáo, bước vào! {vai=NV17+NV16}
+NV16 CD041 BC41: Bẩm, trong nhà không có nắng. Nên, nó chưa vào được ạ. {cam=MQ019 sfx=SFX086:.8>1.6}
+
+CANH BC12 {nhac=NH013}
+V NV17 -.8 -3.0 .4 CD042 BC56
+V NV06 .9 -3.0 -.4 CD032 BC58
+NV17 CD042 BC56: Ông Tượng. Luật thứ nhất của Tượng, là gì? {vai=NV17+NV06}
+NV06 CD094 BC38: Đi chéo hai bước. Và không bao giờ, được qua sông! {cam=MQ014}
+NV17 CD042 BC16: Thế, sao bóng ông lại qua? {cam=MQ019}
+NV06 CD041 BC41: Tại nó, chưa học luật ạ! {cam=MQ007 sfx=SFX086:.8>1}
+
+CANH BC12 {nhac=NH019}
+V NV01 -.8 -3.0 .4 CD095 BC56
+V NV16 .9 -3.0 -.4 CD023 BC47
+NV01 CD095 BC56: Bẩm quan, con xin hỏi. Qua sông, là để làm gì? {vai=NV01+NV16}
+NV16 CD094 BC47: Để đánh! Để bắt quân! {cam=MQ014}
+NV01 CD042 BC48: Vậy, cái bóng ấy, bắt được ai chưa ạ? {cam=MQ019}
+NV16 CD095 BC41: Có. Nó, che mất nắng, sào quần áo nhà ta! {cam=MQ007 sfx=SFX086:.8>1.4}
+
+CANH BC12 {nhac=NH017}
+V NV17 0 -3.0 0 CD056 BC01
+NV17 CD042 BC56: Toà phán. Bóng phải nộp phí. Nhưng phải tận tay, thu từ cái bóng! {cam=MQ014}
+NV17 CD056 BC38: Thu xong trước lúc mặt trời lặn. Bãi đường! {cam=MQ019 sfx=SFX058:1>2.8}
+
+CANH BC57 {nhac=NH024 troi=hoang_hon}
+V NV16 0 -3.4 0 CD004 BC43
+KE: Quan thuế, chạy đua với mặt trời. {cam=MQ030 vai=NV16 sfx=SFX007:.8}
+NV16 CD050 BC43: Cái bóng kia! Nộp tiền mau! {cam=MQ014}
+NV16 CD051 BC58: Đưa tay đây! Sao tay ngươi, nằm bẹp dưới đất thế! {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC04 {nhac=NH013 troi=hoang_hon}
+V NV01 -.8 -5.0 .4 CD049 BC48
+V NV06 .9 -5.0 -.4 CD021 BC15
+NV01 CD049 BC48: Bác cứ đứng yên. Chờ thêm, một nén hương nữa thôi. {vai=NV01+NV06}
+NV06 CD042 BC41: Chờ gì? Bóng ta, càng lúc càng dài kìa! {cam=MQ014}
+NV01 CD085 BC22: Dài nhất, là lúc sắp hết. Quan tham, cũng y như thế! {cam=MQ019 sfx=SFX086:.7>2.4}
+
+CANH BC57 {nhac=NH014 troi=dem}
+V NV16 0 -3.4 0 CD040 BC13
+KE: Rồi mặt trời lặn. {cam=MQ035 vai=NV16 sfx=SFX107:.7 fx=KX035@0,-3,.8}
+NV16 CD040 BC43: Bị cáo đâu? Tang vật đâu? Vừa ở đây mà! {cam=MQ014}
+NV14 CD021 BC31: Bẩm, nó tan ca rồi ạ. {cam=MQ002 vai=NV16 sfx=SFX086:.8>.8}
+
+CANH BC04 {nhac=NH028 troi=dem}
+V NV06 -.8 -5.0 .4 CD044 BC03
+V NV01 .9 -5.0 -.4 CD021 BC02
+NV06 CD044 BC03: Thoát rồi! Tối om, thế là, ta vô tội! {vai=NV06+NV01}
+NV01 CD042 BC15: Nhưng mai, mặt trời lại mọc, bác ạ. {cam=MQ019}
+NV06 CD041 BC02: Mai mọc bên kia. Bóng ta, đổ về phía nhà ta! {cam=MQ014 sfx=SFX086:.5>1.8}
+
+CANH BC57 {nhac=NH026 troi=binh_minh}
+V NV16 -.8 -3.4 .4 CD092 BC20
+V NV14 .9 -3.4 -.4 CD014 BC16
+KE: Sáng hôm sau, mặt trời, mọc từ phía bên kia. {cam=MQ036 vai=NV16+NV14 sfx=SFX096:.5}
+NV16 CD092 BC20: Đêm qua, ta mất ngủ. Mất, hai mươi lạng! {vai=NV16+NV14}
+NV14 CD030 BC12: Bẩm quan. Có cái bóng, đội mũ quan, đang bò sang sông! {cam=MQ019 fx=KX011@NV14 sfx=SFX102:.6>.2}
+
+CANH BC04 {nhac=NH005 troi=binh_minh}
+V NV06 -.8 -5.0 .4 CD099 BC22
+V NV16 .9 -5.0 -.4 CD028 BC13
+NV06 CD050 BC22: Đứng lại! Bóng ai, sang đất Đỏ, mà không khai báo? {vai=NV06+NV16}
+NV16 CD028 BC13: Ơ, bóng của ta! {cam=MQ019}
+NV06 CD095 BC57: Phí, mười lạng. Phạt, mười lạng. Luật của ông đấy! {cam=MQ014 sfx=SFX086:.9>2.2}
+
+CANH BC04 {nhac=NH027 troi=binh_minh}
+V NV16 0 -5.0 0 CD037 BC43
+NV16 CD037 BC43: Lùi! Bóng ơi, lùi lại! {cam=MQ014 rung=.1,.5}
+- 1.0 NV16 CD010 BC39 {cam=MQ033 vai=NV16 sfx=SFX107:.6}
+NV16 CD045 BC10: Sao nó, không nghe lời ta gì cả! {cam=MQ019}
+NV01 CD021 BC04: Chờ tới trưa ạ. Trưa, thì bóng nào cũng về nhà! {cam=MQ002 vai=NV16 sfx=SFX086:.7>2}
+
+CANH BC04 {nhac=NH005 troi=binh_minh}
+V NV16 -.8 -5.0 .4 CD058 BC09
+V NV06 .9 -5.0 -.4 CD044 BC60
+NV16 CD058 BC09: Hai mươi lạng. Đủ chưa? {vai=NV16+NV06 sfx=SFX054:.8>.5}
+NV06 CD095 BC48: Còn thiếu. Cái mũ của ông, cũng có bóng! {cam=MQ014 sfx=SFX086:.9>1.6}
+NV16 CD054 BC10: Biết thế, ta, thành lập thuế ban đêm! {cam=MQ019}
+
+CANH BC12 {nhac=NH017}
+V NV17 -.8 -3.0 .4 CD056 BC16
+V NV06 .9 -3.0 -.4 CD032 BC02
+KE: Vụ án thứ hai, xử còn nhanh hơn. {cam=MQ036 vai=NV17+NV06 sfx=SFX058:.8}
+NV17 CD056 BC38: Quân cờ đứng ở điểm nào, thì tính ở điểm ấy. Bóng, không phải là quân! {vai=NV17+NV06}
+NV06 CD028 BC58: Sao hôm qua, toà không nói thế ạ? {cam=MQ019}
+NV17 CD043 BC36: Hôm qua, bóng của ta, chưa bị phạt. {cam=MQ014 sfx=SFX086:.9>1.6}
+
+CANH BC57 {nhac=NH029 troi=binh_minh}
+V NV14 0 -3.4 0 CD014 BC22
+V NV01 1.6 -2.7 -.5 CD021 BC16
+NV14 CD014 BC22: Từ nay, lính gác, không được đứng quay lưng ra nắng. {cam=MQ014}
+NV01 CD030 BC31: Anh ơi. Bóng của anh, cũng đang ở bên này đấy! {cam=MQ019}
+- 1.0 NV14 CD021 BC31 {cam=MQ006 vai=NV14 fx=KX083@NV14 sfx=SFX086:.8>.4}
+NV14 CD005 BC43: Trưa ơi, tới nhanh lên! {cam=MQ033 sfx=SFX007:.8}
+- 2.0 NV01 CD025 BC03 {cam=MQ005 vai=NV01}

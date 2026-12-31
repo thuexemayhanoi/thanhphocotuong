@@ -1,0 +1,168 @@
+TAP CT41 | Bảy địa chỉ của bác đưa thư
+TIEUDE Bác đưa thư chỉ tới được đúng 7 địa chỉ cả đời! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 41 #Shorts
+MOTA Tượng cờ tướng đi chéo hai bước và không được qua sông, nên cả đời chỉ đứng được ở đúng bảy điểm bên sân nhà. Tượng Đỏ nhận việc đưa thư, và lá thư khó nhất lại gửi cho nhà ngay sát bên.
+THE cờ tướng, luật cờ tướng, quân tượng cờ tướng, tượng không qua sông, bảy điểm của tượng, tượng đi chéo hai bước, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA ĐƯA THƯ KIỂU VOI! {canh=1 t=2.0}
+
+CANH BC21 {nhac=NH026}
+V NV06 0 -3.6 0 CD005 BC43
+NV06 CD005 BC43: Tránh ra! Thư đè chết ta rồi! {cam=MQ014 fx=KX093@NV06.chest sfx=SFX116:.8}
+- 1.0 NV06 CD038 BC42 {cam=MQ034 vai=NV06 sfx=SFX109:.9>.2 rung=.2,.1}
+NV06 CD102 BC10: Ba trăm lá. Mà ta, chỉ giao được, có bảy nhà! {cam=MQ019 fx=KX093@0,-3.4,.4}
+KE: Bác đưa thư to nhất thành. Và cũng, kén nhà nhất thành. {cam=MQ035 vai=NV06 sfx=SFX086:.5>3}
+
+CANH BC16 {nhac=NH009}
+V NV15 -.8 -3.3 .4 CD099 BC01
+V NV06 .9 -3.4 -.4 CD021 BC23
+KE: Ba hôm trước, bưu cục, tuyển người. {cam=MQ036 vai=NV15+NV06}
+NV15 CD099 BC01: Yêu cầu: chân khoẻ, lưng khoẻ, không sợ chó. {vai=NV15+NV06}
+NV06 CD094 BC22: Ta đi một nước, bằng người ta đi hai bước! {cam=MQ014}
+NV15 CD044 BC12: Nhận! Mai đi làm! {cam=MQ019 sfx=SFX120:.8>.3}
+
+CANH BC16 {nhac=NH013}
+V NV15 -.8 -3.3 .4 CD030 BC01
+V NV06 .9 -3.4 -.4 CD099 BC41
+NV15 CD030 BC01: Lá đầu tiên. Nhà bà Hoa, phía trước, ba bước. {vai=NV15+NV06}
+NV06 CD095 BC41: Ba bước à? Ta chỉ đi được, hai bước. Mà lại đi chéo. {cam=MQ019}
+NV15 CD042 BC16: Vậy, đi hai lần?
+NV06 CD104 BC48: Hai lần, thì sang nhà ông Mộc. {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC53 {nhac=NH010}
+V NV30 -.8 -3.2 .4 CD099 BC36
+V NV06 .9 -3.2 -.4 CD021 BC02
+NV30 CD099 BC41: Bà Hoa thân mến. Hôm nay, tôi lại nhớ, nồi cá kho của bà. {vai=NV30+NV06}
+NV30 CD028 BC13: Thư này, đâu phải của tôi! {cam=MQ014}
+NV06 CD041 BC52: Bác cứ đọc hết đi. Người ta viết, cũng mất công! {cam=MQ019 sfx=SFX086:.7>1.6}
+
+CANH BC16 {nhac=NH008}
+V NV23 -.8 -3.2 .4 CD099 BC13
+V NV06 .9 -3.4 -.4 CD021 BC02
+KE: Lá thư thứ hai, cũng đi lạc nốt. {cam=MQ036 vai=NV23+NV06}
+NV23 CD099 BC13: Mời anh nhập ngũ, đúng giờ Dần, ngày mai! Tôi bán bánh bao mà! {vai=NV23+NV06}
+NV06 CD042 BC41: Hay là, trong quân, đang thiếu bánh bao? {cam=MQ014 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH027}
+V NV44 -.8 -3.2 .4 CD022 BC07
+V NV15 .9 -3.3 -.4 CD043 BC41
+NV44 CD022 BC07: Thư của tôi, sao ông thợ mộc đọc! {vai=NV44+NV15}
+NV15 CD032 BC52: Dạ, bác đưa thư, mới vào nghề. {cam=MQ019}
+NV44 CD030 BC40: Giờ, ông Mộc, mang cá kho sang nhà tôi rồi! {cam=MQ014}
+NV15 CD042 BC41: Thế, bà giận hay bà vui ạ?
+NV44 CD043 BC36: Tôi chưa quyết định! {cam=MQ007 sfx=SFX086:.8>1.2}
+
+CANH BC18 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD095 BC48
+V NV06 .9 -3.4 -.4 CD102 BC09
+NV06 CD102 BC09: Tiểu Tốt ơi, sao ta đi mãi, vẫn chỉ gặp, mấy nhà quen? {vai=NV06+NV01}
+NV01 CD104 BC56: Để con vẽ ra. Bác nhảy chéo hai bước. Không được qua sông. {cam=MQ014}
+NV01 CD095 BC48: Hai nhà bờ sông. Hai nhà sát tường. Một nhà ở giữa. Hai nhà sau cùng. {cam=MQ016 fx=KX100@0,-2.6,.03}
+
+CANH BC18 {nhac=NH013}
+V NV06 -.8 -3.4 .4 CD095 BC41
+V NV01 .9 -3.4 -.4 CD021 BC02
+NV06 CD095 BC41: Hai, bốn, năm, bảy. Cả đời ta, có đúng bảy chỗ? {vai=NV06+NV01}
+NV01 CD021 BC02: Vâng. Bảy chỗ, không hơn. {cam=MQ019}
+NV06 CD028 BC59: Hèn gì, ta thấy, thành mình nhỏ thế! {cam=MQ014 sfx=SFX086:.7>1.4}
+
+CANH BC16 {nhac=NH011}
+V NV06 -.8 -3.4 .4 CD042 BC59
+V NV15 .9 -3.3 -.4 CD021 BC16
+NV06 CD042 BC59: Ta có cách! Lập bảy trạm thư! Ai muốn nhận, thì tới trạm! {vai=NV06+NV15 fx=KX043@NV06}
+NV15 CD042 BC16: Vậy là, người nhận thư, phải tự đi bộ? {cam=MQ019}
+NV06 CD060 BC22: Đúng! Tốt cho sức khoẻ! {cam=MQ014 sfx=SFX086:.7>.8}
+
+CANH BC16 {nhac=NH011}
+V NV30 -.8 -3.3 .4 CD079 BC38
+V NV06 .9 -3.4 -.4 CD030 BC02
+KE: Bảy cái hòm thư, dựng xong trong một buổi. {cam=MQ028 vai=NV30+NV06 sfx=SFX051:.6}
+NV30 CD042 BC16: Cái này, sao cao thế? Trẻ con với không tới! {vai=NV30+NV06}
+NV06 CD021 BC02: Vừa tầm mắt ta mà. {cam=MQ014}
+NV30 CD053 BC41: Tầm mắt bác, là nóc nhà tôi! {cam=MQ019 sfx=SFX086:.7>1.2}
+
+CANH BC18 {nhac=NH024}
+V NV06 0 -3.6 0 CD094 BC38
+KE: Từ hôm ấy, bác đưa thư, chạy như bay. {cam=MQ036 vai=NV06 fx=KX024@0,-3.6,.6 sfx=SFX002:.6}
+NV06 CD037 BC03: Trạm một! Trạm hai! Trạm ba! {cam=MQ014 fx=KX018@0,-3.6,.03 rung=.1,.5}
+NV06 CD037 BC23: Trạm bốn, có người, chờ sẵn cả bánh! {cam=MQ019 sfx=SFX059:.6>1.6}
+
+CANH BC04 {nhac=NH012}
+V NV06 -.8 -5.0 .4 CD106 BC41
+V NV28 .9 -5.0 -.4 CD080 BC02
+NV28 CD031 BC02: Bác đưa thư! Có lá nào, sang bờ bên kia không? {vai=NV28+NV06}
+NV06 CD053 BC15: Có một lá. Nhưng tới mép nước, là chân ta khựng lại. {cam=MQ014 sfx=SFX091:.5}
+NV28 CD031 BC02: Đưa đây, tôi chở! Cước, là cho tôi đọc trước! {cam=MQ019}
+NV06 CD028 BC46: Thôi! Cả thành này, ai cũng thích đọc trộm! {cam=MQ007 sfx=SFX086:.7>1.6}
+
+CANH BC16 {nhac=NH005}
+V NV15 -.8 -3.3 .4 CD075 BC60
+V NV06 .9 -3.4 -.4 CD094 BC22
+NV15 CD075 BC60: Ba trăm lá, giao hết sạch! Bác xứng đáng, bằng khen! {vai=NV15+NV06}
+NV06 CD094 BC22: Dễ như ăn mía! {cam=MQ014}
+NV15 CD099 BC56: À, còn đúng một lá. Người nhận, ở ngay bên cạnh. {cam=MQ019 sfx=SFX075:.4>2.4}
+
+CANH BC18 {nhac=NH026}
+V NV14 -.8 -3.4 .4 CD035 BC26
+V NV06 .9 -3.4 -.4 CD106 BC39
+KE: Có hôm, trạm bốn, bỗng vắng thư. {cam=MQ028 vai=NV14+NV06}
+NV06 CD050 BC07: Ai ngồi giữa đường của ta đấy! {vai=NV06+NV14 fx=KX053@NV14}
+NV14 CD035 BC26: Tôi ngồi chờ thư mà! {cam=MQ019}
+NV06 CD054 BC58: Anh ngồi đấy, thì thư, không bao giờ tới! {cam=MQ014 sfx=SFX086:.7>1.6}
+
+CANH BC16 {nhac=NH026}
+V NV06 0 -3.4 0 CD099 BC13
+NV06 CD099 BC13: Ngay bên cạnh? Một bước thôi á? {cam=MQ021 fx=KX011@NV06 sfx=SFX110:.6>1.4}
+- 1.1 NV06 CD010 BC39 {cam=MQ033 vai=NV06 sfx=SFX104:.8>.3}
+NV06 CD054 BC43: Xa hai bước, ta tới. Gần một bước, ta chịu! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC16 {nhac=NH013}
+V NV06 -.8 -3.4 .4 CD042 BC38
+V NV15 .9 -3.3 -.4 CD021 BC16
+NV06 CD042 BC38: Không sao. Ta đi đường vòng. Chéo sang trái, chéo về, chéo sang phải! {vai=NV06+NV15}
+KE: Bác đi vòng, từ sáng, tới tối mịt. {cam=MQ028 vai=NV06+NV15 fx=KX084@NV06.chest sfx=SFX002:.6}
+NV15 CD092 BC20: Bác lại về, đúng chỗ cũ rồi ạ. {cam=MQ019 sfx=SFX086:.8>1.4}
+
+CANH BC16 {nhac=NH001}
+V NV06 -.8 -3.4 .4 CD033 BC37
+V NV01 .9 -3.4 -.4 CD021 BC02
+NV06 CD033 BC37: Tiểu Tốt! Cháu đi, mỗi lần mấy bước? {vai=NV06+NV01}
+NV01 CD021 BC02: Đúng một bước, thẳng phía trước ạ! {cam=MQ014}
+NV06 CD107 BC45: Trời sinh cháu ra, là để đưa lá thư này! {cam=MQ019 fx=KX073@NV01.chest sfx=SFX099:.6}
+
+CANH BC16 {nhac=NH029}
+V NV01 0 -3.4 0 CD002 BC47
+KE: Và thế là, một bước chân, đi vào lịch sử ngành bưu chính. {cam=MQ030 vai=NV01}
+- 1.0 NV01 CD032 BC02 {cam=MQ033 vai=NV01 sfx=SFX001:.9>.2 fx=KX018@0,-3.4,.03}
+NV01 CD050 BC02: Có thư! Có ai ở nhà không ạ? {cam=MQ014 sfx=SFX049:.8>.1}
+
+CANH BC16 {nhac=NH005}
+V NV01 -.8 -3.4 .4 CD021 BC02
+V NV25 .9 -3.3 -.4 CD099 BC57
+NV25 CD099 BC57: Cuối cùng, cũng tới! Thư của tôi, gửi cho ông Tượng! {vai=NV25+NV01}
+NV01 CD042 BC41: Ông gửi, cho ông ấy? Sao lại ghi, nhà ông? {cam=MQ019}
+NV25 CD030 BC04: Ta ghi địa chỉ người gửi. Để ông ấy, biết đường mang tiền sang! {cam=MQ014 sfx=SFX086:.7>2.4}
+
+CANH BC16 {nhac=NH027}
+V NV25 -.8 -3.3 .4 CD031 BC57
+V NV06 .9 -3.4 -.4 CD021 BC52
+NV25 CD095 BC57: Ông Tượng, nợ tôi, hai mươi lạng tiền mía! {vai=NV25+NV06}
+NV06 CD085 BC02: Tôi muốn trả lắm. Ông cứ qua đây mà lấy! {cam=MQ014}
+NV25 CD053 BC41: Tôi trẹo chân. Ông bước sang, một bước thôi! {cam=MQ019}
+NV06 CD041 BC04: Một bước, thì tôi, không biết đi! {cam=MQ007 sfx=SFX086:.9>1.2}
+
+CANH BC16 {nhac=NH010}
+V NV25 -.8 -3.3 .4 CD021 BC16
+V NV06 .9 -3.4 -.4 CD021 BC02
+NV25 CD031 BC57: Vậy ông nhảy hai bước, rồi tôi, bò theo sau! {vai=NV25+NV06}
+- 1.1 NV06 CD037 BC23 {cam=MQ033 vai=NV06 sfx=SFX108:.6 rung=.12,.9}
+NV25 CD028 BC13: Ơ, nhảy qua đầu tôi rồi! {cam=MQ021}
+NV06 CD031 BC03: Tôi sang trạm hai đây! Có thư, thì gửi về đấy nhé! {cam=MQ014 sfx=SFX086:.7>2}
+
+CANH BC16 {nhac=NH005}
+V NV06 -.8 -3.4 .4 CD025 BC03
+V NV01 .9 -3.4 -.4 CD042 BC48
+NV06 CD025 BC03: Hoá ra, luật cờ, cũng có lúc cứu ta! {vai=NV06+NV01}
+NV01 CD095 BC04: Vâng. Nhưng con thì, đi được một bước ạ. {cam=MQ014}
+- .9 NV06 CD021 BC31 {cam=MQ006 vai=NV06 fx=KX083@NV06}
+NV01 CD049 BC04: Tiền giữ bí mật, là hai cái bánh bao! {cam=MQ019 sfx=SFX086:.9>1.4}
+- 2.2 NV06 CD058 BC10 {cam=MQ005 vai=NV06}

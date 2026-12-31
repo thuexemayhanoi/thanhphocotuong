@@ -1,0 +1,106 @@
+{
+ "ma": "CT42_02",
+ "ten": "Bóng Tượng qua sông",
+ "boi_canh": "BC04",
+ "dai": 9.0,
+ "vai": [
+  {
+   "ma": "NV06",
+   "ten": "NV06",
+   "o": [
+    0.0,
+    -5.0
+   ],
+   "huong": 0.0,
+   "dien": [
+    [
+     0,
+     "CD021"
+    ],
+    [
+     3.22,
+     "CD021"
+    ]
+   ],
+   "mat": [
+    [
+     0,
+     "BC53"
+    ],
+    [
+     3.17,
+     "BC53"
+    ]
+   ],
+   "thoai": [
+    {
+     "id": "d6c8d8233c",
+     "t": 3.22,
+     "loi": "Ta không được qua sông. Nhưng ngắm, thì ai cấm."
+    }
+   ]
+  }
+ ],
+ "may": [
+  {
+   "t": [
+    0.0,
+    3.22
+   ],
+   "ma": "MQ036",
+   "vai": [
+    "NV06"
+   ],
+   "huong": 0.0
+  },
+  {
+   "t": [
+    3.22,
+    5.622
+   ],
+   "ma": "MQ014",
+   "vai": [
+    "NV06"
+   ],
+   "huong": 0.0
+  },
+  {
+   "t": [
+    5.622,
+    9.01
+   ],
+   "ma": "MQ016",
+   "vai": [
+    "NV06"
+   ],
+   "huong": 0.0
+  }
+ ],
+ "ky_xao": [],
+ "sfx": [
+  [
+   "SFX091",
+   0.2,
+   0.5
+  ]
+ ],
+ "rung": [],
+ "vat": [],
+ "ke": [
+  {
+   "id": "083a3148cd",
+   "t": 0.2,
+   "loi": "Chiều nào cũng thế. Mặt trời xuống thấp, bóng Tượng, lại dài ra."
+  },
+  {
+   "id": "a1d0136efc",
+   "t": 5.622,
+   "loi": "Bóng dài qua bến. Dài qua thuyền. Rồi, dài sang tận bờ bên kia."
+  }
+ ],
+ "nhac": [
+  "NH028",
+  0
+ ],
+ "troi": "hoang_hon"
+}
