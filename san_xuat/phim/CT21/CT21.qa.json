@@ -1,0 +1,23 @@
+{
+ "ma": "CT21",
+ "ten": "Con gà giữ ải",
+ "giay": 175.07,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 91.4,
+ "lufs": -14.0,
+ "dinh_db": -2.4,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.3,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 65,
+ "may_nghe_duoi_08": [
+  "Luật không ghi chiều cao!",
+  "Một vị tướng. Rất dữ. Cao chừng này này.",
+  "Y như quan thuế.",
+  "Tới rồi à? Thế, vị tướng lông vàng đâu?",
+  "Quan Trấn Ải Gà Con! Ai qua cổng, nộp một nắm thóc!"
+ ],
+ "dat_ky_thuat": true
+}

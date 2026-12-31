@@ -1,0 +1,24 @@
+{
+ "ma": "CT22",
+ "ten": "Kiệu hoa xóc nhất kinh thành",
+ "giay": 174.47,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 93.8,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.4,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 69,
+ "may_nghe_duoi_08": [
+  "Bên trái chứ!",
+  "Tôi muốn lấy chồng! Tôi không muốn làm diều!",
+  "Sân rộng. Ba con lợn. Được đấy!",
+  "Hôm nay gió to thế à?",
+  "Cháu cảm ơn bà ạ!",
+  "Cộc! Chéo một!"
+ ],
+ "dat_ky_thuat": true
+}

@@ -1,0 +1,33 @@
+{
+ "ma": "CT23",
+ "ten": "Tám cửa thoát của Mã",
+ "giay": 174.8,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 92.6,
+ "lufs": -14.1,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.5,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 70,
+ "may_nghe_duoi_08": [
+  "Vị khách này, đã quỵt tiền phòng, hai mươi mốt lần.",
+  "Chặn rồi! Chặn cửa này, hắn nhảy cửa kia!",
+  "Tám cánh cửa, tám ổ khoá, tám cái then. Bốn mươi lạng nhé!",
+  "Bốn mươi lạng, để bắt chín mươi lạng?",
+  "Vẫn lãi mà bà?",
+  "Giường êm, chăn ấm. Quán này, năm sao!",
+  "Bẩm quan! Hắn trốn tiền phòng, hai mươi mốt lần!",
+  "Hai mươi mốt lần, sao bà vẫn cho hắn thuê?",
+  "Tạm biệt bà chủ! Lần thứ hai mươi hai nhé!",
+  "Đứng sau lưng ngựa? Tôi còn vợ già, con dại!",
+  "Nửa bước, thì có được nửa lương không?",
+  "Chín mươi lạng. Trả bằng bạc, hay là trả bằng rửa bát?",
+  "Trả bạc! Trả bạc! Bát nhà bà, nhiều lắm!",
+  "Bốn lạng?",
+  "Thoát rồi! Thôi, chào bà chủ!"
+ ],
+ "dat_ky_thuat": true
+}
