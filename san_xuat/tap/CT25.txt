@@ -1,0 +1,176 @@
+TAP CT25 | Pháo tuyển ngòi toàn thời gian
+TIEUDE Tuyển một ngòi, cả đội xếp hàng làm Pháo khóc! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 25 #Shorts
+MOTA Pháo cờ tướng muốn ăn quân thì ở giữa phải có đúng một quân làm ngòi, thừa hay thiếu đều tịt. Ngày hội tuyển ngòi, hàng chục ứng viên cùng đứng chắn một đường, thế là Pháo chẳng bắn được phát nào.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, pháo ăn quân, ngòi pháo cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA TUYỂN MỘT NGÒI! {canh=1 t=2.0}
+
+CANH BC13 {nhac=NH003}
+V NV03 0 -3.6 0 CD050 BC07
+V NV14 -.9 -2.6 .1 CD021 BC12
+V NV30 .1 -2.4 0 CD021 BC12
+V NV34 1.1 -2.6 -.1 CD021 BC12
+NV03 CD050 BC07: Sa thải! Sa thải hết! Cả đội, về nhà! {cam=MQ014}
+NV14 CD028 BC41: Đại ca ơi, tụi em đứng nghiêm quá mà! {cam=MQ019}
+NV03 CD054 BC58: Thì tại đứng nghiêm quá, nên ta mới không bắn được! {cam=MQ021 fx=KX010@NV03 sfx=SFX086:.5>2.2}
+
+CANH BC13 {nhac=NH013}
+V NV03 -.8 -3.4 .4 CD042 BC41
+V NV01 .9 -3.4 -.4 CD021 BC16
+KE: Chuyện bắt đầu từ cái cáo thị, dán hồi sáng. {cam=MQ028 vai=NV03+NV01}
+NV01 CD099 BC56: Cần tuyển ngòi pháo. Làm toàn thời gian. Có nuôi cơm. {vai=NV01+NV03}
+NV01 CD042 BC16: Pháo lớn thế này, sao cứ phải thuê ngòi hả đại ca? {cam=MQ019}
+NV03 CD095 BC01: Muốn ăn quân địch, ở giữa phải có một người cho ta nhảy qua! {cam=MQ014 fx=KX052@0,-3.4,.1}
+
+CANH BC13 {nhac=NH013}
+V NV03 -.8 -3.4 .4 CD095 BC48
+V NV01 .9 -3.4 -.4 CD021 BC23
+NV01 CD042 BC41: Không có ai thì sao? {vai=NV01+NV03}
+NV03 CD041 BC08: Thì tịt. {cam=MQ019 sfx=SFX038:.8>.4}
+NV01 CD042 BC41: Thế có hai người?
+NV03 CD041 BC08: Cũng tịt. {cam=MQ007 sfx=SFX038:.8>.4}
+NV03 CD030 BC38: Đúng một người! Không hơn, không kém! {cam=MQ014}
+
+CANH BC13 {nhac=NH005}
+V NV15 -.8 -3.3 .4 CD075 BC08
+V NV03 .9 -3.4 -.4 CD021 BC16
+NV15 CD075 BC08: Tháng trước, đại ca khai mua ba cái ngòi. Giờ, lại xin tuyển nữa? {vai=NV15+NV03}
+NV03 CD095 BC09: Ngòi thứ nhất, đi lấy vợ. Ngòi thứ hai, đi lấy chồng. {cam=MQ019}
+NV15 CD042 BC16: Thế, ngòi thứ ba?
+NV03 CD034 BC10: Ngòi thứ ba, là chú rể. Nên nó đi cùng ngòi thứ hai! {cam=MQ014 sfx=SFX086:.6>2.4}
+
+CANH BC16 {nhac=NH009}
+V NV34 -.8 -3.4 .4 CD078 BC57
+V NV44 .9 -3.2 -.4 CD021 BC12
+NV34 CD078 BC57: Việc nhẹ lương cao đây! Chỉ đứng thôi, cũng có tiền! {vai=NV34+NV44}
+NV44 CD042 BC16: Đứng ở đâu? {cam=MQ019}
+NV34 CD049 BC52: Dạ, ở trước họng pháo ạ. {cam=MQ007}
+NV44 CD044 BC03: Tôi điếc sẵn rồi! Cho tôi một suất! {cam=MQ014 sfx=SFX086:.6>1}
+
+CANH BC13 {nhac=NH009}
+V NV01 0 -3.6 0 CD031 BC43
+V NV44 -1.4 -2.6 .3 CD031 BC23
+V NV30 -.4 -2.3 .1 CD031 BC23
+V NV34 .6 -2.4 -.1 CD031 BC23
+V NV14 1.6 -2.6 -.3 CD031 BC23
+KE: Nửa canh giờ sau, cả thành kéo tới xin việc. {cam=MQ002 xa=1.3 vai=NV01 sfx=SFX084:.7}
+NV01 CD050 BC43: Từ từ! Xếp hàng! Xếp thành một hàng dọc! {cam=MQ014}
+KE: Và họ xếp hàng, ngay trên đường bắn. {cam=MQ016 vai=NV01 sfx=SFX104:.5>1.4}
+
+CANH BC13 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD076 BC56
+V NV41 .9 -3.2 -.4 CD015 BC26
+KE: Trước khi vào bắn thử, ai cũng phải qua một vòng phỏng vấn. {cam=MQ028 vai=NV01+NV41}
+NV01 CD042 BC56: Điểm mạnh của em, là gì? {vai=NV01+NV41}
+NV41 CD094 BC22: Em đứng một chỗ được cả ngày! Miễn là có đồ ăn!
+NV01 CD042 BC16: Thế điểm yếu? {cam=MQ019}
+NV41 CD041 BC09: Hết đồ ăn. {cam=MQ007 sfx=SFX086:.6>.6}
+
+CANH BC59 {nhac=NH003}
+V NV03 0 -3.5 0 VT019 BC38
+NV03 CD022 BC38: Đích là cái chum. Ngòi đứng giữa. Chuẩn bị, bắn! {cam=MQ014 sfx=SFX037:.5>1.4}
+- 1.2 NV03 VT019 BC27 {cam=MQ019 vai=NV03 sfx=SFX038:.9>.4}
+NV03 CD040 BC41: Sao lại tịt? {cam=MQ007}
+NV03 CD095 BC43: Một, hai, ba, bốn, năm, sáu, bảy ngòi! {cam=MQ021 fx=KX011@NV03 sfx=SFX086:.5>2}
+
+CANH BC59 {nhac=NH027}
+V NV03 -.8 -3.4 .4 CD050 BC07
+V NV44 .9 -3.2 -.4 CD023 BC08
+NV03 CD050 BC07: Bà Hoa! Bà tránh ra một tí! {vai=NV03+NV44}
+NV44 CD022 BC40: Tôi xếp hàng từ sáng! Tôi tránh ra, là mất lượt à? {cam=MQ019}
+NV03 CD033 BC37: Còn mỗi một suất thôi bà ơi! {cam=MQ014}
+NV44 CD030 BC40: Thế thì bảo sáu đứa kia tránh! {cam=MQ007 sfx=SFX086:.5>1.4}
+
+CANH BC59 {nhac=NH027}
+V NV30 -.8 -3.4 .4 CD108 BC07
+V NV34 .9 -3.4 -.4 CD108 BC07
+NV30 CD108 BC07: Tôi tới trước! {vai=NV30+NV34}
+NV34 CD108 BC08: Tôi đẹp trai hơn!
+NV30 CD094 BC47: Tôi đứng chắc hơn! Ba mươi năm làm mộc, chưa đổ lần nào! {cam=MQ014}
+NV34 CD095 BC57: Tôi có kèm theo ba căn nhà! {cam=MQ019 sfx=SFX086:.6>1}
+
+CANH BC57 {nhac=NH021}
+V NV13 -.8 -3.4 .4 CD040 BC56
+V NV12 .9 -3.4 -.4 CD021 BC16
+KE: Bên kia sông, quân Đen, nhìn sang mà khó hiểu. {cam=MQ036 vai=NV13+NV12}
+NV12 CD042 BC16: Sao bên ấy, xếp hàng dài thế? Có phát gạo à? {vai=NV12+NV13}
+NV13 CD025 BC51: Không. Đấy là Pháo Đỏ, đang tự bịt họng mình! {cam=MQ014}
+NV12 CD044 BC03: Hay quá! Cử thêm người, sang xếp hàng cùng! {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC13 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV03 .9 -3.4 -.4 CD102 BC10
+NV03 CD102 BC10: Đông người quá, thì ế. Vắng người quá, cũng ế! Số ta khổ! {vai=NV03+NV01}
+NV01 CD042 BC59: Đại ca thiếu một thứ. Thiếu người phát số! {cam=MQ019 fx=KX043@NV01}
+NV03 CD042 BC16: Phát số, để làm gì? {cam=MQ007}
+NV01 CD049 BC22: Để trên đường bắn, lúc nào cũng chỉ có đúng một người! {cam=MQ014}
+
+CANH BC59 {nhac=NH001}
+V NV01 -.7 -3.5 .3 CD078 BC38
+V NV14 1.0 -3.2 -.4 CD002 BC38
+NV01 CD078 BC38: Số một, vào! Những số còn lại, đứng ngoài vạch! {cam=MQ014 sfx=SFX082:.7>.8}
+NV14 CD021 BC52: Em đứng đây ạ? {cam=MQ019}
+NV03 CD021 BC03: Đúng rồi! Có một người thôi! Bắn! {cam=MQ002 vai=NV01+NV14 sfx=SFX037:.5>1.4}
+- 1.3 NV14 CD028 BC43 {cam=MQ034 vai=NV14 fx=KX003@1.6,-3.2,1.6 sfx=SFX036:.9 rung=.05,.06}
+
+CANH BC59 {nhac=NH029}
+V NV03 -.8 -3.5 .3 CD037 BC03
+V NV14 .9 -3.3 -.4 CD069 BC42
+NV03 CD037 BC03: Trúng rồi! Vỡ tan cái chum! Đời ta, lại có ngòi rồi! {cam=MQ014 sfx=SFX065:.7>.3}
+NV14 CD069 BC42: Em có được nghỉ trưa không ạ? {cam=MQ019 fx=KX008@NV14}
+NV03 CD030 BC02: Nghỉ gì! Số hai, vào! {cam=MQ007 sfx=SFX086:.4>1}
+
+CANH BC59 {nhac=NH024}
+V NV44 -.8 -3.3 .4 CD023 BC47
+V NV01 .9 -3.5 -.4 CD043 BC43
+KE: Từng người một. Cứ một ngòi, là một phát trúng. {cam=MQ036 vai=NV44+NV01 sfx=SFX036:.6>1}
+NV44 CD021 BC16: Xong chưa? Bắn đi chứ! {cam=MQ019}
+NV01 CD050 BC43: Bắn rồi bà ơi! Vừa bắn xong đấy ạ! {cam=MQ014}
+NV44 CD042 BC02: Thế à? Tôi lại tưởng, ai hắt hơi. {cam=MQ007 sfx=SFX086:.7>1.2}
+
+CANH BC59 {nhac=NH006}
+V NV34 -.8 -3.4 .4 CD049 BC04
+V NV41 .9 -3.2 -.4 CD021 BC24
+NV34 CD049 BC04: Em bé, số của em là số hai à? Đổi cho anh, anh cho hai cái kẹo! {vai=NV34+NV41}
+NV41 CD042 BC48: Số hai, là đứng trước họng pháo. Hai cái kẹo, thì rẻ quá! {cam=MQ019}
+NV34 CD095 BC57: Thế ba cái? Kèm theo mảnh đất!
+NV41 CD023 BC47: Đất trước họng pháo, ai mà mua! {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC13 {nhac=NH017}
+V NV03 -.8 -3.4 .4 CD094 BC22
+V NV44 .9 -3.2 -.4 CD085 BC47
+NV03 CD060 BC22: Bà Hoa trúng tuyển! Đứng vững, không giật mình, không kêu ca! {vai=NV03+NV44}
+NV44 CD044 BC02: Bao giờ thì đi làm? {cam=MQ019}
+NV03 CD030 BC38: Ngay bây giờ! Trận đánh, bắt đầu rồi! {cam=MQ014 sfx=SFX079:.6>1}
+
+CANH BC13 {nhac=NH027}
+V NV44 -.8 -3.2 .4 CD099 BC48
+V NV03 .9 -3.4 -.4 CD028 BC13
+NV44 CD099 BC48: Thế thì, tôi xin nghỉ việc. {vai=NV44+NV03}
+NV03 CD028 BC13: Bà vừa mới vào làm mà! {cam=MQ021}
+NV44 CD049 BC04: Bên quân Đen, họ trả gấp đôi. Mà bên ấy, có cả bảo hiểm tai! {cam=MQ019 sfx=SFX086:.6>2.6}
+
+CANH BC57 {nhac=NH026}
+V NV13 -.8 -3.4 .4 CD094 BC04
+V NV44 .9 -3.2 -.4 CD023 BC22
+NV13 CD030 BC04: Bà đứng đây nhé. Trước mặt bà, là Pháo Đại Ca! {vai=NV13+NV44}
+NV44 CD031 BC02: Chào sếp cũ! {cam=MQ014 sfx=SFX086:.5>.8}
+NV03 CD021 BC43: Bà Hoa! Quay lại đi! Tôi tăng lương! {cam=MQ016 vai=NV13+NV44}
+- 1.0 NV13 VT019 BC39 {cam=MQ014 vai=NV13 fx=KX003@-1.6,-3.6,1.6 sfx=SFX036:.8 rung=.05,.05}
+
+CANH BC13 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC15
+V NV03 .9 -3.4 -.4 CD054 BC10
+NV03 CD054 BC10: Bà ấy sang bên kia, thì ta tuyển người khác! {vai=NV03+NV01}
+NV01 CD040 BC41: Khoan đã đại ca. Bà ấy, đứng ở đâu bên kia? {cam=MQ019}
+NV03 CD042 BC41: Đứng giữa ta, với quân Đen. Có một mình bà ấy thôi.
+- .8 NV01 CD021 BC59 {cam=MQ006 vai=NV01 fx=KX043@NV01 sfx=SFX111:.5}
+NV01 CD049 BC04: Thế thì bà ấy, vẫn là ngòi của mình mà! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC59 {nhac=NH034}
+V NV03 -.7 -3.4 .3 CD045 BC42
+V NV01 1.0 -3.4 -.4 CD099 BC02
+KE: Tối hôm ấy, có một cái cáo thị mới. {cam=MQ028 vai=NV03+NV01}
+NV01 CD099 BC02: Cần tuyển ngòi. Ưu tiên người, không biết bên kia trả bao nhiêu! {cam=MQ014}
+NV03 CD026 BC10: Thêm vào: có bảo hiểm tai! {cam=MQ019 sfx=SFX086:.6>1.3}
+- 2.4 NV01 CD025 BC03 {cam=MQ005 vai=NV01 sfx=SFX110:.4>.3}

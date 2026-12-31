@@ -1,0 +1,167 @@
+TAP CT28 | Hai lớp bảo vệ, một lần hắt hơi
+TIEUDE Kho bạc hai lớp gác, một cái hắt hơi là toang! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 28 #Shorts
+MOTA Trong cờ tướng, muốn chặn Pháo thì để hai quân đứng chắn. Kho bạc có đúng hai lớp gác, an toàn tuyệt đối, cho tới khi một anh ngứa mũi. Chỉ một cái hắt hơi, từ hai lớp còn đúng một ngòi.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, cách chặn pháo, ngòi pháo cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẤM HẮT HƠI! {canh=1 t=1.8}
+
+CANH BC31 {nhac=NH006}
+V NV14 -.7 -3.2 .2 CD103 BC27
+V NV12 .8 -3.0 -.2 CD103 BC27
+- 1.2 NV14 CD103 BC27 {cam=MQ002 vai=NV14+NV12 sfx=SFX108:.5>.4}
+NV12 CD049 BC43: Cấm hắt hơi! Hắt hơi một cái, là mất cả kho bạc! {cam=MQ019}
+KE: Kho bạc này, có hai lớp gác. Và một hạt tiêu, đang bay. {cam=MQ035 vai=NV14+NV12 sfx=SFX086:.4>2.6}
+
+CANH BC76 {nhac=NH021}
+V NV09 -.8 -3.4 .4 CD022 BC16
+V NV10 .9 -3.3 -.4 CD085 BC48
+NV09 CD042 BC15: Pháo Đỏ, đang nhòm vào kho bạc của trẫm. Phải làm sao? {vai=NV09+NV10}
+NV10 CD095 BC48: Để một lính gác, thì thành ngòi cho hắn. Để hai lính gác, thì hắn tịt! {cam=MQ014}
+NV09 CD042 BC24: Thế để ba lính, có chắc hơn không? {cam=MQ019}
+NV10 CD049 BC04: Ba lính, thì tốn thêm một suất cơm. Hai, là vừa đẹp! {cam=MQ007 sfx=SFX086:.5>2}
+
+CANH BC31 {nhac=NH024}
+V NV10 0 -3.4 0 CD030 BC38
+V NV14 -1.4 -2.8 .4 CD021 BC38
+V NV12 1.4 -2.8 -.4 CD021 BC38
+NV10 CD030 BC38: Nghe đây! Hai người, một trước một sau, đứng thẳng hàng! {cam=MQ014}
+NV10 CD095 BC40: Không ăn, không ngủ, không gãi. Và nhất là, không được bước sang bên! {cam=MQ019}
+NV14 CD042 BC41: Đi vệ sinh, thì sao ạ? {cam=MQ007}
+NV10 CD041 BC50: Thì tự hào mà nhịn! {cam=MQ014 sfx=SFX086:.6>.8}
+
+CANH BC59 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD035 BC35
+V NV01 .9 -3.4 -.4 CD040 BC56
+NV01 CD040 BC56: Bên kia có hai ngòi đại ca ạ! Đứng thẳng tắp! {vai=NV01+NV03}
+NV03 CD054 BC58: Hai ngòi là tịt! Thiếu một thì được, thừa một thì không! {cam=MQ014}
+NV01 CD042 BC41: Thế mình đợi một người mỏi chân? {cam=MQ019}
+NV03 CD034 BC09: Ta đợi ba ngày rồi. Chân ta, mỏi trước! {cam=MQ007 sfx=SFX086:.5>1.7}
+
+CANH BC59 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV03 .9 -3.4 -.4 CD021 BC23
+NV01 CD042 BC59: Đại ca. Người thì không dời được. Nhưng cái mũi, thì dời được! {vai=NV01+NV03 fx=KX043@NV01}
+NV03 CD042 BC16: Mũi, thì liên quan gì tới ngòi? {cam=MQ019}
+NV01 CD049 BC04: Ai hắt hơi, mà còn đứng yên được một chỗ! {cam=MQ014 sfx=SFX111:.5>.4}
+
+CANH BC59 {nhac=NH034}
+V NV03 -.8 -3.4 .4 CD034 BC18
+V NV19 .9 -3.4 -.4 CD022 BC08
+NV19 CD022 BC16: Ba ngày rồi, sao khẩu pháo của nhà ngươi, vẫn còn sạch bóng? {vai=NV19+NV03}
+NV03 CD042 BC52: Bẩm, thần đang rình thời cơ ạ. {cam=MQ019}
+NV19 CD030 BC40: Rình thời cơ, mà sao có cả gối, cả chăn thế kia? {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC30 {nhac=NH010 troi=ngay}
+V NV01 -.8 -3.4 .4 CD058 BC04
+V NV24 .9 -2.8 -.4 CD021 BC16
+NV01 CD031 BC04: Bếp Cả, bán cho ta một cân hạt tiêu! Loại cay nhất! {vai=NV01+NV24}
+NV24 CD042 BC16: Một cân? Cậu định nấu phở cho cả nước à? {cam=MQ019}
+NV01 CD049 BC48: Nấu cho hai người thôi. Nhưng mà, nấu bằng gió! {cam=MQ014}
+NV24 CD093 BC27: Hắt xì! Đấy, tôi mới mở nắp thôi đấy! {cam=MQ007 sfx=SFX106:.6>.3+SFX086:.5>2}
+
+CANH BC31 {nhac=NH006}
+V NV12 -.7 -3.2 .2 CD023 BC38
+V NV14 .8 -3.0 -.2 CD023 BC38
+NV14 CD040 BC56: Hình như, có mùi phở. {vai=NV12+NV14 fx=KX089@.9,-3.4,.8}
+NV12 CD023 BC40: Tập trung! Kẻ địch, rất hay giả làm phở! {cam=MQ014}
+NV14 CD021 BC42: Không phải phở. Là hạt tiêu. {cam=MQ019}
+- 1.1 NV14 CD103 BC27 {cam=MQ006 vai=NV14 sfx=SFX108:.6}
+
+CANH BC31 {nhac=NH026}
+V NV12 -.7 -3.2 .2 CD029 BC43
+V NV14 .8 -3.0 -.2 CD103 BC27
+NV12 CD049 BC43: Nhịn! Nhịn đi! Nghĩ tới cái gì buồn vào! {vai=NV12+NV14}
+NV14 CD103 BC10: Em nghĩ tới tiền lương rồi! Vẫn ngứa! {cam=MQ019}
+NV12 CD067 BC39: Để ta bịt mũi cho ngươi! {cam=MQ014 sfx=SFX086:.5>.9}
+
+CANH BC31 {nhac=NH027}
+V NV12 -.7 -3.2 .2 CD043 BC27
+V NV14 .8 -3.0 -.2 CD045 BC44
+KE: Hai anh, lấy bông, nhét kín cả mũi. {cam=MQ028 vai=NV12+NV14}
+NV14 CD045 BC44: Hết ngứa rồi! Bông, đúng là phát minh vĩ đại! {cam=MQ019}
+NV12 CD040 BC15: Ừ. Nhưng mà, ta vừa quên mất một chuyện. {cam=MQ014}
+NV14 CD042 BC41: Chuyện gì ạ?
+NV12 CD094 BC42: Mình thở, bằng cái gì? {cam=MQ007 sfx=SFX086:.7>.8}
+
+CANH BC31 {nhac=NH010}
+V NV10 -.8 -3.2 .4 CD085 BC16
+V NV12 .9 -3.0 -.4 CD023 BC27
+NV10 CD042 BC16: Sao cả hai anh, mũi trắng như ông già tuyết thế? {vai=NV10+NV12}
+NV12 CD094 BC27: Bẩm, đây là, là giáp mũi ạ! {cam=MQ019}
+NV10 CD044 BC02: Sáng kiến hay! Ghi vào binh thư! {cam=MQ014 sfx=SFX086:.6>1.2}
+
+CANH BC59 {nhac=NH013}
+V NV03 -.8 -3.4 .4 CD040 BC56
+V NV01 .9 -3.4 -.4 CD085 BC38
+NV03 CD040 BC09: Vẫn hai người. Hạt tiêu nhà ngươi, không ăn thua! {vai=NV03+NV01}
+NV01 CD085 BC38: Chưa hết đâu. Em còn, lông gà! {cam=MQ019 fx=KX040@NV01.chest}
+NV03 CD042 BC16: Lông gà ở đâu ra? {cam=MQ007}
+NV01 CD028 BC21: Đừng hỏi. Nó mổ em, ba phát! {cam=MQ014 sfx=SFX018:.7>.3+SFX086:.5>1.4}
+
+CANH BC31 {nhac=NH026}
+V NV12 -.7 -3.2 .2 CD029 BC27
+V NV14 .8 -3.0 -.2 CD021 BC42
+- 1.2 NV12 CD021 BC31 {cam=MQ008 vai=NV12 fx=KX040@NV12.head}
+NV12 CD103 BC27: Có cái lông. Trên mũi ta. Đừng ai thổi! {cam=MQ019}
+NV14 CD028 BC43: Để em phủi cho! {cam=MQ014}
+NV12 CD053 BC43: Đừng! Đừng động vào! {cam=MQ021 sfx=SFX108:.7>.5}
+
+CANH BC31 {nhac=NH026}
+V NV12 -.5 -3.4 .1 CD093 BC27
+V NV14 .8 -2.8 -.2 CD028 BC13
+- 1.4 NV12 CD093 BC27 {cam=MQ014 vai=NV12 sfx=SFX106:.9>.7 rung=.7,.06 fx=KX015@-.5,-3.8,1.0>.7}
+KE: Một cái hắt hơi. Một bước sang ngang. {cam=MQ033 vai=NV12 sfx=SFX010:.6>1}
+NV14 CD040 BC59: Anh ơi, anh đứng lệch rồi. Giờ, chỉ còn mỗi mình em! {cam=MQ019 fx=KX011@NV14}
+
+CANH BC59 {nhac=NH029}
+V NV03 0 -3.4 0 CD028 BC59
+NV03 CD028 BC59: Một ngòi! Đúng một ngòi rồi! {cam=MQ021 sfx=SFX111:.6}
+NV03 CD022 BC38: Ba ngày ta chờ, chỉ chờ cái phút này! {cam=MQ014}
+NV01 CD021 BC43: Nhanh lên đại ca! Trước khi hắn bước về chỗ cũ! {cam=MQ016 vai=NV03}
+- 1.0 NV03 VT050 BC38 {cam=MQ002 vai=NV03 fx=KX068@NV03.chest sfx=SFX037:.7}
+
+CANH BC31 {nhac=NH027}
+V NV10 -.8 -3.2 .4 CD004 BC43
+V NV12 .9 -3.0 -.4 CD033 BC54
+NV10 CD050 BC43: Đứng về chỗ! Đứng về chỗ ngay! {vai=NV10+NV12}
+NV12 CD032 BC54: Bẩm, chưa tới lượt mình đi ạ! {cam=MQ019}
+NV10 CD054 BC10: Trời ơi, cái luật mỗi bên một lượt! {cam=MQ014 fx=KX044@NV10 sfx=SFX086:.5>1.6}
+
+CANH BC31 {nhac=NH019}
+V NV10 -.8 -3.2 .4 CD042 BC48
+V NV14 .9 -3.0 -.4 CD029 BC14
+NV14 CD042 BC41: Thế còn cái hòm bạc? Nó có chân không ạ? {vai=NV14+NV10}
+NV10 CD028 BC59: Hòm bạc! Đúng rồi, chính nó cũng là một quân! {cam=MQ019 fx=KX043@NV10}
+NV10 CD067 BC39: Đẩy cái hòm sang bên! Đẩy mau! {cam=MQ034 sfx=SFX113:.8>.5 vat=DC073@.2,-3.7,0,1~1.6,-3.7,0,1.6}
+
+CANH BC59 {nhac=NH026}
+V NV03 -.6 -3.4 .2 VT019 BC38
+V NV01 1.0 -3.4 -.4 CD043 BC43
+NV03 CD022 BC03: Bắn! {cam=MQ014}
+- 1.3 NV03 VT019 BC38 {cam=MQ034 vai=NV03 fx=KX003@-1.6,-3.5,1.6 sfx=SFX036:1>.2 rung=.2,.07}
+NV01 CD040 BC12: Trúng chưa đại ca? {cam=MQ019}
+
+CANH BC59 {nhac=NH034}
+V NV03 -.6 -3.4 .2 CD021 BC34
+V NV01 1.0 -3.4 -.4 CD021 BC41
+NV03 CD040 BC09: Trúng. Trúng ngay giữa, một khoảng sân trống. {cam=MQ014 sfx=SFX110:.6>1.8}
+NV01 CD042 BC41: Cái hòm bạc đâu rồi ạ? {vai=NV01+NV03}
+NV03 CD026 BC10: Nó, vừa bước sang bên cạnh, tránh ta! {cam=MQ019 fx=KX020@NV03}
+
+CANH BC31 {nhac=NH029}
+V NV10 -.8 -3.2 .4 CD045 BC44
+V NV12 .9 -3.0 -.4 CD037 BC03
+NV12 CD037 BC03: Kho bạc còn nguyên! Tất cả, là nhờ em hắt hơi! {vai=NV12+NV10}
+NV10 CD022 BC08: Nhờ ngươi, mà ta già đi mười tuổi! {cam=MQ019}
+NV10 CD030 BC40: Từ mai, ngươi chuyển sang gác nhà kho khác. {cam=MQ014}
+NV12 CD042 BC23: Kho gì ạ?
+NV10 CD049 BC04: Kho hạt tiêu! {cam=MQ007 sfx=SFX086:.7>.6}
+
+CANH BC30 {nhac=NH002 troi=ngay}
+V NV03 -.8 -3.4 .4 CD047 BC09
+V NV01 .9 -3.4 -.4 CD015 BC26
+NV03 CD042 BC09: Phí cả một phát đạn, một cân hạt tiêu, với ba ngày chờ. {vai=NV03+NV01}
+NV01 CD049 BC02: Hạt tiêu thì không phí đâu đại ca. {cam=MQ019}
+NV01 CD098 BC24: Em vừa cho hết, vào bát phở này rồi! {cam=MQ014}
+- 1.4 NV03 CD093 BC27 {cam=MQ021 vai=NV03 sfx=SFX106:.9>.7 rung=.7,.06 fx=KX067@NV03.chest>.7}
+- 4.4 NV01 CD025 BC51 {cam=MQ002 vai=NV01+NV03 sfx=SFX086:.7}

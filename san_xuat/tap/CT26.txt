@@ -1,0 +1,157 @@
+TAP CT26 | Cái ngòi phe địch
+TIEUDE Lính địch chắn đường, Pháo lại cúi đầu cảm ơn! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 26 #Shorts
+MOTA Ngòi của Pháo cờ tướng có thể là quân nhà, mà cũng có thể là quân địch. Anh lính Đen đứng chắn kho rất oai, không biết mình chính là cái ngòi duy nhất. Anh vừa bước tránh, Pháo đã chìa hợp đồng mời quay lại.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, ngòi pháo cờ tướng, pháo ăn quân, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA CẢM ƠN QUÂN ĐỊCH! {canh=1 t=2.0}
+
+CANH BC40 {nhac=NH027}
+V NV03 -.8 -3.4 .4 CD032 BC02
+V NV14 .9 -3.4 -.4 CD023 BC38
+NV03 CD032 BC02: Cảm ơn chú em nhé! Chú đứng đẹp lắm! {vai=NV03+NV14}
+NV14 CD028 BC13: Khoan. Ta là địch mà. Sao ngươi lại cảm ơn? {cam=MQ019 fx=KX012@NV14}
+KE: Khi Pháo cảm ơn bạn, thì nên xem lại chỗ mình đứng. {cam=MQ035 vai=NV03+NV14 sfx=SFX075:.4>2}
+
+CANH BC76 {nhac=NH021}
+V NV12 -.8 -3.4 .4 CD030 BC38
+V NV14 .9 -3.4 -.4 CD014 BC38
+KE: Sáng hôm ấy, bên quân Đen, họp bàn giữ kho. {cam=MQ036 vai=NV12+NV14}
+NV12 CD030 BC38: Pháo Đỏ đang nhắm vào kho lương. Ai dám ra chắn? {vai=NV12+NV14}
+NV14 CD094 BC47: Tôi! Lấy thân này, che cho anh em! {cam=MQ014}
+NV12 CD044 BC45: Anh dũng quá! Ta sẽ tạc tượng cho nhà ngươi! {cam=MQ019 sfx=SFX086:.4>1.8}
+
+CANH BC40 {nhac=NH024}
+V NV14 0 -3.5 0 CD023 BC38
+NV14 CD023 BC38: Muốn bắn kho, thì phải bước qua xác ta! {cam=MQ014 fx=KX073@NV14.chest}
+KE: Anh đứng hiên ngang, đúng giữa đường, từ Pháo tới kho. {cam=MQ002 vai=NV14}
+NV14 CD094 BC22: Một mình ta, chặn cả một khẩu đại bác! {cam=MQ019}
+
+CANH BC40 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD054 BC10
+V NV01 .9 -3.4 -.4 CD021 BC16
+KE: Trước đó một khắc, Pháo Đại Ca, đang ngồi khóc. {cam=MQ028 vai=NV03+NV01 fx=KX020@NV03}
+NV03 CD054 BC10: Đường tới kho, trống trơn! Không có lấy một cái ngòi! {vai=NV03+NV01}
+NV01 CD042 BC41: Trống trơn, thì đi thẳng tới, đánh luôn chứ ạ? {cam=MQ019}
+NV03 CD095 BC08: Pháo ăn quân, là phải nhảy qua đúng một người. Trống trơn, thì chịu! {cam=MQ014 fx=KX052@0,-3.4,.1}
+
+CANH BC40 {nhac=NH026}
+V NV03 -.8 -3.4 .3 CD040 BC13
+V NV01 .9 -3.4 -.4 CD030 BC12
+NV01 CD030 BC12: Ơ, bên kia, có người vừa ra đứng giữa đường kìa! {cam=MQ014}
+- 1.1 NV03 CD040 BC59 {cam=MQ021 vai=NV03 fx=KX043@NV03 sfx=SFX111:.6}
+NV03 CD037 BC03: Ngòi! Ông trời thương ta, cho ta một cái ngòi! {cam=MQ019}
+NV01 CD042 BC41: Nhưng đấy là lính địch mà đại ca? {cam=MQ007}
+NV03 CD049 BC04: Ngòi thì có màu gì đâu! {cam=MQ014 sfx=SFX086:.6>1}
+
+CANH BC40 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV03 .9 -3.4 -.4 CD095 BC22
+NV01 CD042 BC56: Vậy, quân mình làm ngòi được, quân địch cũng làm ngòi được? {vai=NV01+NV03}
+NV03 CD044 BC02: Đúng! Miễn là ở giữa, có đúng một người!
+NV01 CD049 BC36: Thế anh ta, có biết mình là ngòi không? {cam=MQ019}
+NV03 CD025 BC51: Trông cái mặt kia, thì chắc là không! {cam=MQ014 sfx=SFX086:.5>1.4}
+
+CANH BC40 {nhac=NH017}
+V NV03 -.8 -3.4 .4 CD098 BC02
+V NV14 .9 -3.4 -.4 CD023 BC16
+NV03 CD098 BC02: Chú em đứng lâu mỏi không? Uống chén trà nhé! {vai=NV03+NV14}
+NV14 CD023 BC17: Đừng hòng mua chuộc ta! {cam=MQ014}
+NV03 CD031 BC49: Hay là, kê thêm cái ghế? Nắng quá, che thêm cái ô? {cam=MQ019 vat=DC035@.4,-4.0,0,1}
+NV14 CD042 BC16: Sao ngươi, tốt với ta thế? {cam=MQ007 sfx=SFX086:.5>1}
+
+CANH BC40 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD085 BC16
+V NV14 .9 -3.4 -.4 CD014 BC47
+NV44 CD042 BC16: Cậu lính kia, sao người ta che ô, pha trà, mà lại chĩa pháo vào mặt cậu? {vai=NV44+NV14}
+NV14 CD094 BC47: Vì họ khâm phục khí phách của tôi! {cam=MQ014}
+NV44 CD035 BC41: Hồi trẻ, tôi vỗ béo con ngỗng, tôi cũng tốt với nó y như thế. {cam=MQ019 sfx=SFX086:.6>2.6}
+- .9 NV14 CD021 BC15 {cam=MQ006 vai=NV14 fx=KX009@NV14}
+
+CANH BC40 {nhac=NH019}
+V NV14 -.8 -3.4 .4 CD042 BC56
+V NV01 .9 -3.4 -.4 CD021 BC52
+NV14 CD042 BC16: Này lính Đỏ. Thật ra, ta đang đứng chắn cho ai? {vai=NV14+NV01}
+NV01 CD043 BC52: Ta, ta không được nói đâu. {cam=MQ019 fx=KX009@NV01}
+NV14 CD058 BC04: Nửa cái bánh bao.
+NV01 CD049 BC57: Ngươi là ngòi đấy. {cam=MQ007 sfx=SFX086:.7>.7}
+
+CANH BC40 {nhac=NH026}
+V NV14 0 -3.5 0 CD028 BC13
+NV14 CD028 BC13: Ta là ngòi? {cam=MQ021 fx=KX011@NV14}
+NV14 CD040 BC59: Pháo ở trước. Kho ở sau. Còn ta, ở đúng chính giữa! {cam=MQ035}
+NV14 CD054 BC43: Trời ơi! Ta không đứng chắn, thì hắn đã chẳng bắn được! {cam=MQ019 sfx=SFX075:.6>2.2}
+
+CANH BC40 {nhac=NH039}
+V NV14 0 -3.4 0 CD010 BC52
+V NV03 -1.6 -3.0 .5 CD028 BC13
+- 1.1 NV14 CD010 BC52 {cam=MQ033 vai=NV14 sfx=SFX008:.6}
+NV14 CD010 BC02: Ta, ta đi ngắm hoa đây. {cam=MQ014 sfx=SFX086:.5>.8}
+NV03 CD053 BC43: Đừng đi! Ngòi ơi, đừng bỏ ta! {cam=MQ019 fx=KX020@NV03}
+
+CANH BC40 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD026 BC10
+V NV01 .9 -3.4 -.4 CD021 BC41
+NV03 CD026 BC10: Cả đời ta, ngòi đẹp nhất, là ngòi vừa bỏ đi! {vai=NV03+NV01}
+NV01 CD042 BC41: Hay là, em ra đứng cho đại ca? {cam=MQ019}
+NV03 CD040 BC08: Ngươi thấp quá. Đạn bay qua, ta lại tưởng là không có ai! {cam=MQ007 sfx=SFX086:.6>2}
+
+CANH BC40 {nhac=NH036}
+V NV03 -.8 -3.4 .4 CD033 BC37
+V NV14 .9 -3.4 -.4 CD023 BC47
+NV03 CD099 BC37: Hợp đồng đây! Ba bữa cơm, một bữa phụ! Nghỉ cả ngày rằm! {vai=NV03+NV14}
+NV14 CD023 BC47: Ta là lính Đen! Ta không bán nước! {cam=MQ014}
+NV03 CD095 BC57: Có thưởng Tết. {cam=MQ019}
+- .9 NV14 CD021 BC31 {cam=MQ006 vai=NV14 fx=KX083@NV14}
+NV14 CD049 BC24: Thưởng, bao nhiêu? {cam=MQ007 sfx=SFX086:.6>.6}
+
+CANH BC76 {nhac=NH021}
+V NV12 -.8 -3.4 .4 CD022 BC07
+V NV14 .9 -3.4 -.4 CD032 BC52
+NV12 CD022 BC07: Sao ngươi bỏ vị trí? Ta đã đặt thợ, tạc tượng rồi! {vai=NV12+NV14}
+NV14 CD032 BC52: Bẩm, em mà đứng đó, là kho mình nổ ạ. {cam=MQ019}
+NV12 CD028 BC13: Hả? Thế để trống, thì an toàn hơn à?
+NV14 CD041 BC01: Vâng. Để trống, hoặc là, cho hai người ra đứng. {cam=MQ014 fx=KX043@NV14}
+
+CANH BC40 {nhac=NH024}
+V NV14 -.5 -3.6 .1 CD023 BC22
+V NV12 .6 -3.0 -.1 CD023 BC22
+KE: Hai người cùng ra đứng. Một đường, hai ngòi. {cam=MQ002 vai=NV14+NV12 sfx=SFX078:.6}
+NV12 CD094 BC22: Bắn đi! Bắn thử xem nào! {cam=MQ014}
+NV03 CD021 BC58: Thừa một ngòi rồi! Các người chơi xấu! {cam=MQ016 vai=NV14+NV12 sfx=SFX038:.8>1.2}
+
+CANH BC40 {nhac=NH006}
+V NV01 -.8 -3.4 .4 CD058 BC04
+V NV12 .9 -3.3 -.4 CD021 BC24
+NV01 CD098 BC04: Anh Xe ơi, bánh bao nóng đây! Đứng lệch sang một bước, là được ăn! {vai=NV01+NV12 fx=KX001@NV01.chest}
+NV12 CD042 BC38: Ta là chiến tướng. Ta không vì cái ăn mà bỏ trận! {cam=MQ014}
+- 1.1 NV12 CD021 BC24 {cam=MQ019 vai=NV12 sfx=SFX119:.8}
+NV12 CD010 BC36: Nhưng mà, một bước thì cũng gần. {cam=MQ033 sfx=SFX086:.6>1}
+
+CANH BC59 {nhac=NH026}
+V NV03 0 -3.5 0 VT019 BC03
+NV03 CD022 BC03: Còn đúng một ngòi! Bắn! {cam=MQ014 sfx=SFX037:.5>.8}
+- 1.2 NV03 VT019 BC38 {cam=MQ002 vai=NV03 fx=KX003@-1.2,-3.8,1.5 sfx=SFX036:1 rung=.05,.07}
+NV14 CD021 BC43: Tôi biết ngay mà! {cam=MQ019 vai=NV03 sfx=SFX086:.6>.6}
+
+CANH BC40 {nhac=NH029}
+V NV14 -.8 -3.4 .4 CD045 BC42
+V NV03 .9 -3.4 -.4 CD069 BC02
+KE: Kho lương bay mất. Còn cái ngòi, thì vẫn đứng nguyên. {cam=MQ036 vai=NV14+NV03 fx=KX069@0,-3,1}
+NV03 CD058 BC02: Đây, tiền công của chú. Chú làm ngòi, giỏi nhất đời ta! {vai=NV03+NV14 sfx=SFX055:.6>1}
+NV14 CD048 BC42: Ta về, biết ăn nói thế nào với anh em? {cam=MQ019}
+
+CANH BC40 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD042 BC02
+V NV03 .9 -3.4 -.4 CD094 BC22
+NV02 CD042 BC16: Vậy là, muốn chặn Pháo, thì phải làm gì? {vai=NV02+NV03}
+NV03 CD095 BC47: Một là để đường trống. Hai là đứng chắn hai lớp. Còn một lớp, thì mời ta ăn cơm!
+NV02 CD049 BC04: Bí mật thế, mà anh cũng nói ra à? {cam=MQ019}
+NV03 CD028 BC13: Ơ. Cô, cô không phải quân Đen chứ? {cam=MQ021 sfx=SFX086:.6>1.2}
+
+CANH BC76 {nhac=NH017}
+V NV12 -.8 -3.4 .4 CD060 BC52
+V NV14 .9 -3.4 -.4 CD028 BC13
+KE: Hôm sau, bức tượng, vẫn được dựng lên. {cam=MQ035 vai=NV12+NV14}
+NV14 CD042 BC41: Sao tượng của em, lại có sợi dây ở trên đầu? {cam=MQ019}
+NV12 CD049 BC04: Thợ bảo, tạc ngòi, thì phải có dây! {cam=MQ014 sfx=SFX086:.7>1.4}
+- 2.6 NV14 CD057 BC42 {cam=MQ002 vai=NV14 sfx=SFX110:.5>.3}

@@ -1,0 +1,166 @@
+TAP CT24 | Thám tử lần dấu vó
+TIEUDE Dấu vó biến mất trước kho cà rốt! Mã nhảy chữ L đi đâu? | Tiểu Tốt Giang Hồ Tập 24 #Shorts
+MOTA Kho cà rốt bị trộm, dấu chân đang đi bỗng biến mất. Tiểu Tốt lần theo đường thẳng thì lạc vào chuồng lợn. Mã Tiểu Thư khoanh đúng tám điểm mà ngựa có thể đáp xuống, và tìm ra thủ phạm rất quen.
+THE cờ tướng, luật cờ tướng, mã đi chữ l, nước đi của mã, quân mã cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI TRỘM CÀ RỐT? {canh=1 t=2.0}
+
+CANH BC32 {nhac=NH006}
+V NV01 -.7 -3.4 .3 CD035 BC56
+V NV24 1.0 -3.0 -.4 CD054 BC10
+NV24 CD054 BC10: Mất rồi! Ba trăm củ cà rốt, mất sạch rồi! {cam=MQ014}
+NV01 CD035 BC56: Có dấu chân. Nhưng tới đây, thì biến mất! {cam=MQ016 fx=KX011@NV01 sfx=SFX104:.5>1.4}
+KE: Kẻ trộm, bước hai bước, rồi tan vào không khí. {cam=MQ035 vai=NV01+NV24}
+
+CANH BC32 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV24 .9 -3.0 -.4 CD021 BC15
+NV01 CD094 BC22: Vụ này, để thám tử Tốt lo! {vai=NV01+NV24}
+NV24 CD042 BC16: Cậu, từng phá được vụ nào chưa? {cam=MQ019}
+NV01 CD095 BC47: Rồi. Vụ mất bánh bao tháng trước! {cam=MQ014}
+NV24 CD023 BC08: Vụ ấy, chính cậu ăn mà! {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC32 {nhac=NH006}
+V NV01 0 -3.6 0 CD030 BC38
+NV01 CD042 BC56: Dấu chân đi thẳng. Vậy thì, kẻ trộm cũng đi thẳng! {cam=MQ019}
+NV01 CD003 BC38 .2: Cứ thẳng mà tìm! Kiểu gì cũng gặp! {cam=MQ033 sfx=SFX008:.5}
+
+CANH BC32 {nhac=NH027}
+V NV24 -.8 -3.0 .4 CD095 BC16
+V NV30 .9 -3.2 -.4 CD021 BC52
+NV24 CD030 BC16: Bác thợ mộc! Đêm qua, bác ở đâu? {vai=NV24+NV30}
+NV30 CD042 BC41: Tôi ngủ. Ngủ say như khúc gỗ.
+NV24 CD028 BC12: Có ai làm chứng không? {cam=MQ007}
+NV30 CD030 BC31: Có. Cả phố không ai ngủ được, vì tôi ngáy! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC46 {nhac=NH004}
+V NV01 0 -3.5 0 CD003 BC46
+- 1.2 NV01 CD011 BC46 {cam=MQ033 vai=NV01 fx=KX061@0,-3.7,.05 sfx=SFX093:.6}
+NV01 CD039 BC46: Mùi nặng thế này, chắc chắn là hang ổ của bọn trộm! {cam=MQ014 fx=KX090@NV01.head}
+KE: Đó là chuồng lợn. {cam=MQ016 vai=NV01 sfx=SFX086:.6>.7}
+NV01 CD028 BC21: Con lợn này, sao mày nhìn ta như thế? {cam=MQ019}
+
+CANH BC32 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD042 BC56
+V NV01 .9 -3.4 -.4 CD045 BC46
+NV02 CD043 BC46: Anh Tốt, anh vừa ở đâu về đấy? {vai=NV02+NV01}
+NV01 CD055 BC52: Đi điều tra, trong giới ngầm. {cam=MQ019 fx=KX090@NV01.head sfx=SFX086:.5>1}
+NV02 CD035 BC56: Để tôi xem. Dấu này, đâu phải dấu chân người! {cam=MQ016}
+NV02 CD030 BC59: Đây là dấu vó ngựa! {cam=MQ019 fx=KX043@NV02 sfx=SFX111:.5>.5}
+
+CANH BC32 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD060 BC38
+V NV01 .9 -3.4 -.4 CD021 BC12
+NV01 CD042 BC41: Ngựa, sao đang đi lại biến mất được? {vai=NV01+NV02}
+NV02 CD042 BC02: Nó không biến mất. Nó nhảy! Thẳng một, rồi chéo một. {cam=MQ014 fx=KX098@0,-3.6,.03}
+NV01 CD095 BC48: Thế thì, từ chỗ này, nó đáp xuống đâu? {cam=MQ019}
+NV02 CD095 BC22: Có đúng tám điểm. Khoanh lại hết cho tôi! {cam=MQ007}
+
+CANH BC32 {nhac=NH006}
+V NV01 -.8 -3.4 .4 CD051 BC38
+V NV02 .9 -3.4 -.4 CD076 BC56
+NV01 CD095 BC56: Điểm thứ nhất, là cái giếng. {cam=MQ016 vai=NV01+NV02}
+NV02 CD030 BC31: Loại! Giếng còn đậy nắp. {cam=MQ019}
+NV01 CD040 BC41: Điểm thứ hai, thứ ba, là bức tường.
+NV02 CD030 BC31: Loại! Bên ấy có chum tương chắn chân, không nhảy qua được. {cam=MQ014}
+
+CANH BC14 {nhac=NH025}
+V NV02 -.8 -3.4 .4 CD094 BC22
+V NV08 .9 -3.4 -.4 CD021 BC52
+NV02 CD042 BC16: Anh Mã Đỏ. Cả thành này, ai biết nhảy chữ L, đều phải khai báo! {vai=NV02+NV08}
+NV08 CD095 BC52: Đêm qua, tôi bận trốn tiền phòng. Có bà chủ quán làm chứng! {cam=MQ019}
+NV02 CD076 BC35: Được. Trốn tiền phòng, thì không trốn được cà rốt. Loại! {cam=MQ014 sfx=SFX086:.5>2.4}
+
+CANH BC32 {nhac=NH004}
+V NV24 -.8 -3.0 .4 CD095 BC16
+V NV02 .9 -3.4 -.4 CD042 BC56
+NV24 CD028 BC13: Chum tương, cũng cản được ngựa à? {vai=NV24+NV02}
+NV02 CD042 BC01: Đứng sát ngay bước thẳng, thì cái gì cũng cản được!
+NV24 CD049 BC48: Thế từ nay, tôi xếp chum tương, quanh cả kho! {cam=MQ019 sfx=SFX086:.4>1.8}
+
+CANH BC16 {nhac=NH005}
+V NV01 -.8 -3.4 .4 CD060 BC40
+V NV25 .9 -3.3 -.4 CD021 BC52
+KE: Điểm thứ tư, là cửa nhà chủ nợ. {cam=MQ036 vai=NV01+NV25}
+NV01 CD030 BC40: Khai mau! Ba trăm củ cà rốt, giấu ở đâu? {vai=NV01+NV25}
+NV25 CD099 BC57: Cà rốt thì không có. Còn ba đồng cậu nợ, thì ở đây! {cam=MQ019}
+NV01 CD004 BC52 .3: À, điểm này, loại! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.6>.8}
+
+CANH BC16 {nhac=NH004}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV50 .9 -2.8 -.4 MA004 BC16
+KE: Điểm thứ năm, có một nghi phạm, rất đáng ngờ. {cam=MQ002 xa=1.2 vai=NV01+NV50}
+NV01 CD030 BC40: Lừa kia! Trên lưng mày, là cái gì? {cam=MQ014}
+- 1.0 NV50 MA004 BC26 {cam=MQ007 vai=NV50 sfx=SFX016:.8}
+NV02 CD021 BC35: Tên nó là Cà Rốt. Nhưng lừa thì đi thẳng, chứ có nhảy được đâu! {cam=MQ019 vai=NV01 sfx=SFX086:.5>3}
+
+CANH BC32 {nhac=NH026}
+V NV02 -.8 -3.4 .4 CD095 BC56
+V NV01 .9 -3.4 -.4 CD021 BC23
+NV02 CD095 BC56: Bảy điểm, đã loại hết. Vậy chỉ còn, điểm thứ tám! {vai=NV02+NV01}
+NV01 CD028 BC13: Điểm thứ tám, là nhà ai? {cam=MQ019}
+- 1.1 NV02 CD021 BC13 {cam=MQ021 vai=NV02 fx=KX083@NV02 sfx=SFX075:.6>.4}
+NV02 CD021 BC52: Là chuồng ngựa, của tôi. {cam=MQ007}
+
+CANH BC53 {nhac=NH009}
+V NV44 -.8 -3.2 .4 CD085 BC02
+V NV01 .9 -3.4 -.4 CD076 BC56
+KE: Điểm thứ sáu, thứ bảy, là sân nhà bà Hoa. {cam=MQ028 vai=NV44+NV01}
+NV44 CD049 BC15: Nửa đêm, tôi có nghe tiếng lộc cộc, rồi tiếng nhai rôm rốp. {vai=NV44+NV01}
+NV01 CD028 BC13: Nhai rôm rốp? Bà có nhìn thấy mặt nó không? {cam=MQ019}
+NV44 CD095 BC01: Mặt dài. Mắt to. Trông, còn sáng sủa hơn cậu! {cam=MQ007 sfx=SFX086:.6>1.7}
+
+CANH BC14 {nhac=NH026}
+V NV48 0 -2.2 0 MA004 BC26
+V NV02 -1.5 -3.4 .5 CD022 BC08
+V NV01 1.5 -3.4 -.5 CD023 BC16
+NV02 CD022 BC16: Bạch Phong. Quay mặt ra đây, nhìn thẳng vào mắt ta. {cam=MQ005}
+- 1.4 NV48 MA004 BC26 {cam=MQ014 vai=NV48 fx=KX088@NV48.head sfx=SFX060:.8 vat=DC074@.5,-3.0,0,1}
+NV01 CD030 BC59: Mép nó, còn dính cuống cà rốt kìa! {cam=MQ007 fx=KX011@NV01 vat=DC074@.5,-3.0,0,1}
+
+CANH BC14 {nhac=NH034}
+V NV48 0 -2.2 0 MA004 BC54
+V NV02 -1.4 -3.4 .5 CD054 BC10
+NV02 CD054 BC36: Ngựa tướng quân, mà đi trộm cà rốt! Mất mặt ta quá! {cam=MQ014 vat=DC074@.6,-3.0,0,1}
+- 1.1 NV48 MA005 BC37 {cam=MQ019 vai=NV48 sfx=SFX015:.7 vat=DC074@.6,-3.0,0,1}
+NV02 CD035 BC45: Thôi được. Trả lại số còn thừa, thì ta tha cho. {cam=MQ007}
+
+CANH BC32 {nhac=NH025}
+V NV48 0 -2.0 .5 MA002 BC23
+V NV01 -1.6 -3.4 .5 CD004 BC23
+KE: Con ngựa biết lỗi, dẫn cả đội đi tìm tang vật. {cam=MQ002 xa=1.2 vai=NV48+NV01 sfx=SFX012:.6}
+NV01 CD028 BC13: Ơ, có hẳn một cái kho thứ hai! {cam=MQ014 vat=DC074@-.4,-3.2,0,1+DC074@.4,-2.9,0,1.1+DC074@1.0,-3.3,0,1}
+NV24 CD021 BC43: Sáu trăm củ! Tôi chỉ mất có ba trăm thôi mà! {cam=MQ016 vai=NV01 vat=DC074@-.4,-3.2,0,1+DC074@.4,-2.9,0,1.1+DC074@1.0,-3.3,0,1 sfx=SFX086:.5>1.6}
+
+CANH BC14 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV02 .9 -3.4 -.4 CD021 BC35
+NV01 CD042 BC41: Nhưng mà, sao trước cửa kho, nó lại dừng dấu chân? {vai=NV01+NV02}
+NV02 CD042 BC01: Vì trước kho có hàng rào. Đi bình thường, thì vướng. Nên nó nhảy!
+NV01 CD095 BC59: Thẳng một, rồi chéo một. Đáp đúng vào đống cà rốt! {cam=MQ019}
+NV02 CD026 BC36: Bài ấy, chính tôi dạy nó hôm qua. {cam=MQ007 sfx=SFX110:.6>1.4}
+
+CANH BC12 {nhac=NH017}
+V NV17 0 -2.6 0 CD056 BC40
+V NV48 -1.7 -2.2 .7 MA004 BC54
+V NV01 1.6 -3.0 -.6 CD023 BC22
+NV17 CD056 BC40: Bị cáo Bạch Phong! Có gì để nói không? {cam=MQ014 sfx=SFX058:.8}
+- 1.1 NV48 MA004 BC37 {cam=MQ019 vai=NV48 sfx=SFX014:.7}
+NV17 CD042 BC45: Nói hay lắm! Phạt, kéo xe chở cà rốt, đúng một tháng! {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC32 {nhac=NH002}
+V NV24 -.8 -3.0 .4 CD095 BC16
+V NV01 .9 -3.4 -.4 CD015 BC26
+NV24 CD095 BC16: Kéo xe về rồi. Sao lại thiếu mất mười củ? {vai=NV24+NV01}
+NV01 CD095 BC48: Để ta khoanh tám điểm. Thẳng một, chéo một. {cam=MQ019}
+NV24 CD030 BC40: Khỏi khoanh! Cậu nhai cái gì đấy? {cam=MQ014 sfx=SFX060:.6}
+- 2.8 NV01 CD021 BC52 {cam=MQ019 vai=NV01 fx=KX088@NV01.head sfx=SFX086:.6>.8}
+
+CANH BC16 {nhac=NH034}
+V NV48 0 -2.2 0 MA001 BC09
+V NV02 -1.5 -3.2 .5 CD070 BC45
+V NV39 1.6 -3.2 -.5 CD021 BC12
+NV39 CD042 BC12: Cô ơi, nhà cô cho ngựa ăn đủ mà, sao nó còn đi trộm? {cam=MQ014}
+NV02 CD042 BC45: Tại tôi. Tôi bảo nó, muốn nhảy cao, thì phải ăn nhiều! {cam=MQ019}
+- 1.2 NV48 MA004 BC26 {cam=MQ007 vai=NV48 sfx=SFX060:.8}
+NV39 CD025 BC03: Thế thì nó là ngựa ngoan rồi! {cam=MQ014 sfx=SFX086:.5>1}

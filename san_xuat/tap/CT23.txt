@@ -1,0 +1,167 @@
+TAP CT23 | Tám cửa thoát của Mã
+TIEUDE Khoá tám cổng mà Mã vẫn thoát! Mã cờ tướng có mấy nước đi? | Tiểu Tốt Giang Hồ Tập 23 #Shorts
+MOTA Mã cờ tướng đứng giữa sân trống có tới tám nước đi, nên khách trọ hệ Mã quỵt tiền phòng mãi không ai bắt được. Bà chủ quán bỏ khoá cổng, chỉ thuê đúng bốn anh lính đứng sát bốn bên.
+THE cờ tướng, luật cờ tướng, cản chân mã, mã có mấy nước đi, quân mã cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA QUỴT TIỀN PHÒNG! {canh=2 t=1.6}
+
+CANH BC18 {nhac=NH010}
+V NV26 -.8 -3.4 .4 CD022 BC07
+V NV08 .9 -3.4 -.4 CD094 BC22
+NV26 CD022 BC07: Khoá hết tám cổng cho ta! Xem lần này, hắn chạy đằng nào! {cam=MQ014 sfx=SFX048:.7>1.6}
+NV08 CD025 BC51: Bà chủ ơi! Khoá thêm tám cái nữa, tôi vẫn ra được! {cam=MQ019}
+KE: Vị khách này, đã quỵt tiền phòng, hai mươi mốt lần. {cam=MQ035 vai=NV26+NV08 sfx=SFX086:.4>2}
+
+CANH BC09 {nhac=NH010}
+V NV26 -.8 -1.6 .4 CD099 BC08
+V NV01 .9 -1.7 -.4 CD015 BC26
+NV26 CD099 BC08: Tiền phòng, tiền cỏ, tiền tắm. Tổng cộng, chín mươi lạng! {vai=NV26+NV01}
+NV01 CD028 BC12: Sao chị không đứng chặn ở cửa? {cam=MQ019}
+NV26 CD054 BC10: Chặn rồi! Chặn cửa này, hắn nhảy cửa kia! {cam=MQ014}
+NV01 CD042 BC56: Cho em nghe thử, hắn nhảy như thế nào? {cam=MQ007}
+
+CANH BC18 {nhac=NH025}
+V NV08 0 -3.5 0 CD060 BC47
+NV08 CD060 BC47: Dễ lắm! Thẳng một bước, rồi chéo một bước! {cam=MQ014 fx=KX098@0,-3.5,.03}
+NV08 CD095 BC22: Lên có hai, xuống có hai, trái hai, phải hai. Tám cửa thoát! {cam=MQ035}
+- 1.3 NV08 CD037 BC03 {cam=MQ024 vai=NV08 fx=KX018@.8,-2.6,.03+KX018@-.8,-2.6,.03+KX018@1.2,-3.9,.03+KX018@-1.2,-3.9,.03 sfx=SFX099:.6}
+NV08 CD094 BC22: Có bản lĩnh, thì tới đây mà khoá! {cam=MQ019}
+
+CANH BC16 {nhac=NH010}
+V NV24 -.8 -3.3 .4 CD022 BC08
+V NV08 .9 -3.4 -.4 CD015 BC26
+NV24 CD030 BC16: Này anh Mã! Anh ăn xong, sao lại chào tôi bằng cái đuôi? {vai=NV24+NV08}
+NV08 CD095 BC04: Đấy là phép lịch sự của họ Mã. Ăn xong, là nhảy! {cam=MQ019}
+NV08 CD037 BC03: Thẳng một! Chéo một! Hẹn gặp lại! {cam=MQ033 sfx=SFX106:.7>.8}
+NV24 CD054 BC58: Lại thế nữa! Hắn đáp xuống, tận sau lưng tôi! {cam=MQ014 sfx=SFX086:.5>1.8}
+
+CANH BC18 {nhac=NH024}
+V NV26 0 -3.4 0 CD004 BC07
+V NV01 1.5 -2.7 -.5 CD021 BC12
+- 1.1 NV26 CD004 BC07 {cam=MQ030 vai=NV26 sfx=SFX007:.6}
+NV26 CD050 BC07: Cổng đông, khoá! Cổng tây, khoá! {cam=MQ014 sfx=SFX048:.7>1}
+NV01 CD095 BC41: Mới có hai. Còn sáu cổng nữa chị ơi! {cam=MQ007}
+NV26 CD045 BC42: Cho chị, thở một cái đã! {cam=MQ019 sfx=SFX086:.4>.9}
+
+CANH BC16 {nhac=NH009}
+V NV30 -.8 -3.4 .4 CD075 BC48
+V NV26 .9 -3.4 -.4 CD021 BC16
+NV30 CD095 BC48: Tám cánh cửa, tám ổ khoá, tám cái then. Bốn mươi lạng nhé! {vai=NV30+NV26}
+NV26 CD028 BC13: Bốn mươi lạng, để bắt chín mươi lạng? {cam=MQ019}
+NV30 CD042 BC41: Vẫn lãi mà bà?
+NV26 CD030 BC40: Tuần trước, hắn đi, còn vác luôn cả hai cánh cửa! {cam=MQ014 sfx=SFX086:.5>2}
+
+CANH BC25 {nhac=NH014}
+V NV08 0 -3.0 0 CD092 BC20
+NV08 CD092 BC20: Giường êm, chăn ấm. Quán này, năm sao! {cam=MQ014}
+NV08 CD095 BC04: Sáng mai, ta nhảy cửa số ba. Lâu rồi, chưa dùng cửa số ba! {cam=MQ019 sfx=SFX086:.4>2.4}
+
+CANH BC12 {nhac=NH017}
+V NV17 0 -2.6 0 CD056 BC35
+V NV26 -1.6 -3.0 .6 CD046 BC58
+V NV08 1.6 -3.0 -.6 CD021 BC02
+NV26 CD046 BC58: Bẩm quan! Hắn trốn tiền phòng, hai mươi mốt lần! {cam=MQ014}
+NV17 CD042 BC41: Hai mươi mốt lần, sao bà vẫn cho hắn thuê? {cam=MQ019}
+NV26 CD032 BC36: Bẩm, vì hắn khen canh tôi ngon ạ. {cam=MQ007}
+NV17 CD056 BC35: Bãi đường! Hai người, về tự mà giải quyết! {cam=MQ014 sfx=SFX058:.9>.3+SFX086:.5>1.6}
+
+CANH BC09 {nhac=NH013}
+V NV26 -.8 -1.6 .4 CD042 BC56
+V NV01 .9 -1.7 -.4 CD042 BC56
+NV01 CD042 BC56: Chị ơi, mình đang khoá sai chỗ rồi. {vai=NV01+NV26}
+NV26 CD042 BC16: Không khoá cổng, thì khoá cái gì?
+NV01 CD049 BC59: Khoá chân! Mã muốn nhảy, phải bước thẳng một bước trước đã. {cam=MQ019 fx=KX043@NV01}
+NV01 CD030 BC38: Có người đứng sát ngay bước thẳng ấy, là hắn chịu chết! {cam=MQ014}
+
+CANH BC09 {nhac=NH019}
+V NV26 -.8 -1.6 .4 CD095 BC48
+V NV01 .9 -1.7 -.4 CD021 BC02
+NV26 CD042 BC48: Mỗi người đứng một bên, thì khoá được mấy cửa? {vai=NV26+NV01}
+NV01 CD095 BC22: Mỗi người, khoá đúng hai cửa! {cam=MQ019}
+NV26 CD095 BC59: Vậy bốn người, là khoá đủ tám cửa! {cam=MQ014 fx=KX011@NV26 sfx=SFX111:.5>.4}
+NV01 CD058 BC04: Công em, tính một bát mì thôi ạ! {cam=MQ007 sfx=SFX086:.4>1}
+
+CANH BC13 {nhac=NH001}
+V NV01 -.8 -3.4 .4 CD031 BC02
+V NV14 .9 -3.4 -.4 CD021 BC16
+NV01 CD031 BC02: Tuyển bốn người đứng yên! Không cần kinh nghiệm! {vai=NV01+NV14 sfx=SFX082:.5}
+NV14 CD042 BC16: Đứng yên, mà cũng được trả lương à? {cam=MQ019}
+NV01 CD095 BC57: Có. Đứng càng gần ngựa, lương càng cao! {cam=MQ014}
+NV14 CD028 BC41: Ngựa ấy, có đá không? {cam=MQ007 sfx=SFX086:.5>.7}
+
+CANH BC18 {nhac=NH039}
+V NV08 0 -3.5 0 CD092 BC02
+KE: Sáng hôm sau. Tám cổng thành, mở toang. {cam=MQ035 vai=NV08 sfx=SFX096:.4}
+NV08 CD040 BC16: Ơ, hôm nay không khoá à? Chắc là chịu thua rồi! {cam=MQ019}
+NV08 CD050 BC03: Tạm biệt bà chủ! Lần thứ hai mươi hai nhé! {cam=MQ014}
+
+CANH BC13 {nhac=NH027}
+V NV01 -.8 -3.4 .4 CD056 BC38
+V NV30 .9 -3.4 -.4 CD021 BC41
+NV01 CD082 BC38: Nhớ này! Anh Tốt Đen đứng bên trái. Bác thợ mộc, đứng đằng sau! {vai=NV01+NV30}
+NV30 CD042 BC41: Đứng sau lưng ngựa? Tôi còn vợ già, con dại! {cam=MQ019}
+NV01 CD042 BC31: Thế thì bác đứng xa ra, nửa bước.
+NV30 CD095 BC48: Nửa bước, thì có được nửa lương không? {cam=MQ007 sfx=SFX086:.5>1.4}
+
+CANH BC18 {nhac=NH026}
+V NV08 0 -3.4 0 CD028 BC13
+V NV01 0 -4.5 3.1 CD023 BC38
+V NV14 -1.05 -3.4 1.4 CD023 BC38
+V NV19 1.05 -3.4 -1.4 CD023 BC38
+V NV30 0 -2.3 0 CD023 BC38
+NV26 CD021 BC07: Bốn anh! Vào vị trí! {cam=MQ016 vai=NV08 sfx=SFX078:.6 xa=1.3}
+- 1.2 NV08 CD040 BC43 {cam=MQ017 vai=NV08 fx=KX017@0,-3.4,.02 sfx=SFX104:.7}
+NV08 CD053 BC43: Trước có người! Sau có người! Hai bên cũng có người! {cam=MQ016 xa=1.2}
+
+CANH BC18 {nhac=NH026}
+V NV08 -.7 -3.4 .2 CD105 BC39
+V NV19 .7 -3.3 -.3 CD023 BC22
+- 1.1 NV08 CD037 BC39 {cam=MQ033 vai=NV08 sfx=SFX106:.6+SFX104:.7>.5}
+NV08 CD054 BC10: Tám cửa, mà không nhảy được cửa nào! {cam=MQ019 fx=KX096@NV08}
+NV19 CD023 BC22: Ta chỉ đứng thôi nhé. Ta có làm gì đâu! {cam=MQ014 sfx=SFX086:.5>1.7}
+
+CANH BC18 {nhac=NH005}
+V NV26 -.8 -3.4 .4 CD023 BC22
+V NV08 .9 -3.4 -.4 CD033 BC37
+NV26 CD099 BC22: Chín mươi lạng. Trả bằng bạc, hay là trả bằng rửa bát? {vai=NV26+NV08}
+NV08 CD058 BC10: Trả bạc! Trả bạc! Bát nhà bà, nhiều lắm! {cam=MQ019 sfx=SFX056:.6>1}
+NV26 CD095 BC57: Tốt! Mở lối cho khách! {cam=MQ014}
+
+CANH BC18 {nhac=NH027}
+V NV08 -.8 -3.4 .4 CD033 BC37
+V NV19 .9 -3.3 -.4 CD023 BC50
+NV08 CD031 BC49: Anh ơi, anh đứng lệch sang nửa bước, tôi biếu anh hai lạng! {vai=NV08+NV19}
+NV19 CD023 BC50: Lính của ta, không ăn hối lộ. {cam=MQ014}
+NV08 CD095 BC49: Bốn lạng?
+NV19 CD023 BC50: Không ăn hối lộ, dưới mười lạng. {cam=MQ019 sfx=SFX086:.6>1.2}
+
+CANH BC18 {nhac=NH029}
+V NV08 -.8 -3.4 .4 CD045 BC44
+V NV26 .9 -3.4 -.4 CD099 BC02
+NV08 CD048 BC44: Thoát rồi! Thôi, chào bà chủ! {vai=NV08+NV26}
+NV26 CD030 BC48: Khoan. Còn phí bảo vệ, bốn người, hai mươi lạng. {cam=MQ019}
+NV08 CD028 BC13: Bảo vệ ai? {cam=MQ021}
+NV26 CD049 BC04: Bảo vệ anh. Cả sáng nay, có ai đụng được vào anh đâu! {cam=MQ007 sfx=SFX086:.6>2}
+
+CANH BC09 {nhac=NH002}
+V NV01 -.7 -1.6 .3 CD015 BC26
+V NV14 1.0 -1.7 -.4 CD047 BC60
+NV14 CD047 BC60: Nghề đứng yên, sướng thật! Mai có đứng nữa không? {vai=NV14+NV01}
+NV01 CD042 BC24: Có. Mai, đứng quanh nồi phở. Không cho phở thoát! {cam=MQ014 sfx=SFX086:.5>2}
+
+CANH BC16 {nhac=NH011}
+V NV08 -.8 -3.4 .4 CD011 BC35
+V NV02 .9 -3.4 -.4 CD025 BC51
+NV02 CD025 BC51: Nghe nói, anh bị bốn người đứng im, đánh bại à? {vai=NV02+NV08}
+NV08 CD022 BC08: Cô đừng cười. Cô cũng là Mã, cô cũng tám cửa thôi! {cam=MQ019}
+NV02 CD095 BC47: Ừ. Nhưng mà tôi, tôi trả tiền phòng! {cam=MQ014 sfx=SFX086:.5>1.4}
+
+CANH BC09 {nhac=NH010}
+V NV26 -.8 -1.6 .4 CD078 BC02
+V NV07 .9 -1.7 -.4 CD059 BC22
+KE: Hôm sau, quán lại có khách mới. {cam=MQ036 vai=NV26+NV07}
+NV07 CD059 BC47: Phòng tốt nhất! Còn tiền, thì mai ta tính! {vai=NV07+NV26}
+NV26 CD049 BC16: Anh là hệ gì? {cam=MQ019}
+NV07 CD094 BC22: Hệ Xe! Đi thẳng, không ai cản nổi! {cam=MQ014}
+NV26 CD050 BC04: Bốn anh ơi! Lại có việc rồi! {cam=MQ007 sfx=SFX086:.6>1}
+- 2.6 NV07 CD021 BC15 {cam=MQ019 vai=NV07 fx=KX009@NV07}

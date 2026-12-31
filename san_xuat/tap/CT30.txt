@@ -1,0 +1,160 @@
+TAP CT30 | Ngòi đình công ngày Tết
+TIEUDE Cả hội ngòi pháo đình công đúng ngày Tết! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 30 #Shorts
+MOTA Ngày Tết, hội ngòi rủ nhau ngồi xuống đòi nghỉ, Pháo Đại Ca tưởng hết cách biểu diễn. Nhưng trong cờ tướng, quân nào còn nằm trên giao điểm thì vẫn là ngòi, kể cả khi đang ngủ ngáy khò khò.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, ngòi pháo cờ tướng, cờ tướng ngày tết, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, hội xuân, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA NGÒI ĐÌNH CÔNG! {canh=1 t=2.0}
+
+CANH BC37 {nhac=NH029}
+V NV14 -.8 -3.0 .2 CD035 BC47
+V NV44 .3 -2.6 0 CD034 BC47
+V NV03 1.2 -3.8 -.6 CD028 BC13
+NV14 CD023 BC47: Tết! Hội ngòi pháo, đình công! {cam=MQ014 vai=NV14}
+NV44 CD043 BC08: Không tăng lương, không đứng dậy! {cam=MQ019}
+NV03 CD054 BC43: Đừng! Nửa canh giờ nữa, là tới lượt ta biểu diễn rồi! {cam=MQ021 sfx=SFX086:.5>2}
+
+CANH BC37 {nhac=NH017}
+V NV04 -.8 -3.4 .4 CD060 BC03
+V NV03 .9 -3.4 -.4 CD032 BC38
+KE: Hội xuân năm nay, vua tới xem bắn pháo. {cam=MQ036 vai=NV04+NV03 sfx=SFX083:.5}
+NV04 CD059 BC23: Trẫm muốn xem Pháo, ăn được cái đích to đùng đằng kia! {vai=NV04+NV03}
+NV03 CD094 BC22: Bệ hạ yên tâm! Thần chuẩn bị cả năm rồi! {cam=MQ014}
+NV04 CD049 BC04: Bắn trượt, thì cả năm sau, nhà ngươi quét sân! {cam=MQ007 sfx=SFX086:.4>1.8}
+
+CANH BC37 {nhac=NH027}
+V NV03 -.8 -3.4 .4 CD033 BC37
+V NV14 .9 -3.2 -.4 CD035 BC47
+NV03 CD033 BC37: Các ngòi yêu quý! Có chuyện gì, thì qua Tết mình nói! {vai=NV03+NV14}
+NV14 CD099 BC47: Yêu cầu một! Không ai được gọi chúng tôi, là đồ thừa ở giữa! {cam=MQ014}
+NV14 CD099 BC47: Yêu cầu hai! Mỗi phát bắn, một cái bánh chưng! {cam=MQ019}
+NV44 CD021 BC08: Yêu cầu ba! Bắn nhỏ tiếng thôi! {cam=MQ002 vai=NV03+NV14 sfx=SFX086:.6>1}
+
+CANH BC37 {nhac=NH019}
+V NV30 -.8 -3.2 .4 CD034 BC35
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV01 CD042 BC16: Bác thợ mộc cũng đình công à? Bác có phải ngòi đâu? {vai=NV01+NV30}
+NV30 CD041 BC01: Tôi thấy mọi người ngồi, nên tôi ngồi. {cam=MQ019}
+NV01 CD042 BC41: Thế bác, đòi cái gì?
+NV30 CD042 BC24: Đòi, có cái ghế. Đất lạnh quá! {cam=MQ007 sfx=SFX086:.6>1}
+
+CANH BC37 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD054 BC10
+V NV01 .9 -3.4 -.4 CD021 BC15
+NV03 CD054 BC10: Không có ngòi, thì ta ăn đích làm sao? {vai=NV03+NV01}
+NV01 CD042 BC56: Để em đi vận động. Người Tốt, nói chuyện với người tốt! {cam=MQ014}
+NV03 CD058 BC37: Mang theo cả mâm bánh này! {cam=MQ019 vat=DC110@0,-3.9,0,1}
+
+CANH BC37 {nhac=NH002}
+V NV01 -.8 -3.4 .4 CD098 BC02
+V NV41 .9 -3.0 -.4 CD035 BC24
+NV01 CD098 BC02: Em ơi, đứng dậy một lát, anh cho cái bánh chưng. {vai=NV01+NV41}
+NV41 CD021 BC48: Đứng dậy, thì được một cái. Vậy ngồi tiếp, có được hai cái không? {cam=MQ019}
+NV01 CD028 BC12: Ai dạy em, mặc cả kiểu đấy? {cam=MQ014}
+NV41 CD049 BC04: Anh dạy. Hôm qua, ở chợ! {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC37 {nhac=NH009}
+V NV34 -.8 -3.2 .4 CD078 BC57
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV34 CD078 BC57: Bán chiếu đình công đây! Ngồi êm, đỡ lạnh, năm đồng một chỗ! {vai=NV34+NV01}
+NV01 CD042 BC16: Người ta đình công, mà bác cũng bán được à? {cam=MQ019}
+NV34 CD049 BC04: Ngồi càng lâu, tôi thu càng nhiều. Cậu đừng có khuyên họ đứng dậy! {cam=MQ014 sfx=SFX086:.6>2.2}
+
+CANH BC37 {nhac=NH010}
+V NV01 -.8 -3.4 .4 CD042 BC41
+V NV44 .9 -2.8 -.4 CD034 BC08
+NV01 CD050 BC02: Bà Hoa! Bà đứng dậy, cho đại ca cháu nhờ! {vai=NV01+NV44}
+NV44 CD043 BC41: Cái gì? Thằng nào vỡ đầu? {cam=MQ019}
+NV01 CD050 BC43: Đứng dậy! Đứng dậy ạ!
+NV44 CD044 BC02: À, ăn dưa cải! Có, cho tôi một đĩa! {cam=MQ007 sfx=SFX086:.7>1.4}
+
+CANH BC37 {nhac=NH039}
+V NV03 -.8 -3.4 .4 CD040 BC43
+V NV18 .9 -3.2 -.4 CD050 BC02
+NV18 CD050 BC02: Tiết mục tiếp theo! Pháo Đại Ca, bắn trúng đích xa! {vai=NV18+NV03 sfx=SFX075:.7>2}
+NV03 CD029 BC14: Tới lượt rồi! Mà chưa có ai đứng! {cam=MQ019 fx=KX009@NV03}
+NV01 CD021 BC43: Đại ca câu giờ đi! Hát một bài! {cam=MQ016 vai=NV03+NV18}
+
+CANH BC35 {nhac=NH033}
+V NV03 0 -2.6 0 CD060 BC52
+NV03 CD060 BC52: Kính thưa bệ hạ. Trước khi bắn, thần xin kể, một câu chuyện cười. {cam=MQ014}
+NV03 CD042 BC41: Ngày xưa, có một khẩu pháo. {cam=MQ019}
+- 1.3 NV03 CD021 BC31 {cam=MQ006 vai=NV03 fx=KX083@NV03}
+NV03 CD041 BC52: Hết rồi ạ. {cam=MQ002 vai=NV03 fx=KX086@1.2,-2.4,2.2 sfx=SFX020:.7>.6}
+
+CANH BC37 {nhac=NH019}
+V NV14 -.8 -3.2 .3 CD035 BC47
+V NV03 .9 -3.4 -.4 CD058 BC35
+NV03 CD058 BC35: Thôi được! Mỗi phát, một cái bánh chưng! Đứng lên đi! {vai=NV03+NV14}
+NV14 CD023 BC47: Muộn rồi. Bây giờ, thêm cả dưa hành! {cam=MQ019}
+NV03 CD054 BC58: Các người, đình công hay là đi chợ thế hả? {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC37 {nhac=NH026}
+V NV04 -.8 -3.4 .4 CD034 BC35
+V NV05 .9 -3.2 -.4 CD085 BC16
+NV04 CD092 BC35: Bao giờ thì bắn? Trẫm ngồi, tê cả chân rồi! {vai=NV04+NV05}
+NV05 CD042 BC48: Muôn tâu, thần đang chuẩn bị sẵn cái chổi ạ. {cam=MQ019 sfx=SFX086:.6>1.6}
+
+CANH BC37 {nhac=NH006}
+V NV01 -.6 -3.5 .3 CD112 BC56
+V NV19 .9 -2.8 -.3 CD036 BC19
+- 1.3 NV01 CD112 BC56 {cam=MQ019 vai=NV01 sfx=SFX118:.9>.2}
+NV01 CD040 BC16: Tiếng gì, mà như kéo gỗ thế nhỉ? {cam=MQ014}
+KE: Giữa sân, đúng trên đường bắn, có một người đang ngủ. {cam=MQ035 vai=NV01+NV19 fx=KX041@NV19 sfx=SFX118:.7}
+NV01 CD028 BC13: Hổ Tướng! Ăn cỗ no, lăn ra ngủ đây à! {cam=MQ019}
+
+CANH BC37 {nhac=NH013}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV02 .9 -3.4 -.4 CD021 BC16
+NV01 CD042 BC41: Cô Mã ơi. Người nằm ngủ, thì có tính là ngòi không? {vai=NV01+NV02}
+NV02 CD042 BC01: Luật chỉ hỏi, giao điểm ấy, có quân hay không. {cam=MQ019}
+NV02 CD095 BC04: Còn đứng, ngồi, hay ngáy, thì luật không quan tâm! {cam=MQ014 fx=KX018@0,-3.4,.03}
+NV01 CD037 BC59: Vậy là có ngòi rồi! Ngòi, đang ngáy! {cam=MQ007 fx=KX043@NV01 sfx=SFX086:.5>1.4}
+
+CANH BC37 {nhac=NH026}
+V NV03 -.8 -3.4 .4 CD028 BC59
+V NV01 .9 -3.4 -.4 CD049 BC04
+NV01 CD049 BC04: Đại ca, bắn đi! Hổ Tướng đang làm ngòi đấy! {vai=NV01+NV03}
+NV03 CD042 BC15: Bắn ngay trên đầu Hổ Tướng? Nhỡ ông ấy dậy thì sao? {cam=MQ019}
+NV01 CD095 BC48: Ông ấy dậy, thì chạy. Ông ấy không dậy, thì cũng chạy! {cam=MQ014 sfx=SFX086:.6>2}
+
+CANH BC37 {nhac=NH029}
+V NV03 0 -3.5 0 VT019 BC38
+NV03 CD022 BC38: Chúc mừng năm mới! Bắn! {cam=MQ014 sfx=SFX037:.6>1}
+- 1.4 NV03 VT019 BC03 {cam=MQ034 vai=NV03 fx=KX003@-1.5,-3.6,1.6+KX037@.6,-3.2,1>.4 sfx=SFX036:1>.2+SFX083:.7>.6 rung=.2,.07}
+KE: Đích nổ tung, thành một trời pháo giấy. {cam=MQ002 vai=NV03 xa=1.3 fx=KX037@0,-3.4,.6 sfx=SFX085:.7}
+
+CANH BC37 {nhac=NH029}
+V NV04 -.8 -3.4 .4 CD044 BC03
+V NV03 .9 -3.4 -.4 CD045 BC44
+NV04 CD044 BC03: Hay! Đẹp hơn cả năm ngoái! Thưởng một trăm lạng! {vai=NV04+NV03 sfx=SFX056:.6>2}
+NV03 CD032 BC45: Đội ơn bệ hạ! Cái chổi, thần xin trả lại quan Sĩ ạ! {cam=MQ014 sfx=SFX086:.5>2}
+
+CANH BC37 {nhac=NH027}
+V NV19 -.6 -3.2 .3 CD092 BC20
+V NV01 1.0 -3.4 -.4 CD021 BC52
+NV19 CD092 BC20: Ai vừa ho to thế? {cam=MQ014}
+NV01 CD032 BC52: Dạ, đại ca em, chúc Tết ngài ạ! {vai=NV01+NV19}
+NV19 CD040 BC16: Sao tóc ta, lại có mùi khét? {cam=MQ019 fx=KX082@NV19}
+NV01 CD049 BC04: Dạ, là lộc đầu năm đấy ạ! {cam=MQ007 sfx=SFX086:.7>.9}
+
+CANH BC37 {nhac=NH005}
+V NV14 -.8 -3.2 .4 CD028 BC13
+V NV03 .9 -3.4 -.4 CD094 BC22
+NV14 CD028 BC13: Khoan! Bọn tôi đang đình công, mà vẫn bắn được à? {vai=NV14+NV03}
+NV03 CD060 BC47: Có người làm thay rồi! Vừa làm, vừa ngủ! {cam=MQ014}
+NV14 CD054 BC43: Trời ơi, thế này, thì ai còn cần chúng tôi nữa! {cam=MQ019 fx=KX044@NV14}
+
+CANH BC37 {nhac=NH019}
+V NV01 -.8 -3.4 .4 CD042 BC48
+V NV14 .9 -3.2 -.4 CD026 BC10
+NV01 CD042 BC48: Khoan đã. Ngồi, thì vẫn chiếm chỗ. Vậy là, suốt buổi đình công, các anh vẫn đang làm việc! {vai=NV01+NV14}
+NV14 CD028 BC59: Ơ, đúng nhỉ? {cam=MQ019}
+NV01 CD058 BC04: Vậy phải đòi thêm, phụ cấp ngủ trưa! Em lấy hai phần thôi! {cam=MQ014 fx=KX025@NV01.chest sfx=SFX086:.6>2.2}
+
+CANH BC60 {nhac=NH010}
+V NV19 -.8 -3.0 .4 CD099 BC16
+V NV15 .9 -3.0 -.4 CD075 BC08
+KE: Mùng hai Tết, quầy lương, nhận được một lá đơn. {cam=MQ036 vai=NV19+NV15}
+NV15 CD028 BC13: Hổ Tướng xin tiền công, một đêm ngủ? {vai=NV15+NV19}
+NV19 CD094 BC22: Không phải ngủ. Ta làm ngòi, ở tư thế nằm! {cam=MQ014 sfx=SFX086:.7>1.4}
+- 2.6 NV15 CD057 BC42 {cam=MQ002 vai=NV15 sfx=SFX110:.5>.3}

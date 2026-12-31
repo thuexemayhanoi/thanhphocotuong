@@ -1,0 +1,155 @@
+TAP CT27 | Pháo đi chợ không cần ngòi
+TIEUDE Pháo đi chợ mua rau, Tốt nằng nặc đòi làm ngòi! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 27 #Shorts
+MOTA Pháo cờ tướng chỉ cần ngòi khi ăn quân, còn đi lại bình thường thì đường phải trống như Xe. Tiểu Tốt không biết, cứ chạy lên trước chắn đường rồi đòi tiền công, làm Pháo Đại Ca cả buổi không mua nổi mớ rau.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, pháo đi như thế nào, ngòi pháo cờ tướng, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA TỐT CHẶN ĐƯỜNG PHÁO! {canh=1 t=2.0}
+
+CANH BC01 {nhac=NH009}
+V NV01 -.7 -3.6 .3 CD023 BC22
+V NV03 .9 -3.2 -.4 CD022 BC08
+NV01 CD058 BC22: Đại ca muốn đi qua? Mời trả tiền ngòi! {vai=NV01+NV03}
+NV03 CD054 BC58: Ta đi mua rau! Đi mua rau, thì cần gì ngòi! {cam=MQ014 fx=KX010@NV03}
+KE: Có những người bạn, nhiệt tình tới mức, mình không đi chợ nổi. {cam=MQ035 vai=NV01+NV03 sfx=SFX086:.4>2.6}
+
+CANH BC53 {nhac=NH009}
+V NV32 -.8 -3.2 .4 CD030 BC02
+V NV03 .9 -3.4 -.4 CD021 BC02
+KE: Sáng hôm ấy, Pháo Đại Ca nhận một nhiệm vụ quan trọng. {cam=MQ028 vai=NV32+NV03}
+NV32 CD099 BC02: Hai mớ rau muống, một quả bầu, ba củ hành! Mua đúng, thì tôi giới thiệu cho một đám! {vai=NV32+NV03}
+NV03 CD094 BC38: Bắn sập thành ta còn làm được, huống hồ mua rau! {cam=MQ014 sfx=SFX086:.4>2.4}
+
+CANH BC01 {nhac=NH001}
+V NV03 0 -3.4 0 CD002 BC02
+NV03 CD040 BC02: Quầy rau ở thẳng trước mặt. Đường trống. Đi một nước là tới! {cam=MQ014}
+- 1.0 NV03 CD002 BC28 {cam=MQ033 vai=NV03 sfx=SFX001:.6}
+NV01 CD021 BC43: Khoan! Đại ca, khoan đã! {cam=MQ019 vai=NV03 sfx=SFX104:.6>.4}
+
+CANH BC01 {nhac=NH027}
+V NV01 -.8 -3.5 .4 CD045 BC38
+V NV03 .9 -3.3 -.4 CD028 BC13
+NV01 CD045 BC38: Suýt nữa thì muộn! Đại ca đi, mà quên mang ngòi! {vai=NV01+NV03}
+NV03 CD042 BC41: Ta mang ngòi làm gì?
+NV01 CD095 BC47: Pháo thì phải có ngòi! Bài học đầu tiên, đại ca dạy em mà! {cam=MQ014}
+NV01 CD022 BC22: Em đứng đây rồi! Mời đại ca nhảy! {cam=MQ019}
+
+CANH BC01 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD042 BC56
+V NV01 .9 -3.6 -.4 CD023 BC22
+NV03 CD042 BC09: Để ta nói lại từ đầu. Ăn quân, mới cần ngòi. {vai=NV03+NV01}
+NV03 CD030 BC38: Còn đi không, thì đường phải trống! Có ai đứng giữa, là ta tắc! {cam=MQ014 fx=KX051@0,-3.4,.03}
+NV01 CD042 BC41: Thế rau, có phải là quân địch không ạ? {cam=MQ019}
+NV03 CD041 BC35: Rau là rau! {cam=MQ007 sfx=SFX086:.6>.6}
+
+CANH BC01 {nhac=NH009}
+V NV03 -.7 -3.4 .3 CD001 BC08
+V NV01 1.0 -3.6 -.4 CD021 BC15
+NV03 CD059 BC08: Tránh ra. Ta đi vòng sang phố bên. {vai=NV03+NV01}
+NV01 CD042 BC59: Phố bên cũng vắng tanh! Không ai làm ngòi cho đại ca cả! {cam=MQ019}
+NV01 CD004 BC38 .3: Để em chạy trước! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX007:.6}
+
+CANH BC16 {nhac=NH004}
+V NV03 0 -3.0 0 CD028 BC13
+V NV01 0 -4.4 0 CD023 BC22
+NV03 CD028 BC13: Lại là ngươi! {cam=MQ014 sfx=SFX104:.6}
+NV01 CD094 BC22: Đại ca đi đâu, em chắn đấy! Không cần cảm ơn! {cam=MQ019}
+NV03 CD054 BC43: Đường này cũng tắc! {cam=MQ021 vai=NV03 sfx=SFX086:.5>1}
+
+CANH BC16 {nhac=NH019}
+V NV44 -.8 -3.2 .4 CD085 BC02
+V NV03 .9 -3.4 -.4 CD045 BC21
+NV44 CD042 BC16: Hai cậu, chơi trò gì mà chạy vòng quanh phố thế? {vai=NV44+NV03}
+NV03 CD026 BC10: Cháu đi chợ! Cháu chỉ muốn mua mớ rau! {cam=MQ019}
+NV44 CD095 BC48: Mua rau thì phải đi sớm. Giờ này, chỉ còn hành héo! {cam=MQ007}
+NV03 CD004 BC43 -.3: Hành! Hành của bà mối! {cam=MQ002 codinh=1 xa=1.3 sfx=SFX086:.5>.8}
+
+CANH BC01 {nhac=NH004}
+V NV03 -.8 -3.0 .3 CD003 BC31
+V NV01 1.1 -4.0 -.4 CD040 BC16
+KE: Pháo Đại Ca, cả đời đánh trận, giờ phải đi rón rén ra chợ. {cam=MQ028 vai=NV03 sfx=SFX008:.5}
+NV03 CD003 BC31: Nhẹ thôi. Nó đang nhìn sang bên kia. {cam=MQ033}
+NV01 CD037 BC23: A! Đại ca đây rồi! Em tìm mãi! {cam=MQ014 sfx=SFX104:.7}
+- 1.0 NV03 CD057 BC35 {cam=MQ016 vai=NV03 sfx=SFX110:.5}
+
+CANH BC01 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD025 BC51
+V NV03 .9 -3.4 -.4 CD102 BC10
+NV02 CD025 BC51: Nghe nói, có một người Tốt, chặn đứng Pháo Đại Ca cả buổi sáng? {vai=NV02+NV03}
+NV03 CD054 BC10: Cô nói hộ ta! Nói cho nó hiểu! {cam=MQ019}
+NV02 CD042 BC01: Anh Tốt. Lúc Pháo đi, thì y như Xe. Đường trống mới đi được. {cam=MQ014}
+NV01 CD028 BC13: Y như Xe à? Thế sao không gọi là Xe luôn? {cam=MQ002 vai=NV02 sfx=SFX086:.5>1.7}
+
+CANH BC01 {nhac=NH013}
+V NV02 -.8 -3.4 .4 CD095 BC01
+V NV01 .9 -3.5 -.4 CD042 BC41
+NV02 CD095 BC01: Đi, thì cần đường trống. Ăn, thì cần đúng một ngòi. Hai việc khác nhau! {vai=NV02+NV01}
+NV01 CD042 BC56: Tức là, em đứng đúng nghề, mà sai giờ làm? {cam=MQ019}
+NV02 CD044 BC02: Lần đầu tiên, tôi thấy anh nói đúng. {cam=MQ007 sfx=SFX086:.4>1}
+
+CANH BC01 {nhac=NH005}
+V NV01 -.8 -3.5 .4 CD042 BC48
+V NV03 .9 -3.4 -.4 CD021 BC23
+NV03 CD031 BC23: Hiểu rồi chứ? Thế thì, tránh ra cho ta đi! {vai=NV03+NV01}
+NV01 CD042 BC48: Tránh ra, là mất công đứng. Mà em đã đứng, từ sáng tới giờ. {cam=MQ019}
+NV03 CD028 BC13: Ý ngươi là sao?
+NV01 CD058 BC04: Tiền ngòi thì thôi. Nhưng còn, tiền tránh! {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC01 {nhac=NH005}
+V NV03 -.8 -3.4 .4 CD058 BC35
+V NV01 .9 -3.6 -.4 CD031 BC57
+NV03 CD058 BC35: Hai đồng. Đứng nép vào lề. Nép thật sát! {vai=NV03+NV01 sfx=SFX054:.6>1}
+NV01 CD010 BC22: Dạ! Nép ngay ạ! {cam=MQ033}
+NV03 CD037 BC03: Đường trống rồi! Đi! {cam=MQ014 fx=KX051@-.8,-3.4,.03 sfx=SFX107:.5>.7}
+
+CANH BC01 {nhac=NH029}
+V NV03 -.7 -3.4 .3 CD045 BC44
+V NV23 1.0 -2.8 -.4 CD078 BC02
+NV03 CD045 BC44: Hai mớ rau muống, một quả bầu, ba củ hành! {vai=NV03+NV23}
+NV23 CD042 BC01: Rau hết rồi. Còn đúng một quả bầu. {cam=MQ019}
+NV03 CD026 BC45: Quả bầu cũng được! Quả bầu, đẹp quá! {cam=MQ014 fx=KX042@NV03 sfx=SFX086:.5>1.4}
+
+CANH BC16 {nhac=NH001}
+V NV01 0 -3.6 0 CD078 BC04
+V NV07 1.6 -2.6 -.5 CD022 BC08
+KE: Còn Tiểu Tốt, thì nhìn ra một nghề mới. {cam=MQ036 vai=NV01}
+NV01 CD078 BC04: Nhận đứng nép đây! Hai đồng một lần nép! Nép đẹp, nép gọn! {cam=MQ014 sfx=SFX082:.5}
+NV07 CD030 BC07: Tránh ra! Xe ta đang chở gỗ! {cam=MQ019}
+NV01 CD058 BC57: Của anh là xe to. Bốn đồng! {cam=MQ007 sfx=SFX055:.5>1.2}
+
+CANH BC16 {nhac=NH005}
+V NV01 -.8 -3.4 .4 CD095 BC57
+V NV16 .9 -3.3 -.4 CD099 BC56
+NV16 CD099 BC56: Anh này, đứng giữa đường, rồi thu tiền để tránh ra? {vai=NV16+NV01}
+NV01 CD032 BC49: Dạ, dịch vụ khai thông giao thông ạ! {cam=MQ019}
+NV16 CD042 BC35: Trong sổ của ta, cái ấy gọi là chặn đường! Nộp phạt! {cam=MQ014}
+NV01 CD042 BC41: Phạt bao nhiêu ạ?
+NV16 CD095 BC01: Đúng bằng, số tiền anh vừa thu. {cam=MQ007 sfx=SFX086:.6>1.2}
+
+CANH BC16 {nhac=NH003}
+V NV03 -.8 -3.4 .4 CD025 BC51
+V NV01 .9 -3.4 -.4 CD102 BC10
+NV01 CD102 BC10: Đứng cũng mất tiền. Nép cũng mất tiền. Làm người tốt, khó quá! {vai=NV01+NV03}
+NV03 CD025 BC51: Đấy! Giờ thì ngươi hiểu, cảm giác của ta sáng nay! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC53 {nhac=NH008}
+V NV32 -.8 -3.2 .4 CD022 BC08
+V NV03 .9 -3.4 -.4 CD098 BC52
+NV32 CD028 BC13: Đi từ sáng tới chiều, mà về được một quả bầu? {vai=NV32+NV03}
+NV03 CD054 BC52: Đường chợ hôm nay, nguy hiểm lắm bà ơi! {cam=MQ019}
+NV32 CD042 BC16: Có giặc à?
+NV03 CD041 BC09: Còn đáng sợ hơn. Có người, muốn giúp! {cam=MQ014 sfx=SFX086:.6>1.6}
+
+CANH BC59 {nhac=NH026}
+V NV03 0 -3.4 0 VT019 BC38
+KE: Hôm sau, ra trận thật. {cam=MQ036 vai=NV03 sfx=SFX078:.6}
+NV03 CD022 BC38: Đích ở trước mặt! Bây giờ, mới là lúc cần ngòi! {cam=MQ014}
+NV03 CD040 BC41: Tiểu Tốt đâu? Ngòi của ta đâu? {cam=MQ019 fx=KX012@NV03}
+
+CANH BC59 {nhac=NH027}
+V NV01 -.8 -3.5 .4 CD023 BC22
+V NV03 .9 -3.4 -.4 CD050 BC43
+NV03 CD050 BC43: Sao ngươi lại đứng ở lề đường? {vai=NV03+NV01}
+NV01 CD023 BC22: Em đang nép! Hôm qua đại ca dặn, nép thật sát! {cam=MQ019}
+NV03 CD054 BC43: Hôm nay thì ra giữa đường! Ra mau! {cam=MQ014}
+NV01 CD058 BC04: Ra giữa đường, thì lại tính giá khác ạ! {cam=MQ007 sfx=SFX086:.7>1.4}
+- 2.4 NV03 CD057 BC42 {cam=MQ002 vai=NV03 sfx=SFX110:.5>.3}

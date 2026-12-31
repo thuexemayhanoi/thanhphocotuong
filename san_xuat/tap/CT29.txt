@@ -1,0 +1,168 @@
+TAP CT29 | Pháo mù sương
+TIEUDE Sương mù dày đặc, Pháo đếm ngòi bằng tai! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 29 #Shorts
+MOTA Pháo cờ tướng cần đúng một ngòi mới ăn được quân. Hôm nay sương mù kín sân, gọi một tiếng thì có ba tiếng đáp lại. Tiểu Tốt phải buộc dây đi dò từng bước để biết ai là người, ai chỉ là tiếng vọng.
+THE cờ tướng, luật cờ tướng, quân pháo cờ tướng, ngòi pháo cờ tướng, pháo ăn quân, cách chơi cờ tướng, học cờ tướng, cờ tướng cơ bản, cờ tướng giải trí, hoạt hình cờ tướng, tiểu tốt giang hồ, hoạt hình 3d, hoạt hình hài, co tuong, xiangqi
+HASHTAG #cotuong #hoathinh3d #tieutotgiangho
+BIA AI TRONG SƯƠNG? {canh=1 t=2.0}
+
+CANH BC21 {nhac=NH006 troi=binh_minh}
+V NV03 -.7 -3.6 .3 CD050 BC56
+V NV01 1.0 -3.4 -.4 CD040 BC15
+NV03 CD050 BC56: Có ngòi nào ở đó không? {cam=MQ014 fx=KX045@0,-3.2,0}
+NV14 CD021 BC01: Có! {cam=MQ016 vai=NV03+NV01 fx=KX045@0,-3.2,0}
+NV30 CD021 BC01: Có! {cam=MQ002 vai=NV03+NV01 fx=KX045@0,-3.2,0}
+NV34 CD021 BC01: Có! {cam=MQ019 vai=NV03 fx=KX045@0,-3.2,0}
+NV03 CD028 BC13: Gọi một ngòi, mà ba tiếng đáp? Ma à? {cam=MQ021 fx=KX045@0,-3.2,0 sfx=SFX075:.4>.2}
+
+CANH BC21 {nhac=NH013 troi=binh_minh}
+V NV19 -.8 -3.4 .4 CD022 BC38
+V NV03 .9 -3.4 -.4 CD021 BC15
+KE: Buổi tập trận sáng nay, sương xuống, dày như bông. {cam=MQ035 vai=NV19+NV03 fx=KX045@0,-3.2,0}
+NV19 CD030 BC38: Đích là lá cờ, bên kia sân! Pháo thủ, bắn cho ta xem! {vai=NV19+NV03}
+NV03 CD042 BC41: Bẩm, bên ấy, thần chỉ thấy một màu trắng xoá! {cam=MQ019}
+NV19 CD042 BC31: Tướng giỏi, là tướng bắn bằng niềm tin! {cam=MQ014 sfx=SFX086:.5>1.7}
+
+CANH BC21 {nhac=NH027 troi=binh_minh}
+V NV03 -.8 -3.4 .4 CD042 BC15
+V NV01 .9 -3.4 -.4 CD021 BC16
+NV03 CD042 BC09: Niềm tin thì ta có. Nhưng ngòi, thì ta phải đếm! {vai=NV03+NV01}
+NV01 CD095 BC48: Đúng một người ở giữa, thì bắn được. {cam=MQ019}
+NV03 CD095 BC15: Hai người, thì tịt. Không có ai, thì cũng tịt! {cam=MQ014}
+NV01 CD042 BC59: Thế, mình gọi thử xem, có mấy người đáp! {cam=MQ007 fx=KX043@NV01}
+
+CANH BC21 {nhac=NH006 troi=binh_minh}
+V NV01 0 -3.6 0 CD050 BC38
+NV01 CD050 BC38: Ai đang đứng giữa sân, thì lên tiếng! {cam=MQ014 fx=KX045@0,-3.2,0}
+NV14 CD021 BC01: Có tôi! {cam=MQ016 vai=NV01 fx=KX045@0,-3.2,0}
+NV30 CD021 BC01: Có tôi! {cam=MQ002 vai=NV01 fx=KX045@0,-3.2,0}
+NV34 CD021 BC01: Có tôi! {cam=MQ019 vai=NV01 fx=KX045@0,-3.2,0}
+NV01 CD095 BC41: Ba người? Mà sao, cả ba cùng ngạt mũi thế? {cam=MQ014 sfx=SFX086:.5>1.7}
+
+CANH BC21 {nhac=NH010 troi=binh_minh}
+V NV19 -.8 -3.4 .4 CD092 BC20
+V NV21 .9 -3.2 -.4 CD076 BC56
+NV21 CD076 BC56: Tướng quân, báo cáo ghi thế nào ạ? Địch ở đâu, ta ở đâu? {vai=NV21+NV19}
+NV19 CD042 BC41: Ghi là, địch ở trong sương. Ta, cũng ở trong sương. {cam=MQ014}
+NV21 CD028 BC12: Thế bao giờ thì đánh?
+NV19 CD041 BC35: Khi nào, nhìn thấy nhau đã! {cam=MQ019 sfx=SFX086:.6>1.2}
+
+CANH BC21 {nhac=NH019 troi=binh_minh}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV03 .9 -3.4 -.4 CD021 BC16
+NV03 CD054 BC10: Ba ngòi! Thế là tịt! Ta về ngủ đây! {vai=NV03+NV01}
+NV01 CD042 BC56: Khoan. Đại ca hỏi thử một câu khó hơn xem. {cam=MQ019}
+NV03 CD050 BC16: Ba nhân bảy, bằng bao nhiêu? {cam=MQ014}
+NV14 CD021 BC41: Để em về hỏi mẹ! {cam=MQ016 vai=NV01+NV03}
+NV30 CD021 BC41: Để em về hỏi mẹ! {cam=MQ002 vai=NV01+NV03 sfx=SFX086:.6>1}
+
+CANH BC21 {nhac=NH013 troi=binh_minh}
+V NV01 -.8 -3.4 .4 CD095 BC59
+V NV03 .9 -3.4 -.4 CD028 BC12
+NV01 CD095 BC59: Ba người, mà có chung một mẹ! {vai=NV01+NV03}
+NV03 CD042 BC41: Chắc là, anh em sinh ba. {cam=MQ019 sfx=SFX086:.5>1}
+NV01 CD042 BC48: Hoặc là, có một người, và hai tiếng vọng! {cam=MQ014 fx=KX011@NV01}
+
+CANH BC21 {nhac=NH006 troi=binh_minh}
+V NV01 -.7 -3.5 .3 CD021 BC38
+V NV03 1.0 -3.4 -.4 CD067 BC15
+NV01 CD094 BC38: Em sẽ buộc dây vào bụng, đi vào sương mà đếm! {vai=NV01+NV03}
+NV03 CD067 BC38: Gặp ma, thì giật dây ba cái! {cam=MQ014}
+NV01 CD042 BC15: Thế gặp gái đẹp?
+NV03 CD030 BC04: Thì giật bốn cái. Ta vào thay! {cam=MQ019 sfx=SFX086:.6>1.2}
+
+CANH BC21 {nhac=NH006 troi=binh_minh}
+V NV01 0 -3.6 0 CD003 BC14
+KE: Anh đi từng bước. Trước mặt, không nhìn thấy cả bàn tay mình. {cam=MQ035 vai=NV01 fx=KX045@0,-3.6,0+KX059@0,-3.0,0}
+NV01 CD053 BC14: Có ai không? Tôi là Tốt. Tốt bụng. {cam=MQ019 fx=KX045@0,-3.6,0}
+- 1.1 NV01 CD028 BC43 {cam=MQ021 vai=NV01 fx=KX011@NV01 sfx=SFX081:.7>.2}
+NV01 CD040 BC21: Ái! Người thứ nhất, cứng đầu quá! {cam=MQ014 fx=KX008@NV01}
+
+CANH BC21 {nhac=NH004 troi=binh_minh}
+V NV01 -.4 -3.6 .5 CD112 BC56
+NV01 CD112 BC56: Lạnh. Xù xì. Không thở. {cam=MQ019 vat=DC064@.7,-3.4,0,1.6}
+NV01 CD050 BC16: Này anh, ba nhân bảy, bằng mấy? {cam=MQ014 vat=DC064@.7,-3.4,0,1.6}
+KE: Vách núi, trả lời lại, y nguyên câu hỏi. {cam=MQ016 vai=NV01 vat=DC064@.7,-3.4,0,1.6}
+NV01 CD041 BC59: Đây là núi! Loại một tên! {cam=MQ007 sfx=SFX086:.5>1.2 vat=DC064@.7,-3.4,0,1.6}
+
+CANH BC21 {nhac=NH004 troi=binh_minh}
+V NV01 .4 -3.6 -.5 CD003 BC38
+KE: Tiếng thứ hai, cũng là núi. {cam=MQ028 vai=NV01 vat=DC064@-.8,-3.4,0,1.7}
+NV01 CD055 BC21: Biết là núi rồi, mà ta vẫn đâm đầu vào! {cam=MQ019 fx=KX087@NV01 vat=DC064@-.8,-3.4,0,1.7 sfx=SFX109:.5}
+NV01 CD040 BC38: Vậy là còn lại, đúng một người thật! {cam=MQ014 vat=DC064@-.8,-3.4,0,1.7}
+
+CANH BC21 {nhac=NH034 troi=binh_minh}
+V NV03 -.8 -3.4 .4 CD067 BC15
+V NV02 .9 -3.4 -.4 CD021 BC16
+NV02 CD042 BC16: Anh cầm dây câu cá đấy à? {vai=NV02+NV03}
+NV03 CD067 BC15: Câu Tốt. Ở đầu dây bên kia, là Tiểu Tốt. {cam=MQ019}
+NV02 CD028 BC13: Thế nhỡ dây bị đứt? {cam=MQ007}
+NV03 CD041 BC09: Thì tiết kiệm được, một suất cơm. {cam=MQ014 sfx=SFX086:.6>1}
+
+CANH BC21 {nhac=NH027 troi=binh_minh}
+V NV03 -.8 -3.4 .4 CD067 BC43
+V NV19 .9 -3.4 -.4 CD021 BC16
+NV03 CD067 BC43: Dây giật rồi! Một, hai, ba, bốn! Bốn cái! {vai=NV03+NV19}
+NV19 CD042 BC16: Bốn cái, là gặp cái gì?
+NV03 CD055 BC36: Dạ, là, là việc quân cơ! Thần xin phép vào thay! {cam=MQ019 fx=KX042@NV03 sfx=SFX086:.6>2}
+
+CANH BC21 {nhac=NH036 troi=binh_minh}
+V NV03 -.8 -3.4 .4 CD055 BC36
+V NV44 .9 -3.2 -.4 CD085 BC02
+- 1.0 NV03 CD040 BC53 {cam=MQ014 vai=NV03 fx=KX045@0,-3.2,0}
+NV03 CD032 BC53: Dáng ai thướt tha, đứng ở trong sương? {cam=MQ019}
+NV44 CD022 BC02: Tôi đi hái rau. Cậu gọi tôi à? {cam=MQ014 vai=NV44}
+- 1.0 NV03 CD028 BC52 {cam=MQ006 vai=NV03 sfx=SFX110:.6>.2}
+NV03 CD043 BC10: Tiểu Tốt! Ngươi lừa ta! {cam=MQ021 sfx=SFX086:.6>.7}
+
+CANH BC21 {nhac=NH013 troi=binh_minh}
+V NV01 -.8 -3.4 .4 CD042 BC56
+V NV44 .9 -3.2 -.4 CD021 BC16
+NV01 CD042 BC16: Bà Hoa ơi, nãy giờ, bà có trả lời, là có tôi không? {vai=NV01+NV44}
+NV44 CD043 BC41: Tôi đang hái rau. Ai mà rỗi hơi, đi đáp lại mấy tiếng hét! {cam=MQ019}
+NV01 CD028 BC59: Không phải bà? Vậy thì, còn một người nữa! {cam=MQ014 fx=KX011@NV01 sfx=SFX111:.5}
+
+CANH BC21 {nhac=NH026 troi=binh_minh}
+V NV03 -.8 -3.4 .4 CD042 BC43
+V NV01 .9 -3.4 -.4 CD095 BC56
+NV01 CD095 BC56: Bà Hoa là một. Người kia là hai. {vai=NV01+NV03}
+NV03 CD054 BC10: Hai ngòi! Lại tịt! {cam=MQ019}
+NV01 CD098 BC49: Bà ơi, bên kia đồi, rau non hơn nhiều ạ! {cam=MQ014}
+NV44 CD021 BC02: Thật à? Thế thì, tôi sang đấy! {cam=MQ002 vai=NV01+NV03 sfx=SFX086:.5>1.2}
+
+CANH BC59 {nhac=NH029 troi=binh_minh}
+V NV03 0 -3.4 0 VT019 BC38
+NV03 CD095 BC38: Hai vách núi, không tính. Bà Hoa, đi rồi. Còn đúng một ngòi! {cam=MQ014}
+NV03 CD022 BC03: Chuẩn bị! Bắn bằng niềm tin! {cam=MQ019 sfx=SFX037:.6>1.2}
+- 1.2 NV03 VT019 BC38 {cam=MQ034 vai=NV03 fx=KX003@-1.4,-3.6,1.5 sfx=SFX038:1>.3}
+NV03 CD028 BC13: Tịt? Sao lại tịt? {cam=MQ021}
+
+CANH BC21 {nhac=NH039}
+V NV01 -.8 -3.4 .4 CD040 BC12
+V NV03 .9 -3.4 -.4 CD040 BC12
+KE: Đúng lúc ấy, mặt trời lên. Sương tan. {cam=MQ035 vai=NV01+NV03 fx=KX060@0,-3,1 sfx=SFX099:.5}
+NV01 CD030 BC13: Kia rồi! Người đáp lời kìa! {cam=MQ014}
+NV03 CD042 BC16: Sao hắn, lại đứng lệch sang bên thế kia? {cam=MQ019}
+
+CANH BC21 {nhac=NH027}
+V NV14 -.8 -3.4 .4 CD106 BC52
+V NV03 .9 -3.4 -.4 CD022 BC07
+NV03 CD022 BC07: Ngòi kia! Sao ngươi không đứng thẳng hàng? {vai=NV03+NV14}
+NV14 CD106 BC52: Dạ, chỗ thẳng hàng, có vũng nước. {cam=MQ014}
+NV03 CD042 BC58: Thì sao?
+NV14 CD055 BC36: Dạ, giày em mới mua! {cam=MQ019 sfx=SFX086:.7>.8}
+
+CANH BC21 {nhac=NH019}
+V NV19 -.8 -3.4 .4 CD042 BC02
+V NV03 .9 -3.4 -.4 CD102 BC10
+NV19 CD044 BC02: Vậy là hôm nay, đếm được ba tiếng đáp, hai ngọn núi, một bà cụ. Và không có cái ngòi nào! {vai=NV19+NV03}
+NV03 CD026 BC10: Thần, xin về hưu sớm! {cam=MQ019}
+NV19 CD030 BC38: Về gì! Ngày mai, tập bắn ban đêm! {cam=MQ014 sfx=SFX086:.6>1.2}
+
+CANH BC21 {nhac=NH037 troi=dem}
+V NV03 -.7 -3.5 .3 CD050 BC56
+V NV01 1.0 -3.4 -.4 CD036 BC19
+NV03 CD050 BC56: Có ngòi nào ở đó không? {cam=MQ014}
+NV14 CD021 BC18: Có! Nhưng mà, em đi chân đất ạ! {cam=MQ016 vai=NV03+NV01 sfx=SFX021:.5}
+- .9 NV03 CD021 BC45 {cam=MQ019 vai=NV03}
+NV03 CD037 BC03: Ngòi ơi! Ta tặng ngươi, hẳn đôi giày mới! {cam=MQ014 sfx=SFX086:.6>1.6}
+- 4.4 NV03 CD037 BC03 {cam=MQ002 vai=NV03+NV01 fx=KX037@NV03.chest sfx=SFX085:.5}
