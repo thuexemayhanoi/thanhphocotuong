@@ -164,5 +164,5 @@ V NV24 1.0 -2.9 -.4 CD098 BC02
 KE: Chiều hôm ấy, ở quán mì. {cam=MQ036 vai=NV45+NV24}
 NV24 CD042 BC02: Cụ dùng, món gì ạ? {vai=NV24+NV45}
 NV45 CD042 BC56: Chữ bé quá. Để ta, lộn ngược lên xem! {cam=MQ014}
-NV01 CD067 BC43: Đừng! Cụ ơi, đừng lộn ngược! {cam=MQ021 vai=NV45+NV24 sfx=SFX086:.9>1}
+NV01 CD067 BC43: Đừng! Cụ ơi, đừng lộn ngược! {cam=MQ002 vai=NV45+NV24 sfx=SFX086:.9>1}
 - 2.0 NV24 CD106 BC43 {cam=MQ018 vai=NV24+NV45 rung=.2,.1 sfx=SFX097:.8}

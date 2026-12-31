@@ -127,7 +127,7 @@ V NV12 .9 -3.4 -.4 CD032 BC02
 NV07 CD032 BC02: Vậy, để tôi lùi trước ạ! {vai=NV07+NV12}
 NV12 CD032 BC02: Không, để tôi lùi trước ạ! {cam=MQ019}
 NV07 CD032 BC49: Anh lùi, thì tôi áy náy!
-NV01 CD050 BC07: Một chú lùi thôi! Bốc thăm đi! {cam=MQ021 vai=NV07+NV12 sfx=SFX086:.9>1.4}
+NV01 CD050 BC07: Một chú lùi thôi! Bốc thăm đi! {cam=MQ002 vai=NV07+NV12 sfx=SFX086:.9>1.4}
 
 CANH BC40 {nhac=NH029 troi=hoang_hon}
 V NV07 0 -3.4 0 CD072 BC38

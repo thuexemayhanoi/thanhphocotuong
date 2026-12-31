@@ -111,7 +111,7 @@ V NV19 -.8 -3.0 .4 CD030 BC55
 V NV17 .9 -3.0 -.4 CD042 BC16
 NV19 CD030 BC55: Nói suông! Ta không tin! Thử đi ngang, xem nào! {vai=NV19+NV17}
 NV17 CD056 BC01: Hợp lý. Toà, sẽ tự tay, thử cái chén! {cam=MQ014 sfx=SFX058:.8>2}
-NV01 CD067 BC43: Đừng quan ơi! Trong chén, còn trà nóng! {cam=MQ021 vai=NV19+NV17}
+NV01 CD067 BC43: Đừng quan ơi! Trong chén, còn trà nóng! {cam=MQ002 vai=NV19+NV17}
 
 CANH BC12 {nhac=NH026}
 V NV17 0 -3.0 0 CD077 BC56
