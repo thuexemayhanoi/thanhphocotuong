@@ -28,7 +28,7 @@ NV01 CD040 BC59: Khoan. Còn hai bên trái phải! {cam=MQ019 fx=KX043@NV01}
 NV01 CD010 BC23: Đi ngang! Ta vẫn đi ngang được! {cam=MQ031 fx=KX019@NV01.chest}
 
 CANH BC03 {nhac=NH001}
-V NV01 -.7 -3.6 .2 CD010 BC02
+V NV01 -.7 -3.6 .2 CD021 BC02
 V NV37 1.1 -3.0 -.5 CD021 BC08
 NV37 CD054 BC08: Cái ấm này nặng quá. Mà nhà bà ngoại, ở tận cuối phố! {cam=MQ005}
 NV01 CD042 BC48: Cuối phố, về bên nào? {vai=NV01+NV37}
@@ -44,7 +44,7 @@ NV01 CD095 BC57: Một ấm, một đồng! Hai con gà, hai đồng! {cam=MQ007
 
 CANH BC03 {nhac=NH013}
 V NV38 -.8 -3.3 .4 CD023 BC50
-V NV01 .9 -3.5 -.4 CD010 BC02
+V NV01 .9 -3.5 -.4 CD021 BC02
 NV38 CD023 BC50: Mang bức thư này, tới nóc nhà đối diện. {vai=NV38+NV01}
 NV01 CD040 BC33: Nóc nhà ạ? Con chỉ đi ngang, chứ có đi lên đâu! {cam=MQ019}
 NV38 CD042 BC08: Vậy đặt ở chân tường. Người ấy, sẽ tự nhảy xuống. {cam=MQ007}
@@ -61,14 +61,14 @@ NV01 CD028 BC52: À, cái vò ấy, nó tự hết ạ. {cam=MQ019 sfx=SFX086:.5
 
 CANH BC07 {nhac=NH017}
 V NV09 -.8 -3.4 .4 CD021 BC16
-V NV01 .9 -3.4 -.4 CD010 BC02
+V NV01 .9 -3.4 -.4 CD021 BC02
 NV09 CD030 BC16: Lính Đỏ kia! Sao cứ đi qua đi lại, trước cửa cung ta? {vai=NV09+NV01}
 NV01 CD032 BC49: Dạ, con giao cơm trưa ạ! Của bệ hạ, một suất, không hành! {cam=MQ005}
 NV09 CD028 BC12: Không hành thật à? {cam=MQ019 fx=KX011@NV09}
 NV09 CD059 BC60: Cho qua! Từ nay, ngày nào cũng giao cho trẫm! {cam=MQ014 sfx=SFX120:.6>.6}
 
 CANH BC03 {nhac=NH004}
-V NV01 -.6 -3.6 .3 CD010 BC05
+V NV01 -.6 -3.6 .3 CD021 BC05
 V NV14 1.0 -3.4 -.4 CD014 BC40
 NV14 CD023 BC40: Đứng lại! Đường này là đường của ta! {vai=NV14+NV01}
 NV01 CD042 BC31: Thế ngươi có tránh được không?

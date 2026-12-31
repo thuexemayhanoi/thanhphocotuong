@@ -86,6 +86,8 @@ def dung(ma):
                     s = L-p; z = np.clip((q-p)@s/max(s@s, 1e-6), 0, 1); d = np.linalg.norm(p+s*z-q); r = .42*CAO.get(A[k]['ma'], 1.)
                     if d < r and z > .12: x += 3
                     if np.linalg.norm(L-q) < .9: x += 3
+                    D_ = np.linalg.norm(s); w = -s/max(D_, 1e-6); sau = (q-L)@w; ben = abs((q-L)@np.array([-w[1], w[0]]))  # người khác thò vào sát ống kính
+                    if .2 < sau < D_-.45 and ben-.40*CAO.get(A[k]['ma'], 1.) < sau*.20: x += 1.6
             return x
         def chon(vai, lo, o, t0, t1, lan=0):
             goc = o.get('goc'); h = float(o['h'][0]) if 'h' in o else (CAO.get(A[vai[0]]['ma'], 1.) if A[vai[0]]['ma'] in CAO else 1.); xa = float(o['xa'][0]) if 'xa' in o else 1.; y0 = yaw[vai[0]]; gs = [float(goc[0])] if goc else [max(min(y0, 1.3), -1.3)*k for k in (.6, .2, 1., -.3)] if abs(y0) < 2 else [y0, y0*.7, 0]
@@ -94,7 +96,10 @@ def dung(ma):
             if o.get('cam'): ds = [o['cam'][0]]
             else: i = 0 if lo is NOI else 1; ds = [lo[(dem[i]+j) % len(lo)] for j in range(len(lo))]; ds = [m for m in ds if m != truoc[0]] or ds
             if len(vai) > 1 and not o.get('cam'): ds = ['MQ049']
-            b = min(((che(vai, m, g, xa, h, t0, t1), j*.35+i*.5, m, g) for j, m in enumerate(ds) for i, g in enumerate(gs))); dem[0 if lo is NOI else 1] += 1; truoc[0] = b[2]
+            b = min(((che(vai, m, g, xa, h, t0, t1), j*.35+i*.5, m, g) for j, m in enumerate(ds) for i, g in enumerate(gs)))
+            if b[0] >= 1.5 and o.get('cam') and len(vai) == 1 and lo is NOI and not goc: b = min([b]+[(che(vai, m, g, xa, h, t0, t1), 1+j*.35+abs(g)*.2, m, g) for j, m in enumerate(['MQ014', 'MQ019', 'MQ007', 'MQ005']) for g in (0., y0*.5, y0, -y0*.6, y0*1.5)])
+            if 1: pass
+            dem[0 if lo is NOI else 1] += 1; truoc[0] = b[2]
             if b[0] >= 3: canh_bao.append(f'cảnh {ci+1} t={t0:.1f}: máy {b[2]} có thể bị che')
             s = dict(t=[round(t0, 3), round(t1, 3)], ma=b[2], vai=vai, huong=round(b[3], 3))
             if xa != 1: s['xa'] = round(xa, 3)

@@ -1,0 +1,26 @@
+{
+ "ma": "CT04",
+ "ten": "Đứa trẻ chặn chân chiến mã",
+ "giay": 160.73,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 87.6,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.1,
+ "loi_tren_sfx_db": 23.0,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 64,
+ "may_nghe_duoi_08": [
+  "Không tránh!",
+  "Ờ, thế ra là tại ta.",
+  "Bẩm tiểu thư! Quân lệnh giờ Ngọ phải tới biên ải!",
+  "Thế thì sang phải!",
+  "Tin báo về trại chỉ huy.",
+  "Trẻ con bây giờ, lễ phép ra phết.",
+  "Trời ơi là trời!",
+  "Một trăm hai mốt! Một trăm hai hai!"
+ ],
+ "dat_ky_thuat": true
+}

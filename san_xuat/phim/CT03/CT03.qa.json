@@ -1,0 +1,30 @@
+{
+ "ma": "CT03",
+ "ten": "Hoàng đế của chín giao điểm",
+ "giay": 164.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 87.8,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.1,
+ "loi_tren_sfx_db": 21.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 60,
+ "may_nghe_duoi_08": [
+  "Ái! Trán của trẫm!",
+  "Trẫm bảo thế à? Hôm nay là phòng số mấy?",
+  "Dạ, phòng số bảy. Hôm qua số ba. Mai là số năm.",
+  "Đại vương, bên Đỏ xây tận chín cung!",
+  "Vậy xây chín cung, đánh số từ hai tới mười!",
+  "Mỗi điểm ba tầng, là hai mươi bảy phòng!",
+  "Hai mươi bảy phòng. Vậy gần tháng trời, trẫm mới phải ngủ lại chỗ cũ!",
+  "Cháo của vua nguội rồi! Ai biết hôm nay vua ngủ phòng nào?",
+  "Cháo thì một nồi, mà cung thì chín cái!",
+  "Thì chia cháo làm hai bát.",
+  "Khoan. Phòng trống?",
+  "Tám phòng, tám cái giường ấm. Đêm nay con ngủ cung Ăn Vụng!"
+ ],
+ "dat_ky_thuat": true
+}
