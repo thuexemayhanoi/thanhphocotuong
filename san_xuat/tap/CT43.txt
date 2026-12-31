@@ -121,7 +121,6 @@ V NV05 -.8 -3.4 .4 CD055 BC47
 V NV06 .9 -3.4 -.4 CD045 BC58
 NV06 CD030 BC58: Không công bằng! Ông ấy, nhảy ngay trong nhà mình! {vai=NV06+NV05}
 NV05 CD085 BC22: Ngài cứ nhảy, ngoài đồng của ngài đi. {cam=MQ014}
-NV06 CD023 BC47: Ta nhảy qua đầu ông, cả sân này, có hai bước! {cam=MQ019 sfx=SFX086:.6>1.6}
 
 CANH BC08 {nhac=NH026}
 V NV05 0 -3.4 0 CD021 BC56

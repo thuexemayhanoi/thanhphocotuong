@@ -65,8 +65,6 @@ V NV01 -.8 -3.0 .4 CD014 BC02
 V NV05 .9 -3.0 -.4 CD085 BC22
 NV01 CD042 BC16: Quan Sĩ, sao vua cứ hét ngoài sân thế ạ? {vai=NV01+NV05}
 NV05 CD085 BC22: Đấy là, tiếng hét của người đang rất an toàn. {cam=MQ014}
-NV01 CD042 BC41: Con tưởng, an toàn thì phải im chứ? {cam=MQ019}
-NV05 CD041 BC01: Im, thì mới đáng lo. {cam=MQ007 sfx=SFX086:.7>1.2}
 
 CANH BC08 {nhac=NH027}
 V NV04 -.8 -3.4 .4 CD033 BC37
