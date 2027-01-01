@@ -1,0 +1,32 @@
+{
+ "ma": "CT45",
+ "ten": "Xe chuyển nhà trong một nước",
+ "giay": 173.13,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.7,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 22.2,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 74,
+ "may_nghe_duoi_08": [
+  "Đường tới đó, có phải rẽ không?",
+  "May quá. Rẽ, là đổ hết bát đĩa!",
+  "Dọn ra, rồi lại dọn vào, mất công!",
+  "Sao ngài không, đi vòng qua?",
+  "Thế, tông thẳng qua?",
+  "Tháo mái.",
+  "Hạ tường.",
+  "Dạ, đang, mở rộng tầm nhìn ạ.",
+  "Tắc nhà ạ. Không phải tắc đường, mà là tắc nhà!",
+  "Thì rẽ đi!",
+  "Một chuyến hàng. Đi bốn điểm. Tắc đường, hai canh giờ.",
+  "Người nào ạ?",
+  "Chết rồi! Tôi khiêng nhầm nhà!",
+  "Xe Đỏ ơi! Chở về, chở về!"
+ ],
+ "dat_ky_thuat": true
+}
