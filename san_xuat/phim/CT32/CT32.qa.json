@@ -1,0 +1,31 @@
+{
+ "ma": "CT32",
+ "ten": "Tấm thảm long bào",
+ "giay": 159.53,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 80.8,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.5,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 66,
+ "may_nghe_duoi_08": [
+  "Cả triều đình, chỉ có một người, đi chéo!",
+  "Thảm ấy, trẫm để dành may long bào!",
+  "Muôn tâu, thần xin thề, thần không giẫm!",
+  "Hai mươi cũng được!",
+  "Gọi Tượng!",
+  "Áo màu gì ạ?",
+  "Ngọc, trên rèm mũ!",
+  "Đêm ấy, hai người nấp sau cuộn lụa, rình.",
+  "Bệ hạ?",
+  "Suỵt! Hoàng hậu bắt trẫm ăn kiêng!",
+  "Ghi là, do gió.",
+  "Bãi triều!",
+  "Ta được minh oan rồi. Đây, hai mươi cái bánh!"
+ ],
+ "dat_ky_thuat": true
+}

@@ -1,0 +1,32 @@
+{
+ "ma": "CT37",
+ "ten": "Nước đi đắt nhất hoàng cung",
+ "giay": 159.93,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 85.0,
+ "lufs": -14.0,
+ "dinh_db": -2.4,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.9,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 71,
+ "may_nghe_duoi_08": [
+  "Keng! Một bước, một lạng!",
+  "Loa loa loa! Thuế bước chân! Đi thẳng cũng thu, đi chéo cũng thu!",
+  "Có.",
+  "Mỏi, thì miễn phí ạ!",
+  "Trẫm là vua! Trẫm đặt ra thuế!",
+  "Chéo này!",
+  "Một lạng ạ.",
+  "Một lạng ạ!",
+  "Hai lạng ạ!",
+  "Cả ngày nay, trẫm mất ba mươi hai lạng. Đi đâu, cũng nghe keng!",
+  "Giờ thiết triều. Sân chầu, vắng tanh.",
+  "Tổng thu, ba mươi lăm lạng. Trong đó, của bệ hạ, ba mươi hai lạng!",
+  "Tiền của trẫm. Ra khỏi túi trẫm. Rồi lại, vào túi trẫm!",
+  "Loa loa loa! Bãi thuế bước chân!"
+ ],
+ "dat_ky_thuat": true
+}
