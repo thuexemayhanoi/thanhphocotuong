@@ -1,0 +1,28 @@
+{
+ "ma": "CT43",
+ "ten": "Đại hội nhảy xa",
+ "giay": 175.6,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 90.2,
+ "lufs": -14.0,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 72,
+ "may_nghe_duoi_08": [
+  "Nhảy!",
+  "Ơ, vạch đích đâu? Giải nhất đâu?",
+  "Lượt hai, bác Tượng, nhảy nhẹ hơn.",
+  "Mã đây! Nhảy!",
+  "Khiêng cả sân, vào cung?",
+  "Bệ hạ, đấy là giải thưởng ạ.",
+  "Trẫm, chỉ trông hộ.",
+  "Cả sân, nín thở.",
+  "Đúng vạch! Trúng giữa vạch!",
+  "Trẫm trông hộ, nó nguội. Nên trẫm, trông vào bụng cho ấm."
+ ],
+ "dat_ky_thuat": true
+}

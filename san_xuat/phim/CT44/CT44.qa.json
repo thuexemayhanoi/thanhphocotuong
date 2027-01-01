@@ -1,0 +1,30 @@
+{
+ "ma": "CT44",
+ "ten": "Chú voi và chiếc ô bé xíu",
+ "giay": 175.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 91.5,
+ "lufs": -14.0,
+ "dinh_db": -2.3,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.3,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 72,
+ "may_nghe_duoi_08": [
+  "Mưa, thì mặc mưa. Áo giáp ta, chính là cái mái nhà.",
+  "Bác Tượng! Cháu đứng đây, xem mưa nhé!",
+  "Chéo trái, có người. Chéo phải, có người!",
+  "Phía sau, có tủ. Phía kia, có trẻ con!",
+  "Nhích ra, là ướt cái búi tóc! Búi này, làm mất cả buổi sáng!",
+  "Thế, bác thợ mộc?",
+  "Tủ này, ba lạng! Ướt, thì ông Tượng đền nhé!",
+  "Không.",
+  "Ơ, hụt rồi!",
+  "Voi này, có ma!",
+  "Tôi ở cuối phố! Cẩn thận, cái tủ nhé!",
+  "Bác thì, được che miễn phí ạ!"
+ ],
+ "dat_ky_thuat": true
+}
