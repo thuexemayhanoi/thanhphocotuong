@@ -16,7 +16,7 @@ KE: Không khoá, không tường, không song sắt. Vậy mà vua, đứng yê
 CANH BC10 {nhac=NH017}
 V NV04 -.8 -1.7 .4 CD092 BC20
 V NV05 .9 -1.6 -.4 CD099 BC15
-KE: Hồi đầu giờ Mão, có tin mật báo. {cam=MQ036 vai=NV04+NV05}
+KE: Hồi đầu giờ Mão, có tin mật báo. {cam=MQ002 vai=NV04+NV05}
 NV05 CD099 BC15: Bệ hạ, quân Đen, định bắt cóc bệ hạ! {vai=NV05+NV04}
 NV04 CD028 BC23: Bắt cóc? Thế có được, đi ra ngoài không? {cam=MQ019}
 NV05 CD054 BC41: Bệ hạ mừng, thì thần biết báo cho ai! {cam=MQ014 sfx=SFX086:.6>1.6}

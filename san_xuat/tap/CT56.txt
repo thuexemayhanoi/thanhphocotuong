@@ -15,7 +15,7 @@ KE: Hôm nay, trong thành, không còn quân Đỏ, quân Đen. Chỉ còn, m�
 CANH BC43 {nhac=NH011}
 V NV29 -.8 -3.4 .4 CD051 BC02
 V NV15 .9 -3.4 -.4 CD099 BC01
-KE: Hôm qua, tại xưởng nhuộm. {cam=MQ036 vai=NV29+NV15}
+KE: Hôm qua, tại xưởng nhuộm. {cam=MQ002 vai=NV29+NV15}
 NV15 CD099 BC01: Tháng hoà bình. Áo hai phe, giặt chung một lượt, cho đỡ tiền nước! {vai=NV15+NV29}
 NV29 CD042 BC15: Áo đỏ, giặt chung áo đen? Chắc không ạ? {cam=MQ014}
 NV15 CD059 BC47: Chắc! Ta tính, bằng bàn tính rồi! {cam=MQ019 sfx=SFX115:.7>.6}
@@ -65,7 +65,7 @@ NV12 CD095 BC48: Anh là, Xe Đỏ, thứ hai! {cam=MQ007 sfx=SFX086:.9>1}
 CANH BC10 {nhac=NH017}
 V NV04 -.8 -1.7 .4 CD040 BC43
 V NV05 .9 -1.6 -.4 CD043 BC15
-KE: Trong cung, còn loạn hơn. {cam=MQ036 vai=NV04+NV05}
+KE: Trong cung, còn loạn hơn. {cam=MQ002 vai=NV04+NV05}
 NV04 CD040 BC43: Ngoài cửa, có bao nhiêu quân ta? {vai=NV04+NV05}
 NV05 CD095 BC41: Bẩm, hoặc là tất cả. Hoặc là, không ai cả ạ. {cam=MQ014 sfx=SFX086:.8>2}
 

@@ -132,7 +132,7 @@ NV19 CD021 BC07: Muôn tâu! Biên giới, vẫn yên ổn! {cam=MQ016 vai=NV21+
 CANH BC10 {nhac=NH005}
 V NV16 -.8 -1.7 .4 CD013 BC21
 V NV04 .9 -1.6 -.4 CD021 BC16
-KE: Cuối ngày, quan thuế, khệ nệ khiêng hòm vào chầu. {cam=MQ036 vai=NV16+NV04 vat=DC073@-.2,-2.3,0,1}
+KE: Cuối ngày, quan thuế, khệ nệ khiêng hòm vào chầu. {cam=MQ002 vai=NV16+NV04 vat=DC073@-.2,-2.3,0,1}
 NV16 CD099 BC01: Tổng thu, ba mươi lăm lạng. Trong đó, của bệ hạ, ba mươi hai lạng! {vai=NV16+NV04 vat=DC073@-.2,-2.3,0,1}
 NV04 CD028 BC12: Thế cả nước, nộp có ba lạng? {cam=MQ019}
 NV16 CD041 BC41: Dạ. Cả nước, đứng yên hết rồi ạ. {cam=MQ014 sfx=SFX086:.8>1.2}

@@ -1,0 +1,28 @@
+{
+ "ma": "CT40",
+ "ten": "Tượng mất mắt ở đâu?",
+ "giay": 175.73,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 92.4,
+ "lufs": -14.1,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 22.2,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 76,
+ "may_nghe_duoi_08": [
+  "Chữ, tiền!",
+  "Thế chữ này?",
+  "Ngài nhảy thử đi!",
+  "Đeo lớp thứ hai.",
+  "Thầy ơi, ta nhìn thấy, con ruồi ở bên kia thành!",
+  "Con ruồi ấy, đực hay cái?",
+  "Đeo lớp thứ ba.",
+  "Chào hai bà!",
+  "Bác Tượng! Nhảy!",
+  "Dạ vâng. Sáu thầy, thì mười tám lạng ạ!"
+ ],
+ "dat_ky_thuat": true
+}

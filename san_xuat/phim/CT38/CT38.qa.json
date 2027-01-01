@@ -1,0 +1,27 @@
+{
+ "ma": "CT38",
+ "ten": "Ai chiếu ai ở rạp hát?",
+ "giay": 170.33,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.2,
+ "lufs": -14.0,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 19.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 70,
+ "may_nghe_duoi_08": [
+  "Ở đâu? Ai chiếu trẫm?",
+  "Trẫm chạy!",
+  "Thần chắn rồi ạ!",
+  "Chiếu hoa!",
+  "Chiếu đôi!",
+  "Chiếu!",
+  "Ta nói lại! Chiếu!",
+  "Chiếu của ta, làm vua mất ngủ!",
+  "Truyền chỉ! Từ nay, trong thành, cấm hô chữ chiếu!"
+ ],
+ "dat_ky_thuat": true
+}

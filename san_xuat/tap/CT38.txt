@@ -33,7 +33,7 @@ CANH BC35 {nhac=NH013}
 V NV05 -.8 -2.8 .4 CD050 BC07
 V NV04 .9 -2.8 -.4 CD034 BC26
 NV05 CD050 BC07: Tập lần một! Chiếu! {cam=MQ004 sfx=SFX102:.8>.8}
-NV04 CD004 BC38 .4: Trẫm chạy! {cam=MQ033 sfx=SFX002:.7}
+NV04 CD004 BC38 .4: Trẫm chạy! {cam=MQ002 sfx=SFX002:.7}
 NV05 CD044 BC02: Tốt lắm! Bệ hạ né sang bên, đúng một bước! {cam=MQ019}
 NV04 CD045 BC42: Có một bước, mà sao mệt thế! {cam=MQ007 sfx=SFX086:.6>1}
 
@@ -63,13 +63,13 @@ CANH BC35 {nhac=NH026}
 V NV04 -.6 -2.7 .2 CD028 BC43
 V NV05 1.1 -2.8 -.4 CD028 BC41
 NV04 CD028 BC43: Lại chiếu! Trẫm chưa kịp thở! {cam=MQ021}
-- 1.0 NV04 CD004 BC43 {cam=MQ033 vai=NV04 sfx=SFX002:.7}
+- 1.0 NV04 CD004 BC43 {cam=MQ002 vai=NV04 sfx=SFX002:.7}
 NV05 CD042 BC41: Ơ, thần đã hô đâu? {cam=MQ019 fx=KX012@NV05 sfx=SFX086:.6>.8}
 
 CANH BC35 {nhac=NH026}
 V NV04 0 -2.7 0 CD005 BC43
 NV34 CD021 BC57: Chiếu hoa! {cam=MQ016 vai=NV04 sfx=SFX102:.7>.2}
-- .9 NV04 CD005 BC43 {cam=MQ033 vai=NV04 sfx=SFX002:.7}
+- .9 NV04 CD005 BC43 {cam=MQ002 vai=NV04 sfx=SFX002:.7}
 NV34 CD021 BC57: Chiếu đôi! {cam=MQ002 vai=NV04 sfx=SFX102:.7>.2}
 NV04 CD054 BC43: Chiếu đôi? Hai quân cùng chiếu à? Trẫm chết mất! {cam=MQ019 sfx=SFX086:.7>1.7}
 
