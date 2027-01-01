@@ -1,0 +1,22 @@
+{
+ "ma": "CT55",
+ "ten": "Thành phố xoay chín mươi độ",
+ "giay": 172.07,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 91.3,
+ "lufs": -14.0,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.1,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Dưới sông, bác lái đò, chèo mãi, thì gặp một cái dốc.",
+  "Ngai của trẫm, đang trôi! Ai đỡ trẫm với!",
+  "Ba cái?",
+  "Trúng rồi! Chum vỡ rồi!"
+ ],
+ "dat_ky_thuat": true
+}
