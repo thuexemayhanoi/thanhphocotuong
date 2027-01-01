@@ -11,7 +11,7 @@ V NV05 1.5 -1.7 -.5 CD085 BC01
 NV04 CD037 BC03: Tự do rồi! Trẫm đã ra khỏi cung! {cam=MQ014 fx=KX002@0,-1.6,.02 sfx=SFX097:.6}
 NV05 CD085 BC01: Kính chào bệ hạ. Đây là, phòng ngai ạ. {cam=MQ019}
 - 1.2 NV04 CD021 BC31 {cam=MQ006 vai=NV04 fx=KX083@NV04 sfx=SFX086:.7>.3}
-KE: Đào ba tháng ròng, vua chui lên, đúng dưới ghế nhà mình. {cam=MQ035 vai=NV04+NV05}
+KE: Đào ba tháng ròng, vua chui lên, đúng dưới ghế nhà mình. {cam=MQ002 vai=NV04+NV05}
 
 CANH BC54 {nhac=NH019}
 V NV04 -.8 -3.4 .4 CD049 BC15

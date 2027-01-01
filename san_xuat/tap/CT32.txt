@@ -92,7 +92,7 @@ NV44 CD049 BC15: Màu đỏ. Thêu rồng. Tôi tưởng, là áo diễn tuồng
 CANH BC33 {nhac=NH006 troi=dem}
 V NV01 -.6 -3.4 .2 CD035 BC56
 V NV05 .9 -3.0 -.3 CD003 BC14
-KE: Hai người quay lại, soi thật kỹ chính giữa tấm thảm. {cam=MQ035 vai=NV01+NV05}
+KE: Hai người quay lại, soi thật kỹ chính giữa tấm thảm. {cam=MQ002 vai=NV01+NV05}
 NV01 CD035 BC12: Ở giữa, không phải dấu chân. Nó tròn. Và có hai nửa. {cam=MQ019}
 NV05 CD042 BC41: Hai cái nồi à? {cam=MQ007}
 NV01 CD041 BC52: Không ạ. Là dấu của, chỗ người ta vẫn hay ngồi. {cam=MQ014 sfx=SFX086:.7>1.6}
@@ -121,7 +121,7 @@ NV01 CD049 BC15: Có cả tiếng nhai nữa! {cam=MQ007 sfx=SFX060:.7>.5}
 
 CANH BC33 {nhac=NH018 troi=dem}
 V NV04 0 -3.3 0 CD091 BC26
-KE: Giữa tấm thảm ba nghìn lạng, có một người ngồi, ăn vụng. {cam=MQ035 vai=NV04}
+KE: Giữa tấm thảm ba nghìn lạng, có một người ngồi, ăn vụng. {cam=MQ002 vai=NV04}
 NV04 CD015 BC60: Trong cung, chỗ nào cũng có người nhìn. Chỉ có chỗ này, là yên! {cam=MQ014 fx=KX088@NV04.head}
 NV01 CD050 BC13: Bệ hạ? {cam=MQ016 vai=NV04 sfx=SFX075:.7>.2}
 - 1.2 NV04 CD028 BC27 {cam=MQ021 vai=NV04 fx=KX011@NV04 sfx=SFX086:.6>.5}

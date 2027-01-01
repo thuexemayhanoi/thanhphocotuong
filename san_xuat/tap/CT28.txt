@@ -10,7 +10,7 @@ V NV14 -.7 -3.2 .2 CD103 BC27
 V NV12 .8 -3.0 -.2 CD103 BC27
 - 1.2 NV14 CD103 BC27 {cam=MQ002 vai=NV14+NV12 sfx=SFX108:.5>.4}
 NV12 CD049 BC43: Cấm hắt hơi! Hắt hơi một cái, là mất cả kho bạc! {cam=MQ019}
-KE: Kho bạc này, có hai lớp gác. Và một hạt tiêu, đang bay. {cam=MQ035 vai=NV14+NV12 sfx=SFX086:.4>2.6}
+KE: Kho bạc này, có hai lớp gác. Và một hạt tiêu, đang bay. {cam=MQ002 vai=NV14+NV12 sfx=SFX086:.4>2.6}
 
 CANH BC76 {nhac=NH021}
 V NV09 -.8 -3.4 .4 CD022 BC16
