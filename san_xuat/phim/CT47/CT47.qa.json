@@ -1,0 +1,24 @@
+{
+ "ma": "CT47",
+ "ten": "Kẻ trộm chạy qua ngã tư",
+ "giay": 163.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.8,
+ "lufs": -14.0,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.3,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 78,
+ "may_nghe_duoi_08": [
+  "Đứng lại! Tên trộm kia!",
+  "Trộm! Có trộm!",
+  "Ngang, có ta!",
+  "Cáo thị gì?",
+  "Giải nhất, là gì?",
+  "Ơ, còn cái hòm tiền, bán vé hội chợ, đâu rồi?"
+ ],
+ "dat_ky_thuat": true
+}

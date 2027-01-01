@@ -1,0 +1,24 @@
+{
+ "ma": "CT48",
+ "ten": "Hai Xe nhường nhau",
+ "giay": 167.07,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 83.8,
+ "lufs": -14.1,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.7,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 74,
+ "may_nghe_duoi_08": [
+  "Hẻm này thẳng! Hợp với ta!",
+  "Hay là, anh nép sát vào tường?",
+  "Rau héo, bán rẻ đây!",
+  "Bẩm, đang bận, nhường đường ạ.",
+  "Ta, lùi được?",
+  "Hẻm thông rồi! Tôi đi giao giường đây!"
+ ],
+ "dat_ky_thuat": true
+}
