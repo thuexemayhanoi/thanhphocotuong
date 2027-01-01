@@ -1,0 +1,28 @@
+{
+ "ma": "CT50",
+ "ten": "Tốt sang sông mở lớp đi ngang",
+ "giay": 167.8,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 89.3,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 73,
+ "may_nghe_duoi_08": [
+  "Nghiêng nữa lên! Bước ngang! Nào!",
+  "Lớp của ngươi, có giấy phép không?",
+  "Bài một. Bắt chước con cua.",
+  "Bài hai. Nghiêng thật mạnh.",
+  "Tôi nghiêng, tới tai chạm đất rồi!",
+  "Cái nhích, là lưng tôi đấy!",
+  "Tay dài thế!",
+  "Quan ơi, quan nghiêng kiểu gì, mà tiền trong túi, rơi hết ra kìa!",
+  "Mười Tốt Đỏ, đã qua sông! Đang dàn hàng ngang!",
+  "Sao lúc sang, bác lấy rẻ thế?"
+ ],
+ "dat_ky_thuat": true
+}

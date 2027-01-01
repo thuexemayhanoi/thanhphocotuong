@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image
 for e in sys.argv[1:]:
     for d in sorted(glob.glob(f'/home/claude/gh/{e}/[0-9][0-9]')):
-        F=sorted(glob.glob(d+'/*.jpg'))[::3]; X=[]
+        F=sorted(glob.glob(d+'/*.jpg')); X=[]
         for f in F:
             im=Image.open(f); im.draft('L',(68,120)); a=np.asarray(im.convert('L').resize((34,60)),float)
             if a.std()<14 or a.mean()<14: X.append((int(f[-9:-4]),round(a.mean()),round(a.std())))
