@@ -1,0 +1,24 @@
+{
+ "ma": "CT33",
+ "ten": "Bữa cơm cách một bước",
+ "giay": 173.07,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 91.1,
+ "lufs": -14.0,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 22.3,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 66,
+ "may_nghe_duoi_08": [
+  "Muôn tâu, bệ hạ đi thẳng được. Bệ hạ, bưng hộ thần bát cơm với ạ!",
+  "Vua, mà đi bưng cơm à?",
+  "Dân nào ạ?",
+  "Quan chê cơm tôi nấu à? Sao nãy giờ, chưa đụng đũa?",
+  "Đây! Cơm mới, đặt đúng góc chéo!",
+  "Bệ hạ!"
+ ],
+ "dat_ky_thuat": true
+}
