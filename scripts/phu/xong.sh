@@ -5,3 +5,4 @@ for f in san_xuat/canh/$c/*.json; do n=$(basename $f .json); [ -d $D/$n ] && con
 [ -f san_xuat/phim/$c/$c.jpg ] || bash /tmp/run.sh scripts/tap.py bia $c --ra /home/claude/gh | grep bìa
 bash /tmp/run.sh scripts/tap.py ghep $c --ra /home/claude/gh | tail -3
 ffmpeg -v error -y -i $D/$c.mp4 -vf "fps=1/2.7,scale=170:-1,tile=15x4" -frames:v 1 /tmp/s_$c.jpg; ls -la $D/$c.mp4
+python3 scripts/phu/soi.py $c

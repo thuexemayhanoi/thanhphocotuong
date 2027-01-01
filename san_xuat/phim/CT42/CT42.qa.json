@@ -1,0 +1,33 @@
+{
+ "ma": "CT42",
+ "ten": "Bóng Tượng qua sông",
+ "giay": 175.47,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 90.6,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 74,
+ "may_nghe_duoi_08": [
+  "Bóng dài qua bến. Dài qua thuyền. Rồi, dài sang tận bờ bên kia.",
+  "To bằng này, có vòi, có ngà. Là voi!",
+  "Voi dẹt, thì vẫn là voi! Phạt!",
+  "Chân ta, chưa ướt một ngón!",
+  "Nó né giỏi lắm. Ta tông, trúng cái cột!",
+  "Bắt lấy nó! Trói lại!",
+  "Thì giẫm lên! Giẫm lên đầu nó!",
+  "Ta đang né! Nhảy chéo bên này, nhảy chéo bên kia!",
+  "Bị cáo, bước vào!",
+  "Rồi mặt trời lặn.",
+  "Thoát rồi! Tối om, thế là, ta vô tội!",
+  "Đêm qua, ta mất ngủ. Mất, hai mươi lạng!",
+  "Ơ, bóng của ta!",
+  "Lùi! Bóng ơi, lùi lại!",
+  "Hai mươi lạng. Đủ chưa?"
+ ],
+ "dat_ky_thuat": true
+}
