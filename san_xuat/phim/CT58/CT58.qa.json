@@ -1,0 +1,24 @@
+{
+ "ma": "CT58",
+ "ten": "Khi kỳ thủ xin đi lại",
+ "giay": 176.4,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 88.1,
+ "lufs": -14.0,
+ "dinh_db": -2.1,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 20.2,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Rác nào? Bà, đã quét đâu!",
+  "Bùn, này ạ.",
+  "Pháo Đại Ca! Trả nợ tôi, năm lạng!",
+  "Ta nói, hai mươi lần rồi!",
+  "Bùn.",
+  "Bùn nào ạ? Con, có nhớ bùn nào đâu!"
+ ],
+ "dat_ky_thuat": true
+}

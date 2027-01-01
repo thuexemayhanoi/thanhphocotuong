@@ -1,0 +1,26 @@
+{
+ "ma": "CT57",
+ "ten": "Ván cờ úp đầu tiên",
+ "giay": 168.8,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 87.9,
+ "lufs": -14.1,
+ "dinh_db": -2.2,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 20.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 69,
+ "may_nghe_duoi_08": [
+  "Xe à? Tốt quá! Đang thiếu, một chiếc, chở hàng!",
+  "Chở dưa. Rồi chở gạo. Rồi, chở luôn cả bà Hoa.",
+  "Xe ơi! Tiện đường, cho gửi cái tủ!",
+  "Xe mới à? Chào mừng, vào nghề!",
+  "Bẩm quan, trà ạ. Lương tháng này, năm mươi lạng ạ.",
+  "Hai quan Sĩ? Vậy năm mươi lạng, tôi vừa trả cho ai?",
+  "Hết năm mươi lạng rồi.",
+  "Vừa hay! Còn bốn mươi thùng, dưa hấu!"
+ ],
+ "dat_ky_thuat": true
+}
