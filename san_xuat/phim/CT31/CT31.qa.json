@@ -1,0 +1,22 @@
+{
+ "ma": "CT31",
+ "ten": "Năm căn nhà của quan Sĩ",
+ "giay": 167.33,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 86.2,
+ "lufs": -14.0,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.3,
+ "loi_tren_sfx_db": 21.8,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 65,
+ "may_nghe_duoi_08": [
+  "Mua một căn, một trăm lạng. Mua cả chín căn, tám trăm lạng!",
+  "Quan ơi, cái giường của quan, nằm ở căn thứ sáu!",
+  "Nhà có ta, thì một trăm. Nhà không có ta, thì hai trăm!",
+  "Đừng có ghi!"
+ ],
+ "dat_ky_thuat": true
+}

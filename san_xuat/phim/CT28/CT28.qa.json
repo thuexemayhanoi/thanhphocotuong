@@ -1,0 +1,28 @@
+{
+ "ma": "CT28",
+ "ten": "Hai lớp bảo vệ, một lần hắt hơi",
+ "giay": 163.87,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 85.6,
+ "lufs": -14.0,
+ "dinh_db": -1.9,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 23.2,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 69,
+ "may_nghe_duoi_08": [
+  "Thì tự hào mà nhịn!",
+  "Hai anh, lấy bông, nhét kín cả mũi.",
+  "Bẩm, đây là, là giáp mũi ạ!",
+  "Sáng kiến hay! Ghi vào binh thư!",
+  "Một cái hắt hơi. Một bước sang ngang.",
+  "Đẩy cái hòm sang bên! Đẩy mau!",
+  "Trúng chưa đại ca?",
+  "Trúng. Trúng ngay giữa, một khoảng sân trống.",
+  "Kho gì ạ?",
+  "Kho hạt tiêu!"
+ ],
+ "dat_ky_thuat": true
+}
