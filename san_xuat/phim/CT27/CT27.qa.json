@@ -1,0 +1,23 @@
+{
+ "ma": "CT27",
+ "ten": "Pháo đi chợ không cần ngòi",
+ "giay": 170.93,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 88.6,
+ "lufs": -14.1,
+ "dinh_db": -2.0,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 24.4,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 68,
+ "may_nghe_duoi_08": [
+  "Rau là rau!",
+  "Dạ! Nép ngay ạ!",
+  "Đường trống rồi! Đi!",
+  "Có giặc à?",
+  "Ra giữa đường, thì lại tính giá khác ạ!"
+ ],
+ "dat_ky_thuat": true
+}

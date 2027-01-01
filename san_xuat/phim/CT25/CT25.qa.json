@@ -1,0 +1,25 @@
+{
+ "ma": "CT25",
+ "ten": "Pháo tuyển ngòi toàn thời gian",
+ "giay": 168.4,
+ "kich_thuoc": "1080x1920",
+ "fps": "30/1",
+ "mb": 90.4,
+ "lufs": -14.0,
+ "dinh_db": -1.7,
+ "loi_tren_nhac_db": 24.2,
+ "loi_tren_sfx_db": 21.6,
+ "khung_den": 0,
+ "dung_hinh": 0,
+ "so_cau": 69,
+ "may_nghe_duoi_08": [
+  "Sa thải! Sa thải hết! Cả đội, về nhà!",
+  "Thì tịt.",
+  "Cũng tịt.",
+  "Tháng trước, đại ca khai mua ba cái ngòi. Giờ, lại xin tuyển nữa?",
+  "Thế, ngòi thứ ba?",
+  "Thế điểm yếu?",
+  "Sao lại tịt?"
+ ],
+ "dat_ky_thuat": true
+}
